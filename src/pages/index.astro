@@ -1,0 +1,29 @@
+---
+import Base from '@/layouts/Base.astro';
+import { AtlasApp } from '@/components/atlas/AtlasApp';
+import { assetUrl } from '@/lib/paths';
+
+const aboutHref = assetUrl('about');
+const creditsHref = assetUrl('credits');
+---
+
+<Base
+  title="3D Body — Human Anatomy Study Atlas"
+  description="Interactive 3D human anatomy study atlas for medical students."
+  bodyClass="atlas-body"
+>
+  <AtlasApp client:only="react" />
+  <noscript>
+    <main id="main-content" class="noscript-banner">
+      <h1>3D Body</h1>
+      <p>
+        The interactive 3D anatomy viewer requires JavaScript and WebGL. Enable JavaScript in your
+        browser to load the atlas workbench.
+      </p>
+      <div class="noscript-links">
+        <a href={aboutHref}>About &amp; Educational Disclaimer</a>
+        <a href={creditsHref}>Credits &amp; Licenses</a>
+      </div>
+    </main>
+  </noscript>
+</Base>

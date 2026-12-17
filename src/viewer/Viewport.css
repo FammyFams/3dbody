@@ -1,0 +1,125 @@
+.viewport-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  background-color: var(--bg-viewport);
+  overflow: hidden;
+}
+
+.viewport-canvas-wrap {
+  width: 100%;
+  height: 100%;
+}
+
+.viewport-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.viewport-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  background-color: var(--bg-viewport);
+  z-index: 4;
+}
+
+.viewport-overlay--loading {
+  background-color: var(--bg-backdrop);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.viewport-message {
+  max-width: 28rem;
+  width: 100%;
+  padding: var(--space-5);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+}
+
+.viewport-message h2 {
+  font-size: var(--text-md);
+  line-height: var(--leading-tight);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.viewport-message p {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--text-secondary);
+}
+
+.viewport-message p + p {
+  margin-top: var(--space-2);
+}
+
+.viewport-message-actions {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.viewport-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 var(--space-3);
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.viewport-action-btn:hover {
+  background-color: var(--bg-hover);
+}
+
+.viewport-progress-track {
+  margin-top: var(--space-3);
+  height: 4px;
+  width: 100%;
+  background-color: var(--bg-subtle);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.viewport-progress-fill {
+  height: 100%;
+  background-color: var(--color-selection);
+  transition: width 120ms ease-out;
+}
+
+.viewport-hint {
+  position: absolute;
+  left: var(--space-3);
+  bottom: var(--space-3);
+  padding: var(--space-1) var(--space-2);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  pointer-events: none;
+  z-index: 2;
+}
+
+@media (max-width: 1023px) {
+  .viewport-hint {
+    bottom: 60px;
+  }
+}

@@ -1,0 +1,164 @@
+/* Design tokens for 3D Body — neutral medical-education software palette.
+ * Supports light and dark themes via [data-theme] and prefers-color-scheme.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.8125rem;   /* 13px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-md: 1rem;        /* 16px */
+  --text-lg: 1.25rem;     /* 20px */
+  --text-xl: 1.5rem;      /* 24px */
+  --text-2xl: 1.875rem;   /* 30px */
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+
+  /* Radii (strictly <= 6px) */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Layout chrome dimensions */
+  --toolbar-height: 48px;
+  --sidebar-left-width: 260px;
+  --sidebar-right-width: 300px;
+
+  /* Light theme surfaces & ink */
+  --bg-app: #f4f6f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eaeff3;
+  --bg-hover: #e2e8ee;
+  --bg-viewport: #ebeff3;
+  --bg-backdrop: rgba(15, 20, 26, 0.45);
+
+  --border-default: #d2dae2;
+  --border-strong: #b4c0cc;
+
+  --text-primary: #14191f;
+  --text-secondary: #4a5562;
+  --text-muted: #5d6a78;
+
+  /* Interactive & focus tokens */
+  --accent-primary: #0369a1;
+  --accent-primary-hover: #075985;
+  --focus-ring: #0369a1;
+  --focus-offset: 2px;
+
+  /* Anatomical system colors (light surface calibrated) */
+  --color-system-nerve: #b8860b;    /* nerve gold */
+  --color-system-artery: #c42b2b;   /* artery red */
+  --color-system-vein: #2b5fa8;     /* vein blue */
+  --color-system-bone: #d6ceb8;     /* bone ivory */
+  --color-system-muscle: #9c4a47;   /* muscle muted red */
+  --color-system-lymph: #3d7d52;    /* lymph green */
+  --color-system-skin: #c8a98e;     /* skin neutral */
+
+  /* Selection & related highlights (cyan-ish, distinct from all system colors) */
+  --color-selection: #0891b2;
+  --color-selection-subtle: #e0f5f9;
+  --color-related: #0d9488;
+  --color-related-subtle: #e2f5f3;
+
+  /* 3D viewport neutral palette */
+  --viewport-grid-major: #b7c3cf;
+  --viewport-grid-minor: #d5dde5;
+  --viewport-gizmo-label: #14191f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --bg-app: #0f141a;
+    --bg-surface: #151c24;
+    --bg-subtle: #1d2631;
+    --bg-hover: #253140;
+    --bg-viewport: #121820;
+    --bg-backdrop: rgba(5, 8, 12, 0.65);
+
+    --border-default: #293544;
+    --border-strong: #3c4d61;
+
+    --text-primary: #e8eef4;
+    --text-secondary: #a3b1c0;
+    --text-muted: #8494a5;
+
+    --accent-primary: #38bdf8;
+    --accent-primary-hover: #7dd3fc;
+    --focus-ring: #38bdf8;
+
+    --color-system-nerve: #e0b33a;
+    --color-system-artery: #e05252;
+    --color-system-vein: #5b8fd9;
+    --color-system-bone: #dfd8c4;
+    --color-system-muscle: #b86864;
+    --color-system-lymph: #5ea675;
+    --color-system-skin: #cfa98a;
+
+    --color-selection: #22d3ee;
+    --color-selection-subtle: #10323c;
+    --color-related: #2dd4bf;
+    --color-related-subtle: #113331;
+
+    --viewport-grid-major: #344456;
+    --viewport-grid-minor: #202a36;
+    --viewport-gizmo-label: #e8eef4;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-app: #0f141a;
+  --bg-surface: #151c24;
+  --bg-subtle: #1d2631;
+  --bg-hover: #253140;
+  --bg-viewport: #121820;
+  --bg-backdrop: rgba(5, 8, 12, 0.65);
+
+  --border-default: #293544;
+  --border-strong: #3c4d61;
+
+  --text-primary: #e8eef4;
+  --text-secondary: #a3b1c0;
+  --text-muted: #8494a5;
+
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #7dd3fc;
+  --focus-ring: #38bdf8;
+
+  --color-system-nerve: #e0b33a;
+  --color-system-artery: #e05252;
+  --color-system-vein: #5b8fd9;
+  --color-system-bone: #dfd8c4;
+  --color-system-muscle: #b86864;
+  --color-system-lymph: #5ea675;
+  --color-system-skin: #cfa98a;
+
+  --color-selection: #22d3ee;
+  --color-selection-subtle: #10323c;
+  --color-related: #2dd4bf;
+  --color-related-subtle: #113331;
+
+  --viewport-grid-major: #344456;
+  --viewport-grid-minor: #202a36;
+  --viewport-gizmo-label: #e8eef4;
+}

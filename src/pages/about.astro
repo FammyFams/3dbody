@@ -1,0 +1,86 @@
+---
+import Base from '@/layouts/Base.astro';
+import { assetUrl } from '@/lib/paths';
+
+const atlasHref = assetUrl('');
+const aboutHref = assetUrl('about');
+const creditsHref = assetUrl('credits');
+---
+
+<Base
+  title="About — 3D Body"
+  description="Purpose and educational-use disclaimer for 3D Body, a free interactive 3D human anatomy study atlas."
+>
+  <header class="doc-header">
+    <div class="doc-header-inner">
+      <a class="doc-brand" href={atlasHref}>
+        <img src={assetUrl('favicon.svg')} alt="" width="20" height="20" />
+        <span>3D Body</span>
+      </a>
+      <nav class="doc-nav" aria-label="Site navigation">
+        <a href={atlasHref}>Atlas</a>
+        <a href={aboutHref} aria-current="page">About</a>
+        <a href={creditsHref}>Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-main">
+    <h1 class="doc-title">About 3D Body</h1>
+    <p class="doc-lead">
+      3D Body is a free, static interactive 3D human anatomy study atlas built to help medical
+      students explore spatial relationships between anatomical structures directly in the browser.
+    </p>
+
+    <section class="doc-section" aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">Purpose</h2>
+      <p>
+        The project provides a lightweight, open-access reference workbench with no account wall,
+        subscription, or server-side tracking. All rendering runs locally in the browser using
+        WebGL, with clear attribution for every 3D anatomy asset and anatomical reference.
+      </p>
+    </section>
+
+    <section class="doc-section" aria-labelledby="disclaimer-heading">
+      <h2 id="disclaimer-heading">Educational-Use Disclaimer</h2>
+      <div class="doc-notice" role="note" aria-label="Educational use disclaimer">
+        <p>
+          3D Body is intended strictly for educational study and spatial anatomy review. It is not
+          a medical device or diagnostic tool and must not be used for clinical decision-making,
+          diagnosis, or patient care.
+        </p>
+      </div>
+      <ul class="doc-list">
+        <li>
+          <strong>Not a diagnostic tool:</strong> Nothing in this atlas constitutes medical advice,
+          clinical guidance, or a substitute for qualified medical supervision and authoritative
+          clinical references.
+        </li>
+        <li>
+          <strong>Not patient-specific:</strong> Reference models represent generalized human
+          anatomy and do not account for individual anatomical variation, developmental differences,
+          or pathology.
+        </li>
+        <li>
+          <strong>AI-assisted study content:</strong> Descriptive study notes and summaries may be
+          AI-assisted and checked against published anatomical sources, but they are not
+          professionally peer-reviewed by clinicians or anatomists unless explicitly marked.
+        </li>
+      </ul>
+    </section>
+
+    <section class="doc-section" aria-labelledby="licensing-heading">
+      <h2 id="licensing-heading">Licensing &amp; Attribution</h2>
+      <p>
+        Application source code is open source under the MIT License. Third-party 3D models and
+        reference datasets carry their own licenses and attribution requirements, listed on the{' '}
+        <a href={creditsHref}>Credits &amp; Licensing</a> page.
+      </p>
+    </section>
+  </main>
+
+  <footer class="doc-footer">
+    <span>3D Body — Open educational anatomy atlas</span>
+    <a href={creditsHref}>Credits &amp; Licensing</a>
+  </footer>
+</Base>

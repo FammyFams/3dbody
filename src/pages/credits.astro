@@ -1,0 +1,138 @@
+---
+import Base from '@/layouts/Base.astro';
+import manifest from '@/data/assets-manifest.json';
+import { assetUrl } from '@/lib/paths';
+
+interface ManifestAsset {
+  id: string;
+  name: string;
+  source?: string;
+  author?: string;
+  license?: string;
+  url?: string;
+}
+
+const assets: ManifestAsset[] = Array.isArray(manifest.assets) ? manifest.assets : [];
+
+const atlasHref = assetUrl('');
+const aboutHref = assetUrl('about');
+const creditsHref = assetUrl('credits');
+---
+
+<Base
+  title="Credits & Licensing — 3D Body"
+  description="3D model attributions, medical references, and open-source software licenses for 3D Body."
+>
+  <header class="doc-header">
+    <div class="doc-header-inner">
+      <a class="doc-brand" href={atlasHref}>
+        <img src={assetUrl('favicon.svg')} alt="" width="20" height="20" />
+        <span>3D Body</span>
+      </a>
+      <nav class="doc-nav" aria-label="Site navigation">
+        <a href={atlasHref}>Atlas</a>
+        <a href={aboutHref}>About</a>
+        <a href={creditsHref} aria-current="page">Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-main">
+    <h1 class="doc-title">Credits &amp; Licensing</h1>
+    <p class="doc-lead">
+      Attribution and license information for third-party 3D anatomy models, medical terminology
+      references, and open-source software used in 3D Body.
+    </p>
+
+    <section class="doc-section" aria-labelledby="models-heading">
+      <h2 id="models-heading">3D Model Sources</h2>
+      {assets.length === 0 ? (
+        <p class="doc-empty">No third-party anatomy assets are bundled yet.</p>
+      ) : (
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th>Asset</th>
+              <th>Source / Author</th>
+              <th>License</th>
+            </tr>
+          </thead>
+          <tbody>
+            {assets.map((asset) => (
+              <tr>
+                <td>
+                  {asset.url ? (
+                    <a href={asset.url} rel="noopener noreferrer">
+                      {asset.name}
+                    </a>
+                  ) : (
+                    asset.name
+                  )}
+                </td>
+                <td>{[asset.source, asset.author].filter(Boolean).join(' — ') || '—'}</td>
+                <td>{asset.license ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+    </section>
+
+    <section class="doc-section" aria-labelledby="references-heading">
+      <h2 id="references-heading">Medical References</h2>
+      <p>
+        Anatomical structure records, naming conventions, and study notes will list their primary
+        terminology standards and reference citations here as anatomical datasets are added.
+      </p>
+    </section>
+
+    <section class="doc-section" aria-labelledby="software-heading">
+      <h2 id="software-heading">Software Licenses</h2>
+      <p>
+        The 3D Body application source code is licensed under the MIT License. Third-party anatomy
+        assets are licensed separately under their own terms when bundled.
+      </p>
+      <table class="doc-table">
+        <thead>
+          <tr>
+            <th>Package</th>
+            <th>Role</th>
+            <th>License</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Astro &amp; @astrojs/react</td>
+            <td>Static site framework and React island integration</td>
+            <td>MIT</td>
+          </tr>
+          <tr>
+            <td>React &amp; React DOM</td>
+            <td>Interactive workbench user interface</td>
+            <td>MIT</td>
+          </tr>
+          <tr>
+            <td>Three.js</td>
+            <td>WebGL 3D rendering engine</td>
+            <td>MIT</td>
+          </tr>
+          <tr>
+            <td>@react-three/fiber &amp; @react-three/drei</td>
+            <td>React renderer and camera/gizmo helpers for Three.js</td>
+            <td>MIT</td>
+          </tr>
+          <tr>
+            <td>Zustand</td>
+            <td>Application state management</td>
+            <td>MIT</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="doc-footer">
+    <span>3D Body — Open educational anatomy atlas</span>
+    <a href={aboutHref}>Educational Disclaimer</a>
+  </footer>
+</Base>
