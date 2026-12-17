@@ -234,6 +234,7 @@ export interface DecodedAssetInventory {
   readonly sha256: string;
   readonly nodes: readonly DecodedMeshNode[];
   readonly proxyNodeNames?: readonly string[];
+  readonly contextNodes?: readonly DecodedMeshNode[];
 }
 
 export type GeometryInventory = readonly DecodedAssetInventory[];

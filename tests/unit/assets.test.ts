@@ -1,0 +1,182 @@
+import crypto from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { NodeIO } from '@gltf-transform/core';
+import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/extensions';
+import { MeshoptDecoder } from 'meshoptimizer';
+import { describe, expect, it } from 'vitest';
+
+import {
+  validateAtlas,
+  validateBindings,
+  type AtlasData,
+  type DecodedAssetInventory,
+  type DecodedMeshNode,
+  type GeometryInventory,
+} from '@/lib/anatomy/index';
+
+import sourcesJson from '@/data/sources.json';
+import conceptsJson from '@/data/concepts.json';
+import structuresJson from '@/data/structures.json';
+import relationshipsJson from '@/data/relationships.json';
+import regionsJson from '@/data/regions.json';
+import systemsJson from '@/data/systems.json';
+import manifestJson from '@/data/assets-manifest.json';
+import bindingsJson from '@/data/mesh-bindings.json';
+import regionProxiesJson from '@/data/region-proxies.json';
+
+function transformPoint(
+  m: readonly number[],
+  x: number,
+  y: number,
+  z: number,
+): [number, number, number] {
+  return [
+    m[0]! * x + m[4]! * y + m[8]! * z + m[12]!,
+    m[1]! * x + m[5]! * y + m[9]! * z + m[13]!,
+    m[2]! * x + m[6]! * y + m[10]! * z + m[14]!,
+  ];
+}
+
+function buildRealAtlasData(): AtlasData {
+  return {
+    sources: sourcesJson.sources,
+    concepts: conceptsJson.concepts,
+    structures: structuresJson.structures,
+    relationships: relationshipsJson.relationships,
+    regions: regionsJson.regions,
+    systems: systemsJson.systems,
+    manifest: manifestJson,
+    bindings: bindingsJson.bindings,
+    regionProxies: regionProxiesJson.regionProxies,
+  } as unknown as AtlasData;
+}
+
+describe('3D model assets and mesh bindings verification', () => {
+  it('validates real AtlasData including regionProxies with zero violations', () => {
+    const data = buildRealAtlasData();
+    expect(validateAtlas(data)).toEqual([]);
+  });
+
+  it('decodes all GLBs in public/models/, verifies SHA-256 digests, passes validateBindings, and confirms bilateral laterality', async () => {
+    await MeshoptDecoder.ready;
+    const io = new NodeIO()
+      .registerExtensions([EXTMeshoptCompression, KHRMeshQuantization])
+      .registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
+
+    const data = buildRealAtlasData();
+    expect(data.manifest.assets.length).toBeGreaterThanOrEqual(11);
+
+    const inventory: DecodedAssetInventory[] = [];
+    const boundsByNodeName = new Map<string, { min: [number, number, number]; max: [number, number, number] }>();
+
+    for (const asset of data.manifest.assets) {
+      const absPath = resolve(process.cwd(), 'public', asset.path);
+      expect(existsSync(absPath), `Missing GLB file: ${absPath}`).toBe(true);
+
+      const bytes = readFileSync(absPath);
+      const sha256 = crypto.createHash('sha256').update(bytes).digest('hex');
+      expect(sha256).toBe(asset.sha256);
+
+      const doc = await io.readBinary(new Uint8Array(bytes));
+      const nodes: DecodedMeshNode[] = [];
+      const contextNodes: DecodedMeshNode[] = [];
+      const proxyNodeNames: string[] = [];
+
+      for (const node of doc.getRoot().listNodes()) {
+        const mesh = node.getMesh();
+        if (!mesh) continue;
+        const name = node.getName();
+        if (name.startsWith('region__')) {
+          proxyNodeNames.push(name);
+          continue;
+        }
+
+        const m = node.getWorldMatrix();
+        const min: [number, number, number] = [Infinity, Infinity, Infinity];
+        const max: [number, number, number] = [-Infinity, -Infinity, -Infinity];
+        const tmp: [number, number, number] = [0, 0, 0];
+
+        for (const prim of mesh.listPrimitives()) {
+          const pos = prim.getAttribute('POSITION');
+          if (!pos) continue;
+          for (let i = 0; i < pos.getCount(); i += 1) {
+            pos.getElement(i, tmp);
+            const [wx, wy, wz] = transformPoint(m, tmp[0], tmp[1], tmp[2]);
+            if (wx < min[0]) min[0] = wx;
+            if (wy < min[1]) min[1] = wy;
+            if (wz < min[2]) min[2] = wz;
+            if (wx > max[0]) max[0] = wx;
+            if (wy > max[1]) max[1] = wy;
+            if (wz > max[2]) max[2] = wz;
+          }
+        }
+
+        const extras = node.getExtras() as { structureId?: string } | undefined;
+        const decoded: DecodedMeshNode =
+          extras && typeof extras.structureId === 'string'
+            ? { nodeName: name, extras: { structureId: extras.structureId }, bounds: { min, max } }
+            : { nodeName: name, bounds: { min, max } };
+
+        boundsByNodeName.set(name, { min, max });
+        if (name.startsWith('context__')) {
+          contextNodes.push(decoded);
+        } else {
+          nodes.push(decoded);
+        }
+      }
+
+      inventory.push({
+        assetId: asset.id,
+        sha256,
+        nodes,
+        ...(contextNodes.length > 0 ? { contextNodes } : {}),
+        ...(proxyNodeNames.length > 0 ? { proxyNodeNames } : {}),
+      });
+    }
+
+    const issues = validateBindings(data, inventory as GeometryInventory);
+    expect(issues).toEqual([]);
+
+    // Laterality sanity checks in glTF frame (+Y up, +Z anterior, -X right, +X left)
+    const radiusR = boundsByNodeName.get('s__radius_right__0');
+    const radiusL = boundsByNodeName.get('s__radius_left__0');
+    const ulnaR = boundsByNodeName.get('s__ulna_right__0');
+    const ulnaL = boundsByNodeName.get('s__ulna_left__0');
+
+    expect(radiusR).toBeDefined();
+    expect(radiusL).toBeDefined();
+    expect(ulnaR).toBeDefined();
+    expect(ulnaL).toBeDefined();
+
+    // Right side strictly negative X; left side strictly positive X
+    expect(radiusR!.max[0]).toBeLessThan(0);
+    expect(radiusL!.min[0]).toBeGreaterThan(0);
+    // In anatomical position, radius is lateral to ulna on both sides
+    expect(radiusR!.min[0]).toBeLessThan(ulnaR!.min[0]);
+    expect(radiusL!.max[0]).toBeGreaterThan(ulnaL!.max[0]);
+
+    // Every right-side upper-limb mesh sits on -X and every left-side mesh sits on +X
+    for (const binding of data.bindings) {
+      const b = boundsByNodeName.get(binding.nodeName);
+      expect(b, `Missing bounds for ${binding.nodeName}`).toBeDefined();
+      if (binding.side === 'right') {
+        expect(b!.max[0], `${binding.nodeName} should sit at X <= 0`).toBeLessThanOrEqual(0.005);
+      } else if (binding.side === 'left') {
+        expect(b!.min[0], `${binding.nodeName} should sit at X >= 0`).toBeGreaterThanOrEqual(-0.005);
+      }
+    }
+  }, 30000);
+
+  it('ships public/models/LICENSE.md with CC BY-SA 4.0 and verbatim BodyParts3D attribution', () => {
+    const licensePath = resolve(process.cwd(), 'public/models/LICENSE.md');
+    expect(existsSync(licensePath)).toBe(true);
+    const text = readFileSync(licensePath, 'utf8');
+    expect(text).toContain('CC BY-SA 4.0');
+    expect(text).toContain('Z-Anatomy');
+    expect(text).toContain(
+      'BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International',
+    );
+    expect(text).toContain('MIT License');
+  });
+});

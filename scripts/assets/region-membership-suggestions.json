@@ -1,0 +1,1668 @@
+{
+  "note": "Geometry-derived capsule intersection suggestions ONLY. Do not publish directly; curate anatomically standard memberships in src/data/regions.json with textbook citations.",
+  "generatedFrom": "Z-Anatomy baked glTF world geometry vs region-proxies.json capsules (+15 mm superficial margin)",
+  "regions": {
+    "forearm_left": [
+      {
+        "structureId": "abductor_pollicis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anconeus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_interosseous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "basilic_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.6643
+      },
+      {
+        "structureId": "biceps_brachii_left",
+        "kind": "muscle",
+        "fractionInside": 0.2323
+      },
+      {
+        "structureId": "brachial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.361
+      },
+      {
+        "structureId": "brachial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.3743
+      },
+      {
+        "structureId": "brachialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5525
+      },
+      {
+        "structureId": "brachioradialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.9353
+      },
+      {
+        "structureId": "capitate_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cephalic_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.5194
+      },
+      {
+        "structureId": "common_interosseous_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_branch_of_radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_palmar_arch_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_radialis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_radialis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_ulnaris_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_digiti_minimi_left",
+        "kind": "muscle",
+        "fractionInside": 0.8918
+      },
+      {
+        "structureId": "extensor_digitorum_left",
+        "kind": "muscle",
+        "fractionInside": 0.6958
+      },
+      {
+        "structureId": "extensor_indicis_left",
+        "kind": "muscle",
+        "fractionInside": 0.756
+      },
+      {
+        "structureId": "extensor_pollicis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.8426
+      },
+      {
+        "structureId": "extensor_pollicis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7796
+      },
+      {
+        "structureId": "fifth_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.4884
+      },
+      {
+        "structureId": "first_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.381
+      },
+      {
+        "structureId": "flexor_carpi_radialis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_carpi_ulnaris_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digitorum_profundus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7019
+      },
+      {
+        "structureId": "flexor_digitorum_superficialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.7368
+      },
+      {
+        "structureId": "flexor_pollicis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.8608
+      },
+      {
+        "structureId": "fourth_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.4986
+      },
+      {
+        "structureId": "hamate_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "humerus_left",
+        "kind": "bone",
+        "fractionInside": 0.4441
+      },
+      {
+        "structureId": "lateral_antebrachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lunate_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_antebrachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6484
+      },
+      {
+        "structureId": "median_antebrachial_vein_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_cubital_vein_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6359
+      },
+      {
+        "structureId": "musculocutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.377
+      },
+      {
+        "structureId": "palmaris_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.5555
+      },
+      {
+        "structureId": "pisiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_antebrachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pronator_quadratus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pronator_teres_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.3299
+      },
+      {
+        "structureId": "radial_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radius_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "scaphoid_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "second_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.4525
+      },
+      {
+        "structureId": "superficial_branch_of_radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_palmar_arch_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "supinator_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.561
+      },
+      {
+        "structureId": "trapezium_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "trapezoid_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "triceps_brachii_left",
+        "kind": "muscle",
+        "fractionInside": 0.2883
+      },
+      {
+        "structureId": "triquetrum_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulna_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6027
+      },
+      {
+        "structureId": "ulnar_recurrent_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      }
+    ],
+    "forearm_right": [
+      {
+        "structureId": "abductor_pollicis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anconeus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_interosseous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "basilic_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.6643
+      },
+      {
+        "structureId": "biceps_brachii_right",
+        "kind": "muscle",
+        "fractionInside": 0.2323
+      },
+      {
+        "structureId": "brachial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.361
+      },
+      {
+        "structureId": "brachial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.3743
+      },
+      {
+        "structureId": "brachialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5525
+      },
+      {
+        "structureId": "brachioradialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.9353
+      },
+      {
+        "structureId": "capitate_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cephalic_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.5194
+      },
+      {
+        "structureId": "common_interosseous_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_branch_of_radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_palmar_arch_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_radialis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_radialis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_ulnaris_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_digiti_minimi_right",
+        "kind": "muscle",
+        "fractionInside": 0.8918
+      },
+      {
+        "structureId": "extensor_digitorum_right",
+        "kind": "muscle",
+        "fractionInside": 0.6958
+      },
+      {
+        "structureId": "extensor_indicis_right",
+        "kind": "muscle",
+        "fractionInside": 0.756
+      },
+      {
+        "structureId": "extensor_pollicis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.8426
+      },
+      {
+        "structureId": "extensor_pollicis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7796
+      },
+      {
+        "structureId": "fifth_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.4884
+      },
+      {
+        "structureId": "first_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.381
+      },
+      {
+        "structureId": "flexor_carpi_radialis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_carpi_ulnaris_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digitorum_profundus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7019
+      },
+      {
+        "structureId": "flexor_digitorum_superficialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.7368
+      },
+      {
+        "structureId": "flexor_pollicis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.8608
+      },
+      {
+        "structureId": "fourth_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.4986
+      },
+      {
+        "structureId": "hamate_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "humerus_right",
+        "kind": "bone",
+        "fractionInside": 0.4441
+      },
+      {
+        "structureId": "lateral_antebrachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lunate_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_antebrachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6484
+      },
+      {
+        "structureId": "median_antebrachial_vein_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_cubital_vein_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6359
+      },
+      {
+        "structureId": "musculocutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.377
+      },
+      {
+        "structureId": "palmaris_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.5555
+      },
+      {
+        "structureId": "pisiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_antebrachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pronator_quadratus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pronator_teres_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.3299
+      },
+      {
+        "structureId": "radial_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radius_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "scaphoid_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "second_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.4525
+      },
+      {
+        "structureId": "superficial_branch_of_radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_palmar_arch_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "supinator_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.561
+      },
+      {
+        "structureId": "trapezium_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "trapezoid_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "triceps_brachii_right",
+        "kind": "muscle",
+        "fractionInside": 0.2883
+      },
+      {
+        "structureId": "triquetrum_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulna_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6027
+      },
+      {
+        "structureId": "ulnar_recurrent_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      }
+    ],
+    "hand_left": [
+      {
+        "structureId": "abductor_pollicis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.4698
+      },
+      {
+        "structureId": "anterior_interosseous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.3115
+      },
+      {
+        "structureId": "capitate_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cephalic_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.2021
+      },
+      {
+        "structureId": "deep_branch_of_radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2706
+      },
+      {
+        "structureId": "deep_palmar_arch_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_radialis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.2
+      },
+      {
+        "structureId": "extensor_carpi_radialis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2067
+      },
+      {
+        "structureId": "extensor_carpi_ulnaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.3921
+      },
+      {
+        "structureId": "extensor_digiti_minimi_left",
+        "kind": "muscle",
+        "fractionInside": 0.4463
+      },
+      {
+        "structureId": "extensor_digitorum_left",
+        "kind": "muscle",
+        "fractionInside": 0.6717
+      },
+      {
+        "structureId": "extensor_indicis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_pollicis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.8967
+      },
+      {
+        "structureId": "extensor_pollicis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7586
+      },
+      {
+        "structureId": "fifth_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "first_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_carpi_radialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.262
+      },
+      {
+        "structureId": "flexor_carpi_ulnaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.2479
+      },
+      {
+        "structureId": "flexor_digitorum_profundus_left",
+        "kind": "muscle",
+        "fractionInside": 0.6302
+      },
+      {
+        "structureId": "flexor_digitorum_superficialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5054
+      },
+      {
+        "structureId": "flexor_pollicis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.5389
+      },
+      {
+        "structureId": "fourth_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "hamate_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lunate_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_antebrachial_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.3119
+      },
+      {
+        "structureId": "palmaris_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.644
+      },
+      {
+        "structureId": "phalanges_of_index_finger_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_little_finger_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_middle_finger_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_ring_finger_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_thumb_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pisiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.2509
+      },
+      {
+        "structureId": "pronator_quadratus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.4909
+      },
+      {
+        "structureId": "radial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.341
+      },
+      {
+        "structureId": "radius_left",
+        "kind": "bone",
+        "fractionInside": 0.4989
+      },
+      {
+        "structureId": "scaphoid_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "second_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_branch_of_radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7011
+      },
+      {
+        "structureId": "superficial_palmar_arch_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_metacarpal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "trapezium_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "trapezoid_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "triquetrum_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulna_left",
+        "kind": "bone",
+        "fractionInside": 0.2976
+      },
+      {
+        "structureId": "ulnar_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.2697
+      },
+      {
+        "structureId": "ulnar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.1955
+      },
+      {
+        "structureId": "ulnar_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4441
+      }
+    ],
+    "hand_right": [
+      {
+        "structureId": "abductor_pollicis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.4698
+      },
+      {
+        "structureId": "anterior_interosseous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.3115
+      },
+      {
+        "structureId": "capitate_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cephalic_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.2021
+      },
+      {
+        "structureId": "deep_branch_of_radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2706
+      },
+      {
+        "structureId": "deep_palmar_arch_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_carpi_radialis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.2
+      },
+      {
+        "structureId": "extensor_carpi_radialis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2067
+      },
+      {
+        "structureId": "extensor_carpi_ulnaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.3921
+      },
+      {
+        "structureId": "extensor_digiti_minimi_right",
+        "kind": "muscle",
+        "fractionInside": 0.4463
+      },
+      {
+        "structureId": "extensor_digitorum_right",
+        "kind": "muscle",
+        "fractionInside": 0.6717
+      },
+      {
+        "structureId": "extensor_indicis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_pollicis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.8967
+      },
+      {
+        "structureId": "extensor_pollicis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7586
+      },
+      {
+        "structureId": "fifth_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "first_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_carpi_radialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.262
+      },
+      {
+        "structureId": "flexor_carpi_ulnaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.2479
+      },
+      {
+        "structureId": "flexor_digitorum_profundus_right",
+        "kind": "muscle",
+        "fractionInside": 0.6302
+      },
+      {
+        "structureId": "flexor_digitorum_superficialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5054
+      },
+      {
+        "structureId": "flexor_pollicis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.5389
+      },
+      {
+        "structureId": "fourth_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "hamate_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lunate_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_antebrachial_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.3119
+      },
+      {
+        "structureId": "palmaris_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.644
+      },
+      {
+        "structureId": "phalanges_of_index_finger_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_little_finger_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_middle_finger_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_ring_finger_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_thumb_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pisiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.2509
+      },
+      {
+        "structureId": "pronator_quadratus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.4909
+      },
+      {
+        "structureId": "radial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.341
+      },
+      {
+        "structureId": "radius_right",
+        "kind": "bone",
+        "fractionInside": 0.4989
+      },
+      {
+        "structureId": "scaphoid_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "second_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_branch_of_radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7011
+      },
+      {
+        "structureId": "superficial_palmar_arch_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_metacarpal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "trapezium_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "trapezoid_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "triquetrum_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulna_right",
+        "kind": "bone",
+        "fractionInside": 0.2976
+      },
+      {
+        "structureId": "ulnar_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.2697
+      },
+      {
+        "structureId": "ulnar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.1955
+      },
+      {
+        "structureId": "ulnar_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4441
+      }
+    ],
+    "upper_arm_left": [
+      {
+        "structureId": "anconeus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_interosseous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2459
+      },
+      {
+        "structureId": "axillary_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.7378
+      },
+      {
+        "structureId": "axillary_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "axillary_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.9144
+      },
+      {
+        "structureId": "basilic_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.7096
+      },
+      {
+        "structureId": "biceps_brachii_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachial_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachial_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachialis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachioradialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5986
+      },
+      {
+        "structureId": "cephalic_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.6626
+      },
+      {
+        "structureId": "clavicle_left",
+        "kind": "bone",
+        "fractionInside": 0.4282
+      },
+      {
+        "structureId": "common_interosseous_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "coracobrachialis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_brachial_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_branch_of_radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4706
+      },
+      {
+        "structureId": "deltoid_left",
+        "kind": "muscle",
+        "fractionInside": 0.9209
+      },
+      {
+        "structureId": "extensor_carpi_radialis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.3618
+      },
+      {
+        "structureId": "extensor_carpi_radialis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.5268
+      },
+      {
+        "structureId": "extensor_carpi_ulnaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.2469
+      },
+      {
+        "structureId": "extensor_digiti_minimi_left",
+        "kind": "muscle",
+        "fractionInside": 0.2624
+      },
+      {
+        "structureId": "extensor_digitorum_left",
+        "kind": "muscle",
+        "fractionInside": 0.1599
+      },
+      {
+        "structureId": "flexor_carpi_radialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.3718
+      },
+      {
+        "structureId": "flexor_carpi_ulnaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.3762
+      },
+      {
+        "structureId": "flexor_digitorum_superficialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.2682
+      },
+      {
+        "structureId": "humerus_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_antebrachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4405
+      },
+      {
+        "structureId": "medial_antebrachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7989
+      },
+      {
+        "structureId": "medial_brachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_antebrachial_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.241
+      },
+      {
+        "structureId": "median_cubital_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.8954
+      },
+      {
+        "structureId": "median_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7189
+      },
+      {
+        "structureId": "musculocutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "palmaris_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2301
+      },
+      {
+        "structureId": "posterior_antebrachial_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6514
+      },
+      {
+        "structureId": "posterior_cord_of_brachial_plexus_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.3699
+      },
+      {
+        "structureId": "pronator_teres_left",
+        "kind": "muscle",
+        "fractionInside": 0.588
+      },
+      {
+        "structureId": "radial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.2202
+      },
+      {
+        "structureId": "radial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.2743
+      },
+      {
+        "structureId": "radius_left",
+        "kind": "bone",
+        "fractionInside": 0.3826
+      },
+      {
+        "structureId": "scapula_left",
+        "kind": "bone",
+        "fractionInside": 0.6147
+      },
+      {
+        "structureId": "supinator_left",
+        "kind": "muscle",
+        "fractionInside": 0.8126
+      },
+      {
+        "structureId": "triceps_brachii_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulna_left",
+        "kind": "bone",
+        "fractionInside": 0.6591
+      },
+      {
+        "structureId": "ulnar_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.4693
+      },
+      {
+        "structureId": "ulnar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.5899
+      },
+      {
+        "structureId": "ulnar_recurrent_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.3322
+      }
+    ],
+    "upper_arm_right": [
+      {
+        "structureId": "anconeus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_interosseous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2459
+      },
+      {
+        "structureId": "axillary_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.7378
+      },
+      {
+        "structureId": "axillary_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "axillary_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.9144
+      },
+      {
+        "structureId": "basilic_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.7096
+      },
+      {
+        "structureId": "biceps_brachii_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachial_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachial_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachialis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "brachioradialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5986
+      },
+      {
+        "structureId": "cephalic_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.6626
+      },
+      {
+        "structureId": "clavicle_right",
+        "kind": "bone",
+        "fractionInside": 0.4282
+      },
+      {
+        "structureId": "common_interosseous_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "coracobrachialis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_brachial_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_branch_of_radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4706
+      },
+      {
+        "structureId": "deltoid_right",
+        "kind": "muscle",
+        "fractionInside": 0.9209
+      },
+      {
+        "structureId": "extensor_carpi_radialis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.3618
+      },
+      {
+        "structureId": "extensor_carpi_radialis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.5268
+      },
+      {
+        "structureId": "extensor_carpi_ulnaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.2469
+      },
+      {
+        "structureId": "extensor_digiti_minimi_right",
+        "kind": "muscle",
+        "fractionInside": 0.2624
+      },
+      {
+        "structureId": "extensor_digitorum_right",
+        "kind": "muscle",
+        "fractionInside": 0.1599
+      },
+      {
+        "structureId": "flexor_carpi_radialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.3718
+      },
+      {
+        "structureId": "flexor_carpi_ulnaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.3762
+      },
+      {
+        "structureId": "flexor_digitorum_superficialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.2682
+      },
+      {
+        "structureId": "humerus_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_antebrachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4405
+      },
+      {
+        "structureId": "medial_antebrachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7989
+      },
+      {
+        "structureId": "medial_brachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "median_antebrachial_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.241
+      },
+      {
+        "structureId": "median_cubital_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.8954
+      },
+      {
+        "structureId": "median_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7189
+      },
+      {
+        "structureId": "musculocutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "palmaris_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2301
+      },
+      {
+        "structureId": "posterior_antebrachial_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6514
+      },
+      {
+        "structureId": "posterior_cord_of_brachial_plexus_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_interosseous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.3699
+      },
+      {
+        "structureId": "pronator_teres_right",
+        "kind": "muscle",
+        "fractionInside": 0.588
+      },
+      {
+        "structureId": "radial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.2202
+      },
+      {
+        "structureId": "radial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "radial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.2743
+      },
+      {
+        "structureId": "radius_right",
+        "kind": "bone",
+        "fractionInside": 0.3826
+      },
+      {
+        "structureId": "scapula_right",
+        "kind": "bone",
+        "fractionInside": 0.6147
+      },
+      {
+        "structureId": "supinator_right",
+        "kind": "muscle",
+        "fractionInside": 0.8126
+      },
+      {
+        "structureId": "triceps_brachii_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulna_right",
+        "kind": "bone",
+        "fractionInside": 0.6591
+      },
+      {
+        "structureId": "ulnar_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.4693
+      },
+      {
+        "structureId": "ulnar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.5899
+      },
+      {
+        "structureId": "ulnar_recurrent_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ulnar_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.3322
+      }
+    ]
+  }
+}

@@ -1,3 +1,4648 @@
 {
-  "structures": []
+  "structures": [
+    {
+      "id": "abductor_pollicis_longus_left",
+      "conceptId": "abductor_pollicis_longus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38517",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1485 (\"left abductor pollicis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis longus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1485 (FMA38517: \"left abductor pollicis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abductor_pollicis_longus_right",
+      "conceptId": "abductor_pollicis_longus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38516",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1484 (\"right abductor pollicis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis longus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1484 (FMA38516: \"right abductor pollicis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anconeus_left",
+      "conceptId": "anconeus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37706",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1422 (\"left anconeus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Anconeus muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1422 (FMA37706: \"left anconeus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anconeus_right",
+      "conceptId": "anconeus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37705",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1421 (\"right anconeus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Anconeus muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1421 (FMA37705: \"right anconeus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_interosseous_nerve_left",
+      "conceptId": "anterior_interosseous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior interosseous nerve of forearm.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_interosseous_nerve_right",
+      "conceptId": "anterior_interosseous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior interosseous nerve of forearm.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "axillary_artery_left",
+      "conceptId": "axillary_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22656",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 884 (\"left axillary artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 884 (FMA22656: \"left axillary artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "axillary_artery_right",
+      "conceptId": "axillary_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22655",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 883 (\"right axillary artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 883 (FMA22655: \"right axillary artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "axillary_nerve_left",
+      "conceptId": "axillary_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Axillary nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "axillary_nerve_right",
+      "conceptId": "axillary_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Axillary nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "axillary_vein_left",
+      "conceptId": "axillary_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:13331",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 405 (\"left axillary vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 405 (FMA13331: \"left axillary vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "axillary_vein_right",
+      "conceptId": "axillary_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:13330",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 404 (\"right axillary vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 404 (FMA13330: \"right axillary vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "basilic_vein_left",
+      "conceptId": "basilic_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22910",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1010 (\"left basilic vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Basilic vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1010 (FMA22910: \"left basilic vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "basilic_vein_right",
+      "conceptId": "basilic_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22909",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1009 (\"right basilic vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Basilic vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1009 (FMA22909: \"right basilic vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "biceps_brachii_left",
+      "conceptId": "biceps_brachii",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of biceps brachii.l, Short head of biceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "biceps_brachii_right",
+      "conceptId": "biceps_brachii",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of biceps brachii.r, Short head of biceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachial_artery_left",
+      "conceptId": "brachial_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22692",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 900 (\"left brachial artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 900 (FMA22692: \"left brachial artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachial_artery_right",
+      "conceptId": "brachial_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22691",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 899 (\"right brachial artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 899 (FMA22691: \"right brachial artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachial_veins_left",
+      "conceptId": "brachial_veins",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial veins.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachial_veins_right",
+      "conceptId": "brachial_veins",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial veins.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachialis_left",
+      "conceptId": "brachialis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37669",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1404 (\"left brachialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachialis muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1404 (FMA37669: \"left brachialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachialis_right",
+      "conceptId": "brachialis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37668",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1403 (\"right brachialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachialis muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1403 (FMA37668: \"right brachialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachioradialis_left",
+      "conceptId": "brachioradialis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38487",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1461 (\"left brachioradialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachioradialis muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1461 (FMA38487: \"left brachioradialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachioradialis_right",
+      "conceptId": "brachioradialis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38486",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1460 (\"right brachioradialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachioradialis muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1460 (FMA38486: \"right brachioradialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "capitate_bone_left",
+      "conceptId": "capitate_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24447",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1146 (\"left capitate\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Capitate bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1146 (FMA24447: \"left capitate\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "capitate_bone_right",
+      "conceptId": "capitate_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24446",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1145 (\"right capitate\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Capitate bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1145 (FMA24446: \"right capitate\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "cephalic_vein_left",
+      "conceptId": "cephalic_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:13326",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 402 (\"left cephalic vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Cephalic vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 402 (FMA13326: \"left cephalic vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "cephalic_vein_right",
+      "conceptId": "cephalic_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:13325",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 401 (\"right cephalic vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Cephalic vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 401 (FMA13325: \"right cephalic vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "clavicle_left",
+      "conceptId": "clavicle",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:13323",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 399 (\"left clavicle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Clavicle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 399 (FMA13323: \"left clavicle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "clavicle_right",
+      "conceptId": "clavicle",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:13322",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 398 (\"right clavicle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Clavicle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 398 (FMA13322: \"right clavicle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "common_interosseous_artery_left",
+      "conceptId": "common_interosseous_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22808",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 962 (\"left common interosseous artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Common interosseous artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 962 (FMA22808: \"left common interosseous artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "common_interosseous_artery_right",
+      "conceptId": "common_interosseous_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22807",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 961 (\"right common interosseous artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Common interosseous artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 961 (FMA22807: \"right common interosseous artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "coracobrachialis_left",
+      "conceptId": "coracobrachialis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37666",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1401 (\"left coracobrachialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Coracobrachialis muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1401 (FMA37666: \"left coracobrachialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "coracobrachialis_right",
+      "conceptId": "coracobrachialis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37665",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1400 (\"right coracobrachialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Coracobrachialis muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1400 (FMA37665: \"right coracobrachialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_brachial_artery_left",
+      "conceptId": "deep_brachial_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22697",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 904 (\"left deep brachial artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep brachial artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 904 (FMA22697: \"left deep brachial artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_brachial_artery_right",
+      "conceptId": "deep_brachial_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22696",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 903 (\"right deep brachial artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep brachial artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 903 (FMA22696: \"right deep brachial artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_branch_of_radial_nerve_left",
+      "conceptId": "deep_branch_of_radial_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Deep branch of radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_branch_of_radial_nerve_right",
+      "conceptId": "deep_branch_of_radial_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Deep branch of radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_palmar_arch_left",
+      "conceptId": "deep_palmar_arch",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22840",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 979 (\"left deep palmar arch\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep palmar arch.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 979 (FMA22840: \"left deep palmar arch\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_palmar_arch_right",
+      "conceptId": "deep_palmar_arch",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22839",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 978 (\"right deep palmar arch\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep palmar arch.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 978 (FMA22839: \"right deep palmar arch\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deltoid_left",
+      "conceptId": "deltoid",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Acromial part of deltoid muscle.l, Clavicular part of deltoid muscle.l, Scapular spinal part of deltoid muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deltoid_right",
+      "conceptId": "deltoid",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Acromial part of deltoid muscle.r, Clavicular part of deltoid muscle.r, Scapular spinal part of deltoid muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_carpi_radialis_brevis_left",
+      "conceptId": "extensor_carpi_radialis_brevis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38499",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1469 (\"left extensor carpi radialis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis brevis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1469 (FMA38499: \"left extensor carpi radialis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_carpi_radialis_brevis_right",
+      "conceptId": "extensor_carpi_radialis_brevis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38498",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1468 (\"right extensor carpi radialis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis brevis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1468 (FMA38498: \"right extensor carpi radialis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_carpi_radialis_longus_left",
+      "conceptId": "extensor_carpi_radialis_longus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38496",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1466 (\"left extensor carpi radialis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis longus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1466 (FMA38496: \"left extensor carpi radialis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_carpi_radialis_longus_right",
+      "conceptId": "extensor_carpi_radialis_longus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38495",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1465 (\"right extensor carpi radialis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis longus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1465 (FMA38495: \"right extensor carpi radialis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_carpi_ulnaris_left",
+      "conceptId": "extensor_carpi_ulnaris",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38508",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1478 (\"left extensor carpi ulnaris\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of extensor carpi ulnaris.l, Ulnar head of extensor carpi ulnaris.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1478 (FMA38508: \"left extensor carpi ulnaris\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_carpi_ulnaris_right",
+      "conceptId": "extensor_carpi_ulnaris",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38507",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1477 (\"right extensor carpi ulnaris\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of extensor carpi ulnaris.r, Ulnar head of extensor carpi ulnaris.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1477 (FMA38507: \"right extensor carpi ulnaris\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_digiti_minimi_left",
+      "conceptId": "extensor_digiti_minimi",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38505",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1475 (\"left extensor digiti minimi\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digiti minimi.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1475 (FMA38505: \"left extensor digiti minimi\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_digiti_minimi_right",
+      "conceptId": "extensor_digiti_minimi",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38504",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1474 (\"right extensor digiti minimi\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digiti minimi.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1474 (FMA38504: \"right extensor digiti minimi\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_digitorum_left",
+      "conceptId": "extensor_digitorum",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38502",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1472 (\"left extensor digitorum\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digitorum.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1472 (FMA38502: \"left extensor digitorum\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_digitorum_right",
+      "conceptId": "extensor_digitorum",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38501",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1471 (\"right extensor digitorum\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digitorum.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1471 (FMA38501: \"right extensor digitorum\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_indicis_left",
+      "conceptId": "extensor_indicis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38526",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1494 (\"left extensor indicis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor indicis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1494 (FMA38526: \"left extensor indicis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_indicis_right",
+      "conceptId": "extensor_indicis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38525",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1493 (\"right extensor indicis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor indicis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1493 (FMA38525: \"right extensor indicis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_pollicis_brevis_left",
+      "conceptId": "extensor_pollicis_brevis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38520",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1488 (\"left extensor pollicis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis brevis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1488 (FMA38520: \"left extensor pollicis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_pollicis_brevis_right",
+      "conceptId": "extensor_pollicis_brevis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38519",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1487 (\"right extensor pollicis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis brevis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1487 (FMA38519: \"right extensor pollicis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_pollicis_longus_left",
+      "conceptId": "extensor_pollicis_longus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38523",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1491 (\"left extensor pollicis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis longus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1491 (FMA38523: \"left extensor pollicis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "extensor_pollicis_longus_right",
+      "conceptId": "extensor_pollicis_longus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38522",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1490 (\"right extensor pollicis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis longus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1490 (FMA38522: \"right extensor pollicis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "fifth_metacarpal_bone_left",
+      "conceptId": "fifth_metacarpal_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24473",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1172 (\"left fifth metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fifth metacarpal bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1172 (FMA24473: \"left fifth metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "fifth_metacarpal_bone_right",
+      "conceptId": "fifth_metacarpal_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24472",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1171 (\"right fifth metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fifth metacarpal bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1171 (FMA24472: \"right fifth metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "first_metacarpal_bone_left",
+      "conceptId": "first_metacarpal_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24465",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1164 (\"left first metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: First metacarpal bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1164 (FMA24465: \"left first metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "first_metacarpal_bone_right",
+      "conceptId": "first_metacarpal_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24464",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1163 (\"right first metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: First metacarpal bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1163 (FMA24464: \"right first metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_carpi_radialis_left",
+      "conceptId": "flexor_carpi_radialis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38461",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1444 (\"left flexor carpi radialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor carpi radialis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1444 (FMA38461: \"left flexor carpi radialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_carpi_radialis_right",
+      "conceptId": "flexor_carpi_radialis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38460",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1443 (\"right flexor carpi radialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor carpi radialis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1443 (FMA38460: \"right flexor carpi radialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_carpi_ulnaris_left",
+      "conceptId": "flexor_carpi_ulnaris",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of flexor carpi ulnaris.l, Ulnar head of flexor carpi ulnaris.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_carpi_ulnaris_right",
+      "conceptId": "flexor_carpi_ulnaris",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of flexor carpi ulnaris.r, Ulnar head of flexor carpi ulnaris.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_digitorum_profundus_left",
+      "conceptId": "flexor_digitorum_profundus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38480",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1455 (\"left flexor digitorum profundus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digitorum profundus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1455 (FMA38480: \"left flexor digitorum profundus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_digitorum_profundus_right",
+      "conceptId": "flexor_digitorum_profundus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38479",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1454 (\"right flexor digitorum profundus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digitorum profundus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1454 (FMA38479: \"right flexor digitorum profundus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_digitorum_superficialis_left",
+      "conceptId": "flexor_digitorum_superficialis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38471",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1450 (\"left flexor digitorum superficialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humero-ulnar head of flexor digitorum superficialis.l, Radial head of flexor digitorum superficialis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1450 (FMA38471: \"left flexor digitorum superficialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_digitorum_superficialis_right",
+      "conceptId": "flexor_digitorum_superficialis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38470",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1449 (\"right flexor digitorum superficialis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humero-ulnar head of flexor digitorum superficialis.r, Radial head of flexor digitorum superficialis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1449 (FMA38470: \"right flexor digitorum superficialis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_pollicis_longus_left",
+      "conceptId": "flexor_pollicis_longus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38484",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1458 (\"left flexor pollicis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor pollicis longus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1458 (FMA38484: \"left flexor pollicis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_pollicis_longus_right",
+      "conceptId": "flexor_pollicis_longus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38482",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1457 (\"right flexor pollicis longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor pollicis longus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1457 (FMA38482: \"right flexor pollicis longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "fourth_metacarpal_bone_left",
+      "conceptId": "fourth_metacarpal_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24471",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1170 (\"left fourth metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fourth metacarpal bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1170 (FMA24471: \"left fourth metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "fourth_metacarpal_bone_right",
+      "conceptId": "fourth_metacarpal_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24470",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1169 (\"right fourth metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fourth metacarpal bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1169 (FMA24470: \"right fourth metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hamate_bone_left",
+      "conceptId": "hamate_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24449",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1148 (\"left hamate\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Hamate bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1148 (FMA24449: \"left hamate\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hamate_bone_right",
+      "conceptId": "hamate_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24448",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1147 (\"right hamate\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Hamate bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1147 (FMA24448: \"right hamate\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "humerus_left",
+      "conceptId": "humerus",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23131",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1080 (\"left humerus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Humerus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1080 (FMA23131: \"left humerus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "humerus_right",
+      "conceptId": "humerus",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23130",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1079 (\"right humerus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Humerus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1079 (FMA23130: \"right humerus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lateral_antebrachial_cutaneous_nerve_left",
+      "conceptId": "lateral_antebrachial_cutaneous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lateral_antebrachial_cutaneous_nerve_right",
+      "conceptId": "lateral_antebrachial_cutaneous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lunate_bone_left",
+      "conceptId": "lunate_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24438",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1137 (\"left lunate\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Lunate bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1137 (FMA24438: \"left lunate\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lunate_bone_right",
+      "conceptId": "lunate_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24437",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1136 (\"right lunate\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Lunate bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1136 (FMA24437: \"right lunate\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_antebrachial_cutaneous_nerve_left",
+      "conceptId": "medial_antebrachial_cutaneous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial antebrachial cutaneous nerve.l, Anterior branch of medial antebrachial cutaneous nerve.l, Posterior branch of medial antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_antebrachial_cutaneous_nerve_right",
+      "conceptId": "medial_antebrachial_cutaneous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial antebrachial cutaneous nerve.r, Anterior branch of medial antebrachial cutaneous nerve.r, Posterior branch of medial antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_brachial_cutaneous_nerve_left",
+      "conceptId": "medial_brachial_cutaneous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial brachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_brachial_cutaneous_nerve_right",
+      "conceptId": "medial_brachial_cutaneous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial brachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "median_antebrachial_vein_left",
+      "conceptId": "median_antebrachial_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22969",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1045 (\"left median antebrachial vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median antebrachial vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1045 (FMA22969: \"left median antebrachial vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "median_antebrachial_vein_right",
+      "conceptId": "median_antebrachial_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22968",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1044 (\"right median antebrachial vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median antebrachial vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1044 (FMA22968: \"right median antebrachial vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "median_cubital_vein_left",
+      "conceptId": "median_cubital_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22965",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1042 (\"left median cubital vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median cubital vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1042 (FMA22965: \"left median cubital vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "median_cubital_vein_right",
+      "conceptId": "median_cubital_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22964",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1041 (\"right median cubital vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median cubital vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1041 (FMA22964: \"right median cubital vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "median_nerve_left",
+      "conceptId": "median_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Median nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "median_nerve_right",
+      "conceptId": "median_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Median nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "musculocutaneous_nerve_left",
+      "conceptId": "musculocutaneous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Musculocutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "musculocutaneous_nerve_right",
+      "conceptId": "musculocutaneous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Musculocutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "palmaris_longus_left",
+      "conceptId": "palmaris_longus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38464",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1447 (\"left palmaris longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmaris longus muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1447 (FMA38464: \"left palmaris longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "palmaris_longus_right",
+      "conceptId": "palmaris_longus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38463",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1446 (\"right palmaris longus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmaris longus muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1446 (FMA38463: \"right palmaris longus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_index_finger_left",
+      "conceptId": "phalanges_of_index_finger",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of second finger of hand.l, Middle phalanx of second finger of hand.l, Distal phalanx of second finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_index_finger_right",
+      "conceptId": "phalanges_of_index_finger",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of second finger of hand.r, Middle phalanx of second finger of hand.r, Distal phalanx of second finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_little_finger_left",
+      "conceptId": "phalanges_of_little_finger",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fifth finger of hand.l, Middle phalanx of fifth finger of hand.l, Distal phalanx of fifth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_little_finger_right",
+      "conceptId": "phalanges_of_little_finger",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fifth finger of hand.r, Middle phalanx of fifth finger of hand.r, Distal phalanx of fifth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_middle_finger_left",
+      "conceptId": "phalanges_of_middle_finger",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of third finger of hand.l, Middle phalanx of third finger of hand.l, Distal phalanx of third finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_middle_finger_right",
+      "conceptId": "phalanges_of_middle_finger",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of third finger of hand.r, Middle phalanx of third finger of hand.r, Distal phalanx of third finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_ring_finger_left",
+      "conceptId": "phalanges_of_ring_finger",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fourth finger of hand.l, Middle phalanx of fourth finger of hand.l, Distal phalanx of fourth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_ring_finger_right",
+      "conceptId": "phalanges_of_ring_finger",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fourth finger of hand.r, Middle phalanx of fourth finger of hand.r, Distal phalanx of fourth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_thumb_left",
+      "conceptId": "phalanges_of_thumb",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of first finger of hand.l, Distal phalanx of first finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "phalanges_of_thumb_right",
+      "conceptId": "phalanges_of_thumb",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of first finger of hand.r, Distal phalanx of first finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pisiform_bone_left",
+      "conceptId": "pisiform_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24442",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1141 (\"left pisiform\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Pisiform bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1141 (FMA24442: \"left pisiform\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pisiform_bone_right",
+      "conceptId": "pisiform_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24441",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1140 (\"right pisiform\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Pisiform bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1140 (FMA24441: \"right pisiform\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_antebrachial_cutaneous_nerve_left",
+      "conceptId": "posterior_antebrachial_cutaneous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_antebrachial_cutaneous_nerve_right",
+      "conceptId": "posterior_antebrachial_cutaneous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_cord_of_brachial_plexus_left",
+      "conceptId": "posterior_cord_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior cord of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_cord_of_brachial_plexus_right",
+      "conceptId": "posterior_cord_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior cord of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_interosseous_artery_left",
+      "conceptId": "posterior_interosseous_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior interosseous artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_interosseous_artery_right",
+      "conceptId": "posterior_interosseous_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior interosseous artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_interosseous_nerve_left",
+      "conceptId": "posterior_interosseous_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior interosseous nerve of forearm.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_interosseous_nerve_right",
+      "conceptId": "posterior_interosseous_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior interosseous nerve of forearm.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pronator_quadratus_left",
+      "conceptId": "pronator_quadratus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38455",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1440 (\"left pronator quadratus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Pronator quadratus.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1440 (FMA38455: \"left pronator quadratus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pronator_quadratus_right",
+      "conceptId": "pronator_quadratus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38454",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1439 (\"right pronator quadratus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Pronator quadratus.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1439 (FMA38454: \"right pronator quadratus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pronator_teres_left",
+      "conceptId": "pronator_teres",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of pronator teres.l, Deep head of pronator teres.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pronator_teres_right",
+      "conceptId": "pronator_teres",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of pronator teres.r, Deep head of pronator teres.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_artery_left",
+      "conceptId": "radial_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22734",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 923 (\"left radial artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 923 (FMA22734: \"left radial artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_artery_right",
+      "conceptId": "radial_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22733",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 922 (\"right radial artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 922 (FMA22733: \"right radial artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_nerve_left",
+      "conceptId": "radial_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_nerve_right",
+      "conceptId": "radial_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_veins_left",
+      "conceptId": "radial_veins",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22949",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1034 (\"left radial vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial veins.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1034 (FMA22949: \"left radial vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_veins_right",
+      "conceptId": "radial_veins",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22948",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1033 (\"right radial vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial veins.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1033 (FMA22948: \"right radial vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radius_left",
+      "conceptId": "radius",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23465",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1086 (\"left radius\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Radius.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1086 (FMA23465: \"left radius\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radius_right",
+      "conceptId": "radius",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23464",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1085 (\"right radius\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Radius.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1085 (FMA23464: \"right radius\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "scaphoid_bone_left",
+      "conceptId": "scaphoid_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24436",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1135 (\"left scaphoid\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scaphoid bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1135 (FMA24436: \"left scaphoid\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "scaphoid_bone_right",
+      "conceptId": "scaphoid_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24435",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1134 (\"right scaphoid\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scaphoid bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1134 (FMA24435: \"right scaphoid\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "scapula_left",
+      "conceptId": "scapula",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:13396",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 443 (\"left scapula\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scapula.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 443 (FMA13396: \"left scapula\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "scapula_right",
+      "conceptId": "scapula",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:13395",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 442 (\"right scapula\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scapula.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 442 (FMA13395: \"right scapula\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "second_metacarpal_bone_left",
+      "conceptId": "second_metacarpal_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24467",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1166 (\"left second metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Second metacarpal bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1166 (FMA24467: \"left second metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "second_metacarpal_bone_right",
+      "conceptId": "second_metacarpal_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24466",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1165 (\"right second metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Second metacarpal bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1165 (FMA24466: \"right second metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "subclavian_artery_left",
+      "conceptId": "subclavian_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:4694",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 66 (\"left subclavian artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left subclavian artery"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 66 (FMA4694: \"left subclavian artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "subclavian_artery_right",
+      "conceptId": "subclavian_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:3953",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 39 (\"right subclavian artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right subclavian artery"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 39 (FMA3953: \"right subclavian artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_branch_of_radial_nerve_left",
+      "conceptId": "superficial_branch_of_radial_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superficial branch of radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_branch_of_radial_nerve_right",
+      "conceptId": "superficial_branch_of_radial_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superficial branch of radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_palmar_arch_left",
+      "conceptId": "superficial_palmar_arch",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22837",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 976 (\"left superficial palmar arterial arch\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superficial palmar arch.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 976 (FMA22837: \"left superficial palmar arterial arch\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_palmar_arch_right",
+      "conceptId": "superficial_palmar_arch",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22835",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 975 (\"right superficial palmar arterial arch\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superficial palmar arch.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 975 (FMA22835: \"right superficial palmar arterial arch\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supinator_left",
+      "conceptId": "supinator",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38514",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1482 (\"left supinator\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supinator.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1482 (FMA38514: \"left supinator\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supinator_right",
+      "conceptId": "supinator",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:38513",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1481 (\"right supinator\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supinator.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1481 (FMA38513: \"right supinator\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "third_metacarpal_bone_left",
+      "conceptId": "third_metacarpal_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24469",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1168 (\"left third metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Third metacarpal bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1168 (FMA24469: \"left third metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "third_metacarpal_bone_right",
+      "conceptId": "third_metacarpal_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24468",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1167 (\"right third metacarpal bone\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Third metacarpal bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1167 (FMA24468: \"right third metacarpal bone\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "trapezium_bone_left",
+      "conceptId": "trapezium_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24444",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1143 (\"left trapezium\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezium bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1143 (FMA24444: \"left trapezium\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "trapezium_bone_right",
+      "conceptId": "trapezium_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24443",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1142 (\"right trapezium\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezium bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1142 (FMA24443: \"right trapezium\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "trapezoid_bone_left",
+      "conceptId": "trapezoid_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24445",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1144 (\"left trapezoid\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezoid bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1144 (FMA24445: \"left trapezoid\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "trapezoid_bone_right",
+      "conceptId": "trapezoid_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23725",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1099 (\"right trapezoid\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezoid bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1099 (FMA23725: \"right trapezoid\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "triceps_brachii_left",
+      "conceptId": "triceps_brachii",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of triceps brachii.l, Lateral head of triceps brachii.l, Medial head of triceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "triceps_brachii_right",
+      "conceptId": "triceps_brachii",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of triceps brachii.r, Lateral head of triceps brachii.r, Medial head of triceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "triquetrum_bone_left",
+      "conceptId": "triquetrum_bone",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24440",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1139 (\"left triquetral\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Triquetrum bone.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1139 (FMA24440: \"left triquetral\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "triquetrum_bone_right",
+      "conceptId": "triquetrum_bone",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:24439",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1138 (\"right triquetral\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Triquetrum bone.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1138 (FMA24439: \"right triquetral\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulna_left",
+      "conceptId": "ulna",
+      "side": "left",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23468",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1089 (\"left ulna\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Ulna.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1089 (FMA23468: \"left ulna\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulna_right",
+      "conceptId": "ulna",
+      "side": "right",
+      "systems": [
+        "skeletal"
+      ],
+      "fma": {
+        "value": "FMA:23467",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1088 (\"right ulna\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Ulna.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1088 (FMA23467: \"right ulna\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_artery_left",
+      "conceptId": "ulnar_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22798",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 952 (\"left ulnar artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 952 (FMA22798: \"left ulnar artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_artery_right",
+      "conceptId": "ulnar_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22797",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 951 (\"right ulnar artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 951 (FMA22797: \"right ulnar artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_nerve_left",
+      "conceptId": "ulnar_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Ulnar nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_nerve_right",
+      "conceptId": "ulnar_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Ulnar nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_recurrent_artery_left",
+      "conceptId": "ulnar_recurrent_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: (Ulnar recurrent artery).l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_recurrent_artery_right",
+      "conceptId": "ulnar_recurrent_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: (Ulnar recurrent artery).r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_veins_left",
+      "conceptId": "ulnar_veins",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22952",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1037 (\"left ulnar vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar veins.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1037 (FMA22952: \"left ulnar vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ulnar_veins_right",
+      "conceptId": "ulnar_veins",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:22951",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1036 (\"right ulnar vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar veins.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1036 (FMA22951: \"right ulnar vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    }
+  ]
 }

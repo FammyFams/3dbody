@@ -323,3 +323,27 @@ input:disabled {
     scroll-behavior: auto !important;
   }
 }
+
+.doc-subsection {
+  margin-block: var(--space-5, 1.5rem);
+}
+
+.doc-meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-1, 0.25rem) var(--space-4, 1rem);
+  margin-block: var(--space-3, 0.75rem);
+}
+
+.doc-meta dt {
+  font-weight: 600;
+}
+
+.doc-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.doc-refs li {
+  margin-block: var(--space-2, 0.5rem);
+}

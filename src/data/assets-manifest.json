@@ -1,3 +1,488 @@
 {
-  "assets": []
+  "assets": [
+    {
+      "id": "overview",
+      "path": "models/overview.783d9b9f.glb",
+      "sha256": "783d9b9ffbb106fc7301213ca57f6a5a297e983517737de5b8cdcf60ad291ec9",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted SkeletalSystem100.fbx and Regions of human body100.fbx to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Excluded callout leader lines (.j/.i/.t), bone attachment paint patches (.o*/.e*), hairs, and nails",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Simplified per-part meshes and combined non-pickable whole-body context into context__skeleton and context__body_surface",
+        "Quantized attributes (14-bit position, 8-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_left_arterial",
+      "path": "models/upper-limb-left-arterial.44c5509f.glb",
+      "sha256": "44c5509f656479e4d07fe79b9dec0109cf9c165882dc7aea5639187cbbc8f7ce",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "axillary_artery_left",
+        "brachial_artery_left",
+        "common_interosseous_artery_left",
+        "deep_brachial_artery_left",
+        "deep_palmar_arch_left",
+        "posterior_interosseous_artery_left",
+        "radial_artery_left",
+        "subclavian_artery_left",
+        "superficial_palmar_arch_left",
+        "ulnar_artery_left",
+        "ulnar_recurrent_artery_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_left_muscular",
+      "path": "models/upper-limb-left-muscular.2ef6c879.glb",
+      "sha256": "2ef6c879e9d3fcba80b17bf13c9cfe3959fc9eac66b11d8f9207ae40612aff26",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 12 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "abductor_pollicis_longus_left",
+        "anconeus_left",
+        "biceps_brachii_left",
+        "brachialis_left",
+        "brachioradialis_left",
+        "coracobrachialis_left",
+        "deltoid_left",
+        "extensor_carpi_radialis_brevis_left",
+        "extensor_carpi_radialis_longus_left",
+        "extensor_carpi_ulnaris_left",
+        "extensor_digiti_minimi_left",
+        "extensor_digitorum_left",
+        "extensor_indicis_left",
+        "extensor_pollicis_brevis_left",
+        "extensor_pollicis_longus_left",
+        "flexor_carpi_radialis_left",
+        "flexor_carpi_ulnaris_left",
+        "flexor_digitorum_profundus_left",
+        "flexor_digitorum_superficialis_left",
+        "flexor_pollicis_longus_left",
+        "palmaris_longus_left",
+        "pronator_quadratus_left",
+        "pronator_teres_left",
+        "supinator_left",
+        "triceps_brachii_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_left_nervous",
+      "path": "models/upper-limb-left-nervous.95fc0d18.glb",
+      "sha256": "95fc0d18fa08f3bacf276330f5dccc36312421cf6704a94a4337767f018c266b",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_interosseous_nerve_left",
+        "axillary_nerve_left",
+        "deep_branch_of_radial_nerve_left",
+        "lateral_antebrachial_cutaneous_nerve_left",
+        "medial_antebrachial_cutaneous_nerve_left",
+        "medial_brachial_cutaneous_nerve_left",
+        "median_nerve_left",
+        "musculocutaneous_nerve_left",
+        "posterior_antebrachial_cutaneous_nerve_left",
+        "posterior_cord_of_brachial_plexus_left",
+        "posterior_interosseous_nerve_left",
+        "radial_nerve_left",
+        "superficial_branch_of_radial_nerve_left",
+        "ulnar_nerve_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_left_skeletal",
+      "path": "models/upper-limb-left-skeletal.10f4ca26.glb",
+      "sha256": "10f4ca268d933fd9849d8207f9601d4fb69a0530b84147f58ff6a4abed180023",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 2 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "capitate_bone_left",
+        "clavicle_left",
+        "fifth_metacarpal_bone_left",
+        "first_metacarpal_bone_left",
+        "fourth_metacarpal_bone_left",
+        "hamate_bone_left",
+        "humerus_left",
+        "lunate_bone_left",
+        "phalanges_of_index_finger_left",
+        "phalanges_of_little_finger_left",
+        "phalanges_of_middle_finger_left",
+        "phalanges_of_ring_finger_left",
+        "phalanges_of_thumb_left",
+        "pisiform_bone_left",
+        "radius_left",
+        "scaphoid_bone_left",
+        "scapula_left",
+        "second_metacarpal_bone_left",
+        "third_metacarpal_bone_left",
+        "trapezium_bone_left",
+        "trapezoid_bone_left",
+        "triquetrum_bone_left",
+        "ulna_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_left_venous",
+      "path": "models/upper-limb-left-venous.34c99191.glb",
+      "sha256": "34c9919141d8b672126fc4efe3f62f7763979f42186cca1856331fb32c4b6701",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "axillary_vein_left",
+        "basilic_vein_left",
+        "brachial_veins_left",
+        "cephalic_vein_left",
+        "median_antebrachial_vein_left",
+        "median_cubital_vein_left",
+        "radial_veins_left",
+        "ulnar_veins_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_right_arterial",
+      "path": "models/upper-limb-right-arterial.33629178.glb",
+      "sha256": "33629178c59d851645c21cb7b0f43d526821ccbf463c7bfd97076a80f0885f8a",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "axillary_artery_right",
+        "brachial_artery_right",
+        "common_interosseous_artery_right",
+        "deep_brachial_artery_right",
+        "deep_palmar_arch_right",
+        "posterior_interosseous_artery_right",
+        "radial_artery_right",
+        "subclavian_artery_right",
+        "superficial_palmar_arch_right",
+        "ulnar_artery_right",
+        "ulnar_recurrent_artery_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_right_muscular",
+      "path": "models/upper-limb-right-muscular.8b094ff4.glb",
+      "sha256": "8b094ff4a0ca18cf5e969d368ef88c53c1e06098fd672b0d28757f1cda99b315",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 12 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "abductor_pollicis_longus_right",
+        "anconeus_right",
+        "biceps_brachii_right",
+        "brachialis_right",
+        "brachioradialis_right",
+        "coracobrachialis_right",
+        "deltoid_right",
+        "extensor_carpi_radialis_brevis_right",
+        "extensor_carpi_radialis_longus_right",
+        "extensor_carpi_ulnaris_right",
+        "extensor_digiti_minimi_right",
+        "extensor_digitorum_right",
+        "extensor_indicis_right",
+        "extensor_pollicis_brevis_right",
+        "extensor_pollicis_longus_right",
+        "flexor_carpi_radialis_right",
+        "flexor_carpi_ulnaris_right",
+        "flexor_digitorum_profundus_right",
+        "flexor_digitorum_superficialis_right",
+        "flexor_pollicis_longus_right",
+        "palmaris_longus_right",
+        "pronator_quadratus_right",
+        "pronator_teres_right",
+        "supinator_right",
+        "triceps_brachii_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_right_nervous",
+      "path": "models/upper-limb-right-nervous.4cc68795.glb",
+      "sha256": "4cc687951f31d1a3f2889b94319eb4ee5824552dc972cf7528725e582a1e0ed5",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_interosseous_nerve_right",
+        "axillary_nerve_right",
+        "deep_branch_of_radial_nerve_right",
+        "lateral_antebrachial_cutaneous_nerve_right",
+        "medial_antebrachial_cutaneous_nerve_right",
+        "medial_brachial_cutaneous_nerve_right",
+        "median_nerve_right",
+        "musculocutaneous_nerve_right",
+        "posterior_antebrachial_cutaneous_nerve_right",
+        "posterior_cord_of_brachial_plexus_right",
+        "posterior_interosseous_nerve_right",
+        "radial_nerve_right",
+        "superficial_branch_of_radial_nerve_right",
+        "ulnar_nerve_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_right_skeletal",
+      "path": "models/upper-limb-right-skeletal.2a8139ef.glb",
+      "sha256": "2a8139efc5d890be36addaa0fca7660f0bf407ce66d3fa77744cefa492a803e8",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 2 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "capitate_bone_right",
+        "clavicle_right",
+        "fifth_metacarpal_bone_right",
+        "first_metacarpal_bone_right",
+        "fourth_metacarpal_bone_right",
+        "hamate_bone_right",
+        "humerus_right",
+        "lunate_bone_right",
+        "phalanges_of_index_finger_right",
+        "phalanges_of_little_finger_right",
+        "phalanges_of_middle_finger_right",
+        "phalanges_of_ring_finger_right",
+        "phalanges_of_thumb_right",
+        "pisiform_bone_right",
+        "radius_right",
+        "scaphoid_bone_right",
+        "scapula_right",
+        "second_metacarpal_bone_right",
+        "third_metacarpal_bone_right",
+        "trapezium_bone_right",
+        "trapezoid_bone_right",
+        "triquetrum_bone_right",
+        "ulna_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "upper_limb_right_venous",
+      "path": "models/upper-limb-right-venous.813fbd84.glb",
+      "sha256": "813fbd84b7eaa930e0cc3a2dab4597e1edd85f5c4f9ad173b9feabd5c8af6ad9",
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "axillary_vein_right",
+        "basilic_vein_right",
+        "brachial_veins_right",
+        "cephalic_vein_right",
+        "median_antebrachial_vein_right",
+        "median_cubital_vein_right",
+        "radial_veins_right",
+        "ulnar_veins_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    }
+  ]
 }

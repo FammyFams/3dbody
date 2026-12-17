@@ -1,0 +1,166 @@
+{
+  "sourceRelease": {
+    "repo": "Z-Anatomy/Unity-app_Z-Anatomy",
+    "branch": "PC-Version",
+    "commit": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+    "commitDate": "2026-12-16",
+    "accessedOn": "2026-12-17",
+    "sourceId": "z_anatomy_unity_24cd3fb",
+    "ta2Repo": "Z-Anatomy/Models-of-human-anatomy",
+    "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
+  },
+  "totals": {
+    "upperLimbBytes": 2473328,
+    "upperLimbMegabytes": 2.359,
+    "overviewBytes": 1247584,
+    "overviewMegabytes": 1.19,
+    "allModelsBytes": 3720912,
+    "allModelsMegabytes": 3.549
+  },
+  "budgets": {
+    "perUpperLimbBundlePreferredMaxMB": 5,
+    "allUpperLimbMaxMB": 20,
+    "overviewMaxMB": 6,
+    "allBudgetsMet": true
+  },
+  "bundles": [
+    {
+      "assetId": "overview",
+      "path": "models/overview.783d9b9f.glb",
+      "bytes": 1247584,
+      "megabytes": 1.19,
+      "structureCount": 0,
+      "nodeCount": 2,
+      "trianglesBefore": 802783,
+      "trianglesAfter": 218647,
+      "simplifiedNodeCount": 2,
+      "maxBboxErrorMm": null,
+      "details": {
+        "skeletonTrisBefore": 701997,
+        "skeletonTrisAfter": 156797,
+        "bodySurfaceTrisBefore": 100786,
+        "bodySurfaceTrisAfter": 61850
+      }
+    },
+    {
+      "assetId": "upper_limb_left_arterial",
+      "path": "models/upper-limb-left-arterial.44c5509f.glb",
+      "bytes": 70172,
+      "megabytes": 0.067,
+      "structureCount": 11,
+      "nodeCount": 11,
+      "trianglesBefore": 7552,
+      "trianglesAfter": 7552,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0077
+    },
+    {
+      "assetId": "upper_limb_left_muscular",
+      "path": "models/upper-limb-left-muscular.2ef6c879.glb",
+      "bytes": 581164,
+      "megabytes": 0.554,
+      "structureCount": 25,
+      "nodeCount": 34,
+      "trianglesBefore": 104720,
+      "trianglesAfter": 77470,
+      "simplifiedNodeCount": 12,
+      "maxBboxErrorMm": 0.2906
+    },
+    {
+      "assetId": "upper_limb_left_nervous",
+      "path": "models/upper-limb-left-nervous.95fc0d18.glb",
+      "bytes": 235108,
+      "megabytes": 0.224,
+      "structureCount": 14,
+      "nodeCount": 16,
+      "trianglesBefore": 34848,
+      "trianglesAfter": 34848,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0115
+    },
+    {
+      "assetId": "upper_limb_left_skeletal",
+      "path": "models/upper-limb-left-skeletal.10f4ca26.glb",
+      "bytes": 262644,
+      "megabytes": 0.25,
+      "structureCount": 23,
+      "nodeCount": 32,
+      "trianglesBefore": 46856,
+      "trianglesAfter": 29734,
+      "simplifiedNodeCount": 2,
+      "maxBboxErrorMm": 0.1405
+    },
+    {
+      "assetId": "upper_limb_left_venous",
+      "path": "models/upper-limb-left-venous.34c99191.glb",
+      "bytes": 87276,
+      "megabytes": 0.083,
+      "structureCount": 8,
+      "nodeCount": 8,
+      "trianglesBefore": 11092,
+      "trianglesAfter": 11092,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0156
+    },
+    {
+      "assetId": "upper_limb_right_arterial",
+      "path": "models/upper-limb-right-arterial.33629178.glb",
+      "bytes": 69184,
+      "megabytes": 0.066,
+      "structureCount": 11,
+      "nodeCount": 11,
+      "trianglesBefore": 7434,
+      "trianglesAfter": 7434,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0077
+    },
+    {
+      "assetId": "upper_limb_right_muscular",
+      "path": "models/upper-limb-right-muscular.8b094ff4.glb",
+      "bytes": 581248,
+      "megabytes": 0.554,
+      "structureCount": 25,
+      "nodeCount": 34,
+      "trianglesBefore": 104720,
+      "trianglesAfter": 77454,
+      "simplifiedNodeCount": 12,
+      "maxBboxErrorMm": 0.2906
+    },
+    {
+      "assetId": "upper_limb_right_nervous",
+      "path": "models/upper-limb-right-nervous.4cc68795.glb",
+      "bytes": 236188,
+      "megabytes": 0.225,
+      "structureCount": 14,
+      "nodeCount": 16,
+      "trianglesBefore": 34848,
+      "trianglesAfter": 34848,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0115
+    },
+    {
+      "assetId": "upper_limb_right_skeletal",
+      "path": "models/upper-limb-right-skeletal.2a8139ef.glb",
+      "bytes": 262988,
+      "megabytes": 0.251,
+      "structureCount": 23,
+      "nodeCount": 32,
+      "trianglesBefore": 46856,
+      "trianglesAfter": 29734,
+      "simplifiedNodeCount": 2,
+      "maxBboxErrorMm": 0.1405
+    },
+    {
+      "assetId": "upper_limb_right_venous",
+      "path": "models/upper-limb-right-venous.813fbd84.glb",
+      "bytes": 87356,
+      "megabytes": 0.083,
+      "structureCount": 8,
+      "nodeCount": 8,
+      "trianglesBefore": 11092,
+      "trianglesAfter": 11092,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0156
+    }
+  ]
+}

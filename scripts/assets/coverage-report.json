@@ -1,0 +1,1900 @@
+{
+  "sourceRelease": {
+    "repo": "Z-Anatomy/Unity-app_Z-Anatomy",
+    "branch": "PC-Version",
+    "commit": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+    "commitDate": "2026-12-16",
+    "accessedOn": "2026-12-17",
+    "sourceId": "z_anatomy_unity_24cd3fb",
+    "ta2Repo": "Z-Anatomy/Models-of-human-anatomy",
+    "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
+  },
+  "summary": {
+    "foundConceptCount": 81,
+    "foundStructureCount": 162,
+    "absentConceptCount": 4,
+    "absentStructureCount": 8
+  },
+  "found": [
+    {
+      "conceptId": "abductor_pollicis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "abductor_pollicis_longus_right",
+          "nodes": [
+            "Abductor pollicis longus.r"
+          ]
+        },
+        "left": {
+          "structureId": "abductor_pollicis_longus_left",
+          "nodes": [
+            "Abductor pollicis longus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anconeus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anconeus_right",
+          "nodes": [
+            "Anconeus muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "anconeus_left",
+          "nodes": [
+            "Anconeus muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_interosseous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anterior_interosseous_nerve_right",
+          "nodes": [
+            "Anterior interosseous nerve of forearm.r"
+          ]
+        },
+        "left": {
+          "structureId": "anterior_interosseous_nerve_left",
+          "nodes": [
+            "Anterior interosseous nerve of forearm.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "axillary_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "axillary_artery_right",
+          "nodes": [
+            "Axillary artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "axillary_artery_left",
+          "nodes": [
+            "Axillary artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "axillary_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "axillary_nerve_right",
+          "nodes": [
+            "Axillary nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "axillary_nerve_left",
+          "nodes": [
+            "Axillary nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "axillary_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "axillary_vein_right",
+          "nodes": [
+            "Axillary vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "axillary_vein_left",
+          "nodes": [
+            "Axillary vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "basilic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "basilic_vein_right",
+          "nodes": [
+            "Basilic vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "basilic_vein_left",
+          "nodes": [
+            "Basilic vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "biceps_brachii",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "biceps_brachii_right",
+          "nodes": [
+            "Long head of biceps brachii.r",
+            "Short head of biceps brachii.r"
+          ]
+        },
+        "left": {
+          "structureId": "biceps_brachii_left",
+          "nodes": [
+            "Long head of biceps brachii.l",
+            "Short head of biceps brachii.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "brachial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "brachial_artery_right",
+          "nodes": [
+            "Brachial artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "brachial_artery_left",
+          "nodes": [
+            "Brachial artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "brachial_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "brachial_veins_right",
+          "nodes": [
+            "Brachial veins.r"
+          ]
+        },
+        "left": {
+          "structureId": "brachial_veins_left",
+          "nodes": [
+            "Brachial veins.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "brachialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "brachialis_right",
+          "nodes": [
+            "Brachialis muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "brachialis_left",
+          "nodes": [
+            "Brachialis muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "brachioradialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "brachioradialis_right",
+          "nodes": [
+            "Brachioradialis muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "brachioradialis_left",
+          "nodes": [
+            "Brachioradialis muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "capitate_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "capitate_bone_right",
+          "nodes": [
+            "Capitate bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "capitate_bone_left",
+          "nodes": [
+            "Capitate bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "cephalic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "cephalic_vein_right",
+          "nodes": [
+            "Cephalic vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "cephalic_vein_left",
+          "nodes": [
+            "Cephalic vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "clavicle",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "clavicle_right",
+          "nodes": [
+            "Clavicle.r"
+          ]
+        },
+        "left": {
+          "structureId": "clavicle_left",
+          "nodes": [
+            "Clavicle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_interosseous_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "common_interosseous_artery_right",
+          "nodes": [
+            "Common interosseous artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "common_interosseous_artery_left",
+          "nodes": [
+            "Common interosseous artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "coracobrachialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "coracobrachialis_right",
+          "nodes": [
+            "Coracobrachialis muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "coracobrachialis_left",
+          "nodes": [
+            "Coracobrachialis muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_brachial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "deep_brachial_artery_right",
+          "nodes": [
+            "Deep brachial artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "deep_brachial_artery_left",
+          "nodes": [
+            "Deep brachial artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_branch_of_radial_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "deep_branch_of_radial_nerve_right",
+          "nodes": [
+            "Deep branch of radial nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "deep_branch_of_radial_nerve_left",
+          "nodes": [
+            "Deep branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_palmar_arch",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "deep_palmar_arch_right",
+          "nodes": [
+            "Deep palmar arch.r"
+          ]
+        },
+        "left": {
+          "structureId": "deep_palmar_arch_left",
+          "nodes": [
+            "Deep palmar arch.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deltoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "deltoid_right",
+          "nodes": [
+            "Acromial part of deltoid muscle.r",
+            "Clavicular part of deltoid muscle.r",
+            "Scapular spinal part of deltoid muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "deltoid_left",
+          "nodes": [
+            "Acromial part of deltoid muscle.l",
+            "Clavicular part of deltoid muscle.l",
+            "Scapular spinal part of deltoid muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_carpi_radialis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_carpi_radialis_brevis_right",
+          "nodes": [
+            "Extensor carpi radialis brevis.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_carpi_radialis_brevis_left",
+          "nodes": [
+            "Extensor carpi radialis brevis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_carpi_radialis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_carpi_radialis_longus_right",
+          "nodes": [
+            "Extensor carpi radialis longus.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_carpi_radialis_longus_left",
+          "nodes": [
+            "Extensor carpi radialis longus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_carpi_ulnaris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_carpi_ulnaris_right",
+          "nodes": [
+            "Humeral head of extensor carpi ulnaris.r",
+            "Ulnar head of extensor carpi ulnaris.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_carpi_ulnaris_left",
+          "nodes": [
+            "Humeral head of extensor carpi ulnaris.l",
+            "Ulnar head of extensor carpi ulnaris.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_digiti_minimi",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_digiti_minimi_right",
+          "nodes": [
+            "Extensor digiti minimi.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_digiti_minimi_left",
+          "nodes": [
+            "Extensor digiti minimi.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_digitorum",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_digitorum_right",
+          "nodes": [
+            "Extensor digitorum.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_digitorum_left",
+          "nodes": [
+            "Extensor digitorum.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_indicis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_indicis_right",
+          "nodes": [
+            "Extensor indicis.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_indicis_left",
+          "nodes": [
+            "Extensor indicis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_pollicis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_pollicis_brevis_right",
+          "nodes": [
+            "Extensor pollicis brevis.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_pollicis_brevis_left",
+          "nodes": [
+            "Extensor pollicis brevis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_pollicis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "extensor_pollicis_longus_right",
+          "nodes": [
+            "Extensor pollicis longus.r"
+          ]
+        },
+        "left": {
+          "structureId": "extensor_pollicis_longus_left",
+          "nodes": [
+            "Extensor pollicis longus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fifth_metacarpal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "fifth_metacarpal_bone_right",
+          "nodes": [
+            "Fifth metacarpal bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "fifth_metacarpal_bone_left",
+          "nodes": [
+            "Fifth metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "first_metacarpal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "first_metacarpal_bone_right",
+          "nodes": [
+            "First metacarpal bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "first_metacarpal_bone_left",
+          "nodes": [
+            "First metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_carpi_radialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_carpi_radialis_right",
+          "nodes": [
+            "Flexor carpi radialis.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_carpi_radialis_left",
+          "nodes": [
+            "Flexor carpi radialis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_carpi_ulnaris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_carpi_ulnaris_right",
+          "nodes": [
+            "Humeral head of flexor carpi ulnaris.r",
+            "Ulnar head of flexor carpi ulnaris.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_carpi_ulnaris_left",
+          "nodes": [
+            "Humeral head of flexor carpi ulnaris.l",
+            "Ulnar head of flexor carpi ulnaris.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_digitorum_profundus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_digitorum_profundus_right",
+          "nodes": [
+            "Flexor digitorum profundus.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_digitorum_profundus_left",
+          "nodes": [
+            "Flexor digitorum profundus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_digitorum_superficialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_digitorum_superficialis_right",
+          "nodes": [
+            "Humero-ulnar head of flexor digitorum superficialis.r",
+            "Radial head of flexor digitorum superficialis.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_digitorum_superficialis_left",
+          "nodes": [
+            "Humero-ulnar head of flexor digitorum superficialis.l",
+            "Radial head of flexor digitorum superficialis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_pollicis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_pollicis_longus_right",
+          "nodes": [
+            "Flexor pollicis longus.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_pollicis_longus_left",
+          "nodes": [
+            "Flexor pollicis longus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fourth_metacarpal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "fourth_metacarpal_bone_right",
+          "nodes": [
+            "Fourth metacarpal bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "fourth_metacarpal_bone_left",
+          "nodes": [
+            "Fourth metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hamate_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "hamate_bone_right",
+          "nodes": [
+            "Hamate bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "hamate_bone_left",
+          "nodes": [
+            "Hamate bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "humerus",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "humerus_right",
+          "nodes": [
+            "Humerus.r"
+          ]
+        },
+        "left": {
+          "structureId": "humerus_left",
+          "nodes": [
+            "Humerus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_antebrachial_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "lateral_antebrachial_cutaneous_nerve_right",
+          "nodes": [
+            "Lateral antebrachial cutaneous nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "lateral_antebrachial_cutaneous_nerve_left",
+          "nodes": [
+            "Lateral antebrachial cutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lunate_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "lunate_bone_right",
+          "nodes": [
+            "Lunate bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "lunate_bone_left",
+          "nodes": [
+            "Lunate bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_antebrachial_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "medial_antebrachial_cutaneous_nerve_right",
+          "nodes": [
+            "Medial antebrachial cutaneous nerve.r",
+            "Anterior branch of medial antebrachial cutaneous nerve.r",
+            "Posterior branch of medial antebrachial cutaneous nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "medial_antebrachial_cutaneous_nerve_left",
+          "nodes": [
+            "Medial antebrachial cutaneous nerve.l",
+            "Anterior branch of medial antebrachial cutaneous nerve.l",
+            "Posterior branch of medial antebrachial cutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_brachial_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "medial_brachial_cutaneous_nerve_right",
+          "nodes": [
+            "Medial brachial cutaneous nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "medial_brachial_cutaneous_nerve_left",
+          "nodes": [
+            "Medial brachial cutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "median_antebrachial_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "median_antebrachial_vein_right",
+          "nodes": [
+            "Median antebrachial vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "median_antebrachial_vein_left",
+          "nodes": [
+            "Median antebrachial vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "median_cubital_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "median_cubital_vein_right",
+          "nodes": [
+            "Median cubital vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "median_cubital_vein_left",
+          "nodes": [
+            "Median cubital vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "median_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "median_nerve_right",
+          "nodes": [
+            "Median nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "median_nerve_left",
+          "nodes": [
+            "Median nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "musculocutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "musculocutaneous_nerve_right",
+          "nodes": [
+            "Musculocutaneous nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "musculocutaneous_nerve_left",
+          "nodes": [
+            "Musculocutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "palmaris_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "palmaris_longus_right",
+          "nodes": [
+            "Palmaris longus muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "palmaris_longus_left",
+          "nodes": [
+            "Palmaris longus muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_index_finger",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "phalanges_of_index_finger_right",
+          "nodes": [
+            "Proximal phalanx of second finger of hand.r",
+            "Middle phalanx of second finger of hand.r",
+            "Distal phalanx of second finger of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "phalanges_of_index_finger_left",
+          "nodes": [
+            "Proximal phalanx of second finger of hand.l",
+            "Middle phalanx of second finger of hand.l",
+            "Distal phalanx of second finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_little_finger",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "phalanges_of_little_finger_right",
+          "nodes": [
+            "Proximal phalanx of fifth finger of hand.r",
+            "Middle phalanx of fifth finger of hand.r",
+            "Distal phalanx of fifth finger of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "phalanges_of_little_finger_left",
+          "nodes": [
+            "Proximal phalanx of fifth finger of hand.l",
+            "Middle phalanx of fifth finger of hand.l",
+            "Distal phalanx of fifth finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_middle_finger",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "phalanges_of_middle_finger_right",
+          "nodes": [
+            "Proximal phalanx of third finger of hand.r",
+            "Middle phalanx of third finger of hand.r",
+            "Distal phalanx of third finger of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "phalanges_of_middle_finger_left",
+          "nodes": [
+            "Proximal phalanx of third finger of hand.l",
+            "Middle phalanx of third finger of hand.l",
+            "Distal phalanx of third finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_ring_finger",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "phalanges_of_ring_finger_right",
+          "nodes": [
+            "Proximal phalanx of fourth finger of hand.r",
+            "Middle phalanx of fourth finger of hand.r",
+            "Distal phalanx of fourth finger of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "phalanges_of_ring_finger_left",
+          "nodes": [
+            "Proximal phalanx of fourth finger of hand.l",
+            "Middle phalanx of fourth finger of hand.l",
+            "Distal phalanx of fourth finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_thumb",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "phalanges_of_thumb_right",
+          "nodes": [
+            "Proximal phalanx of first finger of hand.r",
+            "Distal phalanx of first finger of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "phalanges_of_thumb_left",
+          "nodes": [
+            "Proximal phalanx of first finger of hand.l",
+            "Distal phalanx of first finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pisiform_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "pisiform_bone_right",
+          "nodes": [
+            "Pisiform bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "pisiform_bone_left",
+          "nodes": [
+            "Pisiform bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_antebrachial_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_antebrachial_cutaneous_nerve_right",
+          "nodes": [
+            "Posterior antebrachial cutaneous nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_antebrachial_cutaneous_nerve_left",
+          "nodes": [
+            "Posterior antebrachial cutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_cord_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_cord_of_brachial_plexus_right",
+          "nodes": [
+            "Posterior cord of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_cord_of_brachial_plexus_left",
+          "nodes": [
+            "Posterior cord of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_interosseous_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_interosseous_artery_right",
+          "nodes": [
+            "Posterior interosseous artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_interosseous_artery_left",
+          "nodes": [
+            "Posterior interosseous artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_interosseous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_interosseous_nerve_right",
+          "nodes": [
+            "Posterior interosseous nerve of forearm.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_interosseous_nerve_left",
+          "nodes": [
+            "Posterior interosseous nerve of forearm.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pronator_quadratus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "pronator_quadratus_right",
+          "nodes": [
+            "Pronator quadratus.r"
+          ]
+        },
+        "left": {
+          "structureId": "pronator_quadratus_left",
+          "nodes": [
+            "Pronator quadratus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pronator_teres",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "pronator_teres_right",
+          "nodes": [
+            "Superficial head of pronator teres.r",
+            "Deep head of pronator teres.r"
+          ]
+        },
+        "left": {
+          "structureId": "pronator_teres_left",
+          "nodes": [
+            "Superficial head of pronator teres.l",
+            "Deep head of pronator teres.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "radial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "radial_artery_right",
+          "nodes": [
+            "Radial artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "radial_artery_left",
+          "nodes": [
+            "Radial artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "radial_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "radial_nerve_right",
+          "nodes": [
+            "Radial nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "radial_nerve_left",
+          "nodes": [
+            "Radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "radial_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "radial_veins_right",
+          "nodes": [
+            "Radial veins.r"
+          ]
+        },
+        "left": {
+          "structureId": "radial_veins_left",
+          "nodes": [
+            "Radial veins.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "radius",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "radius_right",
+          "nodes": [
+            "Radius.r"
+          ]
+        },
+        "left": {
+          "structureId": "radius_left",
+          "nodes": [
+            "Radius.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "scaphoid_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "scaphoid_bone_right",
+          "nodes": [
+            "Scaphoid bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "scaphoid_bone_left",
+          "nodes": [
+            "Scaphoid bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "scapula",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "scapula_right",
+          "nodes": [
+            "Scapula.r"
+          ]
+        },
+        "left": {
+          "structureId": "scapula_left",
+          "nodes": [
+            "Scapula.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "second_metacarpal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "second_metacarpal_bone_right",
+          "nodes": [
+            "Second metacarpal bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "second_metacarpal_bone_left",
+          "nodes": [
+            "Second metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subclavian_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "subclavian_artery_right",
+          "nodes": [
+            "Right subclavian artery"
+          ]
+        },
+        "left": {
+          "structureId": "subclavian_artery_left",
+          "nodes": [
+            "Left subclavian artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_branch_of_radial_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "superficial_branch_of_radial_nerve_right",
+          "nodes": [
+            "Superficial branch of radial nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "superficial_branch_of_radial_nerve_left",
+          "nodes": [
+            "Superficial branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_palmar_arch",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "superficial_palmar_arch_right",
+          "nodes": [
+            "Superficial palmar arch.r"
+          ]
+        },
+        "left": {
+          "structureId": "superficial_palmar_arch_left",
+          "nodes": [
+            "Superficial palmar arch.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supinator",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "supinator_right",
+          "nodes": [
+            "Supinator.r"
+          ]
+        },
+        "left": {
+          "structureId": "supinator_left",
+          "nodes": [
+            "Supinator.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "third_metacarpal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "third_metacarpal_bone_right",
+          "nodes": [
+            "Third metacarpal bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "third_metacarpal_bone_left",
+          "nodes": [
+            "Third metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "trapezium_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "trapezium_bone_right",
+          "nodes": [
+            "Trapezium bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "trapezium_bone_left",
+          "nodes": [
+            "Trapezium bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "trapezoid_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "trapezoid_bone_right",
+          "nodes": [
+            "Trapezoid bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "trapezoid_bone_left",
+          "nodes": [
+            "Trapezoid bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "triceps_brachii",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "triceps_brachii_right",
+          "nodes": [
+            "Long head of triceps brachii.r",
+            "Lateral head of triceps brachii.r",
+            "Medial head of triceps brachii.r"
+          ]
+        },
+        "left": {
+          "structureId": "triceps_brachii_left",
+          "nodes": [
+            "Long head of triceps brachii.l",
+            "Lateral head of triceps brachii.l",
+            "Medial head of triceps brachii.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "triquetrum_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "triquetrum_bone_right",
+          "nodes": [
+            "Triquetrum bone.r"
+          ]
+        },
+        "left": {
+          "structureId": "triquetrum_bone_left",
+          "nodes": [
+            "Triquetrum bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ulna",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "ulna_right",
+          "nodes": [
+            "Ulna.r"
+          ]
+        },
+        "left": {
+          "structureId": "ulna_left",
+          "nodes": [
+            "Ulna.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ulnar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "ulnar_artery_right",
+          "nodes": [
+            "Ulnar artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "ulnar_artery_left",
+          "nodes": [
+            "Ulnar artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ulnar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "ulnar_nerve_right",
+          "nodes": [
+            "Ulnar nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "ulnar_nerve_left",
+          "nodes": [
+            "Ulnar nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ulnar_recurrent_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "ulnar_recurrent_artery_right",
+          "nodes": [
+            "(Ulnar recurrent artery).r"
+          ]
+        },
+        "left": {
+          "structureId": "ulnar_recurrent_artery_left",
+          "nodes": [
+            "(Ulnar recurrent artery).l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ulnar_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "ulnar_veins_right",
+          "nodes": [
+            "Ulnar veins.r"
+          ]
+        },
+        "left": {
+          "structureId": "ulnar_veins_left",
+          "nodes": [
+            "Ulnar veins.l"
+          ]
+        }
+      }
+    }
+  ],
+  "absent": [
+    {
+      "conceptId": "anterior_interosseous_artery",
+      "label": "Anterior interosseous artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sides": [
+        "left",
+        "right"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "reason": "No mesh node matching anterior interosseous artery exists in Z-Anatomy CardioVascular41.fbx (common, posterior, and recurrent interosseous arteries are present)."
+    },
+    {
+      "conceptId": "lateral_cord_of_brachial_plexus",
+      "label": "Lateral cord of brachial plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sides": [
+        "left",
+        "right"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "reason": "No separate mesh node in Z-Anatomy NervousSystem100.fbx (only empty group 'Branches of lateral cord of brachial plexus.g' and .j label line exist)."
+    },
+    {
+      "conceptId": "medial_cord_of_brachial_plexus",
+      "label": "Medial cord of brachial plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sides": [
+        "left",
+        "right"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "reason": "No separate mesh node in Z-Anatomy NervousSystem100.fbx (only empty group 'Branches of medial cord of brachial plexus.g' and .j label line exist)."
+    },
+    {
+      "conceptId": "radial_recurrent_artery",
+      "label": "Radial recurrent artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sides": [
+        "left",
+        "right"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "reason": "No mesh node matching radial recurrent artery exists in Z-Anatomy CardioVascular41.fbx ((Ulnar recurrent artery).r/.l is present)."
+    }
+  ]
+}

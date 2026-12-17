@@ -1,18 +1,19 @@
 ---
 import Base from '@/layouts/Base.astro';
 import manifest from '@/data/assets-manifest.json';
+import sourcesData from '@/data/sources.json';
 import { assetUrl } from '@/lib/paths';
+import type { AssetManifestEntry, Source } from '@/lib/anatomy/schema';
 
-interface ManifestAsset {
-  id: string;
-  name: string;
-  source?: string;
-  author?: string;
-  license?: string;
-  url?: string;
+// JSON shape is enforced by validateAtlas/validateBindings in tests/unit.
+const assets = manifest.assets as unknown as readonly AssetManifestEntry[];
+const sources = sourcesData.sources as unknown as readonly Source[];
+// Group model files by provenance so shared attribution is stated once.
+const groups = new Map<string, AssetManifestEntry[]>();
+for (const asset of assets) {
+  const key = [asset.source, asset.version, asset.license.id].join('|');
+  groups.set(key, [...(groups.get(key) ?? []), asset]);
 }
-
-const assets: ManifestAsset[] = Array.isArray(manifest.assets) ? manifest.assets : [];
 
 const atlasHref = assetUrl('');
 const aboutHref = assetUrl('about');
@@ -49,48 +50,64 @@ const creditsHref = assetUrl('credits');
       {assets.length === 0 ? (
         <p class="doc-empty">No third-party anatomy assets are bundled yet.</p>
       ) : (
-        <table class="doc-table">
-          <thead>
-            <tr>
-              <th>Asset</th>
-              <th>Source / Author</th>
-              <th>License</th>
-            </tr>
-          </thead>
-          <tbody>
-            {assets.map((asset) => (
-              <tr>
-                <td>
-                  {asset.url ? (
-                    <a href={asset.url} rel="noopener noreferrer">
-                      {asset.name}
-                    </a>
-                  ) : (
-                    asset.name
-                  )}
-                </td>
-                <td>{[asset.source, asset.author].filter(Boolean).join(' — ') || '—'}</td>
-                <td>{asset.license ?? '—'}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        [...groups.values()].map((group) => {
+          const first = group[0]!;
+          return (
+            <article class="doc-subsection">
+              <h3>{first.source}</h3>
+              <dl class="doc-meta">
+                <dt>Authors</dt><dd>{first.author}</dd>
+                <dt>Release</dt><dd><a href={first.url} rel="noopener noreferrer">{first.version}</a></dd>
+                <dt>License</dt>
+                <dd>
+                  <a href={first.license.url} rel="noopener noreferrer">{first.license.id}</a>
+                  {' · '}<a href={assetUrl(first.license.noticeUrl)}>Model license notice</a>
+                </dd>
+                <dt>Attribution</dt><dd>{first.attribution}</dd>
+              </dl>
+              <h4>Modifications made for 3D Body</h4>
+              <ul>{first.modifications.map((m) => <li>{m}</li>)}</ul>
+              <table class="doc-table">
+                <thead><tr><th>Model file</th><th>Structures</th><th>SHA-256</th></tr></thead>
+                <tbody>
+                  {group.map((asset) => (
+                    <tr>
+                      <td><a href={assetUrl(asset.path)}>{asset.path.replace(/^models\//, '')}</a></td>
+                      <td>{asset.structureIds.length === 0 ? 'Context only' : asset.structureIds.length}</td>
+                      <td><code>{asset.sha256.slice(0, 12)}…</code></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </article>
+          );
+        })
       )}
     </section>
 
     <section class="doc-section" aria-labelledby="references-heading">
       <h2 id="references-heading">Medical References</h2>
-      <p>
-        Anatomical structure records, naming conventions, and study notes will list their primary
-        terminology standards and reference citations here as anatomical datasets are added.
-      </p>
+      {sources.length === 0 ? (
+        <p class="doc-empty">No references are recorded yet.</p>
+      ) : (
+        <ul class="doc-refs">
+          {sources.map((src) => (
+            <li id={'source-' + src.id}>
+              <cite>{src.url ? <a href={src.url} rel="noopener noreferrer">{src.title}</a> : src.title}</cite>
+              {' — '}{src.author}{'. '}{src.version}{'. Accessed '}{src.accessedOn}{'.'}
+              {src.doi ? <> DOI <a href={'https://doi.org/' + src.doi} rel="noopener noreferrer">{src.doi}</a></> : null}
+            </li>
+          ))}
+        </ul>
+      )}
     </section>
 
     <section class="doc-section" aria-labelledby="software-heading">
       <h2 id="software-heading">Software Licenses</h2>
       <p>
-        The 3D Body application source code is licensed under the MIT License. Third-party anatomy
-        assets are licensed separately under their own terms when bundled.
+        The 3D Body application source code is licensed under the MIT License. The 3D anatomy models
+        are adapted material licensed separately under CC BY-SA 4.0 (see above); the MIT License does
+        not apply to them.
       </p>
       <table class="doc-table">
         <thead>

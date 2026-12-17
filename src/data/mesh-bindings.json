@@ -1,3 +1,3640 @@
 {
-  "bindings": []
+  "bindings": [
+    {
+      "structureId": "axillary_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__axillary_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Axillary artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachial_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__brachial_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Brachial artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "common_interosseous_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__common_interosseous_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Common interosseous artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Common interosseous artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_brachial_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__deep_brachial_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Deep brachial artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep brachial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_palmar_arch_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__deep_palmar_arch_left__0",
+      "sourcePart": "CardioVascular41.fbx: Deep palmar arch.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep palmar arch.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_interosseous_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__posterior_interosseous_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Posterior interosseous artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior interosseous artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radial_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__radial_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Radial artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "subclavian_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__subclavian_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Left subclavian artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left subclavian artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_palmar_arch_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__superficial_palmar_arch_left__0",
+      "sourcePart": "CardioVascular41.fbx: Superficial palmar arch.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superficial palmar arch.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__ulnar_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Ulnar artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_recurrent_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__ulnar_recurrent_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: (Ulnar recurrent artery).l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: (Ulnar recurrent artery).l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "abductor_pollicis_longus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__abductor_pollicis_longus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Abductor pollicis longus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis longus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anconeus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__anconeus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Anconeus muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Anconeus muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "biceps_brachii_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__biceps_brachii_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Long head of biceps brachii.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of biceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "biceps_brachii_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__biceps_brachii_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Short head of biceps brachii.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Short head of biceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachialis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__brachialis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Brachialis muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachialis muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachioradialis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__brachioradialis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Brachioradialis muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachioradialis muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "coracobrachialis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__coracobrachialis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Coracobrachialis muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Coracobrachialis muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deltoid_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__deltoid_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Acromial part of deltoid muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Acromial part of deltoid muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deltoid_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__deltoid_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Clavicular part of deltoid muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Clavicular part of deltoid muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deltoid_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__deltoid_left__2",
+      "sourcePart": "MuscularSystem100.fbx: Scapular spinal part of deltoid muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Scapular spinal part of deltoid muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_radialis_brevis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_carpi_radialis_brevis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor carpi radialis brevis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis brevis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_radialis_longus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_carpi_radialis_longus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor carpi radialis longus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis longus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_ulnaris_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_carpi_ulnaris_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Humeral head of extensor carpi ulnaris.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of extensor carpi ulnaris.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_ulnaris_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_carpi_ulnaris_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Ulnar head of extensor carpi ulnaris.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Ulnar head of extensor carpi ulnaris.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_digiti_minimi_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_digiti_minimi_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor digiti minimi.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digiti minimi.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_digitorum_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_digitorum_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor digitorum.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digitorum.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_indicis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_indicis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor indicis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor indicis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_pollicis_brevis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_pollicis_brevis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor pollicis brevis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis brevis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_pollicis_longus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__extensor_pollicis_longus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor pollicis longus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis longus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_carpi_radialis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_carpi_radialis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor carpi radialis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor carpi radialis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_carpi_ulnaris_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_carpi_ulnaris_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Humeral head of flexor carpi ulnaris.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of flexor carpi ulnaris.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_carpi_ulnaris_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_carpi_ulnaris_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Ulnar head of flexor carpi ulnaris.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Ulnar head of flexor carpi ulnaris.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_digitorum_profundus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_digitorum_profundus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor digitorum profundus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digitorum profundus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_digitorum_superficialis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_digitorum_superficialis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Humero-ulnar head of flexor digitorum superficialis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humero-ulnar head of flexor digitorum superficialis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_digitorum_superficialis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_digitorum_superficialis_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Radial head of flexor digitorum superficialis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Radial head of flexor digitorum superficialis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_pollicis_longus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_pollicis_longus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor pollicis longus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor pollicis longus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "palmaris_longus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__palmaris_longus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Palmaris longus muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmaris longus muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pronator_quadratus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__pronator_quadratus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Pronator quadratus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Pronator quadratus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pronator_teres_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__pronator_teres_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Superficial head of pronator teres.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of pronator teres.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pronator_teres_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__pronator_teres_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Deep head of pronator teres.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Deep head of pronator teres.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supinator_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__supinator_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Supinator.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supinator.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triceps_brachii_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__triceps_brachii_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Long head of triceps brachii.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of triceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triceps_brachii_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__triceps_brachii_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Lateral head of triceps brachii.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Lateral head of triceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triceps_brachii_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__triceps_brachii_left__2",
+      "sourcePart": "MuscularSystem100.fbx: Medial head of triceps brachii.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Medial head of triceps brachii.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_interosseous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__anterior_interosseous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior interosseous nerve of forearm.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior interosseous nerve of forearm.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__axillary_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Axillary nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Axillary nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_branch_of_radial_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__deep_branch_of_radial_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Deep branch of radial nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Deep branch of radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_antebrachial_cutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__lateral_antebrachial_cutaneous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_antebrachial_cutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__medial_antebrachial_cutaneous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Medial antebrachial cutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_antebrachial_cutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__medial_antebrachial_cutaneous_nerve_left__1",
+      "sourcePart": "NervousSystem100.fbx: Anterior branch of medial antebrachial cutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior branch of medial antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_antebrachial_cutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__medial_antebrachial_cutaneous_nerve_left__2",
+      "sourcePart": "NervousSystem100.fbx: Posterior branch of medial antebrachial cutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior branch of medial antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_brachial_cutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__medial_brachial_cutaneous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Medial brachial cutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial brachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "median_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__median_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Median nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Median nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "musculocutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__musculocutaneous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Musculocutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Musculocutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_antebrachial_cutaneous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__posterior_antebrachial_cutaneous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior antebrachial cutaneous nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_cord_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__posterior_cord_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior cord of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior cord of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_interosseous_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__posterior_interosseous_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior interosseous nerve of forearm.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior interosseous nerve of forearm.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radial_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__radial_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Radial nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_branch_of_radial_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__superficial_branch_of_radial_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Superficial branch of radial nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superficial branch of radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__ulnar_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Ulnar nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Ulnar nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "capitate_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__capitate_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Capitate bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Capitate bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "clavicle_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__clavicle_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Clavicle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Clavicle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fifth_metacarpal_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__fifth_metacarpal_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Fifth metacarpal bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fifth metacarpal bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "first_metacarpal_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__first_metacarpal_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: First metacarpal bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: First metacarpal bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fourth_metacarpal_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__fourth_metacarpal_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Fourth metacarpal bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fourth metacarpal bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hamate_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__hamate_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Hamate bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Hamate bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "humerus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__humerus_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Humerus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Humerus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lunate_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__lunate_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Lunate bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Lunate bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_index_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_index_finger_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of second finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of second finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_index_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_index_finger_left__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of second finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of second finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_index_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_index_finger_left__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of second finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of second finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_little_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_little_finger_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of fifth finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fifth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_little_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_little_finger_left__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of fifth finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of fifth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_little_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_little_finger_left__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of fifth finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of fifth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_middle_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_middle_finger_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of third finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of third finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_middle_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_middle_finger_left__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of third finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of third finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_middle_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_middle_finger_left__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of third finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of third finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_ring_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_ring_finger_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of fourth finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fourth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_ring_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_ring_finger_left__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of fourth finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of fourth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_ring_finger_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_ring_finger_left__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of fourth finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of fourth finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_thumb_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_thumb_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of first finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of first finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_thumb_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__phalanges_of_thumb_left__1",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of first finger of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of first finger of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pisiform_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__pisiform_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Pisiform bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Pisiform bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radius_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__radius_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Radius.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Radius.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "scaphoid_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__scaphoid_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Scaphoid bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scaphoid bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "scapula_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__scapula_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Scapula.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scapula.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "second_metacarpal_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__second_metacarpal_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Second metacarpal bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Second metacarpal bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "third_metacarpal_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__third_metacarpal_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Third metacarpal bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Third metacarpal bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "trapezium_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__trapezium_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Trapezium bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezium bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "trapezoid_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__trapezoid_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Trapezoid bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezoid bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triquetrum_bone_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__triquetrum_bone_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Triquetrum bone.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Triquetrum bone.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulna_left",
+      "side": "left",
+      "assetId": "upper_limb_left_skeletal",
+      "nodeName": "s__ulna_left__0",
+      "sourcePart": "SkeletalSystem100.fbx: Ulna.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Ulna.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__axillary_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Axillary vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "basilic_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__basilic_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Basilic vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Basilic vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachial_veins_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__brachial_veins_left__0",
+      "sourcePart": "CardioVascular41.fbx: Brachial veins.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial veins.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cephalic_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__cephalic_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Cephalic vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Cephalic vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "median_antebrachial_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__median_antebrachial_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Median antebrachial vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median antebrachial vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "median_cubital_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__median_cubital_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Median cubital vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median cubital vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radial_veins_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__radial_veins_left__0",
+      "sourcePart": "CardioVascular41.fbx: Radial veins.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial veins.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_veins_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__ulnar_veins_left__0",
+      "sourcePart": "CardioVascular41.fbx: Ulnar veins.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar veins.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__axillary_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Axillary artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachial_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__brachial_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Brachial artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "common_interosseous_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__common_interosseous_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Common interosseous artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Common interosseous artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_brachial_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__deep_brachial_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Deep brachial artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep brachial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_palmar_arch_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__deep_palmar_arch_right__0",
+      "sourcePart": "CardioVascular41.fbx: Deep palmar arch.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Deep palmar arch.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_interosseous_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__posterior_interosseous_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Posterior interosseous artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior interosseous artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radial_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__radial_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Radial artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "subclavian_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__subclavian_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Right subclavian artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right subclavian artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_palmar_arch_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__superficial_palmar_arch_right__0",
+      "sourcePart": "CardioVascular41.fbx: Superficial palmar arch.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superficial palmar arch.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__ulnar_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Ulnar artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_recurrent_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__ulnar_recurrent_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: (Ulnar recurrent artery).r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: (Ulnar recurrent artery).r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "abductor_pollicis_longus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__abductor_pollicis_longus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Abductor pollicis longus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis longus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anconeus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__anconeus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Anconeus muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Anconeus muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "biceps_brachii_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__biceps_brachii_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Long head of biceps brachii.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of biceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "biceps_brachii_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__biceps_brachii_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Short head of biceps brachii.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Short head of biceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachialis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__brachialis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Brachialis muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachialis muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachioradialis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__brachioradialis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Brachioradialis muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Brachioradialis muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "coracobrachialis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__coracobrachialis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Coracobrachialis muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Coracobrachialis muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deltoid_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__deltoid_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Acromial part of deltoid muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Acromial part of deltoid muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deltoid_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__deltoid_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Clavicular part of deltoid muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Clavicular part of deltoid muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deltoid_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__deltoid_right__2",
+      "sourcePart": "MuscularSystem100.fbx: Scapular spinal part of deltoid muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Scapular spinal part of deltoid muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_radialis_brevis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_carpi_radialis_brevis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor carpi radialis brevis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis brevis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_radialis_longus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_carpi_radialis_longus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor carpi radialis longus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor carpi radialis longus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_ulnaris_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_carpi_ulnaris_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Humeral head of extensor carpi ulnaris.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of extensor carpi ulnaris.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_carpi_ulnaris_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_carpi_ulnaris_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Ulnar head of extensor carpi ulnaris.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Ulnar head of extensor carpi ulnaris.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_digiti_minimi_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_digiti_minimi_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor digiti minimi.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digiti minimi.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_digitorum_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_digitorum_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor digitorum.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor digitorum.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_indicis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_indicis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor indicis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor indicis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_pollicis_brevis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_pollicis_brevis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor pollicis brevis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis brevis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "extensor_pollicis_longus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__extensor_pollicis_longus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Extensor pollicis longus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Extensor pollicis longus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_carpi_radialis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_carpi_radialis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor carpi radialis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor carpi radialis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_carpi_ulnaris_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_carpi_ulnaris_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Humeral head of flexor carpi ulnaris.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humeral head of flexor carpi ulnaris.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_carpi_ulnaris_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_carpi_ulnaris_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Ulnar head of flexor carpi ulnaris.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Ulnar head of flexor carpi ulnaris.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_digitorum_profundus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_digitorum_profundus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor digitorum profundus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digitorum profundus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_digitorum_superficialis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_digitorum_superficialis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Humero-ulnar head of flexor digitorum superficialis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Humero-ulnar head of flexor digitorum superficialis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_digitorum_superficialis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_digitorum_superficialis_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Radial head of flexor digitorum superficialis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Radial head of flexor digitorum superficialis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_pollicis_longus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_pollicis_longus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor pollicis longus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor pollicis longus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "palmaris_longus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__palmaris_longus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Palmaris longus muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmaris longus muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pronator_quadratus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__pronator_quadratus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Pronator quadratus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Pronator quadratus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pronator_teres_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__pronator_teres_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Superficial head of pronator teres.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of pronator teres.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pronator_teres_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__pronator_teres_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Deep head of pronator teres.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Deep head of pronator teres.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supinator_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__supinator_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Supinator.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supinator.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triceps_brachii_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__triceps_brachii_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Long head of triceps brachii.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Long head of triceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triceps_brachii_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__triceps_brachii_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Lateral head of triceps brachii.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Lateral head of triceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triceps_brachii_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__triceps_brachii_right__2",
+      "sourcePart": "MuscularSystem100.fbx: Medial head of triceps brachii.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Medial head of triceps brachii.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_interosseous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__anterior_interosseous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior interosseous nerve of forearm.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior interosseous nerve of forearm.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__axillary_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Axillary nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Axillary nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_branch_of_radial_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__deep_branch_of_radial_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Deep branch of radial nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Deep branch of radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_antebrachial_cutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__lateral_antebrachial_cutaneous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_antebrachial_cutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__medial_antebrachial_cutaneous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Medial antebrachial cutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_antebrachial_cutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__medial_antebrachial_cutaneous_nerve_right__1",
+      "sourcePart": "NervousSystem100.fbx: Anterior branch of medial antebrachial cutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior branch of medial antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_antebrachial_cutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__medial_antebrachial_cutaneous_nerve_right__2",
+      "sourcePart": "NervousSystem100.fbx: Posterior branch of medial antebrachial cutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior branch of medial antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medial_brachial_cutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__medial_brachial_cutaneous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Medial brachial cutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial brachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "median_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__median_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Median nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Median nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "musculocutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__musculocutaneous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Musculocutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Musculocutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_antebrachial_cutaneous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__posterior_antebrachial_cutaneous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior antebrachial cutaneous nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_cord_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__posterior_cord_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior cord of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior cord of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_interosseous_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__posterior_interosseous_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior interosseous nerve of forearm.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior interosseous nerve of forearm.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radial_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__radial_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Radial nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_branch_of_radial_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__superficial_branch_of_radial_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Superficial branch of radial nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superficial branch of radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__ulnar_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Ulnar nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Ulnar nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "capitate_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__capitate_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Capitate bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Capitate bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "clavicle_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__clavicle_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Clavicle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Clavicle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fifth_metacarpal_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__fifth_metacarpal_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Fifth metacarpal bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fifth metacarpal bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "first_metacarpal_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__first_metacarpal_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: First metacarpal bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: First metacarpal bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fourth_metacarpal_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__fourth_metacarpal_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Fourth metacarpal bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Fourth metacarpal bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hamate_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__hamate_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Hamate bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Hamate bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "humerus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__humerus_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Humerus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Humerus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lunate_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__lunate_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Lunate bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Lunate bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_index_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_index_finger_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of second finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of second finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_index_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_index_finger_right__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of second finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of second finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_index_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_index_finger_right__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of second finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of second finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_little_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_little_finger_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of fifth finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fifth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_little_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_little_finger_right__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of fifth finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of fifth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_little_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_little_finger_right__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of fifth finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of fifth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_middle_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_middle_finger_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of third finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of third finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_middle_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_middle_finger_right__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of third finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of third finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_middle_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_middle_finger_right__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of third finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of third finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_ring_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_ring_finger_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of fourth finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of fourth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_ring_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_ring_finger_right__1",
+      "sourcePart": "SkeletalSystem100.fbx: Middle phalanx of fourth finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Middle phalanx of fourth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_ring_finger_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_ring_finger_right__2",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of fourth finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of fourth finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_thumb_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_thumb_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Proximal phalanx of first finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Proximal phalanx of first finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "phalanges_of_thumb_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__phalanges_of_thumb_right__1",
+      "sourcePart": "SkeletalSystem100.fbx: Distal phalanx of first finger of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Distal phalanx of first finger of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pisiform_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__pisiform_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Pisiform bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Pisiform bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radius_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__radius_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Radius.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Radius.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "scaphoid_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__scaphoid_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Scaphoid bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scaphoid bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "scapula_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__scapula_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Scapula.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Scapula.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "second_metacarpal_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__second_metacarpal_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Second metacarpal bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Second metacarpal bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "third_metacarpal_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__third_metacarpal_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Third metacarpal bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Third metacarpal bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "trapezium_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__trapezium_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Trapezium bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezium bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "trapezoid_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__trapezoid_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Trapezoid bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Trapezoid bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "triquetrum_bone_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__triquetrum_bone_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Triquetrum bone.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Triquetrum bone.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulna_right",
+      "side": "right",
+      "assetId": "upper_limb_right_skeletal",
+      "nodeName": "s__ulna_right__0",
+      "sourcePart": "SkeletalSystem100.fbx: Ulna.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "SkeletalSystem100.fbx: Ulna.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__axillary_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Axillary vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Axillary vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "basilic_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__basilic_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Basilic vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Basilic vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "brachial_veins_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__brachial_veins_right__0",
+      "sourcePart": "CardioVascular41.fbx: Brachial veins.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Brachial veins.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cephalic_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__cephalic_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Cephalic vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Cephalic vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "median_antebrachial_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__median_antebrachial_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Median antebrachial vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median antebrachial vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "median_cubital_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__median_cubital_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Median cubital vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Median cubital vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "radial_veins_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__radial_veins_right__0",
+      "sourcePart": "CardioVascular41.fbx: Radial veins.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial veins.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ulnar_veins_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__ulnar_veins_right__0",
+      "sourcePart": "CardioVascular41.fbx: Ulnar veins.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Ulnar veins.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    }
+  ]
 }

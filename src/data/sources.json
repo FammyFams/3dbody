@@ -1,3 +1,38 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "id": "bp3d_4_0",
+      "title": "BodyParts3D Release 4.0 (IS-A & PART-OF parts lists)",
+      "author": "The Database Center for Life Science (DBCLS)",
+      "version": "4.0 (2013-05-16; licensed CC BY 4.0 on 2025-02-27)",
+      "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt",
+      "doi": "10.18908/lsdba.nbdc00837-000",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "openstax_ap_2e",
+      "title": "Anatomy and Physiology 2e",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "ta2_z_anatomy_4a317a3",
+      "title": "Terminologia Anatomica 2 table (TA2.csv in Z-Anatomy/Models-of-human-anatomy)",
+      "author": "Federative International Programme for Anatomical Terminology (FIPAT), distributed via Z-Anatomy",
+      "version": "TA2 (commit 4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97)",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97/TA2.csv",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "z_anatomy_unity_24cd3fb",
+      "title": "Z-Anatomy Unity 3D Human Anatomy Models (PC-Version)",
+      "author": "Gauthier Kervyn and Z-Anatomy contributors (derived from BodyParts3D, DBCLS)",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "accessedOn": "2026-12-17"
+    }
+  ]
 }

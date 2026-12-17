@@ -24,6 +24,7 @@ const ISO_DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 const FMA_REGEX = /^FMA:[0-9]+$/;
 const SHA256_REGEX = /^[a-f0-9]{64}$/i;
 const PROXY_NODE_PREFIX = 'region__';
+const CONTEXT_NODE_PREFIX = 'context__';
 
 const SIDE_SET: ReadonlySet<string> = new Set(SIDES);
 const KIND_SET: ReadonlySet<string> = new Set(KINDS);
@@ -2217,6 +2218,39 @@ export function validateBindings(
           field: 'structureIds',
           reason: `Bound structureId "${sId}" in asset "${asset.id}" is missing from manifest structureIds`,
         });
+      }
+    }
+
+    // Verify optional non-pickable overview/context mesh nodes separately
+    if (inv.contextNodes) {
+      const seenContext = new Set<string>();
+      for (const ctxNode of inv.contextNodes) {
+        if (seenContext.has(ctxNode.nodeName)) {
+          issues.push({
+            file: 'assets-manifest.json',
+            recordId: ctxNode.nodeName,
+            field: 'contextNodes',
+            reason: `Duplicate context node "${ctxNode.nodeName}" in asset "${asset.id}"`,
+          });
+          continue;
+        }
+        seenContext.add(ctxNode.nodeName);
+        if (!ctxNode.nodeName.startsWith(CONTEXT_NODE_PREFIX)) {
+          issues.push({
+            file: 'assets-manifest.json',
+            recordId: ctxNode.nodeName,
+            field: 'contextNodes',
+            reason: `Context node "${ctxNode.nodeName}" must start with "${CONTEXT_NODE_PREFIX}"`,
+          });
+        }
+        if (!isValidBounds(ctxNode.bounds)) {
+          issues.push({
+            file: 'assets-manifest.json',
+            recordId: ctxNode.nodeName,
+            field: 'bounds',
+            reason: `Invalid or empty world bounds on context node "${ctxNode.nodeName}" in asset "${asset.id}"`,
+          });
+        }
       }
     }
 
