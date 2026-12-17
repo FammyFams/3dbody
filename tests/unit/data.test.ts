@@ -457,3 +457,19 @@ describe('validateBindings with synthetic geometry inventory', () => {
     ).toBe(true);
   });
 });
+
+describe('source registry hygiene', () => {
+  it('registers each publication once (no two source IDs share a URL or DOI)', () => {
+    const seen = new Map<string, string>();
+    const duplicates: string[] = [];
+    for (const source of sourcesJson.sources as readonly { id: string; url?: string; doi?: string }[]) {
+      for (const key of [source.url, source.doi && `doi:${source.doi.toLowerCase()}`]) {
+        if (!key) continue;
+        const previous = seen.get(key);
+        if (previous) duplicates.push(`${previous} and ${source.id} share ${key}`);
+        else seen.set(key, source.id);
+      }
+    }
+    expect(duplicates).toEqual([]);
+  });
+});

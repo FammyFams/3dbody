@@ -133,6 +133,54 @@
       }
     },
     {
+      "id": "anterior_interosseous_artery_left",
+      "conceptId": "anterior_interosseous_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_forearm_ultrasound_part2_2021",
+          "locator": "Arteries and nerves & Figure 6B caption"
+        },
+        {
+          "sourceId": "pmc8012782_pronator_quadratus_aia",
+          "locator": "Results & Figure 2 caption"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_interosseous_artery_right",
+      "conceptId": "anterior_interosseous_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_forearm_ultrasound_part2_2021",
+          "locator": "Arteries and nerves & Figure 6B caption"
+        },
+        {
+          "sourceId": "pmc8012782_pronator_quadratus_aia",
+          "locator": "Results & Figure 2 caption"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "anterior_interosseous_nerve_left",
       "conceptId": "anterior_interosseous_nerve",
       "side": "left",
@@ -2433,6 +2481,54 @@
       }
     },
     {
+      "id": "lateral_cord_of_brachial_plexus_left",
+      "conceptId": "lateral_cord_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_median_brachial_plexus_2022",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_brachial_plexus_variations_2023",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lateral_cord_of_brachial_plexus_right",
+      "conceptId": "lateral_cord_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_median_brachial_plexus_2022",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_brachial_plexus_variations_2023",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "lunate_bone_left",
       "conceptId": "lunate_bone",
       "side": "left",
@@ -2570,6 +2666,54 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Medial brachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_cord_of_brachial_plexus_left",
+      "conceptId": "medial_cord_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_median_brachial_plexus_2022",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_brachial_plexus_variations_2023",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_cord_of_brachial_plexus_right",
+      "conceptId": "medial_cord_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_median_brachial_plexus_2022",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_brachial_plexus_variations_2023",
+          "locator": "1. Introduction"
         }
       ],
       "verification": {
@@ -3486,6 +3630,54 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_recurrent_artery_left",
+      "conceptId": "radial_recurrent_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_forearm_ultrasound_part2_2021",
+          "locator": "Figure 5 caption"
+        },
+        {
+          "sourceId": "pmc11922324_radial_artery_review",
+          "locator": "Normal and abnormal branching pattern of the radial artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "radial_recurrent_artery_right",
+      "conceptId": "radial_recurrent_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "pmc_forearm_ultrasound_part2_2021",
+          "locator": "Figure 5 caption"
+        },
+        {
+          "sourceId": "pmc11922324_radial_artery_review",
+          "locator": "Normal and abnormal branching pattern of the radial artery"
         }
       ],
       "verification": {

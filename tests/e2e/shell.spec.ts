@@ -155,7 +155,10 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
       // Grouped references at bottom of page (each source appears once)
       const refCount = await page.locator('.browse-ref-item').count();
       expect(refCount).toBeGreaterThan(0);
-      expect(refCount).toBeLessThanOrEqual(10);
+      const refLinks = await page.locator('.browse-ref-item a[href^="http"]').evaluateAll((els) =>
+        els.map((el) => (el as HTMLAnchorElement).href),
+      );
+      expect(new Set(refLinks).size).toBe(refLinks.length);
 
       // Static navigation links to Credits and About also work without JS
       await page.getByRole('navigation', { name: 'Site navigation' }).getByRole('link', { name: 'Credits' }).click();

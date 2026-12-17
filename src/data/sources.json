@@ -1,6 +1,15 @@
 {
   "sources": [
     {
+      "id": "athanasiou_hamate_2017",
+      "title": "Fracture of the Body of the Hamate With Dorsal Dislocation of the 4th and 5th Metacarpals: A Case Report",
+      "author": "Vasilis Athanasiou; Ilias D Iliopoulos; Konstantinos Pantazis; Andreas Panagopoulos",
+      "version": "Open Orthop J 11 (2017), 447–451",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470060/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.2174/1874325001711010447"
+    },
+    {
       "id": "bp3d_4_0",
       "title": "BodyParts3D Release 4.0 (IS-A & PART-OF parts lists)",
       "author": "The Database Center for Life Science (DBCLS)",
@@ -8,6 +17,92 @@
       "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt",
       "doi": "10.18908/lsdba.nbdc00837-000",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "carruthers_finger_2016",
+      "title": "Jam Injuries of the Finger: Diagnosis and Management of Injuries to the Interphalangeal Joints Across Multiple Sports and Levels of Experience",
+      "author": "Katherine H Carruthers; Martin Skie; Margaret Jain",
+      "version": "Sports Health 8(5) (2016), 469–478",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5010131/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1177/1941738116658643"
+    },
+    {
+      "id": "deivasigamani_apl_2023",
+      "title": "The Variable Insertional Anatomy of the Abductor Pollicis Longus: Functional Relevance and Relationship to Adjacent Thumb Extensors",
+      "author": "Shruthi Deivasigamani; Ali Azad; S Steven Yang",
+      "version": "Hand (N Y) 18(1) (2023), 145–152",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9806545/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1177/1558944721999734"
+    },
+    {
+      "id": "gray_1918_arm",
+      "title": "Anatomy of the Human Body — 7d The Muscles and Fasciæ of the Arm",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/7d-the-muscles-and-fasci-of-the-arm/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "gray_1918_carpus",
+      "title": "Anatomy of the Human Body — 6b The Hand. 1. The Carpus",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6b-the-hand-1-the-carpus/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "gray_1918_forearm",
+      "title": "Anatomy of the Human Body — 7e The Muscles and Fasciæ of the Forearm",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/7e-the-muscles-and-fasci-of-the-forearm/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "gray_1918_metacarpus",
+      "title": "Anatomy of the Human Body — 6b.2 The Metacarpus",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6b-2-the-metacarpus/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "herrera_ortiz_scaphoid_2021",
+      "title": "What is the role of ultrasonography in the early diagnosis of scaphoid fractures?",
+      "author": "Andrés Felipe Herrera Ortiz; Stephani Zoe Guevara; Sandra Milena Ramírez; Julian Cubillos Rojas; Rubén Giraldo Malo; Lorena Fernández Beaujon; María Mónica Ochoa; Juan Felipe Zarate; María Fernanda Niño; Manuela Ochoa Aguilar",
+      "version": "Eur J Radiol Open 8 (2021), 100358",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8166753/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1016/j.ejro.2021.100358"
+    },
+    {
+      "id": "horneff_cmc_2013",
+      "title": "Acute closed dislocation of the second through fourth carpometacarpal joints: satisfactory treatment with closed reduction and immobilization",
+      "author": "John G Horneff III; Min Jung Park; David R Steinberg",
+      "version": "Hand (N Y) 8(2) (2013), 227–231",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653003/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1007/s11552-012-9484-3"
+    },
+    {
+      "id": "jamal_trapezoid_2025",
+      "title": "Rare case of isolated trapezoid fracture: a case report",
+      "author": "Ayesha Jamal; Nizra Amjad; S M Salman Hassan; Areej Mustafa; Mudasirah Habib; Abdul Sattar Anjum; Mohamed Antar; Allahdad Khan",
+      "version": "Ann Med Surg (Lond) 87(8) (2025), 5218–5221",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12333780/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1097/MS9.0000000000003461"
+    },
+    {
+      "id": "kim_lunate_2016",
+      "title": "The Role of Lunate Morphology on Scapholunate Instability and Fracture Location in Patients Treated for Scaphoid Nonunion",
+      "author": "Byoung-Jin Kim; David Kovacevic; Young-Min Lee; Jong-Hwan Seol; Myung-Sun Kim",
+      "version": "Clin Orthop Surg 8(2) (2016), 175–180",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4870321/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.4055/cios.2016.8.2.175"
     },
     {
       "id": "openstax_ap_2e",
@@ -19,12 +114,727 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc10116174_subclavian_scalene",
+      "title": "A Hypertrophic Anterior Scalene Muscle and the Passage of a Subclavian Artery Through its Fibres: The Location of Possible Entrapment",
+      "author": "George Tsakotos, Vasilios Karampelias, Ilenia Chatziandreou, Dimitrios Philippou, Trifon Totlis, Maria Piagkou",
+      "version": "Acta Medica Academica 51 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116174/",
+      "doi": "10.5644/ama2006-124.391",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc10300909_deep_brachial_flap",
+      "title": "The Use of the Deep Brachial Artery as the Recipient Artery for Free Perforator Flap Transfer: An Anatomic Study and Clinical Applications",
+      "author": "Hidehiko Yoshimatsu, Ryo Karakawa, Yuma Fuse, Tomoyuki Yano, Satoru Muro, Keiichi Akita",
+      "version": "Medicina 59 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10300909/",
+      "doi": "10.3390/medicina59061087",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc10411188_anterior_interosseous",
+      "title": "Reconstruction of Hand Dorsum Defect Using Double Perforators-Based Anterior Interosseous Artery Island Flap: A Case Report and Description of a New Anterior Interosseous Artery Perforator",
+      "author": "Inho Kang, Hyun Rok Lee, Gyu Yong Jung, Joon Ho Lee",
+      "version": "Archives of Plastic Surgery 50 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10411188/",
+      "doi": "10.1055/a-2067-5403",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc10514101_brachial_artery_review",
+      "title": "Morphological variations of the brachial artery and their clinical significance: a systematic review",
+      "author": "Marcin Glin, Nicol Zielinska, Kacper Ruzik, Piotr Karauda, Marko Konschake, Łukasz Olewnik",
+      "version": "Surgical and Radiologic Anatomy 45 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10514101/",
+      "doi": "10.1007/s00276-023-03198-5",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc10679784_axillary_artery_variants",
+      "title": "Prevalence of Axillary Artery Variants and Their Clinical Significance: A Scoping Review",
+      "author": "Leonidas Brilakis, George Tsakotos, Panagis M Lykoudis, Maria Piagkou, Theodore Troupis",
+      "version": "Cureus 15 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10679784/",
+      "doi": "10.7759/cureus.47809",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc11663526_profunda_brachii",
+      "title": "Anatomical and morphometric features of the profunda brachii artery",
+      "author": "Yüsra Nur Şanlıtürk, Nurşen Zeybek, Özcan Gayretli, Adnan Öztürk",
+      "version": "Anatomy & Cell Biology 57 (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663526/",
+      "doi": "10.5115/acb.23.243",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc11702975_ulnar_artery_hhs",
+      "title": "Surgical management of ulnar artery aneurysm in hypothenar hammer syndrome",
+      "author": "Jonas Almeida dos Santos, Florice de Matos Themótheo, Paulo Henrique Silva Nunes, et al.",
+      "version": "Jornal Vascular Brasileiro 23 (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11702975/",
+      "doi": "10.1590/1677-5449.202400162",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc11902920_palmar_arches_review",
+      "title": "Unique Variation of Superficial and Deep Palmar Arches: A Case Report With Literature Review",
+      "author": "Punnapa Raviteja, Mrudula Chandrupatla, Ariyanachi K",
+      "version": "Cureus 17 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11902920/",
+      "doi": "10.7759/cureus.78792",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc11922324_radial_artery_review",
+      "title": "Variations in the origin, course and branching pattern of the radial artery along with clinical correlations: narrative review",
+      "author": "Rajani Singh",
+      "version": "Jornal Vascular Brasileiro 24 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922324/",
+      "doi": "10.1590/1677-5449.202400152",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc12310064_ulnar_artery_review",
+      "title": "Clinical implications of a superficial ulnar artery: A case report and literature review",
+      "author": "Khalid Khalil, Steven Labib, Aswin Appukuttan",
+      "version": "JPRAS Open 45 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310064/",
+      "doi": "10.1016/j.jpra.2025.06.024",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc12317799_brachialis_anatomy",
+      "title": "Diagnostic Musculoskeletal Ultrasound in the Evaluation of the Brachialis",
+      "author": "Robert C. Manske, Chris Wolfe, Phil Page, Michael Voight",
+      "version": "International Journal of Sports Physical Therapy 20 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12317799/",
+      "doi": "10.26603/001c.142362",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc12441354_subclavian_vessels",
+      "title": "Understanding Cardiac Anatomy and Imaging to Improve Safety of Procedures: The Subclavian Artery and Vein",
+      "author": "Takanori Sato, Shumpei Mori, Duc H. Do, et al.",
+      "version": "JACC Case Reports 30 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12441354/",
+      "doi": "10.1016/j.jaccas.2025.103896",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc12457824_basilic_vein",
+      "title": "Primary Basilic Vein Aneurysm: A Case Report and Literature Review",
+      "author": "Dimitrios A. Chatzelas, Ioanna I. Kiose, Theodosia N. Zampaka, et al.",
+      "version": "Vascular Specialist International 41 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457824/",
+      "doi": "10.5758/vsi.250074",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc12509288_ulnar_recurrent",
+      "title": "Posterior ulnar recurrent artery perforator flap for elbow reconstruction: a forearm-based propeller flap",
+      "author": "Jenaleen Law, Isobel Yeap, Bishoy Soliman, Tim Wang",
+      "version": "Case Reports in Plastic Surgery & Hand Surgery 12 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12509288/",
+      "doi": "10.1080/23320885.2025.2572842",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc13311418_posterior_interosseous",
+      "title": "Posterior Interosseous Artery Flap: Anatomy, Applications, and Outcomes",
+      "author": "Maradona M Mashigo, Lebohang Mookamedi, Obakeng Jasson, Grant Biddulph",
+      "version": "Cureus 18 (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311418/",
+      "doi": "10.7759/cureus.109906",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc13352500_brachial_basilic_veins",
+      "title": "Triple Independent Segmental Drainage of the Brachial Veins Into the Basilic Vein Associated With Variant Formation of the Median Nerve: A Cadaveric Case Report",
+      "author": "Angelos Kandilas, George Triantafyllou, Alexandros Samolis, Konstantinos Natsis, Maria Piagkou",
+      "version": "Cureus 18 (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352500/",
+      "doi": "10.7759/cureus.110589",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc13753970_axillary_vein_review",
+      "title": "Ultrasound-guided infraclavicular axillary vein access for central venous catheterization: an evidence-informed narrative review",
+      "author": "Dan Li, Xueyi Shang, Liyuan Ren, Yaqi Tian, Guoqing Zhang, Le Gao",
+      "version": "Frontiers in Medicine 13 (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753970/",
+      "doi": "10.3389/fmed.2026.1999229",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc4220581_fcu_blood_supply",
+      "title": "Flexor Carpi Ulnaris Muscle Flap for Soft Tissue Reconstruction after Total Elbow Arthroplasty",
+      "author": "Syunro Okamoto, Kaoru Tada, Hachinota Ai, Hiroyuki Tsuchiya",
+      "version": "Case Reports in Surgery 2014 (2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4220581/",
+      "doi": "10.1155/2014/798506",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc4371182_cubital_vein_variations",
+      "title": "Variations of the cubital superficial vein investigated by using the intravenous illuminator",
+      "author": "Hyunsu Lee, Sang-Hoon Lee, Sung-Jin Kim, Woo-Ik Choi, Jae-Ho Lee, In-Jang Choi",
+      "version": "Anatomy & Cell Biology 48 (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4371182/",
+      "doi": "10.5115/acb.2015.48.1.62",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc5621817_anconeus_blood_supply",
+      "title": "The Anconeus Muscle Free Flap: Clinical Application to Lesions on the Hand",
+      "author": "Byung-Joon Jeon, Seung Jun Jwa, Dong Chul Lee, Si Young Roh, Jin Soo Kim",
+      "version": "Archives of Plastic Surgery 44 (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5621817/",
+      "doi": "10.5999/aps.2017.44.5.420",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc5804645_cephalic_vein_anatomy",
+      "title": "Clinical anatomy of the cephalic vein for safe performance of venipuncture",
+      "author": "Mitsuhiro Matsuo, Satoru Honma, Takahiro Sonomura, Mitsuaki Yamazaki",
+      "version": "JA Clinical Reports 3 (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5804645/",
+      "doi": "10.1186/s40981-017-0121-6",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc6328140_axillary_vein_tributaries",
+      "title": "The axillary vein and its tributaries are not in the mirror image of the axillary artery and its branches",
+      "author": "HyeYeon Lee, JongHo Bang, SooJung Kim, HeeJun Yang",
+      "version": "PLoS ONE 14 (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328140/",
+      "doi": "10.1371/journal.pone.0210464",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc8012782_pronator_quadratus_aia",
+      "title": "The Vascular Basis of the Pronator Quadratus Muscle Flap and Its Use in Clinical Cases",
+      "author": "Binu P. Thomas, Sasi P. Kiran, Maolin Tang, Christopher R. Geddes, Steven F. Morris",
+      "version": "Indian Journal of Plastic Surgery 54 (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8012782/",
+      "doi": "10.1055/s-0040-1716421",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc8396425_radial_cephalic_veins",
+      "title": "A Thick Anastomotic Vein Between Cephalic and Lateral Radial Veins: Clinical Significance of an Unusual Variation",
+      "author": "Saliha Seda Adanır, Mustafa Orhan",
+      "version": "Cureus 13 (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8396425/",
+      "doi": "10.7759/cureus.16629",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc8567603_upper_extremity_dvt",
+      "title": "Emergency department point-of-care ultrasound for upper extremity deep venous thrombosis ED POCUS for upper extremity DVT",
+      "author": "Gregory Tan, Mingwei Ng",
+      "version": "International Journal of Emergency Medicine 14 (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8567603/",
+      "doi": "10.1186/s12245-021-00391-4",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc8808664_deep_palmar_arch",
+      "title": "Variations in the Pattern of the Deep Palmar Arch of the Hand and Its Surgical Importance",
+      "author": "Pooja Dawani, Anita Mahajan, Neelam Vasudeva, Sabita Mishra",
+      "version": "Cureus 14 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808664/",
+      "doi": "10.7759/cureus.20873",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9205326_median_cubital_vein",
+      "title": "Median Cubital Vein Traveling Deep to the Bicipital Aponeurosis: Anatomical Description With Application to Venipuncture and Vascular Access in the Cubital Fossa",
+      "author": "Emma Newton, Joe Iwanaga, Aaron S Dumont, R. Shane Tubbs",
+      "version": "Cureus 14 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9205326/",
+      "doi": "10.7759/cureus.25105",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9256478_cubital_veins",
+      "title": "Patterns of superficial veins in the cubital fossa and its clinical implications among southern Ethiopian population",
+      "author": "Tesfaye Melaku, Habtamu Wondmagegn, Abinet Gebremickael, Amanuel Tadesse",
+      "version": "Anatomy & Cell Biology 55 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9256478/",
+      "doi": "10.5115/acb.21.217",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9275144_pia_anatomical_basis",
+      "title": "Posterior interosseus artery flap for hand reconstruction: anatomical basis and clinical application",
+      "author": "Melad N. Kelada, Rasha R. Salem, Youssef A. Eltohfa, Naser A. Ghozlan, Hassan M. Kholosy",
+      "version": "BMC Musculoskeletal Disorders 23 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9275144/",
+      "doi": "10.1186/s12891-022-05630-0",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9808850_superficial_palmar_arch",
+      "title": "Variations in Superficial Palmar Arch: Case Series with Clinico-anatomical Perspective",
+      "author": "Dibakar Borthakur, Rajesh Kumar, Seema Singh",
+      "version": "Medeniyet Medical Journal 37 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9808850/",
+      "doi": "10.4274/MMJ.galenos.2022.82598",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9886514_arm_muscles_vascular",
+      "title": "Adipose Tissue Transfer in Dynamic Definition Liposculpture PART III. The Arms: Biceps, Triceps, and Deltoids",
+      "author": "Alfredo E. Hoyos, Matt Stefanelli, Mauricio E. Perez, Mauricio Padilla",
+      "version": "Plastic and Reconstructive Surgery Global Open 11 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9886514/",
+      "doi": "10.1097/GOX.0000000000004651",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9968513_aberrant_subclavian",
+      "title": "Aberrant right subclavian artery: case report and literature review",
+      "author": "Michel Nasser, Bruna Beatriz Petrocheli, Thais Keltke Santos Felippe, et al.",
+      "version": "Jornal Vascular Brasileiro 22 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968513/",
+      "doi": "10.1590/1677-5449.202101512",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc_ain_syndrome_2011",
+      "title": "Anterior interosseous nerve syndrome: retrospective analysis of 14 patients",
+      "author": "Ulrich D, Piatkowski A, Pallua N",
+      "version": "Archives of Orthopaedic and Trauma Surgery, 2011 Nov (PMC3195807)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3195807/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1007/s00402-011-1322-5"
+    },
+    {
+      "id": "pmc_anconeus_branch_2023",
+      "title": "Lateral para-olecranon approach: surgical guide and anatomical considerations to the anconeus branch: is there a nerve-free zone?",
+      "author": "Plecko M, Schwarz UM, Hohenberger GM, Hammer N, Schwarz AM",
+      "version": "European Journal of Trauma and Emergency Surgery, 2023 Apr (PMC10175359)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175359/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1007/s00068-022-02141-4"
+    },
+    {
+      "id": "pmc_axillary_nerve_2018",
+      "title": "Axillary nerve injury associated with glenohumeral dislocation",
+      "author": "Avis D, Power D",
+      "version": "EFORT Open Reviews, 2018 Mar (PMC5890131)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5890131/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1302/2058-5241.3.170003"
+    },
+    {
+      "id": "pmc_axillary_nerve_2026",
+      "title": "Primary Axillary Nerve Injury: A Review of Diagnosis and Management",
+      "author": "DiCecco J, Maestas A, Brady C, Dutta AK",
+      "version": "Journal of Orthopaedic Surgery and Research, 2026 Aug 7 (PMC13733159)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13733159/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1186/s13018-026-07148-w"
+    },
+    {
+      "id": "pmc_brachial_plexus_variations_2023",
+      "title": "Clinically Relevant Anatomical Variations in the Brachial Plexus",
+      "author": "Patel NT, Smith HF",
+      "version": "Diagnostics, 2023 Feb 22 (PMC10001373)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10001373/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.3390/diagnostics13050830"
+    },
+    {
+      "id": "pmc_brachialis_dual_2007",
+      "title": "Anatomic Motor Point Localization of the Biceps Brachii and Brachialis Muscles",
+      "author": "Park BK, Shin YB, Ko HY, Park JH, Baek SY",
+      "version": "Journal of Korean Medical Science, 2007 Jun (PMC2693638)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2693638/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.3346/jkms.2007.22.3.459"
+    },
+    {
+      "id": "pmc_brachialis_variant_2024",
+      "title": "A bilateral four-headed brachialis muscle with a variant innervation: a cadaveric report with possible clinical implications",
+      "author": "Piagkou M, Triantafyllou G, Koutsougeras A, Koutserimpas C, Katsogiannis D, Georgiev G, Olewnik L, Zielinska N, Tsakotos G",
+      "version": "Surgical and Radiologic Anatomy, 2024 Apr (PMC10995034)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10995034/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1007/s00276-024-03315-y"
+    },
+    {
+      "id": "pmc_forearm_ultrasound_part1_2021",
+      "title": "Anatomy of the nerves, vessels, and muscular compartments of the forearm, as revealed by high-resolution ultrasound. Part 1: overall structure and forearm compartments",
+      "author": "Borges ÁVRM, Souza SAL",
+      "version": "Radiologia Brasileira, 2021 Nov-Dec (PMC8630951)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630951/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1590/0100-3984.2021.0030"
+    },
+    {
+      "id": "pmc_forearm_ultrasound_part2_2021",
+      "title": "Anatomy of the nerves, vessels, and muscular compartments of the forearm, as revealed by high-resolution ultrasound. Part 2: vascularization of compartments and cutaneous innervation",
+      "author": "Borges ÁVRM, Souza SAL",
+      "version": "Radiologia Brasileira, 2021 Nov-Dec (PMC8630952)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630952/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1590/0100-3984.2021.0031"
+    },
+    {
+      "id": "pmc_labc_neuropathy_2022",
+      "title": "Lateral Antebrachial Cutaneous Neuropathy: A Review of 15 Cases",
+      "author": "Memon AB, Mahmood S, Waseem F, Sherburn F, Nardone A, Ahmad BK",
+      "version": "Cureus, 2022 May (PMC9213327)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9213327/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.7759/cureus.25203"
+    },
+    {
+      "id": "pmc_mabc_injury_2023",
+      "title": "Isolated medial antebrachial cutaneous nerve injury after blunt trauma: a case report",
+      "author": "Babaeian Z, Ashraf A, Erfani F",
+      "version": "Journal of Medical Case Reports, 2023 Mar 13 (PMC10009992)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10009992/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1186/s13256-023-03797-1"
+    },
+    {
+      "id": "pmc_mabc_variations_2016",
+      "title": "Importance of medial antebrachial cutaneous nerve anatomical variations in upper arm surgery",
+      "author": "Przywara S",
+      "version": "Journal of Neurosciences in Rural Practice, 2016 Jul-Sep (PMC4898098)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4898098/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.4103/0976-3147.181484"
+    },
+    {
+      "id": "pmc_martin_gruber_2016",
+      "title": "Clinical repercussions of Martin-Gruber anastomosis: anatomical study",
+      "author": "Cavalheiro CS, Filho MR, Pedro G, Caetano MF, Vieira LA, Caetano EB",
+      "version": "Revista Brasileira de Ortopedia, 2016 Mar-Apr (PMC4812040)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4812040/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1016/j.rboe.2016.02.003"
+    },
+    {
+      "id": "pmc_mbc_brachioplasty_2010",
+      "title": "Avoiding the Medial Brachial Cutaneous Nerve in Brachioplasty: An Anatomical Study",
+      "author": "Chowdhry S, Elston JB, Lefkowitz T, Wilhelmi BJ",
+      "version": "Eplasty, 2010 Jan 29 (PMC2817572)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817572/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc_mbc_variant_2025",
+      "title": "Cadaveric revelation of medial cutaneous nerve of the arm traversing the axillary vein",
+      "author": "Raviteja P, Chandrupatla M, Motwani R",
+      "version": "Anatomy & Cell Biology, 2025 Dec 31 (PMC12719118)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719118/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5115/acb.25.142"
+    },
+    {
+      "id": "pmc_median_brachial_plexus_2022",
+      "title": "Anatomical variation of median nerve: cadaveric study in brachial plexus",
+      "author": "Ghosh B, Dilkash MNA, Prasad S, Sinha SK",
+      "version": "Anatomy & Cell Biology, 2022 Jun 30 (PMC9256496)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9256496/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5115/acb.22.022"
+    },
+    {
+      "id": "pmc_median_musculocutaneous_2022",
+      "title": "Musculocutaneous and median nerve branching: anatomical variations. Case Series from UR clinical anatomy and literature review",
+      "author": "Kubwimana O, Ndata A, Ivang A, Ndahimana P, Nzayisenga A, Byiringiro JC, Gashegu J",
+      "version": "African Health Sciences, 2022 Mar (PMC9382531)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9382531/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.4314/ahs.v22i1.33"
+    },
+    {
+      "id": "pmc_median_pronator_2025",
+      "title": "Median nerve entrapment neuropathy: a review on the pronator syndrome",
+      "author": "Binsaleem S",
+      "version": "JSES Reviews, Reports, and Techniques, 2025 Feb (PMC11764074)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764074/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1016/j.xrrt.2024.10.001"
+    },
+    {
+      "id": "pmc_musculocutaneous_2023",
+      "title": "A Review of the Typical Course of the Musculocutaneous Nerve into the Coracobrachialis Muscle: Its Variability and Possible Clinical Implications",
+      "author": "Pantekidis I, Piagkou M, Koutserimpas C, Samolis A, Tsakotos G, Kostares M, Troupis T",
+      "version": "Acta Medica Academica, 2023 Aug (PMC10698363)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698363/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5644/ama2006-124.409"
+    },
+    {
+      "id": "pmc_musculocutaneous_coracobrachialis_2024",
+      "title": "Morphological classification, anatomical variations, innervation patterns, musculocutaneous nerve relation of the coracobrachialis muscle: anatomical study and clinical significance",
+      "author": "Nasr AY, Youssef RA",
+      "version": "Anatomy & Cell Biology, 2024 Jun 30 (PMC11184416)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11184416/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5115/acb.24.032"
+    },
+    {
+      "id": "pmc_pabc_course_2021",
+      "title": "The Course of Posterior Antebrachial Cutaneous Nerve: Anatomical and Sonographic Study with a Clinical Implication",
+      "author": "García-Martínez J, Miguel-Pérez M, Pérez-Bellmunt A, Ortiz-Miguel S, Viscor G",
+      "version": "International Journal of Environmental Research and Public Health, 2021 Jul 21 (PMC8345749)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8345749/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.3390/ijerph18157733"
+    },
+    {
+      "id": "pmc_pin_entrapment_2017",
+      "title": "Diagnosis and Treatment of Posterior Interosseous Nerve Entrapment: Systematic Review",
+      "author": "Moraes MA, Gonçalves RG, Santos JBGD, Belloti JC, Faloppa F, Moraes VY",
+      "version": "Acta Ortopedica Brasileira, 2017 Jan-Feb (PMC5474404)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5474404/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1590/1413-785220172501164801"
+    },
+    {
+      "id": "pmc_posterior_cord_2013",
+      "title": "Posterior Cord of Brachial Plexus and Its Branches: Anatomical Variations and Clinical Implication",
+      "author": "Rastogi R, Budhiraja V, Bansal K",
+      "version": "ISRN Anatomy, 2013 (PMC4392958)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392958/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5402/2013/501813"
+    },
+    {
+      "id": "pmc_radial_entrapment_2021",
+      "title": "Etiology Diagnosis and Management of Radial Nerve Entrapment",
+      "author": "Vij N, Kiernan H, Miller-Gutierrez S, Agusala V, Kaye AD, Imani F, Zaman B, Varrassi G, Viswanath O, Urits I",
+      "version": "Anesthesiology and Pain Medicine, 2021 Feb (PMC8236840)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8236840/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5812/aapm.112823"
+    },
+    {
+      "id": "pmc_radial_supinator_2021",
+      "title": "Relationship between the Branching Patterns of the Radial Nerve and Supinator Muscle",
+      "author": "Jeon A, Kim YG, Kwon SO, Lee JH",
+      "version": "BioMed Research International, 2021 (PMC8531769)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8531769/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1155/2021/8691114"
+    },
+    {
+      "id": "pmc_radial_tunnel_2020",
+      "title": "Anatomical Study of Radial Tunnel and its Clinical Implications in Compressive Syndromes",
+      "author": "Caetano EB, Vieira LA, Sabongi Neto JJ, Caetano MBF, Sabongi RG, Nakamichi YDC",
+      "version": "Revista Brasileira de Ortopedia, 2020 Feb (PMC7048573)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7048573/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1055/s-0039-1700821"
+    },
+    {
+      "id": "pmc_sbrn_morphologic_2009",
+      "title": "The Superficial Branch of the Radial Nerve: A Morphologic Study",
+      "author": "Folberg CR, Ulson H Jr, Scheidt RB",
+      "version": "Revista Brasileira de Ortopedia, 2009 Jan (PMC4783591)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4783591/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1016/S2255-4971(15)30052-5"
+    },
+    {
+      "id": "pmc_triceps_innervation_2025",
+      "title": "Variable Innervation of the Triceps Brachii: Anatomical and Clinical Perspectives in a Narrative Review",
+      "author": "Mohel HK, Khorwal G, Sharma R, Sharma B",
+      "version": "Cureus, 2025 Dec (PMC12859380)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12859380/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.7759/cureus.100537"
+    },
+    {
+      "id": "pmc_ulnar_entrapment_2020",
+      "title": "An Update on Treatment Modalities for Ulnar Nerve Entrapment: A Literature Review",
+      "author": "Vij N, Traube B, Bisht R, Singleton I, Cornett EM, Kaye AD, Imani F, Mohammadian Erdi A, Varrassi G, Viswanath O, Urits I",
+      "version": "Anesthesiology and Pain Medicine, 2020 Dec (PMC8207847)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8207847/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.5812/aapm.112070"
+    },
+    {
+      "id": "pmc_upper_limb_entrapment_2022",
+      "title": "Nerve entrapment syndromes of the upper limb: a pictorial review",
+      "author": "Mangi MD, Zadow S, Lim W",
+      "version": "Insights into Imaging, 2022 Oct 12 (PMC9556688)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1186/s13244-022-01305-5"
+    },
+    {
+      "id": "pmc_wartenberg_2020",
+      "title": "Cheiralgia Paresthetica or Superficial Radial Sensory Mononeuropathy: A Simple Diagnosis, A Simple Solution, and a Side Note on the Pathophysiology of the Tinel Sign",
+      "author": "Kesserwani H",
+      "version": "Cureus, 2020 Sep 3 (PMC7535877)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7535877/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.7759/cureus.10224"
+    },
+    {
+      "id": "rosskopf_hand_tendons_2021",
+      "title": "Sonography of tendon pathology in the hand and wrist",
+      "author": "Andrea B Rosskopf; Carlo Martinoli; Luca M Sconfienza; Salvatore Gitto; Mihra S Taljanovic; Riccardo Picasso; Andrea Klauser",
+      "version": "J Ultrason 21(87) (2021), e306–e317",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8678645/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.15557/JoU.2021.0052"
+    },
+    {
+      "id": "schmidt_anconeus_1999",
+      "title": "The anconeus muscle flap: its anatomy and clinical application",
+      "author": "C C Schmidt; G N Kohut; J A Greenberg; S E Kann; R S Idler; T R Kiefhaber",
+      "version": "J Hand Surg Am 24(2) (1999), 359–369",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10194023/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1053/jhsu.1999.0359"
+    },
+    {
+      "id": "statpearls_arm_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Arm Muscles",
+      "author": "Salem M. Alshammari; Bruno Bordoni",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK554420/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_deltoid_muscle",
+      "title": "Anatomy, Shoulder and Upper Limb, Deltoid Muscle",
+      "author": "Adel Elzanie; Matthew A. Varacallo",
+      "version": "Updated 2024-01-30",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537056/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_elbow_joint",
+      "title": "Anatomy, Shoulder and Upper Limb, Elbow Joint",
+      "author": "Ryan K. Card; Jason B. Lowe; Marjorie V. Launico",
+      "version": "Updated 2025-12-09",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532948/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_forearm_compartments",
+      "title": "Anatomy, Shoulder and Upper Limb, Forearm Compartments",
+      "author": "Zayed L. Fazal; Ayesha M. Hafeez; Margaret A. Sinkler; Abdul Arain",
+      "version": "Updated 2023-07-31",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539784/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_forearm_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Forearm Muscles",
+      "author": "Brittney Mitchell; Lacey Whited",
+      "version": "Updated 2023-06-05",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536975/?report=printable",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_forearm_radius",
+      "title": "Anatomy, Shoulder and Upper Limb, Forearm Radius",
+      "author": "Michael M. Bair; Anoosh Zafar Gondal",
+      "version": "Updated 2023-07-31",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544512/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_bones",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Bones",
+      "author": "Daniel G. Arias; Asa C. Black; Matthew A. Varacallo",
+      "version": "Updated 2023-07-30",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547684/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_carpal_bones",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Carpal Bones",
+      "author": "Alex Tang; Matthew A. Varacallo",
+      "version": "Updated 2022-11-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535382/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_flexor_digitorum_superficialis_muscle",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Superficialis Muscle",
+      "author": "Lauren Okafor; Matthew A. Varacallo",
+      "version": "Updated 2022-10-17",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539723/?report=printable",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_flexor_pollicis_longus_muscle",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Pollicis Longus Muscle",
+      "author": "Dillon C. Benson; Kathleen H. Miao; Matthew A. Varacallo",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538490/?report=printable",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_palmaris_tendon",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Palmaris Tendon",
+      "author": "David W. Cooper; Bracken Burns",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519516/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_scapula",
+      "title": "Anatomy, Thorax, Scapula",
+      "author": "Mohammed A. Miniato; Andrew Mudreac; Judith Borger",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538319/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_wrist_extensor_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Wrist Extensor Muscles",
+      "author": "Nicole Reeves; Tyler Crow; Matthew A. Varacallo",
+      "version": "Updated 2026-06-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534805/",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "ta2_z_anatomy_4a317a3",
       "title": "Terminologia Anatomica 2 table (TA2.csv in Z-Anatomy/Models-of-human-anatomy)",
       "author": "Federative International Programme for Anatomical Terminology (FIPAT), distributed via Z-Anatomy",
       "version": "TA2 (commit 4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97)",
       "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97/TA2.csv",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "viegas_fourth_cmc_1991",
+      "title": "The fourth carpometacarpal joint",
+      "author": "S F Viegas; M Crossley; M Marzke; K Wullstein",
+      "version": "J Hand Surg Am 16(3) (1991), 525–533",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1861038/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1016/0363-5023(91)90026-8"
+    },
+    {
+      "id": "watanabe_wrist_2010",
+      "title": "Ulnar-sided wrist pain. II. Clinical imaging and treatment",
+      "author": "Atsuya Watanabe; Felipe Souza; Peter S Vezeridis; Philip Blazar; Hiroshi Yoshioka",
+      "version": "Skeletal Radiol (September 2010)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2904904/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1007/s00256-009-0842-3"
+    },
+    {
+      "id": "yeager_fcr_2023",
+      "title": "Flexor Carpi Radialis Tendon Insertion Onto the Trapezial Ridge: An Anatomic Description",
+      "author": "Kathryn Yeager; John Heifner; Francisco Rubio; Robert Gray; Jorge Orbay; Deana Mercer",
+      "version": "J Hand Surg Glob Online 5(1) (2023), 55–57",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9870792/",
+      "accessedOn": "2026-12-17",
+      "doi": "10.1016/j.jhsg.2022.09.007"
     },
     {
       "id": "z_anatomy_unity_24cd3fb",
