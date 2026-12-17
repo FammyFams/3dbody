@@ -1,0 +1,289 @@
+/**
+ * Deterministic quiz generation from published, cited relationships.
+ *
+ * Safety rules (a wrong "correct answer" teaches a falsehood, so these are strict):
+ * - The correct set for a question is every structure the graph links to the subject for that
+ *   question type; exactly one member of it is offered as an option.
+ * - Distractors exclude: the subject, anything with any direct edge to the subject, every member of
+ *   the correct set, and the continuity ancestors/descendants (branches_from / continues_as) of the
+ *   correct set. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
+ *   posterior interosseous nerve (a radial-nerve continuation) supplies.
+ * - Edges whose note qualifies the fact (partial, variable, indirect…) are never used as the answer.
+ * - Arterial-supply questions are not generated: supply data is known to be incomplete, so an
+ *   unlisted artery might truly supply the structure and must not be presented as wrong.
+ */
+import { formatNodeLabel, getEdgeLabel, type AtlasIndex, type EdgeType, type Id, type Kind, type Relationship } from '@/lib/anatomy/index';
+import { createRng, shuffle } from './random';
+
+export type QuestionKind =
+  | 'innervated_by'
+  | 'innervates'
+  | 'origin'
+  | 'insertion'
+  | 'branch_of'
+  | 'continues_as'
+  | 'drains_into'
+  | 'identify';
+
+export const QUESTION_KINDS: readonly QuestionKind[] = [
+  'innervated_by',
+  'innervates',
+  'origin',
+  'insertion',
+  'branch_of',
+  'continues_as',
+  'drains_into',
+];
+
+export interface QuizOption {
+  readonly structureId: Id;
+  readonly label: string;
+}
+
+export interface QuizQuestion {
+  /** Stable key for tracking mistakes across sessions: `<kind>:<subjectId>`. */
+  readonly key: string;
+  readonly kind: QuestionKind;
+  readonly prompt: string;
+  readonly subjectId: Id;
+  readonly options: readonly QuizOption[];
+  readonly answerId: Id;
+  /** Every structure the data says is correct (only `answerId` is among the options). */
+  readonly correctIds: readonly Id[];
+  /** Edges that justify the correct set; their sources are the citations shown after answering. */
+  readonly evidenceEdgeIds: readonly Id[];
+  /** Plain-language justification built from the answer edge. */
+  readonly explanation: string;
+  /** Structures to highlight in 3D after answering. */
+  readonly highlightIds: readonly Id[];
+}
+
+export const OPTION_COUNT = 4;
+const QUALIFIER = /\b(half|partial|variab|indirect|accessory|occasional|some|may|when|dual|additional|rare|frequent|usually)/i;
+const CONTINUITY: readonly EdgeType[] = ['branches_from', 'continues_as'];
+
+interface Template {
+  readonly kind: QuestionKind;
+  readonly subjectKind: Kind;
+  readonly edgeType: EdgeType;
+  /** 'out': subject is `from`, answers are `to`. 'in': subject is `to`, answers are `from`. */
+  readonly direction: 'out' | 'in';
+  readonly answerKind: Kind;
+  readonly prompt: (subject: string) => string;
+}
+
+const TEMPLATES: readonly Template[] = [
+  { kind: 'innervated_by', subjectKind: 'muscle', edgeType: 'innervates', direction: 'in', answerKind: 'nerve', prompt: (s) => `Which nerve innervates ${s}?` },
+  { kind: 'innervates', subjectKind: 'nerve', edgeType: 'innervates', direction: 'out', answerKind: 'muscle', prompt: (s) => `Which of these muscles does ${s} innervate?` },
+  { kind: 'origin', subjectKind: 'muscle', edgeType: 'originates_on', direction: 'out', answerKind: 'bone', prompt: (s) => `${s} originates on which bone?` },
+  { kind: 'insertion', subjectKind: 'muscle', edgeType: 'inserts_on', direction: 'out', answerKind: 'bone', prompt: (s) => `${s} inserts on which bone?` },
+  { kind: 'branch_of', subjectKind: 'nerve', edgeType: 'branches_from', direction: 'out', answerKind: 'nerve', prompt: (s) => `${s} branches from which structure?` },
+  { kind: 'branch_of', subjectKind: 'artery', edgeType: 'branches_from', direction: 'out', answerKind: 'artery', prompt: (s) => `${s} branches from which artery?` },
+  { kind: 'continues_as', subjectKind: 'nerve', edgeType: 'continues_as', direction: 'out', answerKind: 'nerve', prompt: (s) => `${s} continues as which nerve?` },
+  { kind: 'continues_as', subjectKind: 'artery', edgeType: 'continues_as', direction: 'out', answerKind: 'artery', prompt: (s) => `${s} continues as which artery?` },
+  { kind: 'drains_into', subjectKind: 'vein', edgeType: 'drains_into', direction: 'out', answerKind: 'vein', prompt: (s) => `Into which vein does ${s} drain?` },
+];
+
+interface Adjacency {
+  readonly edges: readonly Relationship[];
+  readonly byNode: ReadonlyMap<Id, readonly Relationship[]>;
+}
+
+function buildAdjacency(index: AtlasIndex): Adjacency {
+  const byNode = new Map<Id, Relationship[]>();
+  const add = (id: Id, rel: Relationship) => {
+    const list = byNode.get(id);
+    if (list) list.push(rel);
+    else byNode.set(id, [rel]);
+  };
+  for (const rel of index.relationships) {
+    add(rel.from, rel);
+    add(rel.to, rel);
+  }
+  return { edges: index.relationships, byNode };
+}
+
+function kindOf(index: AtlasIndex, id: Id): Kind | undefined {
+  const structure = index.structuresById.get(id);
+  return structure ? index.conceptsById.get(structure.conceptId)?.description.kind : undefined;
+}
+
+function sideOf(index: AtlasIndex, id: Id): string | undefined {
+  return index.structuresById.get(id)?.side;
+}
+
+/** All structures reachable from `ids` through continuity edges in either direction. */
+function continuityClosure(adj: Adjacency, ids: readonly Id[]): Set<Id> {
+  const seen = new Set<Id>(ids);
+  const queue = [...ids];
+  while (queue.length > 0) {
+    const id = queue.shift() as Id;
+    for (const rel of adj.byNode.get(id) ?? []) {
+      if (!CONTINUITY.includes(rel.type)) continue;
+      const other = rel.from === id ? rel.to : rel.from;
+      if (!seen.has(other)) {
+        seen.add(other);
+        queue.push(other);
+      }
+    }
+  }
+  return seen;
+}
+
+function directNeighbors(adj: Adjacency, id: Id): Set<Id> {
+  const out = new Set<Id>();
+  for (const rel of adj.byNode.get(id) ?? []) out.add(rel.from === id ? rel.to : rel.from);
+  return out;
+}
+
+function sortedIds(ids: Iterable<Id>): Id[] {
+  return [...ids].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+}
+
+function buildFromTemplate(
+  index: AtlasIndex,
+  adj: Adjacency,
+  template: Template,
+  subjectId: Id,
+  rng: () => number,
+): QuizQuestion | null {
+  const edges = (adj.byNode.get(subjectId) ?? []).filter(
+    (rel) =>
+      rel.type === template.edgeType &&
+      (template.direction === 'out' ? rel.from === subjectId : rel.to === subjectId),
+  );
+  if (edges.length === 0) return null;
+  const answerOf = (rel: Relationship) => (template.direction === 'out' ? rel.to : rel.from);
+  const correct = new Set(edges.map(answerOf));
+  const answerEdges = edges.filter((rel) => !(rel.note && QUALIFIER.test(rel.note)));
+  if (answerEdges.length === 0) return null;
+  const answerEdge = shuffle(answerEdges, rng)[0] as Relationship;
+  const answerId = answerOf(answerEdge);
+
+  const excluded = continuityClosure(adj, [...correct]);
+  excluded.add(subjectId);
+  for (const id of directNeighbors(adj, subjectId)) excluded.add(id);
+  // For "which muscle does N innervate", muscles innervated by N's ancestors/descendants are also excluded.
+  if (template.kind === 'innervates') {
+    for (const nerve of continuityClosure(adj, [subjectId])) {
+      for (const rel of adj.byNode.get(nerve) ?? []) if (rel.type === 'innervates' && rel.from === nerve) excluded.add(rel.to);
+    }
+  }
+  const side = sideOf(index, subjectId);
+  const pool = sortedIds(
+    index.structures
+      .filter((s) => s.side === side && !excluded.has(s.id) && kindOf(index, s.id) === template.answerKind)
+      .map((s) => s.id),
+  );
+  if (pool.length < OPTION_COUNT - 1) return null;
+  const distractors = shuffle(pool, rng).slice(0, OPTION_COUNT - 1);
+  const options = shuffle([answerId, ...distractors], rng).map((id) => ({ structureId: id, label: formatNodeLabel(id, index) }));
+  const subjectLabel = formatNodeLabel(subjectId, index);
+  const label = getEdgeLabel(answerEdge.type, false);
+  const explanation = `${formatNodeLabel(answerEdge.from, index)} ${label} ${formatNodeLabel(answerEdge.to, index)}${answerEdge.note ? ` (${answerEdge.note})` : ''}.`;
+  return {
+    key: `${template.kind}:${subjectId}`,
+    kind: template.kind,
+    prompt: template.prompt(subjectLabel),
+    subjectId,
+    options,
+    answerId,
+    correctIds: sortedIds(correct),
+    evidenceEdgeIds: sortedIds(edges.map((rel) => rel.id)),
+    explanation,
+    highlightIds: sortedIds([subjectId, ...correct]),
+  };
+}
+
+export interface QuizRequest {
+  /** Structures questions may be about (e.g. current region ∩ active systems). */
+  readonly subjectIds: readonly Id[];
+  readonly seed: number;
+  readonly count?: number;
+  readonly kinds?: readonly QuestionKind[];
+}
+
+/** Every question the data supports for the subjects (one per template × subject), deterministic for the seed. */
+export function generateQuestionPool(index: AtlasIndex, request: QuizRequest): QuizQuestion[] {
+  const rng = createRng(request.seed);
+  const adj = buildAdjacency(index);
+  const kinds = new Set(request.kinds ?? QUESTION_KINDS);
+  const subjects = sortedIds(new Set(request.subjectIds)).filter((id) => index.structuresById.has(id));
+  const questions: QuizQuestion[] = [];
+  for (const template of TEMPLATES) {
+    if (!kinds.has(template.kind)) continue;
+    for (const subjectId of subjects) {
+      if (kindOf(index, subjectId) !== template.subjectKind) continue;
+      const question = buildFromTemplate(index, adj, template, subjectId, rng);
+      if (question) questions.push(question);
+    }
+  }
+  return questions;
+}
+
+/** A quiz of up to `count` questions, mixing question kinds round-robin, deterministic for the seed. */
+export function generateQuiz(index: AtlasIndex, request: QuizRequest): QuizQuestion[] {
+  const count = request.count ?? 10;
+  const rng = createRng(request.seed ^ 0x9e3779b9);
+  const byKind = new Map<QuestionKind, QuizQuestion[]>();
+  for (const question of generateQuestionPool(index, request)) {
+    const list = byKind.get(question.kind) ?? [];
+    list.push(question);
+    byKind.set(question.kind, list);
+  }
+  const queues = shuffle([...byKind.keys()].sort(), rng).map((kind) => shuffle(byKind.get(kind) ?? [], rng));
+  const quiz: QuizQuestion[] = [];
+  const usedSubjects = new Set<Id>();
+  while (quiz.length < count && queues.some((q) => q.length > 0)) {
+    for (const queue of queues) {
+      if (quiz.length >= count) break;
+      while (queue.length > 0) {
+        const next = queue.shift() as QuizQuestion;
+        if (usedSubjects.has(next.subjectId) && queues.some((q) => q.some((x) => !usedSubjects.has(x.subjectId)))) continue;
+        usedSubjects.add(next.subjectId);
+        quiz.push(next);
+        break;
+      }
+    }
+  }
+  return quiz;
+}
+
+/**
+ * "Identify the highlighted structure": the answer is the subject itself; distractors are other
+ * structures of the same side and system, preferring ones from the candidate set.
+ */
+export function generateIdentifyQuestion(
+  index: AtlasIndex,
+  candidateIds: readonly Id[],
+  seed: number,
+): QuizQuestion | null {
+  const rng = createRng(seed);
+  const bound = sortedIds(candidateIds).filter((id) => index.structuresById.get(id)?.geometry === 'bound');
+  if (bound.length === 0) return null;
+  const subjectId = shuffle(bound, rng)[0] as Id;
+  const subject = index.structuresById.get(subjectId);
+  if (!subject) return null;
+  const system = subject.systems[0];
+  const pool = sortedIds(
+    index.structures
+      .filter((s) => s.id !== subjectId && s.side === subject.side && s.geometry === 'bound' && s.conceptId !== subject.conceptId && s.systems.includes(system))
+      .map((s) => s.id),
+  );
+  const inCandidates = pool.filter((id) => bound.includes(id));
+  const preferred = inCandidates.length >= OPTION_COUNT - 1 ? inCandidates : pool;
+  if (preferred.length < OPTION_COUNT - 1) return null;
+  const distractors = shuffle(preferred, rng).slice(0, OPTION_COUNT - 1);
+  return {
+    key: `identify:${subjectId}`,
+    kind: 'identify',
+    prompt: 'Which structure is highlighted?',
+    subjectId,
+    options: shuffle([subjectId, ...distractors], rng).map((id) => ({ structureId: id, label: formatNodeLabel(id, index) })),
+    answerId: subjectId,
+    correctIds: [subjectId],
+    evidenceEdgeIds: [],
+    explanation: `The highlighted structure is ${formatNodeLabel(subjectId, index)}.`,
+    highlightIds: [subjectId],
+  };
+}

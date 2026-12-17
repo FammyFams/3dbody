@@ -1,0 +1,162 @@
+import { describe, expect, it } from 'vitest';
+import { buildStaticAtlasBundle } from '@/state/atlasData';
+import {
+  generateIdentifyQuestion,
+  generateQuestionPool,
+  generateQuiz,
+  OPTION_COUNT,
+  type QuizQuestion,
+} from '@/lib/study/quiz';
+import { createRng, shuffle } from '@/lib/study/random';
+
+const { index } = buildStaticAtlasBundle();
+const allIds = index.structures.map((s) => s.id);
+const regionIds = [...index.regions.regionsById.keys()];
+const SEEDS = [1, 7, 42, 2026, 99991];
+
+const EDGE_FOR_KIND: Record<string, { type: string; subjectIs: 'from' | 'to' }> = {
+  innervated_by: { type: 'innervates', subjectIs: 'to' },
+  innervates: { type: 'innervates', subjectIs: 'from' },
+  origin: { type: 'originates_on', subjectIs: 'from' },
+  insertion: { type: 'inserts_on', subjectIs: 'from' },
+  branch_of: { type: 'branches_from', subjectIs: 'from' },
+  continues_as: { type: 'continues_as', subjectIs: 'from' },
+  drains_into: { type: 'drains_into', subjectIs: 'from' },
+};
+
+/** Independent check: does the graph contain a direct edge (any type) between a and b? */
+function directlyLinked(a: string, b: string): boolean {
+  return index.relationships.some((r) => (r.from === a && r.to === b) || (r.from === b && r.to === a));
+}
+
+function continuityRelated(a: string, b: string): boolean {
+  // a and b connected through any chain of branches_from / continues_as edges (undirected)
+  const seen = new Set([a]);
+  const queue = [a];
+  while (queue.length) {
+    const id = queue.shift() as string;
+    if (id === b) return true;
+    for (const r of index.relationships) {
+      if (r.type !== 'branches_from' && r.type !== 'continues_as') continue;
+      const other = r.from === id ? r.to : r.to === id ? r.from : null;
+      if (other && !seen.has(other)) {
+        seen.add(other);
+        queue.push(other);
+      }
+    }
+  }
+  return false;
+}
+
+function assertQuestionSafe(q: QuizQuestion): void {
+  expect(q.options).toHaveLength(OPTION_COUNT);
+  expect(new Set(q.options.map((o) => o.structureId)).size).toBe(OPTION_COUNT);
+  expect(q.options.filter((o) => q.correctIds.includes(o.structureId)).map((o) => o.structureId)).toEqual([q.answerId]);
+  const subjectSide = index.structuresById.get(q.subjectId)?.side;
+  for (const o of q.options) expect(index.structuresById.get(o.structureId)?.side).toBe(subjectSide);
+  if (q.kind === 'identify') return;
+  const spec = EDGE_FOR_KIND[q.kind];
+  expect(spec).toBeDefined();
+  // Every correct id is backed by an evidence edge of the right type touching the subject.
+  for (const correctId of q.correctIds) {
+    const backed = q.evidenceEdgeIds.some((edgeId) => {
+      const r = index.relationshipsById.get(edgeId);
+      if (!r || r.type !== spec!.type) return false;
+      return spec!.subjectIs === 'from' ? r.from === q.subjectId && r.to === correctId : r.to === q.subjectId && r.from === correctId;
+    });
+    expect(backed, `${q.key}: ${correctId} unbacked`).toBe(true);
+  }
+  // Distractors are never linked to the subject or hierarchically related to a correct answer.
+  for (const o of q.options) {
+    if (o.structureId === q.answerId) continue;
+    expect(directlyLinked(q.subjectId, o.structureId), `${q.key}: distractor ${o.structureId} linked to subject`).toBe(false);
+    for (const c of q.correctIds) {
+      expect(continuityRelated(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
+    }
+  }
+  // The answer edge carries no qualifying note.
+  const answerEdge = q.evidenceEdgeIds
+    .map((id) => index.relationshipsById.get(id))
+    .find((r) => r && (spec!.subjectIs === 'from' ? r.to === q.answerId : r.from === q.answerId));
+  expect(answerEdge?.note ?? '').not.toMatch(/half|variab|indirect|accessory|dual/i);
+}
+
+describe('random', () => {
+  it('is deterministic and shuffle is a permutation', () => {
+    const a = createRng(5);
+    const b = createRng(5);
+    expect([a(), a(), a()]).toEqual([b(), b(), b()]);
+    const items = [1, 2, 3, 4, 5, 6];
+    expect(shuffle(items, createRng(3)).sort()).toEqual(items);
+  });
+});
+
+describe('quiz generation on the real atlas', () => {
+  it('every question in every pool is safe (all seeds, whole atlas)', () => {
+    let total = 0;
+    for (const seed of SEEDS) {
+      const pool = generateQuestionPool(index, { subjectIds: allIds, seed });
+      total += pool.length;
+      pool.forEach(assertQuestionSafe);
+    }
+    expect(total).toBeGreaterThan(100);
+  });
+
+  it('covers every question kind', () => {
+    const kinds = new Set(generateQuestionPool(index, { subjectIds: allIds, seed: 1 }).map((q) => q.kind));
+    for (const kind of Object.keys(EDGE_FOR_KIND)) expect(kinds, kind).toContain(kind);
+  });
+
+  it('builds safe 10-question quizzes for every region', () => {
+    for (const regionId of regionIds) {
+      const members = [...index.regions.getExpandedMembers(regionId)];
+      for (const seed of SEEDS) {
+        const quiz = generateQuiz(index, { subjectIds: members.length ? members : allIds, seed, count: 10 });
+        quiz.forEach(assertQuestionSafe);
+        expect(new Set(quiz.map((q) => q.key)).size).toBe(quiz.length);
+      }
+    }
+  });
+
+  it('is deterministic for a seed and varies across seeds', () => {
+    const a = generateQuiz(index, { subjectIds: allIds, seed: 11 });
+    const b = generateQuiz(index, { subjectIds: allIds, seed: 11 });
+    const c = generateQuiz(index, { subjectIds: allIds, seed: 12 });
+    expect(a).toEqual(b);
+    expect(a.map((q) => q.key)).not.toEqual(c.map((q) => q.key));
+    expect(a).toHaveLength(10);
+  });
+
+  it('never asks about split innervation without its qualifier (FDP)', () => {
+    const pool = generateQuestionPool(index, { subjectIds: ['flexor_digitorum_profundus_right'], seed: 1 });
+    expect(pool.find((q) => q.kind === 'innervated_by')).toBeUndefined();
+  });
+
+  it('keeps the parent nerve out of the wrong answers (extensor digitorum ← posterior interosseous nerve)', () => {
+    for (const seed of SEEDS) {
+      const q = generateQuestionPool(index, { subjectIds: ['extensor_digitorum_right'], seed }).find((x) => x.kind === 'innervated_by');
+      expect(q?.answerId).toBe('posterior_interosseous_nerve_right');
+      const ids = q?.options.map((o) => o.structureId) ?? [];
+      expect(ids).not.toContain('radial_nerve_right');
+      expect(ids).not.toContain('deep_branch_of_radial_nerve_right');
+    }
+  });
+
+  it('pronator teres is innervated by the median nerve', () => {
+    const q = generateQuestionPool(index, { subjectIds: ['pronator_teres_right'], seed: 3 }).find((x) => x.kind === 'innervated_by');
+    expect(q?.answerId).toBe('median_nerve_right');
+    expect(q?.prompt).toBe('Which nerve innervates Pronator teres (right)?');
+  });
+});
+
+describe('identify questions', () => {
+  it('asks to name a bound structure with same-side, same-system distractors', () => {
+    const forearm = [...index.regions.getExpandedMembers('forearm_left')];
+    for (const seed of SEEDS) {
+      const q = generateIdentifyQuestion(index, forearm, seed);
+      expect(q).not.toBeNull();
+      assertQuestionSafe(q!);
+      expect(index.structuresById.get(q!.subjectId)?.geometry).toBe('bound');
+    }
+  });
+});
