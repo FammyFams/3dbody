@@ -1,10 +1,36 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { Viewport, type ViewportTheme } from '@/viewer/Viewport';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { Id } from '@/lib/anatomy/index';
 import { assetUrl } from '@/lib/paths';
+import {
+  createAtlasStore,
+  useAtlasStore,
+  type AtlasState,
+  type RelationScope,
+} from '@/state/atlas';
+import { buildStaticAtlasBundle } from '@/state/atlasData';
+import { attachUrlSync } from '@/state/urlSync';
+import { DEFAULT_CONTEXT_OPACITY } from '@/viewer/appearance';
+import type { CameraViewPreset } from '@/viewer/frame';
+import { Viewport, type CameraPresetCommand, type ViewportTheme } from '@/viewer/Viewport';
+import { DetailsPanel } from './DetailsPanel';
+import { LeftSidebar } from './LeftSidebar';
+import { SearchCombobox } from './SearchCombobox';
 import './AtlasApp.css';
 
 const DESKTOP_MEDIA_QUERY = '(min-width: 1024px)';
 const THEME_STORAGE_KEY = '3dbody-theme';
+
+const VIEW_PRESETS: readonly {
+  readonly preset: CameraViewPreset;
+  readonly label: string;
+  readonly ariaLabel: string;
+}[] = [
+  { preset: 'front', label: 'Front', ariaLabel: 'Front view' },
+  { preset: 'back', label: 'Back', ariaLabel: 'Back view' },
+  { preset: 'left', label: 'Left', ariaLabel: 'Left lateral view' },
+  { preset: 'right', label: 'Right', ariaLabel: 'Right lateral view' },
+  { preset: 'reset', label: 'Reset', ariaLabel: 'Reset 3D camera view' },
+];
 
 function getInitialTheme(): ViewportTheme {
   if (typeof document !== 'undefined') {
@@ -26,13 +52,56 @@ function getInitialIsMobile(): boolean {
   return !window.matchMedia(DESKTOP_MEDIA_QUERY).matches;
 }
 
+function detectFullscreenSupport(): boolean {
+  if (typeof document === 'undefined') return false;
+  return Boolean(document.fullscreenEnabled);
+}
+
 export function AtlasApp() {
+  // Composition root: build validated index and vanilla Zustand store once.
+  const bundle = useMemo(() => buildStaticAtlasBundle(), []);
+  const store = useMemo(() => createAtlasStore(bundle.index), [bundle.index]);
+
+  // Synchronize URL query parameters (`?region=&systems=&structure=`) with browser history.
+  useEffect(() => {
+    return attachUrlSync(store, bundle.index);
+  }, [store, bundle.index]);
+
+  const regionId = useAtlasStore(store, (s) => s.regionId);
+  const activeSystemIds = useAtlasStore(store, (s) => s.activeSystemIds);
+  const selectedId = useAtlasStore(store, (s) => s.selectedId);
+  const hiddenIds = useAtlasStore(store, (s) => s.hiddenIds);
+  const isolateIds = useAtlasStore(store, (s) => s.isolateIds);
+  const relationScope = useAtlasStore(store, (s) => s.relationScope);
+  const relationDepth = useAtlasStore(store, (s) => s.relationDepth);
+
+  const atlasState = useMemo<AtlasState>(
+    () => ({
+      regionId,
+      activeSystemIds,
+      selectedId,
+      hiddenIds,
+      isolateIds,
+      relationScope,
+      relationDepth,
+    }),
+    [regionId, activeSystemIds, selectedId, hiddenIds, isolateIds, relationScope, relationDepth],
+  );
+
   const [theme, setTheme] = useState<ViewportTheme>(() => getInitialTheme());
   const [isMobile, setIsMobile] = useState<boolean>(() => getInitialIsMobile());
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [sheetOpen, setSheetOpen] = useState(false);
-  const [resetSignal, setResetSignal] = useState(0);
+  const [cameraCommand, setCameraCommand] = useState<CameraPresetCommand | null>(null);
+  const [contextOpacity, setContextOpacity] = useState<number>(DEFAULT_CONTEXT_OPACITY);
+  const [showSkeletonContext, setShowSkeletonContext] = useState<boolean>(true);
+  const [showLabels, setShowLabels] = useState<boolean>(true);
+  const [regionPickMode, setRegionPickMode] = useState<boolean>(false);
+  const [fullscreenSupported] = useState<boolean>(() => detectFullscreenSupport());
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+  const [liveAnnouncement, setLiveAnnouncement] = useState<string>('');
 
+  const shellRef = useRef<HTMLDivElement | null>(null);
   const drawerTriggerRef = useRef<HTMLButtonElement | null>(null);
   const drawerCloseRef = useRef<HTMLButtonElement | null>(null);
 
@@ -54,9 +123,41 @@ export function AtlasApp() {
     };
   }, []);
 
+  useEffect(() => {
+    if (!fullscreenSupported) return;
+    const handleFsChange = () => {
+      setIsFullscreen(Boolean(document.fullscreenElement));
+    };
+    document.addEventListener('fullscreenchange', handleFsChange);
+    return () => {
+      document.removeEventListener('fullscreenchange', handleFsChange);
+    };
+  }, [fullscreenSupported]);
+
+  // Keep mobile drawer and bottom sheet strictly mutually exclusive.
   const closeDrawer = useCallback(() => {
     setDrawerOpen(false);
     drawerTriggerRef.current?.focus();
+  }, []);
+
+  const toggleDrawer = useCallback(() => {
+    setDrawerOpen((open) => {
+      if (open) {
+        return false;
+      }
+      setSheetOpen(false);
+      return true;
+    });
+  }, []);
+
+  const toggleSheet = useCallback(() => {
+    setSheetOpen((open) => {
+      if (open) {
+        return false;
+      }
+      setDrawerOpen(false);
+      return true;
+    });
   }, []);
 
   useEffect(() => {
@@ -68,7 +169,7 @@ export function AtlasApp() {
   useEffect(() => {
     if (!drawerOpen && !sheetOpen) return;
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return;
+      if (event.key !== 'Escape' || event.defaultPrevented) return;
       if (drawerOpen) {
         closeDrawer();
       } else if (sheetOpen) {
@@ -80,6 +181,50 @@ export function AtlasApp() {
       window.removeEventListener('keydown', handleKeyDown);
     };
   }, [drawerOpen, sheetOpen, closeDrawer]);
+
+  // Announce selection & region changes in the polite live region; auto-open mobile bottom sheet.
+  const prevSelectionRef = useRef<Id | null>(null);
+  const prevRegionRef = useRef<Id | null>(null);
+
+  useEffect(() => {
+    if (selectedId !== prevSelectionRef.current) {
+      prevSelectionRef.current = selectedId;
+      if (selectedId !== null) {
+        const structure = bundle.index.structuresById.get(selectedId);
+        const concept = structure ? bundle.index.conceptsById.get(structure.conceptId) : undefined;
+        const name = concept?.name.value ?? selectedId;
+        const sideText =
+          structure && (structure.side === 'left' || structure.side === 'right')
+            ? `, ${structure.side}`
+            : '';
+        setLiveAnnouncement(`Selected: ${name}${sideText}`);
+        if (isMobile) {
+          setDrawerOpen(false);
+          setSheetOpen(true);
+        }
+      } else {
+        setLiveAnnouncement('Selection cleared');
+      }
+    }
+  }, [selectedId, bundle.index, isMobile]);
+
+  useEffect(() => {
+    if (regionId !== prevRegionRef.current) {
+      prevRegionRef.current = regionId;
+      if (regionId !== null) {
+        const region = bundle.index.regions.regionsById.get(regionId);
+        if (region) {
+          setLiveAnnouncement(`Selected region: ${region.label}`);
+        }
+        if (isMobile) {
+          setDrawerOpen(false);
+          setSheetOpen(true);
+        }
+      } else {
+        setLiveAnnouncement('Region filter cleared');
+      }
+    }
+  }, [regionId, bundle.index, isMobile]);
 
   const handleToggleTheme = useCallback(() => {
     setTheme((prev) => {
@@ -94,16 +239,116 @@ export function AtlasApp() {
     });
   }, []);
 
-  const handleResetView = useCallback(() => {
-    setResetSignal((count) => count + 1);
+  const handleCameraPreset = useCallback((preset: CameraViewPreset) => {
+    setCameraCommand((prev) => ({ preset, nonce: (prev?.nonce ?? 0) + 1 }));
   }, []);
 
+  const handleToggleFullscreen = useCallback(() => {
+    if (!fullscreenSupported) return;
+    if (document.fullscreenElement) {
+      void document.exitFullscreen().catch(() => {});
+    } else if (shellRef.current?.requestFullscreen) {
+      void shellRef.current.requestFullscreen().catch(() => {});
+    }
+  }, [fullscreenSupported]);
+
+  const handleSelectStructure = useCallback(
+    (structureId: Id | null) => {
+      store.getState().select(structureId);
+      if (structureId !== null && isMobile) {
+        setDrawerOpen(false);
+        setSheetOpen(true);
+      }
+    },
+    [store, isMobile],
+  );
+
+  const handleSelectRegion = useCallback(
+    (nextRegionId: Id | null) => {
+      store.getState().setRegion(nextRegionId);
+      if (nextRegionId !== null && regionPickMode) {
+        setRegionPickMode(false);
+      }
+      if (nextRegionId !== null && isMobile) {
+        setDrawerOpen(false);
+        setSheetOpen(true);
+      }
+    },
+    [store, regionPickMode, isMobile],
+  );
+
+  const handleToggleSystem = useCallback(
+    (systemId: Id) => {
+      store.getState().toggleSystem(systemId);
+    },
+    [store],
+  );
+
+  const handleSetRelationScope = useCallback(
+    (scope: RelationScope) => {
+      store.getState().setRelationScope(scope);
+    },
+    [store],
+  );
+
+  const handleSetRelationDepth = useCallback(
+    (depth: number) => {
+      store.getState().setRelationDepth(depth);
+    },
+    [store],
+  );
+
+  const handleHideSelected = useCallback(() => {
+    const current = store.getState().selectedId;
+    if (current !== null) {
+      store.getState().hide(current);
+      setLiveAnnouncement('Hidden selected structure');
+    }
+  }, [store]);
+
+  const handleIsolateSelected = useCallback(() => {
+    const current = store.getState().selectedId;
+    if (current !== null) {
+      store.getState().isolate(undefined, { includeRelated: false });
+      setLiveAnnouncement('Isolated selected structure');
+    }
+  }, [store]);
+
+  const handleRestoreAll = useCallback(() => {
+    store.getState().restore();
+    setLiveAnnouncement('Restored all hidden and isolated structures');
+  }, [store]);
+
+  // Summary text for the collapsed mobile bottom-sheet bar.
+  const sheetSummary = useMemo(() => {
+    if (selectedId !== null) {
+      const structure = bundle.index.structuresById.get(selectedId);
+      const concept = structure ? bundle.index.conceptsById.get(structure.conceptId) : undefined;
+      if (concept) {
+        return structure && (structure.side === 'left' || structure.side === 'right')
+          ? `${concept.name.value} (${structure.side})`
+          : concept.name.value;
+      }
+    }
+    if (regionId !== null) {
+      const region = bundle.index.regions.regionsById.get(regionId);
+      if (region) return region.label;
+    }
+    return 'Select a structure or region';
+  }, [selectedId, regionId, bundle.index]);
+
+  const browseHref = assetUrl('browse');
   const aboutHref = assetUrl('about');
   const creditsHref = assetUrl('credits');
   const logoHref = assetUrl('favicon.svg');
 
   return (
-    <div className="atlas-shell">
+    <div ref={shellRef} className="atlas-shell">
+      {/* Polite live region rendered empty at mount for screen reader announcements */}
+      <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+        {liveAnnouncement}
+      </div>
+
       <header className="atlas-toolbar" role="banner">
         <div className="toolbar-group">
           <button
@@ -112,7 +357,7 @@ export function AtlasApp() {
             className="toolbar-btn mobile-only"
             aria-expanded={drawerOpen}
             aria-controls="atlas-nav-drawer"
-            onClick={() => setDrawerOpen((open) => !open)}
+            onClick={toggleDrawer}
           >
             <svg
               className="toolbar-btn-icon"
@@ -145,36 +390,75 @@ export function AtlasApp() {
         </div>
 
         <div className="toolbar-group toolbar-group--center desktop-only">
-          <div className="toolbar-search-slot" role="search">
-            <label htmlFor="atlas-search-input" className="sr-only">
-              Search anatomical structures
-            </label>
-            <input
-              id="atlas-search-input"
-              type="search"
-              className="toolbar-search-input"
-              placeholder="Search structures (loading data…)"
-              disabled
-            />
-          </div>
+          <SearchCombobox
+            index={bundle.index}
+            inputId="atlas-search-input"
+            onSelectStructure={(id) => handleSelectStructure(id)}
+          />
         </div>
 
         <div className="toolbar-group">
-          <div className="toolbar-group" role="group" aria-label="View controls">
+          <div className="toolbar-group toolbar-views desktop-only" role="group" aria-label="Camera views">
+            {VIEW_PRESETS.map((item) => (
+              <button
+                key={item.preset}
+                type="button"
+                className="toolbar-btn toolbar-btn--compact"
+                aria-label={item.ariaLabel}
+                onClick={() => handleCameraPreset(item.preset)}
+              >
+                {item.label}
+              </button>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            className="toolbar-btn mobile-only"
+            onClick={() => handleCameraPreset('reset')}
+            aria-label="Reset 3D camera view"
+          >
+            Reset
+          </button>
+
+          <span className="toolbar-divider desktop-only" aria-hidden="true" />
+
+          <div className="toolbar-group desktop-only" role="group" aria-label="Viewport modes">
             <button
               type="button"
-              className="toolbar-btn"
-              onClick={handleResetView}
-              aria-label="Reset 3D camera view"
+              className={showLabels ? 'toolbar-btn toolbar-btn--active' : 'toolbar-btn'}
+              aria-pressed={showLabels}
+              onClick={() => setShowLabels((v) => !v)}
             >
-              <span className="desktop-only">Reset view</span>
-              <span className="mobile-only">Reset</span>
+              Labels
             </button>
+            <button
+              type="button"
+              className={regionPickMode ? 'toolbar-btn toolbar-btn--active' : 'toolbar-btn'}
+              aria-pressed={regionPickMode}
+              onClick={() => setRegionPickMode((v) => !v)}
+            >
+              Pick region
+            </button>
+            {fullscreenSupported ? (
+              <button
+                type="button"
+                className={isFullscreen ? 'toolbar-btn toolbar-btn--active' : 'toolbar-btn'}
+                aria-pressed={isFullscreen}
+                aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
+                onClick={handleToggleFullscreen}
+              >
+                {isFullscreen ? 'Exit full' : 'Fullscreen'}
+              </button>
+            ) : null}
           </div>
 
           <span className="toolbar-divider desktop-only" aria-hidden="true" />
 
           <nav className="toolbar-links" aria-label="Atlas pages">
+            <a className="toolbar-link desktop-only" href={browseHref}>
+              Browse
+            </a>
             <a className="toolbar-link desktop-only" href={aboutHref}>
               About
             </a>
@@ -220,44 +504,86 @@ export function AtlasApp() {
           aria-modal={isMobile && drawerOpen ? true : undefined}
         >
           {isMobile ? (
-            <div className="drawer-header">
-              <span className="drawer-header-title">Atlas navigation</span>
-              <button
-                ref={drawerCloseRef}
-                type="button"
-                className="toolbar-btn"
-                onClick={closeDrawer}
-                aria-label="Close atlas navigation"
-              >
-                Close
-              </button>
-            </div>
+            <>
+              <div className="drawer-header">
+                <span className="drawer-header-title">Atlas navigation</span>
+                <button
+                  ref={drawerCloseRef}
+                  type="button"
+                  className="toolbar-btn"
+                  onClick={closeDrawer}
+                  aria-label="Close atlas navigation"
+                >
+                  Close
+                </button>
+              </div>
+              <div className="sidebar-section">
+                <SearchCombobox
+                  index={bundle.index}
+                  inputId="atlas-mobile-search-input"
+                  onSelectStructure={(id) => handleSelectStructure(id)}
+                />
+                <div className="mobile-drawer-modes" role="group" aria-label="Viewport controls">
+                  <button
+                    type="button"
+                    className={showLabels ? 'tool-btn tool-btn--active' : 'tool-btn'}
+                    aria-pressed={showLabels}
+                    onClick={() => setShowLabels((v) => !v)}
+                  >
+                    Labels
+                  </button>
+                  <button
+                    type="button"
+                    className={regionPickMode ? 'tool-btn tool-btn--active' : 'tool-btn'}
+                    aria-pressed={regionPickMode}
+                    onClick={() => {
+                      setRegionPickMode((v) => !v);
+                      setDrawerOpen(false);
+                    }}
+                  >
+                    Pick region
+                  </button>
+                </div>
+                <div className="mobile-drawer-views" role="group" aria-label="Camera views">
+                  {VIEW_PRESETS.map((item) => (
+                    <button
+                      key={item.preset}
+                      type="button"
+                      className="tool-btn"
+                      aria-label={item.ariaLabel}
+                      onClick={() => {
+                        handleCameraPreset(item.preset);
+                        setDrawerOpen(false);
+                      }}
+                    >
+                      {item.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </>
           ) : null}
 
-          <section className="sidebar-section" aria-labelledby="nav-systems-heading">
-            <h2 id="nav-systems-heading" className="sidebar-section-heading">
-              Systems
-            </h2>
-            <p className="sidebar-status">Loading data…</p>
-          </section>
-
-          <section className="sidebar-section" aria-labelledby="nav-regions-heading">
-            <h2 id="nav-regions-heading" className="sidebar-section-heading">
-              Regions
-            </h2>
-            <p className="sidebar-status">Loading data…</p>
-          </section>
-
-          <section className="sidebar-section" aria-labelledby="nav-tools-heading">
-            <h2 id="nav-tools-heading" className="sidebar-section-heading">
-              Tools
-            </h2>
-            <p className="sidebar-status">Loading data…</p>
-          </section>
+          <LeftSidebar
+            index={bundle.index}
+            state={atlasState}
+            contextOpacity={contextOpacity}
+            showSkeletonContext={showSkeletonContext}
+            onToggleSystem={handleToggleSystem}
+            onSelectRegion={handleSelectRegion}
+            onSetRelationScope={handleSetRelationScope}
+            onSetRelationDepth={handleSetRelationDepth}
+            onSetContextOpacity={setContextOpacity}
+            onToggleSkeletonContext={setShowSkeletonContext}
+            onHideSelected={handleHideSelected}
+            onIsolateSelected={handleIsolateSelected}
+            onRestoreAll={handleRestoreAll}
+          />
 
           <footer className="sidebar-footer">
             <span>Educational study aid — not for clinical use</span>
             <div className="sidebar-footer-links mobile-only">
+              <a href={browseHref}>Browse</a>
               <a href={aboutHref}>About</a>
               <a href={creditsHref}>Credits</a>
             </div>
@@ -265,33 +591,54 @@ export function AtlasApp() {
         </aside>
 
         <main id="main-content" className="atlas-viewport-slot">
-          <Viewport theme={theme} resetSignal={resetSignal} isMobile={isMobile} />
+          <Viewport
+            index={bundle.index}
+            atlasState={atlasState}
+            regionProxies={bundle.regionProxies}
+            theme={theme}
+            cameraCommand={cameraCommand}
+            isMobile={isMobile}
+            bottomSheetOpen={isMobile && sheetOpen}
+            contextOpacity={contextOpacity}
+            showSkeletonContext={showSkeletonContext}
+            showLabels={showLabels}
+            regionPickMode={regionPickMode}
+            onSelectStructure={handleSelectStructure}
+            onSelectRegion={handleSelectRegion}
+          />
         </main>
 
         <aside className="atlas-sidebar atlas-sidebar--right" aria-label="Structure details">
           <div className="details-header">
             <h2>Details</h2>
           </div>
-          <div className="details-empty">
-            <p className="details-empty-title">Select a structure or region</p>
-            <p className="details-empty-body">
-              Once anatomy models are loaded, click a structure in the 3D viewport to inspect its
-              terminology, system membership, and study notes.
-            </p>
-          </div>
+          <DetailsPanel
+            index={bundle.index}
+            state={atlasState}
+            idPrefix="desktop"
+            onSelectStructure={(id) => handleSelectStructure(id)}
+            onClearRegion={() => handleSelectRegion(null)}
+          />
         </aside>
 
-        <section className="atlas-bottom-sheet" aria-label="Structure details">
+        <section
+          className={
+            sheetOpen ? 'atlas-bottom-sheet is-open' : 'atlas-bottom-sheet'
+          }
+          aria-label="Structure details"
+          aria-hidden={isMobile && drawerOpen ? true : undefined}
+          inert={isMobile && drawerOpen ? true : undefined}
+        >
           <button
             type="button"
             className="sheet-toggle"
             aria-expanded={sheetOpen}
             aria-controls="atlas-details-sheet-body"
-            onClick={() => setSheetOpen((open) => !open)}
+            onClick={toggleSheet}
           >
-            <span>
+            <span className="sheet-toggle-text">
               <span className="sheet-toggle-label">Details</span>
-              <span className="sheet-toggle-summary">Select a structure or region</span>
+              <span className="sheet-toggle-summary">{sheetSummary}</span>
             </span>
             <span className="sheet-toggle-chevron" aria-hidden="true">
               {sheetOpen ? 'Hide' : 'Show'}
@@ -302,13 +649,13 @@ export function AtlasApp() {
             className="sheet-body"
             hidden={!sheetOpen}
           >
-            <div className="details-empty">
-              <p className="details-empty-title">Select a structure or region</p>
-              <p className="details-empty-body">
-                Once anatomy models are loaded, tap a structure in the 3D viewport to inspect its
-                terminology, system membership, and study notes.
-              </p>
-            </div>
+            <DetailsPanel
+              index={bundle.index}
+              state={atlasState}
+              idPrefix="mobile"
+              onSelectStructure={(id) => handleSelectStructure(id)}
+              onClearRegion={() => handleSelectRegion(null)}
+            />
           </div>
         </section>
       </div>

@@ -5,16 +5,20 @@ import { assetUrl } from '@/lib/paths';
 
 interface ManifestAsset {
   id: string;
-  name: string;
+  name?: string;
   source?: string;
   author?: string;
-  license?: string;
+  license?: string | { id: string; url?: string; noticeUrl?: string };
   url?: string;
+  attribution?: string;
 }
 
-const assets: ManifestAsset[] = Array.isArray(manifest.assets) ? manifest.assets : [];
+const assets: ManifestAsset[] = Array.isArray(manifest.assets)
+  ? (manifest.assets as ManifestAsset[])
+  : [];
 
 const atlasHref = assetUrl('');
+const browseHref = assetUrl('browse');
 const aboutHref = assetUrl('about');
 const creditsHref = assetUrl('credits');
 ---
@@ -31,6 +35,7 @@ const creditsHref = assetUrl('credits');
       </a>
       <nav class="doc-nav" aria-label="Site navigation">
         <a href={atlasHref}>Atlas</a>
+        <a href={browseHref}>Browse</a>
         <a href={aboutHref}>About</a>
         <a href={creditsHref} aria-current="page">Credits</a>
       </nav>
@@ -58,21 +63,43 @@ const creditsHref = assetUrl('credits');
             </tr>
           </thead>
           <tbody>
-            {assets.map((asset) => (
-              <tr>
-                <td>
-                  {asset.url ? (
-                    <a href={asset.url} rel="noopener noreferrer">
-                      {asset.name}
-                    </a>
-                  ) : (
-                    asset.name
-                  )}
-                </td>
-                <td>{[asset.source, asset.author].filter(Boolean).join(' — ') || '—'}</td>
-                <td>{asset.license ?? '—'}</td>
-              </tr>
-            ))}
+            {assets.map((asset) => {
+              const displayName = asset.name ?? asset.id;
+              const licenseLabel =
+                typeof asset.license === 'string'
+                  ? asset.license
+                  : asset.license?.id ?? '—';
+              const licenseUrl =
+                typeof asset.license === 'object' && asset.license?.url
+                  ? asset.license.url
+                  : undefined;
+              return (
+                <tr>
+                  <td>
+                    {asset.url ? (
+                      <a href={asset.url} rel="noopener noreferrer">
+                        {displayName}
+                      </a>
+                    ) : (
+                      displayName
+                    )}
+                  </td>
+                  <td>
+                    {asset.attribution ??
+                      ([asset.source, asset.author].filter(Boolean).join(' — ') || '—')}
+                  </td>
+                  <td>
+                    {licenseUrl ? (
+                      <a href={licenseUrl} rel="noopener noreferrer">
+                        {licenseLabel}
+                      </a>
+                    ) : (
+                      licenseLabel
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       )}
