@@ -1,0 +1,19 @@
+[
+  {
+    "assetId": "test_bundle_right",
+    "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "nodes": [
+      {
+        "nodeName": "s__test_nerve_a_right__0",
+        "extras": { "structureId": "test_nerve_a_right" },
+        "bounds": { "min": [0.1, 0.8, -0.05], "max": [0.2, 1.1, 0.05] }
+      },
+      {
+        "nodeName": "s__test_muscle_a_right__0",
+        "extras": { "structureId": "test_muscle_a_right" },
+        "bounds": { "min": [0.15, 0.75, -0.08], "max": [0.28, 1.05, 0.08] }
+      }
+    ],
+    "proxyNodeNames": ["region__test_region_upper_right"]
+  }
+]

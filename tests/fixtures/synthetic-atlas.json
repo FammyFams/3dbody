@@ -1,0 +1,955 @@
+{
+  "sources": [
+    {
+      "id": "test_source_primary",
+      "title": "Synthetic fixture atlas manual",
+      "author": "Synthetic Author",
+      "version": "1.0",
+      "url": "https://example.invalid/synthetic-manual",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "test_source_secondary",
+      "title": "Synthetic fixture terminology table",
+      "author": "Synthetic Editor",
+      "version": "2.0",
+      "doi": "10.0000/synthetic.fixture",
+      "accessedOn": "2026-12-17"
+    }
+  ],
+  "systems": [
+    {
+      "id": "nervous",
+      "label": "Nervous",
+      "colorToken": "--color-system-nerve",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "arterial",
+      "label": "Arterial",
+      "colorToken": "--color-system-artery",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "venous",
+      "label": "Venous",
+      "colorToken": "--color-system-vein",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "cardiovascular",
+      "label": "Cardiovascular",
+      "colorToken": "--color-system-cardiovascular",
+      "order": 4,
+      "enabled": true,
+      "includes": ["arterial", "venous"]
+    },
+    {
+      "id": "skeletal",
+      "label": "Skeletal",
+      "colorToken": "--color-system-bone",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "muscular",
+      "label": "Muscular",
+      "colorToken": "--color-system-muscle",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "lymphatic",
+      "label": "Lymphatic",
+      "colorToken": "--color-system-lymph",
+      "order": 10,
+      "enabled": false
+    }
+  ],
+  "concepts": [
+    {
+      "id": "test_nerve_a",
+      "name": {
+        "value": "Synthetic Nerve Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.1" }]
+      },
+      "latinName": {
+        "value": "Nervus synthéticus alpha",
+        "sources": [{ "sourceId": "test_source_secondary", "locator": "Row 1" }]
+      },
+      "aliases": [
+        {
+          "value": "Alpha-Cord Nerve",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.1" }]
+        }
+      ],
+      "description": {
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Synthetic parent trunk used for automated testing.",
+            "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.1" }]
+          }
+        ],
+        "course": [
+          {
+            "value": "Synthetic course from proximal to distal test zone.",
+            "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.2" }]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Synthetic sensory zone alpha.",
+            "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.3" }]
+          }
+        ]
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_nerve_b",
+      "name": {
+        "value": "Synthetic Nerve Beta",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.4" }]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_nerve_c",
+      "name": {
+        "value": "Synthetic Nerve Gamma",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.5" }]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "professionally_reviewed",
+        "reviewer": "Dr. Synthetic Reviewer",
+        "credentials": "MD (Synthetic)",
+        "reviewedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_artery_a",
+      "name": {
+        "value": "Synthetic Artery Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 2.1" }]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_artery_b",
+      "name": {
+        "value": "Synthetic Artery Beta",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 2.2" }]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_artery_c",
+      "name": {
+        "value": "Synthetic Artery Gamma",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 2.3" }]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_vein_a",
+      "name": {
+        "value": "Synthetic Vein Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 3.1" }]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_vein_b",
+      "name": {
+        "value": "Synthetic Vein Beta",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 3.2" }]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_vein_c",
+      "name": {
+        "value": "Synthetic Vein Gamma",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 3.3" }]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_muscle_a",
+      "name": {
+        "value": "Synthetic Muscle Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 4.1" }]
+      },
+      "description": {
+        "kind": "muscle",
+        "action": [
+          {
+            "value": "Flexes synthetic joint alpha.",
+            "sources": [{ "sourceId": "test_source_primary", "locator": "Section 4.1" }]
+          }
+        ]
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_bone_a",
+      "name": {
+        "value": "Synthetic Bone Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 5.1" }]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_bone_b",
+      "name": {
+        "value": "Synthetic Bone Beta",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 5.2" }]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_tendon_a",
+      "name": {
+        "value": "Synthetic Tendon Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 6.1" }]
+      },
+      "description": {
+        "kind": "tendon"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_skin_a",
+      "name": {
+        "value": "Synthetic Skin Patch Alpha",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Section 7.1" }]
+      },
+      "description": {
+        "kind": "skin"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_draft_nerve",
+      "name": {
+        "value": "Synthetic Draft Nerve",
+        "sources": [{ "sourceId": "test_source_primary", "locator": "Draft 1" }]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "draft"
+      }
+    }
+  ],
+  "structures": [
+    {
+      "id": "test_nerve_a_right",
+      "conceptId": "test_nerve_a",
+      "side": "right",
+      "systems": ["nervous"],
+      "fma": {
+        "value": "FMA:999001",
+        "sources": [{ "sourceId": "test_source_secondary", "locator": "Row 1" }]
+      },
+      "descriptionOverride": {
+        "kind": "nerve",
+        "course": [
+          {
+            "value": "Right-sided synthetic course override.",
+            "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.2R" }]
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_nerve_a_left",
+      "conceptId": "test_nerve_a",
+      "side": "left",
+      "systems": ["nervous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_nerve_b_right",
+      "conceptId": "test_nerve_b",
+      "side": "right",
+      "systems": ["nervous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.4" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_nerve_c_right",
+      "conceptId": "test_nerve_c",
+      "side": "right",
+      "systems": ["nervous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 1.5" }],
+      "verification": {
+        "status": "professionally_reviewed",
+        "reviewer": "Dr. Synthetic Reviewer",
+        "credentials": "MD (Synthetic)",
+        "reviewedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_artery_a_right",
+      "conceptId": "test_artery_a",
+      "side": "right",
+      "systems": ["arterial"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 2.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_artery_b_right",
+      "conceptId": "test_artery_b",
+      "side": "right",
+      "systems": ["arterial"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 2.2" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_artery_c_right",
+      "conceptId": "test_artery_c",
+      "side": "right",
+      "systems": ["arterial"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 2.3" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_vein_a_right",
+      "conceptId": "test_vein_a",
+      "side": "right",
+      "systems": ["venous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 3.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_vein_b_right",
+      "conceptId": "test_vein_b",
+      "side": "right",
+      "systems": ["venous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 3.2" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_vein_c_right",
+      "conceptId": "test_vein_c",
+      "side": "right",
+      "systems": ["venous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 3.3" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_muscle_a_right",
+      "conceptId": "test_muscle_a",
+      "side": "right",
+      "systems": ["muscular"],
+      "geometry": "bound",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 4.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_muscle_a_left",
+      "conceptId": "test_muscle_a",
+      "side": "left",
+      "systems": ["muscular"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 4.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_bone_a_right",
+      "conceptId": "test_bone_a",
+      "side": "right",
+      "systems": ["skeletal"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 5.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_bone_b_right",
+      "conceptId": "test_bone_b",
+      "side": "right",
+      "systems": ["skeletal"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 5.2" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_tendon_a_right",
+      "conceptId": "test_tendon_a",
+      "side": "right",
+      "systems": ["muscular"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 6.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_skin_a_right",
+      "conceptId": "test_skin_a",
+      "side": "right",
+      "systems": ["nervous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Section 7.1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_draft_nerve_right",
+      "conceptId": "test_draft_nerve",
+      "side": "right",
+      "systems": ["nervous"],
+      "geometry": "text_only",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Draft 1" }],
+      "verification": {
+        "status": "draft"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "test_region_limb_right",
+      "label": "Synthetic Right Limb",
+      "side": "right",
+      "members": [
+        {
+          "value": "test_bone_a_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 1" }]
+        }
+      ],
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Region 1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_region_upper_right",
+      "label": "Synthetic Right Upper Zone",
+      "side": "right",
+      "parentId": "test_region_limb_right",
+      "members": [
+        {
+          "value": "test_nerve_a_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 2" }]
+        },
+        {
+          "value": "test_artery_a_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 2" }]
+        },
+        {
+          "value": "test_muscle_a_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 2" }]
+        }
+      ],
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Region 2" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_region_lower_right",
+      "label": "Synthetic Right Lower Zone",
+      "side": "right",
+      "parentId": "test_region_limb_right",
+      "members": [
+        {
+          "value": "test_nerve_a_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 3" }]
+        },
+        {
+          "value": "test_nerve_b_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 3" }]
+        },
+        {
+          "value": "test_vein_a_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 3" }]
+        }
+      ],
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Region 3" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_region_limb_left",
+      "label": "Synthetic Left Limb",
+      "side": "left",
+      "members": [
+        {
+          "value": "test_nerve_a_left",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 4" }]
+        },
+        {
+          "value": "test_muscle_a_left",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Region 4" }]
+        }
+      ],
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Region 4" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "test_region_draft_right",
+      "label": "Synthetic Draft Zone",
+      "side": "right",
+      "parentId": "test_region_limb_right",
+      "members": [
+        {
+          "value": "test_nerve_c_right",
+          "sources": [{ "sourceId": "test_source_primary", "locator": "Draft Region" }]
+        }
+      ],
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Draft Region" }],
+      "verification": {
+        "status": "draft"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_nerve_b_branches_a",
+      "type": "branches_from",
+      "from": "test_nerve_b_right",
+      "to": "test_nerve_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_nerve_b_continues_c",
+      "type": "continues_as",
+      "from": "test_nerve_b_right",
+      "to": "test_nerve_c_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 2" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_nerve_a_innervates_muscle_a",
+      "type": "innervates",
+      "from": "test_nerve_a_right",
+      "to": "test_muscle_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 3" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_nerve_a_innervates_skin_a",
+      "type": "innervates",
+      "from": "test_nerve_a_right",
+      "to": "test_skin_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 3b" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_artery_b_branches_a",
+      "type": "branches_from",
+      "from": "test_artery_b_right",
+      "to": "test_artery_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 4" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_artery_a_supplies_muscle_a",
+      "type": "supplies",
+      "from": "test_artery_a_right",
+      "to": "test_muscle_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 5" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_artery_a_anastomoses_c",
+      "type": "anastomoses_with",
+      "from": "test_artery_a_right",
+      "to": "test_artery_c_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 6" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_artery_b_anastomoses_c",
+      "type": "anastomoses_with",
+      "from": "test_artery_b_right",
+      "to": "test_artery_c_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 7" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_vein_a_drains_into_b",
+      "type": "drains_into",
+      "from": "test_vein_a_right",
+      "to": "test_vein_b_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 8" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_vein_b_continues_c",
+      "type": "continues_as",
+      "from": "test_vein_b_right",
+      "to": "test_vein_c_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 9" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_vein_a_drains_muscle_a",
+      "type": "drains",
+      "from": "test_vein_a_right",
+      "to": "test_muscle_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 10" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_muscle_a_originates_bone_a",
+      "type": "originates_on",
+      "from": "test_muscle_a_right",
+      "to": "test_bone_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 11" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_muscle_a_inserts_bone_b",
+      "type": "inserts_on",
+      "from": "test_muscle_a_right",
+      "to": "test_bone_b_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 12" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_bone_a_articulates_bone_b",
+      "type": "articulates_with",
+      "from": "test_bone_a_right",
+      "to": "test_bone_b_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 13" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_tendon_a_attaches_bone_b",
+      "type": "attaches_to",
+      "from": "test_tendon_a_right",
+      "to": "test_bone_b_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 14" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_nerve_a_passes_through_upper",
+      "type": "passes_through",
+      "from": "test_nerve_a_right",
+      "to": "test_region_upper_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 15" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_artery_a_adjacent_nerve_a",
+      "type": "adjacent_to",
+      "from": "test_artery_a_right",
+      "to": "test_nerve_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Rel 16" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rel_draft_edge",
+      "type": "adjacent_to",
+      "from": "test_bone_a_right",
+      "to": "test_nerve_a_right",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Draft Rel" }],
+      "verification": {
+        "status": "draft"
+      }
+    }
+  ],
+  "manifest": {
+    "assets": [
+      {
+        "id": "test_bundle_right",
+        "path": "models/test_bundle_right.glb",
+        "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "source": "Synthetic Asset Dataset",
+        "author": "Synthetic Modeler",
+        "url": "https://example.invalid/synthetic-assets",
+        "version": "1.0",
+        "license": {
+          "id": "CC-BY-4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/",
+          "noticeUrl": "https://example.invalid/notice"
+        },
+        "attribution": "Synthetic Asset Dataset by Synthetic Modeler (CC BY 4.0)",
+        "modifications": ["Converted to synthetic GLB for unit tests"],
+        "structureIds": ["test_nerve_a_right", "test_muscle_a_right"],
+        "verification": {
+          "status": "ai_source_checked",
+          "model": "synthetic-verifier",
+          "checkedOn": "2026-12-17"
+        }
+      }
+    ]
+  },
+  "bindings": [
+    {
+      "structureId": "test_nerve_a_right",
+      "side": "right",
+      "assetId": "test_bundle_right",
+      "nodeName": "s__test_nerve_a_right__0",
+      "sourcePart": "SYNTH_OBJ_001.obj",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Mesh Table 1" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "test_muscle_a_right",
+      "side": "right",
+      "assetId": "test_bundle_right",
+      "nodeName": "s__test_muscle_a_right__0",
+      "sourcePart": "SYNTH_OBJ_002.obj",
+      "sources": [{ "sourceId": "test_source_primary", "locator": "Mesh Table 2" }],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "synthetic-verifier",
+        "checkedOn": "2026-12-17"
+      }
+    }
+  ],
+  "regionProxies": [
+    {
+      "regionId": "test_region_upper_right",
+      "side": "right",
+      "kind": "capsule",
+      "a": [0.2, 1.1, 0.0],
+      "b": [0.25, 0.8, 0.0],
+      "radius": 0.08
+    }
+  ]
+}

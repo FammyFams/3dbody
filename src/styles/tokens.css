@@ -63,13 +63,20 @@
   --focus-offset: 2px;
 
   /* Anatomical system colors (light surface calibrated) */
-  --color-system-nerve: #b8860b;    /* nerve gold */
-  --color-system-artery: #c42b2b;   /* artery red */
-  --color-system-vein: #2b5fa8;     /* vein blue */
-  --color-system-bone: #d6ceb8;     /* bone ivory */
-  --color-system-muscle: #9c4a47;   /* muscle muted red */
-  --color-system-lymph: #3d7d52;    /* lymph green */
-  --color-system-skin: #c8a98e;     /* skin neutral */
+  --color-system-nerve: #b8860b;          /* nerve gold */
+  --color-system-artery: #c42b2b;         /* artery red */
+  --color-system-vein: #2b5fa8;           /* vein blue */
+  --color-system-cardiovascular: #8b3a62; /* cardiovascular plum */
+  --color-system-bone: #d6ceb8;           /* bone ivory */
+  --color-system-muscle: #9c4a47;         /* muscle muted red */
+  --color-system-tendon: #a69a88;         /* tendon/ligament warm stone */
+  --color-system-digestive: #a36a3e;      /* digestive muted ochre */
+  --color-system-respiratory: #4b7f8c;    /* respiratory slate teal */
+  --color-system-lymph: #3d7d52;          /* lymph green */
+  --color-system-urinary: #9e7b2f;        /* urinary muted amber */
+  --color-system-endocrine: #7b5c8a;      /* endocrine muted violet */
+  --color-system-reproductive: #9c5b74;   /* reproductive muted rose */
+  --color-system-skin: #c8a98e;           /* skin neutral */
 
   /* Selection & related highlights (cyan-ish, distinct from all system colors) */
   --color-selection: #0891b2;
@@ -108,9 +115,16 @@
     --color-system-nerve: #e0b33a;
     --color-system-artery: #e05252;
     --color-system-vein: #5b8fd9;
+    --color-system-cardiovascular: #c26a93;
     --color-system-bone: #dfd8c4;
     --color-system-muscle: #b86864;
+    --color-system-tendon: #bfb4a3;
+    --color-system-digestive: #c78d60;
+    --color-system-respiratory: #6da3b0;
     --color-system-lymph: #5ea675;
+    --color-system-urinary: #c7a24f;
+    --color-system-endocrine: #a384b2;
+    --color-system-reproductive: #c2809a;
     --color-system-skin: #cfa98a;
 
     --color-selection: #22d3ee;
@@ -148,9 +162,16 @@
   --color-system-nerve: #e0b33a;
   --color-system-artery: #e05252;
   --color-system-vein: #5b8fd9;
+  --color-system-cardiovascular: #c26a93;
   --color-system-bone: #dfd8c4;
   --color-system-muscle: #b86864;
+  --color-system-tendon: #bfb4a3;
+  --color-system-digestive: #c78d60;
+  --color-system-respiratory: #6da3b0;
   --color-system-lymph: #5ea675;
+  --color-system-urinary: #c7a24f;
+  --color-system-endocrine: #a384b2;
+  --color-system-reproductive: #c2809a;
   --color-system-skin: #cfa98a;
 
   --color-selection: #22d3ee;

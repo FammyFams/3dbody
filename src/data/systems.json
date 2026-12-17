@@ -1,0 +1,103 @@
+{
+  "systems": [
+    {
+      "id": "nervous",
+      "label": "Nervous",
+      "colorToken": "--color-system-nerve",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "arterial",
+      "label": "Arterial",
+      "colorToken": "--color-system-artery",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "venous",
+      "label": "Venous",
+      "colorToken": "--color-system-vein",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "cardiovascular",
+      "label": "Cardiovascular",
+      "colorToken": "--color-system-cardiovascular",
+      "order": 4,
+      "enabled": true,
+      "includes": ["arterial", "venous"]
+    },
+    {
+      "id": "skeletal",
+      "label": "Skeletal",
+      "colorToken": "--color-system-bone",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "muscular",
+      "label": "Muscular",
+      "colorToken": "--color-system-muscle",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "tendons_ligaments",
+      "label": "Tendons & Ligaments",
+      "colorToken": "--color-system-tendon",
+      "order": 7,
+      "enabled": false
+    },
+    {
+      "id": "digestive",
+      "label": "Digestive",
+      "colorToken": "--color-system-digestive",
+      "order": 8,
+      "enabled": false
+    },
+    {
+      "id": "respiratory",
+      "label": "Respiratory",
+      "colorToken": "--color-system-respiratory",
+      "order": 9,
+      "enabled": false
+    },
+    {
+      "id": "lymphatic",
+      "label": "Lymphatic",
+      "colorToken": "--color-system-lymph",
+      "order": 10,
+      "enabled": false
+    },
+    {
+      "id": "urinary",
+      "label": "Urinary",
+      "colorToken": "--color-system-urinary",
+      "order": 11,
+      "enabled": false
+    },
+    {
+      "id": "endocrine",
+      "label": "Endocrine",
+      "colorToken": "--color-system-endocrine",
+      "order": 12,
+      "enabled": false
+    },
+    {
+      "id": "reproductive",
+      "label": "Reproductive",
+      "colorToken": "--color-system-reproductive",
+      "order": 13,
+      "enabled": false
+    },
+    {
+      "id": "integumentary",
+      "label": "Integumentary",
+      "colorToken": "--color-system-skin",
+      "order": 14,
+      "enabled": false
+    }
+  ]
+}
