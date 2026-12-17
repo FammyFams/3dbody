@@ -95,6 +95,46 @@ describe('validateAtlas on synthetic fixture and single-mutation rejections', ()
     expect(validateAtlas(d3).some((i) => i.field === 'description.action')).toBe(true);
   });
 
+  it('accepts clinical and variations prose on every kind and course on nerve, artery, and vein', () => {
+    const claim = (text: string) => [
+      { value: text, sources: [{ sourceId: 'test_source_primary', locator: 'Section X' }] },
+    ];
+
+    const d = cloneFixture() as unknown as {
+      concepts: { id: string; description: Record<string, unknown> }[];
+    };
+    for (const concept of d.concepts) {
+      concept.description['clinical'] = claim(`Clinical note for ${concept.id}.`);
+      concept.description['variations'] = claim(`Variation note for ${concept.id}.`);
+      const kind = concept.description['kind'];
+      if (kind === 'artery' || kind === 'vein') {
+        concept.description['course'] = claim(`Course note for ${concept.id}.`);
+      }
+    }
+    expect(validateAtlas(d)).toEqual([]);
+
+    // `course` remains rejected on non-neurovascular kinds (e.g. bone)
+    const dBadCourse = cloneFixture() as unknown as {
+      concepts: { id: string; description: Record<string, unknown> }[];
+    };
+    const boneConcept = dBadCourse.concepts.find((c) => c.description['kind'] === 'bone')!;
+    boneConcept.description['course'] = claim('Invalid course on bone.');
+    expect(
+      validateAtlas(dBadCourse).some(
+        (i) => i.recordId === boneConcept.id && i.field === 'description.course',
+      ),
+    ).toBe(true);
+
+    // Empty prose array for clinical / variations is rejected
+    const dEmptyClinical = cloneFixture() as unknown as {
+      concepts: { id: string; description: Record<string, unknown> }[];
+    };
+    dEmptyClinical.concepts[0]!.description['clinical'] = [];
+    expect(
+      validateAtlas(dEmptyClinical).some((i) => i.field === 'description.clinical'),
+    ).toBe(true);
+  });
+
   it('rejects duplicate IDs across collections', () => {
     const d = cloneFixture() as unknown as { sources: { id: string }[] };
     d.sources.push(structuredClone(d.sources[0]!));

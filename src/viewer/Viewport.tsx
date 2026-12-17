@@ -17,6 +17,7 @@ import {
   computeFocusPose,
   easeOutCubic,
   FOCUS_TWEEN_DURATION_MS,
+  shouldFocusStructureOnSelect,
   type CameraPose,
 } from './focus';
 import { DEFAULT_CAMERA_POSITION, MODEL_FRAME, type CameraViewPreset } from './frame';
@@ -187,8 +188,9 @@ function AtlasScene({
 
   const [hoveredId, setHoveredId] = useState<Id | null>(null);
   const [registryVersion, setRegistryVersion] = useState(0);
+  const [isCameraTweening, setIsCameraTweening] = useState(false);
 
-  const { camera, gl, size, invalidate } = useThree();
+  const { camera, gl, size, events, invalidate } = useThree();
 
   const registry = useMemo(() => new SceneRegistry(), []);
   useEffect(() => {
@@ -264,6 +266,7 @@ function AtlasScene({
 
       if (prefersReducedMotion || !controls) {
         tweenRef.current = null;
+        setIsCameraTweening(false);
         camera.position.set(pose.position[0], pose.position[1], pose.position[2]);
         if (controls) {
           controls.target.set(pose.target[0], pose.target[1], pose.target[2]);
@@ -284,6 +287,7 @@ function AtlasScene({
         startTimeMs: performance.now(),
         durationMs: FOCUS_TWEEN_DURATION_MS,
       };
+      setIsCameraTweening(true);
       invalidate();
     },
     [camera, prefersReducedMotion, invalidate],
@@ -305,6 +309,9 @@ function AtlasScene({
 
     if (t >= 1) {
       tweenRef.current = null;
+      camera.updateMatrixWorld();
+      setIsCameraTweening(false);
+      invalidate();
     } else {
       invalidate();
     }
@@ -317,6 +324,7 @@ function AtlasScene({
     const handleStart = () => {
       tweenRef.current = null;
       pendingFocusRef.current = null;
+      setIsCameraTweening(false);
     };
     controls.addEventListener('start', handleStart);
     return () => {
@@ -349,7 +357,7 @@ function AtlasScene({
     (structureId: Id): boolean => {
       const structure = index.structuresById.get(structureId);
       // Text-only records open without camera motion (architecture §5).
-      if (!structure || structure.geometry === 'text_only') {
+      if (!shouldFocusStructureOnSelect(structure?.geometry)) {
         return true;
       }
 
@@ -544,13 +552,18 @@ function AtlasScene({
     invalidate();
   }, [palette, isMobile, invalidate]);
 
-  // Wire pointer gesture tracker onto the canvas DOM element to track max displacement
-  // across the whole canvas (including empty space) and cancel on drag/multi-touch/leave.
+  // Wire pointer gesture tracker onto R3F's connected event container so our bubble listeners
+  // run AFTER R3F raycast handlers stamp `downStampRef` / `upStampRef` for the same event.
   useEffect(() => {
     const domElement = gl.domElement;
+    const eventTarget: HTMLElement =
+      events.connected instanceof HTMLElement ? events.connected : domElement;
     const tracker = gestureTrackerRef.current;
 
     const handleDomPointerDown = (event: PointerEvent) => {
+      if (event.target !== domElement) {
+        return;
+      }
       const stamped =
         downStampRef.current && downStampRef.current.timeStamp === event.timeStamp
           ? downStampRef.current.targetKey
@@ -591,22 +604,22 @@ function AtlasScene({
       setHoveredId(null);
     };
 
-    domElement.addEventListener('pointerdown', handleDomPointerDown);
-    domElement.addEventListener('pointermove', handleDomPointerMove);
-    domElement.addEventListener('pointerup', handleDomPointerUp);
-    domElement.addEventListener('pointercancel', handleDomPointerCancel);
+    eventTarget.addEventListener('pointerdown', handleDomPointerDown);
+    eventTarget.addEventListener('pointermove', handleDomPointerMove);
+    eventTarget.addEventListener('pointerup', handleDomPointerUp);
+    eventTarget.addEventListener('pointercancel', handleDomPointerCancel);
     domElement.addEventListener('lostpointercapture', handleDomPointerCancel);
-    domElement.addEventListener('pointerleave', handleDomPointerLeave);
+    eventTarget.addEventListener('pointerleave', handleDomPointerLeave);
 
     return () => {
-      domElement.removeEventListener('pointerdown', handleDomPointerDown);
-      domElement.removeEventListener('pointermove', handleDomPointerMove);
-      domElement.removeEventListener('pointerup', handleDomPointerUp);
-      domElement.removeEventListener('pointercancel', handleDomPointerCancel);
+      eventTarget.removeEventListener('pointerdown', handleDomPointerDown);
+      eventTarget.removeEventListener('pointermove', handleDomPointerMove);
+      eventTarget.removeEventListener('pointerup', handleDomPointerUp);
+      eventTarget.removeEventListener('pointercancel', handleDomPointerCancel);
       domElement.removeEventListener('lostpointercapture', handleDomPointerCancel);
-      domElement.removeEventListener('pointerleave', handleDomPointerLeave);
+      eventTarget.removeEventListener('pointerleave', handleDomPointerLeave);
     };
-  }, [gl.domElement, regionPickMode, onSelectStructure, onSelectRegion]);
+  }, [gl.domElement, events.connected, regionPickMode, onSelectStructure, onSelectRegion]);
 
   const handlePointerDownStructure = useCallback(
     (structureId: Id, event: ThreeEvent<PointerEvent>) => {
@@ -701,6 +714,7 @@ function AtlasScene({
 
       <Labels
         visible={showLabels}
+        isTweening={isCameraTweening}
         selectedId={atlasState.selectedId}
         relatedDepthById={relatedDepthById}
         index={index}

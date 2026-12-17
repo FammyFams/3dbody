@@ -237,7 +237,13 @@ export function SearchCombobox({
                 >
                   <span className="search-option-name">{name}</span>
                   <span className="search-option-meta">
-                    {[sideLabel, systemLabel].filter(Boolean).join(' · ')}
+                    {[
+                      sideLabel,
+                      systemLabel,
+                      structure?.geometry === 'text_only' ? 'Text only' : '',
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')}
                   </span>
                 </li>
               );

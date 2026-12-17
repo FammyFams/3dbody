@@ -18,53 +18,54 @@ export interface DetailLink {
 
 export type Links = readonly DetailLink[];
 
+interface CommonDetailsProse {
+  readonly summary?: Prose;
+  readonly clinical?: Prose;
+  readonly variations?: Prose;
+}
+
 export type Details =
-  | {
+  | (CommonDetailsProse & {
       readonly kind: 'nerve';
-      readonly summary?: Prose;
       readonly origin?: Links;
       readonly course?: Prose;
       readonly branches?: Links;
       readonly motor?: Links;
       readonly sensory?: Prose;
-    }
-  | {
+    })
+  | (CommonDetailsProse & {
       readonly kind: 'artery';
-      readonly summary?: Prose;
+      readonly course?: Prose;
       readonly branches?: Links;
       readonly supplies?: Links;
-    }
-  | {
+    })
+  | (CommonDetailsProse & {
       readonly kind: 'vein';
-      readonly summary?: Prose;
+      readonly course?: Prose;
       readonly drainsInto?: Links;
       readonly tributaries?: Links;
       readonly drains?: Links;
-    }
-  | {
+    })
+  | (CommonDetailsProse & {
       readonly kind: 'muscle';
-      readonly summary?: Prose;
       readonly origin?: Links;
       readonly insertion?: Links;
       readonly innervation?: Links;
       readonly arterialSupply?: Links;
       readonly venousDrainage?: Links;
       readonly action?: Prose;
-    }
-  | {
+    })
+  | (CommonDetailsProse & {
       readonly kind: 'bone';
-      readonly summary?: Prose;
       readonly articulations?: Links;
-    }
-  | {
+    })
+  | (CommonDetailsProse & {
       readonly kind: 'tendon' | 'ligament';
-      readonly summary?: Prose;
       readonly attachments?: Links;
-    }
-  | {
+    })
+  | (CommonDetailsProse & {
       readonly kind: 'joint' | 'organ' | 'lymphatic' | 'skin' | 'other';
-      readonly summary?: Prose;
-    };
+    });
 
 function compareAscii(a: string, b: string): number {
   return a < b ? -1 : a > b ? 1 : 0;
@@ -78,6 +79,15 @@ function sortLinks(links: DetailLink[]): Links {
     if (byType !== 0) return byType;
     return compareAscii(a.edgeId, b.edgeId);
   });
+}
+
+function assignCommonProse(
+  target: { summary?: Prose; clinical?: Prose; variations?: Prose },
+  source: CommonDetailsProse,
+): void {
+  if (source.summary !== undefined) target.summary = source.summary;
+  if (source.clinical !== undefined) target.clinical = source.clinical;
+  if (source.variations !== undefined) target.variations = source.variations;
 }
 
 /**
@@ -94,35 +104,70 @@ export function resolveDescription(
     return base;
   }
 
+  const common: { summary?: Prose; clinical?: Prose; variations?: Prose } = {};
+  const summary = override.summary ?? base.summary;
+  const clinical = override.clinical ?? base.clinical;
+  const variations = override.variations ?? base.variations;
+  if (summary !== undefined) common.summary = summary;
+  if (clinical !== undefined) common.clinical = clinical;
+  if (variations !== undefined) common.variations = variations;
+
   if (base.kind === 'nerve' && override.kind === 'nerve') {
-    const summary = override.summary ?? base.summary;
     const course = override.course ?? base.course;
     const sensory = override.sensory ?? base.sensory;
-    const result: { kind: 'nerve'; summary?: Prose; course?: Prose; sensory?: Prose } = {
-      kind: 'nerve',
-    };
-    if (summary !== undefined) result.summary = summary;
+    const result: {
+      kind: 'nerve';
+      summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      course?: Prose;
+      sensory?: Prose;
+    } = { kind: 'nerve', ...common };
     if (course !== undefined) result.course = course;
     if (sensory !== undefined) result.sensory = sensory;
     return result;
   }
 
+  if (base.kind === 'artery' && override.kind === 'artery') {
+    const course = override.course ?? base.course;
+    const result: {
+      kind: 'artery';
+      summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      course?: Prose;
+    } = { kind: 'artery', ...common };
+    if (course !== undefined) result.course = course;
+    return result;
+  }
+
+  if (base.kind === 'vein' && override.kind === 'vein') {
+    const course = override.course ?? base.course;
+    const result: {
+      kind: 'vein';
+      summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      course?: Prose;
+    } = { kind: 'vein', ...common };
+    if (course !== undefined) result.course = course;
+    return result;
+  }
+
   if (base.kind === 'muscle' && override.kind === 'muscle') {
-    const summary = override.summary ?? base.summary;
     const action = override.action ?? base.action;
-    const result: { kind: 'muscle'; summary?: Prose; action?: Prose } = {
-      kind: 'muscle',
-    };
-    if (summary !== undefined) result.summary = summary;
+    const result: {
+      kind: 'muscle';
+      summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      action?: Prose;
+    } = { kind: 'muscle', ...common };
     if (action !== undefined) result.action = action;
     return result;
   }
 
-  const summary = override.summary ?? base.summary;
-  if (summary !== undefined) {
-    return { kind: base.kind, summary } as Description;
-  }
-  return { kind: base.kind } as Description;
+  return { kind: base.kind, ...common } as Description;
 }
 
 function getKindOfStructure(structureId: Id, index: AtlasIndex): Description['kind'] | null {
@@ -180,14 +225,16 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     const result: {
       kind: 'nerve';
       summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
       origin?: Links;
       course?: Prose;
       branches?: Links;
       motor?: Links;
       sensory?: Prose;
     } = { kind: 'nerve' };
+    assignCommonProse(result, description);
 
-    if (description.summary !== undefined) result.summary = description.summary;
     if (origin.length > 0) result.origin = origin;
     if (description.course !== undefined) result.course = description.course;
     if (branches.length > 0) result.branches = branches;
@@ -202,11 +249,15 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     const result: {
       kind: 'artery';
       summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      course?: Prose;
       branches?: Links;
       supplies?: Links;
     } = { kind: 'artery' };
+    assignCommonProse(result, description);
 
-    if (description.summary !== undefined) result.summary = description.summary;
+    if (description.course !== undefined) result.course = description.course;
     if (branches.length > 0) result.branches = branches;
     if (supplies.length > 0) result.supplies = supplies;
     return result;
@@ -219,12 +270,16 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     const result: {
       kind: 'vein';
       summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      course?: Prose;
       drainsInto?: Links;
       tributaries?: Links;
       drains?: Links;
     } = { kind: 'vein' };
+    assignCommonProse(result, description);
 
-    if (description.summary !== undefined) result.summary = description.summary;
+    if (description.course !== undefined) result.course = description.course;
     if (drainsInto.length > 0) result.drainsInto = drainsInto;
     if (tributaries.length > 0) result.tributaries = tributaries;
     if (drains.length > 0) result.drains = drains;
@@ -240,6 +295,8 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     const result: {
       kind: 'muscle';
       summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
       origin?: Links;
       insertion?: Links;
       innervation?: Links;
@@ -247,8 +304,8 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
       venousDrainage?: Links;
       action?: Prose;
     } = { kind: 'muscle' };
+    assignCommonProse(result, description);
 
-    if (description.summary !== undefined) result.summary = description.summary;
     if (origin.length > 0) result.origin = origin;
     if (insertion.length > 0) result.insertion = insertion;
     if (innervation.length > 0) result.innervation = innervation;
@@ -263,10 +320,12 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     const result: {
       kind: 'bone';
       summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
       articulations?: Links;
     } = { kind: 'bone' };
+    assignCommonProse(result, description);
 
-    if (description.summary !== undefined) result.summary = description.summary;
     if (articulations.length > 0) result.articulations = articulations;
     return result;
   }
@@ -276,10 +335,12 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     const result: {
       kind: 'tendon' | 'ligament';
       summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
       attachments?: Links;
     } = { kind: description.kind };
+    assignCommonProse(result, description);
 
-    if (description.summary !== undefined) result.summary = description.summary;
     if (attachments.length > 0) result.attachments = attachments;
     return result;
   }
@@ -287,7 +348,9 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
   const result: {
     kind: 'joint' | 'organ' | 'lymphatic' | 'skin' | 'other';
     summary?: Prose;
+    clinical?: Prose;
+    variations?: Prose;
   } = { kind: description.kind };
-  if (description.summary !== undefined) result.summary = description.summary;
+  assignCommonProse(result, description);
   return result;
 }

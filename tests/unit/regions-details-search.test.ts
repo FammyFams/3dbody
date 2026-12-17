@@ -3,9 +3,11 @@ import {
   buildAtlasIndex,
   getStructureDetails,
   normalizeSearchText,
+  ReferenceCollector,
   searchStructures,
   type AtlasData,
 } from '@/lib/anatomy/index';
+import { createAtlasStore } from '@/state/atlas';
 import syntheticAtlasJson from '../fixtures/synthetic-atlas.json';
 
 function getIndex() {
@@ -159,6 +161,114 @@ describe('panel details projections (details.ts)', () => {
     if (tendonA?.kind === 'tendon') {
       expect(tendonA.attachments?.map((l) => l.structureId)).toEqual(['test_bone_b_right']);
     }
+  });
+
+  it('projects clinical, variations, and vascular course prose with structure overrides', () => {
+    const raw = structuredClone(syntheticAtlasJson) as unknown as {
+      concepts: { id: string; description: Record<string, unknown> }[];
+      structures: { id: string; descriptionOverride?: Record<string, unknown> }[];
+    };
+    const claim = (value: string, locator = 'Sec 9') => [
+      { value, sources: [{ sourceId: 'test_source_primary', locator }] },
+    ];
+
+    const arteryConcept = raw.concepts.find((c) => c.id === 'test_artery_a')!;
+    arteryConcept.description['course'] = claim('Concept arterial course.');
+    arteryConcept.description['clinical'] = claim('Concept arterial clinical.');
+    arteryConcept.description['variations'] = claim('Concept arterial variation.');
+
+    const arteryStructure = raw.structures.find((s) => s.id === 'test_artery_a_right')!;
+    arteryStructure.descriptionOverride = {
+      kind: 'artery',
+      clinical: claim('Right-side arterial clinical override.'),
+    };
+
+    const veinConcept = raw.concepts.find((c) => c.id === 'test_vein_a')!;
+    veinConcept.description['course'] = claim('Concept venous course.');
+    veinConcept.description['variations'] = claim('Concept venous variation.');
+
+    const boneConcept = raw.concepts.find((c) => c.id === 'test_bone_a')!;
+    boneConcept.description['clinical'] = claim('Bone fracture note.');
+
+    const index = buildAtlasIndex(raw as unknown as AtlasData);
+
+    const arteryDetails = getStructureDetails('test_artery_a_right', index);
+    expect(arteryDetails?.kind).toBe('artery');
+    if (arteryDetails?.kind === 'artery') {
+      expect(arteryDetails.course?.[0]?.value).toBe('Concept arterial course.');
+      expect(arteryDetails.clinical?.[0]?.value).toBe('Right-side arterial clinical override.');
+      expect(arteryDetails.variations?.[0]?.value).toBe('Concept arterial variation.');
+    }
+
+    const veinDetails = getStructureDetails('test_vein_a_right', index);
+    expect(veinDetails?.kind).toBe('vein');
+    if (veinDetails?.kind === 'vein') {
+      expect(veinDetails.course?.[0]?.value).toBe('Concept venous course.');
+      expect(veinDetails.variations?.[0]?.value).toBe('Concept venous variation.');
+      expect('clinical' in veinDetails).toBe(false);
+    }
+
+    const boneDetails = getStructureDetails('test_bone_a_right', index);
+    expect(boneDetails?.kind).toBe('bone');
+    if (boneDetails?.kind === 'bone') {
+      expect(boneDetails.clinical?.[0]?.value).toBe('Bone fracture note.');
+      expect('variations' in boneDetails).toBe(false);
+    }
+  });
+});
+
+describe('grouped reference collector (references.ts)', () => {
+  it('groups citations by sourceId with one bibliography number per source and distinct locators', () => {
+    const index = getIndex();
+    const collector = new ReferenceCollector(index.sourcesById);
+
+    const c1 = collector.addRefs([
+      { sourceId: 'test_source_primary', locator: 'Section 1.1' },
+    ]);
+    const c2 = collector.addRefs([
+      { sourceId: 'test_source_secondary', locator: 'Row 1' },
+      { sourceId: 'test_source_primary', locator: 'Section 1.2' },
+    ]);
+    const c3 = collector.addRefs([
+      { sourceId: 'test_source_primary', locator: 'Section 1.1' },
+      { sourceId: 'test_source_primary', locator: 'Section 1.3' },
+    ]);
+
+    expect(c1).toEqual([1]);
+    expect(c2).toEqual([2, 1]);
+    expect(c3).toEqual([1]);
+
+    const refs = collector.getAll();
+    expect(refs).toHaveLength(2);
+    expect(refs[0]).toMatchObject({
+      number: 1,
+      sourceId: 'test_source_primary',
+      locators: ['Section 1.1', 'Section 1.2', 'Section 1.3'],
+    });
+    expect(refs[1]).toMatchObject({
+      number: 2,
+      sourceId: 'test_source_secondary',
+      locators: ['Row 1'],
+    });
+  });
+});
+
+describe('text_only structures support', () => {
+  it('indexes text_only structures in search and allows selecting them in the store', () => {
+    const index = getIndex();
+    const textOnly = index.structuresById.get('test_artery_a_right');
+    expect(textOnly?.geometry).toBe('text_only');
+
+    const hits = searchStructures(index.searchIndex, 'Synthetic Artery Alpha');
+    expect(hits.some((h) => h.structureId === 'test_artery_a_right')).toBe(true);
+
+    const store = createAtlasStore(index);
+    store.getState().select('test_artery_a_right');
+    expect(store.getState().selectedId).toBe('test_artery_a_right');
+    expect(store.getState().activeSystemIds).toContain('arterial');
+
+    const details = getStructureDetails('test_artery_a_right', index);
+    expect(details?.kind).toBe('artery');
   });
 });
 

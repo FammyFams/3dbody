@@ -89,6 +89,7 @@ const RELATIONSHIP_KEYS = new Set([
   'from',
   'to',
   'crossesMidline',
+  'note',
   'sources',
   'verification',
 ]);
@@ -127,12 +128,15 @@ const VERIFICATION_KEYS_BY_STATUS: Readonly<Record<string, ReadonlySet<string>>>
 
 function descriptionKeysForKind(kind: Kind): ReadonlySet<string> {
   if (kind === 'nerve') {
-    return new Set(['kind', 'summary', 'course', 'sensory']);
+    return new Set(['kind', 'summary', 'course', 'sensory', 'clinical', 'variations']);
+  }
+  if (kind === 'artery' || kind === 'vein') {
+    return new Set(['kind', 'summary', 'course', 'clinical', 'variations']);
   }
   if (kind === 'muscle') {
-    return new Set(['kind', 'summary', 'action']);
+    return new Set(['kind', 'summary', 'action', 'clinical', 'variations']);
   }
-  return new Set(['kind', 'summary']);
+  return new Set(['kind', 'summary', 'clinical', 'variations']);
 }
 
 function isPlainObject(value: unknown): value is Record<string, unknown> {
@@ -446,12 +450,22 @@ function validateDescription(
   if ('summary' in value) {
     validateProse(value['summary'], file, recordId, `${field}.summary`, sourceIds, issues);
   }
+  if ('clinical' in value) {
+    validateProse(value['clinical'], file, recordId, `${field}.clinical`, sourceIds, issues);
+  }
+  if ('variations' in value) {
+    validateProse(value['variations'], file, recordId, `${field}.variations`, sourceIds, issues);
+  }
   if (kind === 'nerve') {
     if ('course' in value) {
       validateProse(value['course'], file, recordId, `${field}.course`, sourceIds, issues);
     }
     if ('sensory' in value) {
       validateProse(value['sensory'], file, recordId, `${field}.sensory`, sourceIds, issues);
+    }
+  } else if (kind === 'artery' || kind === 'vein') {
+    if ('course' in value) {
+      validateProse(value['course'], file, recordId, `${field}.course`, sourceIds, issues);
     }
   } else if (kind === 'muscle') {
     if ('action' in value) {
@@ -1539,6 +1553,15 @@ export function validateAtlas(data: unknown): ValidationIssue[] {
             });
           }
         }
+      }
+
+      if ('note' in rec && (typeof rec['note'] !== 'string' || rec['note'].trim() === '' || rec['note'].length > 200)) {
+        issues.push({
+          file: 'relationships.json',
+          recordId,
+          field: 'note',
+          reason: 'note must be a non-empty string of at most 200 characters when present',
+        });
       }
 
       let crossesMidline = false;

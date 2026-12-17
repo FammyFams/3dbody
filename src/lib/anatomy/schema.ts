@@ -87,8 +87,8 @@ export type Prose = Many<Claim<string>>;
 
 export type TextByKind = {
   nerve: { readonly course?: Prose; readonly sensory?: Prose };
-  artery: Record<never, never>;
-  vein: Record<never, never>;
+  artery: { readonly course?: Prose };
+  vein: { readonly course?: Prose };
   muscle: { readonly action?: Prose };
   bone: Record<never, never>;
   tendon: Record<never, never>;
@@ -101,7 +101,12 @@ export type TextByKind = {
 };
 
 export type Description = {
-  [K in Kind]: { readonly kind: K; readonly summary?: Prose } & TextByKind[K];
+  [K in Kind]: {
+    readonly kind: K;
+    readonly summary?: Prose;
+    readonly clinical?: Prose;
+    readonly variations?: Prose;
+  } & TextByKind[K];
 }[Kind];
 
 export interface Concept {
@@ -163,6 +168,8 @@ export interface Relationship {
   readonly from: Id;
   readonly to: Id;
   readonly crossesMidline?: boolean;
+  /** Short scope qualifier covered by the edge sources, e.g. "lateral half (digits 2-3)". */
+  readonly note?: string;
   readonly sources: Many<SourceRef>;
   readonly verification: Verification;
 }

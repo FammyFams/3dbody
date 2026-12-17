@@ -4,14 +4,13 @@ import {
   formatNodeLabel,
   formatVerificationLabel,
   getStructureDetails,
+  ReferenceCollector,
   type AnatomicalStructure,
   type Details,
   type Id,
   type Links,
   type Prose,
   type Side,
-  type Source,
-  type SourceRef,
   type SystemDef,
 } from '@/lib/anatomy/index';
 import { assetUrl } from '@/lib/paths';
@@ -37,37 +36,7 @@ function formatSide(side: Side): string {
   }
 }
 
-interface IndexedRef {
-  readonly number: number;
-  readonly sourceId: Id;
-  readonly locator: string;
-  readonly source: Source | undefined;
-}
-
-const refKeyToNumber = new Map<string, number>();
-const allRefs: IndexedRef[] = [];
-
-function registerRefs(refs: readonly SourceRef[]): readonly number[] {
-  const nums: number[] = [];
-  for (const ref of refs) {
-    const key = `${ref.sourceId}::${ref.locator}`;
-    let num = refKeyToNumber.get(key);
-    if (num === undefined) {
-      num = allRefs.length + 1;
-      refKeyToNumber.set(key, num);
-      allRefs.push({
-        number: num,
-        sourceId: ref.sourceId,
-        locator: ref.locator,
-        source: index.sourcesById.get(ref.sourceId),
-      });
-    }
-    if (!nums.includes(num)) {
-      nums.push(num);
-    }
-  }
-  return nums;
-}
+const referenceCollector = new ReferenceCollector(index.sourcesById);
 
 interface ProseBlock {
   readonly heading: string;
@@ -81,6 +50,7 @@ interface LinkBlock {
     readonly label: string;
     readonly relationLabel: string;
     readonly showRelation: boolean;
+    readonly note: string | undefined;
     readonly refs: readonly number[];
   }[];
 }
@@ -93,8 +63,9 @@ interface StructureRenderModel {
   readonly systems: readonly SystemDef[];
   readonly verificationLabel: string;
   readonly fma: { readonly value: string; readonly refs: readonly number[] } | undefined;
-  readonly proseBlocks: readonly ProseBlock[];
+  readonly leadingProseBlocks: readonly ProseBlock[];
   readonly linkBlocks: readonly LinkBlock[];
+  readonly trailingProseBlocks: readonly ProseBlock[];
   readonly hasSourcedDetails: boolean;
   readonly atlasLink: string;
 }
@@ -103,12 +74,13 @@ function buildStructureModel(structure: AnatomicalStructure): StructureRenderMod
   const concept = index.conceptsById.get(structure.conceptId);
   const details: Details | null = getStructureDetails(structure.id, index);
 
-  const proseBlocks: ProseBlock[] = [];
-  const pushProse = (heading: string, prose: Prose | undefined) => {
+  const leadingProseBlocks: ProseBlock[] = [];
+  const trailingProseBlocks: ProseBlock[] = [];
+  const pushProse = (target: ProseBlock[], heading: string, prose: Prose | undefined) => {
     if (!prose) return;
-    proseBlocks.push({
+    target.push({
       heading,
-      claims: prose.map((c) => ({ value: c.value, refs: registerRefs(c.sources) })),
+      claims: prose.map((c) => ({ value: c.value, refs: referenceCollector.addRefs(c.sources) })),
     });
   };
 
@@ -124,37 +96,40 @@ function buildStructureModel(structure: AnatomicalStructure): StructureRenderMod
           label: formatNodeLabel(link.structureId, index),
           relationLabel: link.relationLabel,
           showRelation,
-          refs: rel ? registerRefs(rel.sources) : [],
+          note: rel?.note,
+          refs: rel ? referenceCollector.addRefs(rel.sources) : [],
         };
       }),
     });
   };
 
   const fma = structure.fma
-    ? { value: structure.fma.value, refs: registerRefs(structure.fma.sources) }
+    ? { value: structure.fma.value, refs: referenceCollector.addRefs(structure.fma.sources) }
     : undefined;
 
   if (details) {
-    pushProse('Summary', details.summary);
+    pushProse(leadingProseBlocks, 'Summary', details.summary);
     switch (details.kind) {
       case 'nerve':
-        pushProse('Course', details.course);
-        pushProse('Sensory territory', details.sensory);
+        pushProse(leadingProseBlocks, 'Course', details.course);
+        pushProse(leadingProseBlocks, 'Sensory territory', details.sensory);
         pushLinks('Origin', details.origin, true);
         pushLinks('Branches', details.branches);
         pushLinks('Innervates (motor)', details.motor);
         break;
       case 'artery':
+        pushProse(leadingProseBlocks, 'Course', details.course);
         pushLinks('Branches', details.branches);
         pushLinks('Supplies', details.supplies);
         break;
       case 'vein':
+        pushProse(leadingProseBlocks, 'Course', details.course);
         pushLinks('Drains into', details.drainsInto);
         pushLinks('Tributaries', details.tributaries);
         pushLinks('Drains', details.drains);
         break;
       case 'muscle':
-        pushProse('Action', details.action);
+        pushProse(leadingProseBlocks, 'Action', details.action);
         pushLinks('Origin', details.origin);
         pushLinks('Insertion', details.insertion);
         pushLinks('Innervated by', details.innervation);
@@ -171,12 +146,14 @@ function buildStructureModel(structure: AnatomicalStructure): StructureRenderMod
       default:
         break;
     }
+    pushProse(trailingProseBlocks, 'Clinical significance', details.clinical);
+    pushProse(trailingProseBlocks, 'Variations', details.variations);
   }
 
   if (concept) {
-    registerRefs(concept.name.sources);
+    referenceCollector.addRefs(concept.name.sources);
   }
-  registerRefs(structure.sources);
+  referenceCollector.addRefs(structure.sources);
 
   const systems = structure.systems
     .map((sysId) => index.systemsById.get(sysId))
@@ -190,9 +167,11 @@ function buildStructureModel(structure: AnatomicalStructure): StructureRenderMod
     systems,
     verificationLabel: formatVerificationLabel(structure.verification),
     fma,
-    proseBlocks,
+    leadingProseBlocks,
     linkBlocks,
-    hasSourcedDetails: proseBlocks.length > 0 || linkBlocks.length > 0,
+    trailingProseBlocks,
+    hasSourcedDetails:
+      leadingProseBlocks.length > 0 || linkBlocks.length > 0 || trailingProseBlocks.length > 0,
     atlasLink: `${atlasHref}?structure=${encodeURIComponent(structure.id)}`,
   };
 }
@@ -283,6 +262,7 @@ if (unplacedStructures.length > 0) {
   });
 }
 
+const allRefs = referenceCollector.getAll();
 const totalPublishedStructures = index.structures.length;
 ---
 
@@ -394,11 +374,17 @@ const totalPublishedStructures = index.structures.length;
                       ) : null}
                     </dl>
 
+                    {item.structure.geometry === 'text_only' ? (
+                      <p class="browse-text-only-note">
+                        No 3D model available for this structure.
+                      </p>
+                    ) : null}
+
                     {!item.hasSourcedDetails ? (
                       <p class="doc-empty">No sourced information yet for this structure.</p>
                     ) : (
                       <>
-                        {item.proseBlocks.map((block) => (
+                        {item.leadingProseBlocks.map((block) => (
                           <div class="browse-detail-block">
                             <h5>{block.heading}</h5>
                             <ul class="doc-list">
@@ -424,7 +410,26 @@ const totalPublishedStructures = index.structures.length;
                                 <li>
                                   {link.showRelation ? `${link.relationLabel}: ` : ''}
                                   <a href={`#${link.structureId}`}>{link.label}</a>
+                                  {link.note ? ` (${link.note})` : ''}
                                   {link.refs.map((n) => (
+                                    <a class="browse-cite" href={`#browse-ref-${n}`}>
+                                      [{n}]
+                                    </a>
+                                  ))}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+
+                        {item.trailingProseBlocks.map((block) => (
+                          <div class="browse-detail-block">
+                            <h5>{block.heading}</h5>
+                            <ul class="doc-list">
+                              {block.claims.map((claim) => (
+                                <li>
+                                  {claim.value}
+                                  {claim.refs.map((n) => (
                                     <a class="browse-cite" href={`#browse-ref-${n}`}>
                                       [{n}]
                                     </a>
@@ -449,27 +454,35 @@ const totalPublishedStructures = index.structures.length;
             <ol class="browse-ref-list">
               {allRefs.map((ref) => (
                 <li id={`browse-ref-${ref.number}`} class="browse-ref-item">
-                  {ref.source ? (
-                    <>
-                      <strong>
-                        {ref.source.url ? (
-                          <a href={ref.source.url} rel="noopener noreferrer">
-                            {ref.source.title}
-                          </a>
-                        ) : (
-                          ref.source.title
-                        )}
-                      </strong>
-                      {' — '}
-                      {ref.source.author}
-                      {ref.source.version ? ` (${ref.source.version})` : ''}
-                      {ref.source.doi ? `, DOI: ${ref.source.doi}` : ''}
-                      {ref.source.isbn ? `, ISBN: ${ref.source.isbn}` : ''}
-                      {`. Locator: ${ref.locator}.`}
-                    </>
-                  ) : (
-                    `${ref.sourceId} — ${ref.locator}`
-                  )}
+                  <div class="browse-ref-source">
+                    {ref.source ? (
+                      <>
+                        <strong>
+                          {ref.source.url ? (
+                            <a href={ref.source.url} rel="noopener noreferrer">
+                              {ref.source.title}
+                            </a>
+                          ) : (
+                            ref.source.title
+                          )}
+                        </strong>
+                        {' — '}
+                        {ref.source.author}
+                        {ref.source.version ? ` (${ref.source.version})` : ''}
+                        {ref.source.doi ? `, DOI: ${ref.source.doi}` : ''}
+                        {ref.source.isbn ? `, ISBN: ${ref.source.isbn}` : ''}
+                      </>
+                    ) : (
+                      ref.sourceId
+                    )}
+                  </div>
+                  {ref.locators.length > 0 ? (
+                    <ul class="browse-ref-locators">
+                      {ref.locators.map((locator) => (
+                        <li>{locator}</li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </li>
               ))}
             </ol>

@@ -1,5 +1,13 @@
-import type { Vec3 } from '@/lib/anatomy/schema';
+import type { GeometryMode, Vec3 } from '@/lib/anatomy/schema';
 import { MODEL_FRAME, VIEW_PRESET_DIRECTIONS, type CameraViewPreset } from './frame';
+
+/**
+ * Returns true when selecting a structure should animate the camera to frame its mesh.
+ * Text-only structures open details without camera motion.
+ */
+export function shouldFocusStructureOnSelect(geometry: GeometryMode | undefined): boolean {
+  return geometry === 'bound';
+}
 
 /** Margin multiplier from architecture §5: `1.15 * radius / sin(min(v, h))`. */
 export const FOCUS_PADDING_FACTOR = 1.15;

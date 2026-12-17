@@ -1,208 +1,248 @@
 import { expect, test } from '@playwright/test';
+import { setupIsolatedPage, waitForViewportReady } from './helpers';
 
-test.describe('3D Body application shell', () => {
-  test('renders toolbar, sidebar controls, honest empty states, browse/credits/about navigation, and mobile mutual exclusion', async ({
+test.describe('3D Body shell, deep links, search, browse, and mobile layout', () => {
+  test('deep link region persists across system switches and left/right regions separate sides', async ({
     page,
   }, testInfo) => {
-    const consoleErrors: string[] = [];
-    const pageErrors: string[] = [];
+    test.skip(testInfo.project.name.includes('mobile'), 'Desktop sidebar flow');
+    const tracker = await setupIsolatedPage(page);
 
-    page.on('console', (msg) => {
-      if (msg.type() === 'error') {
-        consoleErrors.push(msg.text());
-      }
+    await page.goto('/3dbody/?region=forearm_right&systems=nervous,skeletal', {
+      waitUntil: 'networkidle',
     });
-    page.on('pageerror', (err) => {
-      pageErrors.push(err.message);
+    await waitForViewportReady(page);
+
+    const leftNav = page.getByRole('complementary', { name: 'Atlas navigation' });
+    const rightDetails = page.getByRole('complementary', { name: 'Structure details' });
+
+    // Region details show Right Forearm with Median nerve (right) and Radius (right)
+    await expect(rightDetails.getByRole('heading', { name: 'Right Forearm', level: 3 })).toBeVisible();
+    await expect(rightDetails.getByRole('button', { name: 'Median nerve (right)' })).toBeVisible();
+    await expect(rightDetails.getByRole('button', { name: 'Radius (right)' })).toBeVisible();
+
+    // Switch to Arterial (enable Arterial, disable Nervous & Skeletal) -> Right Forearm persists and lists Radial artery (right)
+    await leftNav.getByRole('checkbox', { name: 'Arterial' }).check();
+    await leftNav.getByRole('checkbox', { name: 'Nervous' }).uncheck();
+    await leftNav.getByRole('checkbox', { name: 'Skeletal' }).uncheck();
+
+    await expect(page).toHaveURL(/region=forearm_right/);
+    await expect(rightDetails.getByRole('heading', { name: 'Right Forearm', level: 3 })).toBeVisible();
+    await expect(rightDetails.getByRole('button', { name: 'Radial artery (right)' })).toBeVisible();
+
+    // Switch to Venous -> Right Forearm persists and lists Cephalic vein (right)
+    await leftNav.getByRole('checkbox', { name: 'Venous' }).check();
+    await leftNav.getByRole('checkbox', { name: 'Arterial' }).uncheck();
+
+    await expect(page).toHaveURL(/region=forearm_right/);
+    await expect(rightDetails.getByRole('heading', { name: 'Right Forearm', level: 3 })).toBeVisible();
+    await expect(rightDetails.getByRole('button', { name: 'Cephalic vein (right)' })).toBeVisible();
+
+    // Left vs right: forearm_left lists (left) structures only
+    await page.goto('/3dbody/?region=forearm_left&systems=nervous,skeletal,arterial,venous', {
+      waitUntil: 'networkidle',
     });
+    await waitForViewportReady(page);
+
+    await expect(rightDetails.getByRole('heading', { name: 'Left Forearm', level: 3 })).toBeVisible();
+    const regionButtons = await rightDetails.locator('.details-structure-btn').allTextContents();
+    expect(regionButtons.length).toBeGreaterThan(5);
+    for (const label of regionButtons) {
+      expect(label, `Expected only (left) structures in forearm_left, got "${label}"`).toContain(
+        '(left)',
+      );
+      expect(label).not.toContain('(right)');
+    }
+
+    await page.screenshot({
+      path: 'test-results/desktop-forearm-left.png',
+      fullPage: false,
+    });
+
+    tracker.assertClean();
+  });
+
+  test('search selects Median nerve (right) and Radial artery (right) with grouped references and back/forward history', async ({
+    page,
+  }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Desktop search flow');
+    const tracker = await setupIsolatedPage(page);
 
     await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
 
-    // Toolbar is visible with application title
     const toolbar = page.getByRole('banner');
-    await expect(toolbar).toBeVisible();
-    await expect(toolbar.getByRole('heading', { name: '3D Body', level: 1 })).toBeVisible();
+    const rightDetails = page.getByRole('complementary', { name: 'Structure details' });
+    const searchInput = toolbar.getByRole('combobox', { name: 'Search anatomical structures' });
 
-    // Either the WebGL canvas or the accessible WebGL fallback must be present
-    const canvas = page.locator('main canvas');
-    const fallbackHeading = page.getByRole('heading', { name: 'WebGL is unavailable' });
-    await expect(canvas.or(fallbackHeading)).toBeVisible();
+    // Search "median" -> choose "Median nerve" (Right)
+    await searchInput.fill('median');
+    await expect(searchInput).toHaveAttribute('aria-expanded', 'true');
+    const medianRightOption = page
+      .locator('[role="option"]')
+      .filter({ hasText: 'Median nerve' })
+      .filter({ hasText: 'Right' })
+      .first();
+    await expect(medianRightOption).toBeVisible();
+    await medianRightOption.click();
 
-    // Ensure no horizontal page overflow
+    await expect(page).toHaveURL(/structure=median_nerve_right/);
+    await expect(rightDetails.getByRole('heading', { name: 'Median nerve', level: 3 })).toBeVisible();
+    await expect(rightDetails.getByText('Source-checked by AI')).toBeVisible();
+    await expect(rightDetails.getByRole('heading', { name: 'References', level: 4 })).toBeVisible();
+    const medianRefCount = await rightDetails.locator('.details-ref-item').count();
+    expect(medianRefCount).toBeGreaterThan(0);
+
+    // Search "radial artery" -> choose "Radial artery" (Right) to verify FMA + grouped references
+    await searchInput.fill('radial artery');
+    const radialRightOption = page
+      .locator('[role="option"]')
+      .filter({ hasText: 'Radial artery' })
+      .filter({ hasText: 'Right' })
+      .first();
+    await expect(radialRightOption).toBeVisible();
+    await radialRightOption.click();
+
+    await expect(page).toHaveURL(/structure=radial_artery_right/);
+    await expect(rightDetails.getByRole('heading', { name: 'Radial artery', level: 3 })).toBeVisible();
+    await expect(rightDetails.getByText('Source-checked by AI')).toBeVisible();
+    await expect(rightDetails.locator('code', { hasText: /^FMA:\d+$/ })).toBeVisible();
+
+    // Grouped references: each source appears only once, with distinct locators listed beneath
+    const refTitles = await rightDetails.locator('.details-ref-title').allTextContents();
+    expect(refTitles.length).toBeGreaterThan(0);
+    expect(new Set(refTitles).size).toBe(refTitles.length);
+    const locatorItems = await rightDetails.locator('.details-ref-locators li').count();
+    expect(locatorItems).toBeGreaterThanOrEqual(refTitles.length);
+
+    // Browser Back restores Median nerve (right)
+    await page.goBack();
+    await expect(page).toHaveURL(/structure=median_nerve_right/);
+    await expect(rightDetails.getByRole('heading', { name: 'Median nerve', level: 3 })).toBeVisible();
+
+    // Browser Forward restores Radial artery (right)
+    await page.goForward();
+    await expect(page).toHaveURL(/structure=radial_artery_right/);
+    await expect(rightDetails.getByRole('heading', { name: 'Radial artery', level: 3 })).toBeVisible();
+
+    tracker.assertClean();
+  });
+
+  test('browse page lists real structures with anchors and works without JavaScript', async ({
+    browser,
+  }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Static no-JS check runs once on desktop');
+    const context = await browser.newContext({ javaScriptEnabled: false });
+    const page = await context.newPage();
+    const tracker = await setupIsolatedPage(page);
+
+    try {
+      await page.goto('/3dbody/browse/', { waitUntil: 'domcontentloaded' });
+
+      await expect(
+        page.getByRole('heading', { name: 'Text Anatomy Browser', level: 1 }),
+      ).toBeVisible();
+
+      // Lists real structures with unique anchors
+      const articles = page.locator('article.browse-structure');
+      const count = await articles.count();
+      expect(count).toBeGreaterThanOrEqual(160);
+
+      await expect(page.locator('#median_nerve_right')).toBeVisible();
+      await expect(page.locator('#radial_artery_right')).toBeVisible();
+      await expect(page.locator('#radius_right')).toBeVisible();
+
+      // Grouped references at bottom of page (each source appears once)
+      const refCount = await page.locator('.browse-ref-item').count();
+      expect(refCount).toBeGreaterThan(0);
+      expect(refCount).toBeLessThanOrEqual(10);
+
+      // Static navigation links to Credits and About also work without JS
+      await page.getByRole('navigation', { name: 'Site navigation' }).getByRole('link', { name: 'Credits' }).click();
+      await expect(page).toHaveURL(/\/3dbody\/credits\/?$/);
+      await expect(page.getByRole('heading', { name: /Credits & Licensing/i, level: 1 })).toBeVisible();
+      await expect(page.getByRole('table').first()).toBeVisible();
+
+      await page.getByRole('navigation', { name: 'Site navigation' }).getByRole('link', { name: 'About' }).click();
+      await expect(page).toHaveURL(/\/3dbody\/about\/?$/);
+      await expect(page.getByRole('heading', { name: 'Educational-Use Disclaimer', level: 2 })).toBeVisible();
+
+      tracker.assertClean();
+    } finally {
+      await context.close();
+    }
+  });
+
+  test('mobile (Pixel 7): bottom sheet opens on selection and drawer/sheet never overlap', async ({
+    page,
+  }, testInfo) => {
+    test.skip(!testInfo.project.name.includes('mobile'), 'Mobile Pixel 7 layout check');
+    const tracker = await setupIsolatedPage(page);
+
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+
     const hasHorizontalOverflow = await page.evaluate(
       () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
     );
     expect(hasHorizontalOverflow).toBe(false);
 
-    const isMobileProject = testInfo.project.name.includes('mobile');
+    const toolbar = page.getByRole('banner');
+    const systemsButton = toolbar.getByRole('button', { name: 'Systems' });
+    const sheetToggle = page.locator('.sheet-toggle');
+    const sheetBody = page.locator('#atlas-details-sheet-body');
+    const drawer = page.locator('#atlas-nav-drawer');
 
-    if (isMobileProject) {
-      // Mobile: drawer toggle and bottom sheet collapsed by default
-      const systemsButton = toolbar.getByRole('button', { name: 'Systems' });
-      await expect(systemsButton).toBeVisible();
-      await expect(systemsButton).toHaveAttribute('aria-expanded', 'false');
+    // Collapsed by default on clean load
+    await expect(systemsButton).toHaveAttribute('aria-expanded', 'false');
+    await expect(sheetToggle).toHaveAttribute('aria-expanded', 'false');
 
-      const sheetToggle = page.locator('.sheet-toggle');
-      await expect(sheetToggle).toBeVisible();
-      await expect(sheetToggle).toHaveAttribute('aria-expanded', 'false');
+    await page.screenshot({
+      path: 'test-results/mobile-overview.png',
+      fullPage: false,
+    });
 
-      await page.screenshot({
-        path: 'test-results/shell-mobile.png',
-        fullPage: false,
-      });
+    // Open Systems drawer and select a structure via mobile search -> drawer closes, bottom sheet opens
+    await systemsButton.click();
+    await expect(systemsButton).toHaveAttribute('aria-expanded', 'true');
+    await expect(sheetToggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(sheetBody).toBeHidden();
 
-      // Open bottom sheet first, then open Systems drawer -> bottom sheet must close (mutually exclusive)
-      await sheetToggle.click();
-      await expect(sheetToggle).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.locator('#atlas-details-sheet-body')).toBeVisible();
+    await page.screenshot({
+      path: 'test-results/mobile-drawer-open.png',
+      fullPage: false,
+      animations: 'disabled',
+    });
 
-      await page.screenshot({
-        path: 'test-results/shell-mobile-sheet-open.png',
-        fullPage: false,
-      });
+    const mobileSearch = page.locator('#atlas-mobile-search-input');
+    await mobileSearch.fill('radial artery');
+    const radialOption = page
+      .locator('[role="option"]')
+      .filter({ hasText: 'Radial artery' })
+      .filter({ hasText: 'Right' })
+      .first();
+    await expect(radialOption).toBeVisible();
+    await radialOption.click();
 
-      await systemsButton.click();
-      await expect(systemsButton).toHaveAttribute('aria-expanded', 'true');
-      await expect(sheetToggle).toHaveAttribute('aria-expanded', 'false');
-      await expect(page.locator('#atlas-details-sheet-body')).toBeHidden();
-      await expect(page.getByRole('heading', { name: 'Systems', level: 2 })).toBeVisible();
+    // Selection opens bottom sheet and closes Systems drawer (no overlap)
+    await expect(sheetToggle).toHaveAttribute('aria-expanded', 'true');
+    await expect(sheetBody).toBeVisible();
+    await expect(systemsButton).toHaveAttribute('aria-expanded', 'false');
+    await expect(sheetBody.getByRole('heading', { name: 'Radial artery', level: 3 })).toBeVisible();
+    await expect(drawer).toHaveAttribute('aria-hidden', 'true');
 
-      // Verify keyboard search combobox inside mobile drawer on empty index
-      const mobileSearch = page.locator('#atlas-mobile-search-input');
-      await mobileSearch.fill('median');
-      await expect(mobileSearch).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.getByText('No anatomical structures are indexed yet.')).toBeVisible();
-      // First Escape closes the listbox without dismissing the drawer
-      await mobileSearch.press('Escape');
-      await expect(mobileSearch).toHaveAttribute('aria-expanded', 'false');
-      await expect(systemsButton).toHaveAttribute('aria-expanded', 'true');
-      // Second Escape clears the search query
-      await mobileSearch.press('Escape');
-      await expect(mobileSearch).toHaveValue('');
+    await page.waitForTimeout(700);
+    await page.screenshot({
+      path: 'test-results/mobile-selection-sheet.png',
+      fullPage: false,
+    });
 
-      await page.screenshot({
-        path: 'test-results/shell-mobile-drawer-open.png',
-        fullPage: false,
-        animations: 'disabled',
-      });
+    // Opening Systems drawer again closes the bottom sheet strictly
+    await systemsButton.click();
+    await expect(systemsButton).toHaveAttribute('aria-expanded', 'true');
+    await expect(sheetToggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(sheetBody).toBeHidden();
 
-      // Browse link inside mobile drawer footer
-      const mobileBrowseLink = page.locator('#atlas-nav-drawer').getByRole('link', { name: 'Browse' });
-      await expect(mobileBrowseLink).toBeVisible();
-
-      // Next Escape dismisses the mobile drawer cleanly
-      await page.keyboard.press('Escape');
-      await expect(systemsButton).toHaveAttribute('aria-expanded', 'false');
-    } else {
-      // Desktop: view buttons, labels/pick-region toggles, search combobox, sidebar controls
-      await expect(toolbar.getByRole('button', { name: 'Front view' })).toBeVisible();
-      await expect(toolbar.getByRole('button', { name: 'Back view' })).toBeVisible();
-      await expect(toolbar.getByRole('button', { name: 'Left lateral view' })).toBeVisible();
-      await expect(toolbar.getByRole('button', { name: 'Right lateral view' })).toBeVisible();
-      await expect(toolbar.getByRole('button', { name: 'Reset 3D camera view' })).toBeVisible();
-
-      const labelsToggle = toolbar.getByRole('button', { name: 'Labels' });
-      await expect(labelsToggle).toHaveAttribute('aria-pressed', 'true');
-      await labelsToggle.click();
-      await expect(labelsToggle).toHaveAttribute('aria-pressed', 'false');
-
-      const regionPickToggle = toolbar.getByRole('button', { name: 'Pick region' });
-      await expect(regionPickToggle).toHaveAttribute('aria-pressed', 'false');
-      await regionPickToggle.click();
-      await expect(regionPickToggle).toHaveAttribute('aria-pressed', 'true');
-      await regionPickToggle.click();
-      await expect(regionPickToggle).toHaveAttribute('aria-pressed', 'false');
-
-      // Keyboard search combobox works cleanly on empty index
-      const searchInput = toolbar.getByRole('combobox', { name: 'Search anatomical structures' });
-      await expect(searchInput).toBeVisible();
-      await searchInput.fill('median');
-      await expect(searchInput).toHaveAttribute('aria-expanded', 'true');
-      await expect(page.getByText('No anatomical structures are indexed yet.')).toBeVisible();
-      await searchInput.press('Escape');
-      await expect(searchInput).toHaveAttribute('aria-expanded', 'false');
-      await searchInput.press('Escape');
-      await expect(searchInput).toHaveValue('');
-
-      // Left sidebar: real Systems checkboxes + unavailable systems without checkboxes + honest empty Regions + Tools
-      const leftNav = page.getByRole('complementary', { name: 'Atlas navigation' });
-      await expect(leftNav).toBeVisible();
-      await expect(leftNav.getByRole('heading', { name: 'Systems', level: 2 })).toBeVisible();
-      await expect(leftNav.getByRole('checkbox', { name: 'Nervous' })).toBeChecked();
-      await expect(leftNav.getByRole('checkbox', { name: 'Arterial' })).not.toBeChecked();
-      await expect(leftNav.getByRole('heading', { name: 'Not yet available', level: 3 })).toBeVisible();
-      await expect(leftNav.getByRole('checkbox', { name: 'Lymphatic' })).toHaveCount(0);
-
-      // Regions honest empty state
-      await expect(leftNav.getByRole('heading', { name: 'Regions', level: 2 })).toBeVisible();
-      await expect(leftNav.getByText('No regions indexed yet.')).toBeVisible();
-
-      // Tools controls present and appropriately enabled/disabled
-      await expect(leftNav.getByRole('heading', { name: 'Tools', level: 2 })).toBeVisible();
-      await expect(leftNav.getByRole('radio', { name: 'Direct' })).toBeChecked();
-      await expect(leftNav.getByRole('button', { name: 'Hide selected' })).toBeDisabled();
-      await expect(leftNav.getByRole('button', { name: 'Isolate selected' })).toBeDisabled();
-      await expect(leftNav.getByRole('button', { name: 'Restore all' })).toBeDisabled();
-
-      // Right details panel honest empty state
-      const rightDetails = page.getByRole('complementary', { name: 'Structure details' });
-      await expect(rightDetails).toBeVisible();
-      await expect(rightDetails.getByText('Select a structure or region')).toBeVisible();
-
-      await page.screenshot({
-        path: 'test-results/shell-desktop.png',
-        fullPage: false,
-      });
-
-      // Verify dark theme toggle and capture dark screenshot
-      const themeButton = toolbar.getByRole('button', { name: /Switch to (dark|light) theme/i });
-      await themeButton.click();
-      await page.screenshot({
-        path: 'test-results/shell-desktop-dark.png',
-        fullPage: false,
-      });
-
-      // Browse page reachable from desktop toolbar link
-      const browseLink = toolbar.getByRole('link', { name: 'Browse' });
-      await expect(browseLink).toBeVisible();
-      await browseLink.click();
-      await expect(page).toHaveURL(/\/3dbody\/browse\/?$/);
-      await expect(page.getByRole('heading', { name: 'Text Anatomy Browser', level: 1 })).toBeVisible();
-      await expect(page.getByRole('heading', { name: 'No structures published yet', level: 2 })).toBeVisible();
-
-      // Navigate back to Atlas for Credits link check
-      await page.getByRole('navigation', { name: 'Site navigation' }).getByRole('link', { name: 'Atlas' }).click();
-      await expect(page).toHaveURL(/\/3dbody\/?$/);
-    }
-
-    // Credits page reachable from toolbar link
-    const creditsLink = toolbar.getByRole('link', { name: 'Credits' });
-    await expect(creditsLink).toBeVisible();
-    await creditsLink.click();
-
-    await expect(page).toHaveURL(/\/3dbody\/credits\/?$/);
-    await expect(page.getByRole('heading', { name: /Credits & Licensing/i, level: 1 })).toBeVisible();
-    await expect(page.getByText('No third-party anatomy assets are bundled yet.')).toBeVisible();
-
-    if (!isMobileProject) {
-      await page.screenshot({
-        path: 'test-results/credits-desktop.png',
-        fullPage: true,
-      });
-    }
-
-    // Browse page reachable from Credits navigation (verifies mobile path too)
-    await page.getByRole('navigation', { name: 'Site navigation' }).getByRole('link', { name: 'Browse' }).click();
-    await expect(page).toHaveURL(/\/3dbody\/browse\/?$/);
-    await expect(page.getByRole('heading', { name: 'Text Anatomy Browser', level: 1 })).toBeVisible();
-
-    // About page reachable from Browse navigation
-    await page.getByRole('navigation', { name: 'Site navigation' }).getByRole('link', { name: 'About' }).click();
-    await expect(page).toHaveURL(/\/3dbody\/about\/?$/);
-    await expect(page.getByRole('heading', { name: 'About 3D Body', level: 1 })).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Educational-Use Disclaimer', level: 2 })).toBeVisible();
-
-    expect(pageErrors, `Unexpected page errors: ${pageErrors.join('; ')}`).toEqual([]);
-    expect(consoleErrors, `Unexpected console errors: ${consoleErrors.join('; ')}`).toEqual([]);
+    tracker.assertClean();
   });
 });

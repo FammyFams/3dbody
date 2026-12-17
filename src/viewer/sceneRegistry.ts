@@ -6,6 +6,13 @@ export interface WorldSphere {
   readonly radius: number;
 }
 
+export interface WorldBounds {
+  readonly min: Vec3;
+  readonly max: Vec3;
+  readonly center: Vec3;
+  readonly radius: number;
+}
+
 /**
  * Runtime registry mapping `(assetId, nodeName) -> structureId` and `structureId -> Set<Mesh>`.
  * Managed exclusively by `AnatomyAsset` mount/unmount lifecycles.
@@ -185,6 +192,37 @@ export class SceneRegistry {
       return null;
     }
     return {
+      center: [sphere.center.x, sphere.center.y, sphere.center.z],
+      radius: sphere.radius,
+    };
+  }
+
+  computeStructureBounds(structureId: Id): WorldBounds | null {
+    const set = this.structureMeshes.get(structureId);
+    if (!set) return null;
+
+    const box = new THREE.Box3();
+    let hasAny = false;
+    for (const mesh of set) {
+      if (!mesh.visible) continue;
+      mesh.updateWorldMatrix(true, false);
+      box.expandByObject(mesh);
+      hasAny = true;
+    }
+
+    if (!hasAny || box.isEmpty()) {
+      return null;
+    }
+
+    const sphere = new THREE.Sphere();
+    box.getBoundingSphere(sphere);
+    if (!Number.isFinite(sphere.radius) || sphere.radius <= 0) {
+      return null;
+    }
+
+    return {
+      min: [box.min.x, box.min.y, box.min.z],
+      max: [box.max.x, box.max.y, box.max.z],
       center: [sphere.center.x, sphere.center.y, sphere.center.z],
       radius: sphere.radius,
     };

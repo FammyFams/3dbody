@@ -42,8 +42,7 @@ jobs:
         with:
           path: dist
 
-  # Browser tests run in parallel and report separately; they do not gate deployment
-  # while the real-data e2e suite is being rewritten (restore 'needs: [test, e2e]' after).
+  # Browser tests against the production build; deployment waits for them.
   e2e:
     runs-on: ubuntu-latest
     steps:
@@ -66,7 +65,7 @@ jobs:
         run: npm run test:e2e
 
   deploy:
-    needs: test
+    needs: [test, e2e]
     runs-on: ubuntu-latest
     permissions:
       pages: write

@@ -813,6 +813,17 @@
   font-weight: 500;
 }
 
+.details-ref-locators {
+  margin-top: 3px;
+  padding-left: var(--space-4);
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
 /* Mobile-only elements hidden on desktop */
 .mobile-only {
   display: none;
@@ -997,4 +1008,9 @@
   .toolbar-link {
     font-size: var(--text-xs);
   }
+}
+
+.details-link-note {
+  color: var(--color-text-muted, inherit);
+  font-size: 0.875em;
 }

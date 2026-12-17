@@ -4,6 +4,7 @@ import {
   formatNodeLabel,
   formatVerificationLabel,
   getStructureDetails,
+  ReferenceCollector,
   structureMatchesActiveSystems,
   type AtlasIndex,
   type Details,
@@ -12,7 +13,6 @@ import {
   type Links,
   type Prose,
   type Side,
-  type Source,
   type SourceRef,
 } from '@/lib/anatomy/index';
 import {
@@ -27,49 +27,6 @@ export interface DetailsPanelProps {
   readonly idPrefix: string;
   readonly onSelectStructure: (structureId: Id) => void;
   readonly onClearRegion?: () => void;
-}
-
-interface IndexedReference {
-  readonly number: number;
-  readonly sourceId: Id;
-  readonly locator: string;
-  readonly source: Source | undefined;
-}
-
-class ReferenceCollector {
-  private readonly keyToNumber = new Map<string, number>();
-  private readonly items: IndexedReference[] = [];
-  private readonly sourcesById: ReadonlyMap<Id, Source>;
-
-  constructor(sourcesById: ReadonlyMap<Id, Source>) {
-    this.sourcesById = sourcesById;
-  }
-
-  addRefs(refs: readonly SourceRef[]): readonly number[] {
-    const nums: number[] = [];
-    for (const ref of refs) {
-      const key = `${ref.sourceId}::${ref.locator}`;
-      let num = this.keyToNumber.get(key);
-      if (num === undefined) {
-        num = this.items.length + 1;
-        this.keyToNumber.set(key, num);
-        this.items.push({
-          number: num,
-          sourceId: ref.sourceId,
-          locator: ref.locator,
-          source: this.sourcesById.get(ref.sourceId),
-        });
-      }
-      if (!nums.includes(num)) {
-        nums.push(num);
-      }
-    }
-    return nums;
-  }
-
-  getAll(): readonly IndexedReference[] {
-    return this.items;
-  }
 }
 
 function formatSideText(side: Side): string {
@@ -147,21 +104,33 @@ interface ProseSectionSpec {
   readonly prose: Prose;
 }
 
-function collectProseSections(details: Details): readonly ProseSectionSpec[] {
+function collectLeadingProseSections(details: Details): readonly ProseSectionSpec[] {
   const sections: ProseSectionSpec[] = [];
   if (details.summary) {
     sections.push({ key: 'summary', heading: 'Summary', prose: details.summary });
   }
-  if (details.kind === 'nerve') {
-    if (details.course) {
-      sections.push({ key: 'course', heading: 'Course', prose: details.course });
-    }
-    if (details.sensory) {
-      sections.push({ key: 'sensory', heading: 'Sensory territory', prose: details.sensory });
-    }
+  if (
+    (details.kind === 'nerve' || details.kind === 'artery' || details.kind === 'vein') &&
+    details.course
+  ) {
+    sections.push({ key: 'course', heading: 'Course', prose: details.course });
+  }
+  if (details.kind === 'nerve' && details.sensory) {
+    sections.push({ key: 'sensory', heading: 'Sensory territory', prose: details.sensory });
   }
   if (details.kind === 'muscle' && details.action) {
     sections.push({ key: 'action', heading: 'Action', prose: details.action });
+  }
+  return sections;
+}
+
+function collectTrailingProseSections(details: Details): readonly ProseSectionSpec[] {
+  const sections: ProseSectionSpec[] = [];
+  if (details.clinical) {
+    sections.push({ key: 'clinical', heading: 'Clinical significance', prose: details.clinical });
+  }
+  if (details.variations) {
+    sections.push({ key: 'variations', heading: 'Variations', prose: details.variations });
   }
   return sections;
 }
@@ -212,18 +181,20 @@ export function DetailsPanel({
     const details = getStructureDetails(selectedStructure.id, index);
     const collector = new ReferenceCollector(index.sourcesById);
 
-    // Register core identity citations first
+    // Register citations in visual reading order so reference numbers ascend cleanly.
     const fmaCitations = selectedStructure.fma
       ? collector.addRefs(selectedStructure.fma.sources)
       : [];
-    const proseSections = details ? collectProseSections(details) : [];
-    const proseWithRefs = proseSections.map((sec) => ({
-      ...sec,
-      claims: sec.prose.map((claim) => ({
-        value: claim.value,
-        refs: collector.addRefs(claim.sources),
-      })),
-    }));
+
+    const leadingProseWithRefs = (details ? collectLeadingProseSections(details) : []).map(
+      (sec) => ({
+        ...sec,
+        claims: sec.prose.map((claim) => ({
+          value: claim.value,
+          refs: collector.addRefs(claim.sources),
+        })),
+      }),
+    );
 
     const linkSections = details ? collectLinkSections(details) : [];
     const linkSectionsWithRefs = linkSections.map((sec) => ({
@@ -234,6 +205,7 @@ export function DetailsPanel({
         return {
           link,
           label: formatNodeLabel(link.structureId, index),
+          note: rel?.note,
           refs,
         };
       }),
@@ -260,13 +232,26 @@ export function DetailsPanel({
       };
     });
 
+    const trailingProseWithRefs = (details ? collectTrailingProseSections(details) : []).map(
+      (sec) => ({
+        ...sec,
+        claims: sec.prose.map((claim) => ({
+          value: claim.value,
+          refs: collector.addRefs(claim.sources),
+        })),
+      }),
+    );
+
     // Ensure structure-level identification refs appear in References even when prose/links are empty
     collector.addRefs(selectedConcept.name.sources);
     collector.addRefs(selectedStructure.sources);
 
     const references = collector.getAll();
     const hasSourcedDetails =
-      proseWithRefs.length > 0 || linkSectionsWithRefs.length > 0 || relatedItems.length > 0;
+      leadingProseWithRefs.length > 0 ||
+      linkSectionsWithRefs.length > 0 ||
+      relatedItems.length > 0 ||
+      trailingProseWithRefs.length > 0;
     const outsideRegion = isSelectedOutsideRegion(state, index);
 
     const systemDefs = selectedStructure.systems
@@ -322,7 +307,7 @@ export function DetailsPanel({
 
           {selectedStructure.geometry === 'text_only' ? (
             <p className="details-notice" role="note">
-              Text-only record (no 3D mesh bound yet).
+              No 3D model available for this structure.
             </p>
           ) : null}
         </div>
@@ -335,7 +320,7 @@ export function DetailsPanel({
           </section>
         ) : (
           <>
-            {proseWithRefs.map((sec) => (
+            {leadingProseWithRefs.map((sec) => (
               <section key={sec.key} className="details-section">
                 <h4 className="details-section-heading">{sec.heading}</h4>
                 <ul className="details-prose-list">
@@ -353,7 +338,7 @@ export function DetailsPanel({
               <section key={sec.key} className="details-section">
                 <h4 className="details-section-heading">{sec.heading}</h4>
                 <ul className="details-link-list">
-                  {sec.items.map(({ link, label, refs }) => (
+                  {sec.items.map(({ link, label, note, refs }) => (
                     <li key={link.edgeId} className="details-link-item">
                       {sec.showRelationLabel ? (
                         <span className="details-relation-prefix">{link.relationLabel}: </span>
@@ -365,6 +350,7 @@ export function DetailsPanel({
                       >
                         {label}
                       </button>
+                      {note ? <span className="details-link-note"> ({note})</span> : null}
                       <CitationMarkers numbers={refs} idPrefix={idPrefix} />
                     </li>
                   ))}
@@ -411,6 +397,20 @@ export function DetailsPanel({
                 ) : null}
               </section>
             ) : null}
+
+            {trailingProseWithRefs.map((sec) => (
+              <section key={sec.key} className="details-section">
+                <h4 className="details-section-heading">{sec.heading}</h4>
+                <ul className="details-prose-list">
+                  {sec.claims.map((claim, i) => (
+                    <li key={i} className="details-prose-item">
+                      <span>{claim.value}</span>
+                      <CitationMarkers numbers={claim.refs} idPrefix={idPrefix} />
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
           </>
         )}
 
@@ -420,33 +420,39 @@ export function DetailsPanel({
             <ol className="details-ref-list">
               {references.map((ref) => (
                 <li
-                  key={`${ref.sourceId}-${ref.number}`}
+                  key={ref.sourceId}
                   id={`${idPrefix}-ref-${ref.number}`}
                   className="details-ref-item"
                 >
-                  {ref.source ? (
-                    <>
-                      <span className="details-ref-title">
-                        {ref.source.url ? (
-                          <a href={ref.source.url} target="_blank" rel="noopener noreferrer">
-                            {ref.source.title}
-                          </a>
-                        ) : (
-                          ref.source.title
-                        )}
-                      </span>
-                      {' — '}
-                      <span>{ref.source.author}</span>
-                      {ref.source.version ? ` (${ref.source.version})` : ''}
-                      {ref.source.doi ? `, DOI: ${ref.source.doi}` : ''}
-                      {ref.source.isbn ? `, ISBN: ${ref.source.isbn}` : ''}
-                      {`. Locator: ${ref.locator}.`}
-                    </>
-                  ) : (
-                    <span>
-                      {ref.sourceId} — {ref.locator}
-                    </span>
-                  )}
+                  <div className="details-ref-source">
+                    {ref.source ? (
+                      <>
+                        <span className="details-ref-title">
+                          {ref.source.url ? (
+                            <a href={ref.source.url} target="_blank" rel="noopener noreferrer">
+                              {ref.source.title}
+                            </a>
+                          ) : (
+                            ref.source.title
+                          )}
+                        </span>
+                        {' — '}
+                        <span>{ref.source.author}</span>
+                        {ref.source.version ? ` (${ref.source.version})` : ''}
+                        {ref.source.doi ? `, DOI: ${ref.source.doi}` : ''}
+                        {ref.source.isbn ? `, ISBN: ${ref.source.isbn}` : ''}
+                      </>
+                    ) : (
+                      <span>{ref.sourceId}</span>
+                    )}
+                  </div>
+                  {ref.locators.length > 0 ? (
+                    <ul className="details-ref-locators">
+                      {ref.locators.map((locator) => (
+                        <li key={locator}>{locator}</li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </li>
               ))}
             </ol>

@@ -4,6 +4,7 @@ import {
   computeFitDistance,
   computeFocusPose,
   FOCUS_PADDING_FACTOR,
+  shouldFocusStructureOnSelect,
 } from '@/viewer/focus';
 import { MODEL_FRAME } from '@/viewer/frame';
 
@@ -91,5 +92,11 @@ describe('focus distance math and camera presets (src/viewer/focus.ts & frame.ts
     // Body's right side is at -X, body's left side is at +X
     expect(right.position[0]).toBeLessThan(center[0]);
     expect(left.position[0]).toBeGreaterThan(center[0]);
+  });
+
+  it('focuses bound structures on select and skips camera motion for text_only structures', () => {
+    expect(shouldFocusStructureOnSelect('bound')).toBe(true);
+    expect(shouldFocusStructureOnSelect('text_only')).toBe(false);
+    expect(shouldFocusStructureOnSelect(undefined)).toBe(false);
   });
 });
