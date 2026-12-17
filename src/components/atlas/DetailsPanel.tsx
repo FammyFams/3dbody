@@ -27,6 +27,9 @@ export interface DetailsPanelProps {
   readonly idPrefix: string;
   readonly onSelectStructure: (structureId: Id) => void;
   readonly onClearRegion?: () => void;
+  /** Bookmark toggle for the selected structure (omitted when progress storage is unavailable). */
+  readonly isBookmarked?: (structureId: Id) => boolean;
+  readonly onToggleBookmark?: (structureId: Id) => void;
 }
 
 function formatSideText(side: Side): string {
@@ -165,6 +168,8 @@ export function DetailsPanel({
   idPrefix,
   onSelectStructure,
   onClearRegion,
+  isBookmarked,
+  onToggleBookmark,
 }: DetailsPanelProps) {
   const selectedStructure =
     state.selectedId !== null ? index.structuresById.get(state.selectedId) : undefined;
@@ -264,6 +269,16 @@ export function DetailsPanel({
           <div className="details-title-row">
             <h3 className="details-structure-name">{selectedConcept.name.value}</h3>
             <span className="details-side-tag">{formatSideText(selectedStructure.side)}</span>
+            {onToggleBookmark ? (
+              <button
+                type="button"
+                className={isBookmarked?.(selectedStructure.id) ? 'details-bookmark-btn is-active' : 'details-bookmark-btn'}
+                aria-pressed={isBookmarked?.(selectedStructure.id) ?? false}
+                onClick={() => onToggleBookmark(selectedStructure.id)}
+              >
+                {isBookmarked?.(selectedStructure.id) ? 'Bookmarked' : 'Bookmark'}
+              </button>
+            ) : null}
           </div>
 
           {selectedConcept.latinName ? (

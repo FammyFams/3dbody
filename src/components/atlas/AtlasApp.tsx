@@ -1,5 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { Id } from '@/lib/anatomy/index';
+import { structureMatchesActiveSystems, type Id } from '@/lib/anatomy/index';
+import {
+  createProgressStore,
+  emptyProgress,
+  isBookmarked as progressHasBookmark,
+  markStudied,
+  pruneProgress,
+  toggleBookmark,
+  type StudyProgress,
+} from '@/lib/study/progress';
 import { assetUrl } from '@/lib/paths';
 import {
   createAtlasStore,
@@ -15,6 +24,7 @@ import { Viewport, type CameraPresetCommand, type ViewportTheme } from '@/viewer
 import { DetailsPanel } from './DetailsPanel';
 import { LeftSidebar } from './LeftSidebar';
 import { SearchCombobox } from './SearchCombobox';
+import { STUDY_MODES, StudyLists, StudyModeTabs, StudyPanel, type StudyFocus, type StudyMode } from './StudyPanel';
 import './AtlasApp.css';
 
 const DESKTOP_MEDIA_QUERY = '(min-width: 1024px)';
@@ -62,10 +72,40 @@ export function AtlasApp() {
   const bundle = useMemo(() => buildStaticAtlasBundle(), []);
   const store = useMemo(() => createAtlasStore(bundle.index), [bundle.index]);
 
+  const [studyMode, setStudyMode] = useState<StudyMode>('explore');
+  const pendingSelectRef = useRef<Id | null>(null);
+
   // Synchronize URL query parameters (`?region=&systems=&structure=`) with browser history.
+  // Paused during study modes so quiz/identify selections neither leak answers into the URL nor
+  // pollute history; re-attaching restores the explore state that was last in the URL.
   useEffect(() => {
-    return attachUrlSync(store, bundle.index);
-  }, [store, bundle.index]);
+    if (studyMode !== 'explore') return undefined;
+    const detach = attachUrlSync(store, bundle.index);
+    if (pendingSelectRef.current !== null) {
+      store.getState().select(pendingSelectRef.current);
+      pendingSelectRef.current = null;
+    }
+    return detach;
+  }, [store, bundle.index, studyMode]);
+
+  // Local study progress (bookmarks, studied, quiz history, flashcard boxes).
+  const progressStore = useMemo(
+    () => createProgressStore(typeof window !== 'undefined' ? safeLocalStorage() : undefined),
+    [],
+  );
+  const [progress, setProgress] = useState<StudyProgress>(() =>
+    pruneProgress(progressStore.load(), new Set(bundle.index.structuresById.keys())),
+  );
+  const updateProgress = useCallback(
+    (update: (p: StudyProgress) => StudyProgress) => {
+      setProgress((prev) => {
+        const next = update(prev);
+        progressStore.save(next);
+        return next;
+      });
+    },
+    [progressStore],
+  );
 
   const regionId = useAtlasStore(store, (s) => s.regionId);
   const activeSystemIds = useAtlasStore(store, (s) => s.activeSystemIds);
@@ -100,6 +140,7 @@ export function AtlasApp() {
   const [fullscreenSupported] = useState<boolean>(() => detectFullscreenSupport());
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [liveAnnouncement, setLiveAnnouncement] = useState<string>('');
+  const exploreScopeRef = useRef<RelationScope | null>(null);
 
   const shellRef = useRef<HTMLDivElement | null>(null);
   const drawerTriggerRef = useRef<HTMLButtonElement | null>(null);
@@ -189,7 +230,9 @@ export function AtlasApp() {
   useEffect(() => {
     if (selectedId !== prevSelectionRef.current) {
       prevSelectionRef.current = selectedId;
+      if (studyMode !== 'explore') return;
       if (selectedId !== null) {
+        updateProgress((p) => markStudied(p, selectedId, new Date().toISOString()));
         const structure = bundle.index.structuresById.get(selectedId);
         const concept = structure ? bundle.index.conceptsById.get(structure.conceptId) : undefined;
         const name = concept?.name.value ?? selectedId;
@@ -206,7 +249,7 @@ export function AtlasApp() {
         setLiveAnnouncement('Selection cleared');
       }
     }
-  }, [selectedId, bundle.index, isMobile]);
+  }, [selectedId, bundle.index, isMobile, studyMode, updateProgress]);
 
   useEffect(() => {
     if (regionId !== prevRegionRef.current) {
@@ -318,6 +361,59 @@ export function AtlasApp() {
     store.getState().restore();
     setLiveAnnouncement('Restored all hidden and isolated structures');
   }, [store]);
+
+  const handleChangeStudyMode = useCallback(
+    (next: StudyMode) => {
+      setStudyMode((prev) => {
+        if (prev === next) return prev;
+        if (prev === 'explore') {
+          exploreScopeRef.current = store.getState().relationScope;
+        } else if (next === 'explore' && exploreScopeRef.current !== null) {
+          store.getState().setRelationScope(exploreScopeRef.current);
+        }
+        return next;
+      });
+      setLiveAnnouncement(`${STUDY_MODES.find((m) => m.id === next)?.label ?? next} mode`);
+      if (next !== 'explore' && isMobile) {
+        setDrawerOpen(false);
+        setSheetOpen(true);
+      }
+    },
+    [store, isMobile],
+  );
+
+  const handleStudyFocus = useCallback(
+    (focus: StudyFocus) => {
+      const state = store.getState();
+      state.setRelationScope(focus.reveal ? 'direct' : 'selected');
+      if (state.selectedId !== focus.subjectId) state.select(focus.subjectId);
+    },
+    [store],
+  );
+
+  const handleShowInAtlas = useCallback(
+    (structureId: Id) => {
+      pendingSelectRef.current = structureId;
+      handleChangeStudyMode('explore');
+    },
+    [handleChangeStudyMode],
+  );
+
+  const handleToggleBookmark = useCallback(
+    (structureId: Id) => updateProgress((p) => toggleBookmark(p, structureId)),
+    [updateProgress],
+  );
+  const hasBookmark = useCallback((structureId: Id) => progressHasBookmark(progress, structureId), [progress]);
+
+  // Structures a study session covers: the selected region (or whole atlas) within the active systems.
+  const studyScopeIds = useMemo(() => {
+    const candidates = regionId !== null ? [...bundle.index.regions.getExpandedMembers(regionId)] : bundle.index.structures.map((s) => s.id);
+    return candidates.filter((id) => {
+      const structure = bundle.index.structuresById.get(id);
+      return structure !== undefined && structureMatchesActiveSystems(structure, activeSystemIds, bundle.index.systemsById);
+    });
+  }, [regionId, activeSystemIds, bundle.index]);
+  const studyScopeLabel = regionId !== null ? (bundle.index.regions.regionsById.get(regionId)?.label ?? 'this region') : 'the whole atlas';
 
   // Summary text for the collapsed mobile bottom-sheet bar.
   const sheetSummary = useMemo(() => {
@@ -580,6 +676,14 @@ export function AtlasApp() {
             onRestoreAll={handleRestoreAll}
           />
 
+          <StudyLists
+            index={bundle.index}
+            progress={progress}
+            scopeIds={studyScopeIds}
+            onSelect={handleShowInAtlas}
+            onReset={() => updateProgress(() => emptyProgress())}
+          />
+
           <footer className="sidebar-footer">
             <span>Educational study aid — not for clinical use</span>
             <div className="sidebar-footer-links mobile-only">
@@ -601,7 +705,7 @@ export function AtlasApp() {
             bottomSheetOpen={isMobile && sheetOpen}
             contextOpacity={contextOpacity}
             showSkeletonContext={showSkeletonContext}
-            showLabels={showLabels}
+            showLabels={showLabels && studyMode !== 'identify'}
             regionPickMode={regionPickMode}
             onSelectStructure={handleSelectStructure}
             onSelectRegion={handleSelectRegion}
@@ -610,15 +714,31 @@ export function AtlasApp() {
 
         <aside className="atlas-sidebar atlas-sidebar--right" aria-label="Structure details">
           <div className="details-header">
-            <h2>Details</h2>
+            <h2 className="sr-only">Details and study</h2>
+            <StudyModeTabs mode={studyMode} onChange={handleChangeStudyMode} idPrefix="desktop" />
           </div>
-          <DetailsPanel
-            index={bundle.index}
-            state={atlasState}
-            idPrefix="desktop"
-            onSelectStructure={(id) => handleSelectStructure(id)}
-            onClearRegion={() => handleSelectRegion(null)}
-          />
+          {studyMode === 'explore' ? (
+            <DetailsPanel
+              index={bundle.index}
+              state={atlasState}
+              idPrefix="desktop"
+              onSelectStructure={(id) => handleSelectStructure(id)}
+              onClearRegion={() => handleSelectRegion(null)}
+              isBookmarked={hasBookmark}
+              onToggleBookmark={handleToggleBookmark}
+            />
+          ) : (
+            <StudyPanel
+              mode={studyMode}
+              index={bundle.index}
+              scopeIds={studyScopeIds}
+              scopeLabel={studyScopeLabel}
+              progress={progress}
+              onProgress={updateProgress}
+              onFocus={handleStudyFocus}
+              onShowInAtlas={handleShowInAtlas}
+            />
+          )}
         </aside>
 
         <section
@@ -637,7 +757,7 @@ export function AtlasApp() {
             onClick={toggleSheet}
           >
             <span className="sheet-toggle-text">
-              <span className="sheet-toggle-label">Details</span>
+              <span className="sheet-toggle-label">{studyMode === 'explore' ? 'Details' : STUDY_MODES.find((m) => m.id === studyMode)?.label}</span>
               <span className="sheet-toggle-summary">{sheetSummary}</span>
             </span>
             <span className="sheet-toggle-chevron" aria-hidden="true">
@@ -649,16 +769,40 @@ export function AtlasApp() {
             className="sheet-body"
             hidden={!sheetOpen}
           >
+            <StudyModeTabs mode={studyMode} onChange={handleChangeStudyMode} idPrefix="mobile" />
+            {studyMode === 'explore' ? (
             <DetailsPanel
               index={bundle.index}
               state={atlasState}
               idPrefix="mobile"
               onSelectStructure={(id) => handleSelectStructure(id)}
               onClearRegion={() => handleSelectRegion(null)}
+              isBookmarked={hasBookmark}
+              onToggleBookmark={handleToggleBookmark}
             />
+          ) : (
+            <StudyPanel
+              mode={studyMode}
+              index={bundle.index}
+              scopeIds={studyScopeIds}
+              scopeLabel={studyScopeLabel}
+              progress={progress}
+              onProgress={updateProgress}
+              onFocus={handleStudyFocus}
+              onShowInAtlas={handleShowInAtlas}
+            />
+          )}
           </div>
         </section>
       </div>
     </div>
   );
+}
+
+function safeLocalStorage(): Storage | undefined {
+  try {
+    return window.localStorage;
+  } catch {
+    return undefined;
+  }
 }
