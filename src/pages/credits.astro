@@ -16,6 +16,7 @@ for (const asset of assets) {
 }
 
 const atlasHref = assetUrl('');
+const browseHref = assetUrl('browse');
 const aboutHref = assetUrl('about');
 const creditsHref = assetUrl('credits');
 ---
@@ -32,6 +33,7 @@ const creditsHref = assetUrl('credits');
       </a>
       <nav class="doc-nav" aria-label="Site navigation">
         <a href={atlasHref}>Atlas</a>
+        <a href={browseHref}>Browse</a>
         <a href={aboutHref}>About</a>
         <a href={creditsHref} aria-current="page">Credits</a>
       </nav>

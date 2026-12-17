@@ -3,6 +3,7 @@ import Base from '@/layouts/Base.astro';
 import { AtlasApp } from '@/components/atlas/AtlasApp';
 import { assetUrl } from '@/lib/paths';
 
+const browseHref = assetUrl('browse');
 const aboutHref = assetUrl('about');
 const creditsHref = assetUrl('credits');
 ---
@@ -17,10 +18,11 @@ const creditsHref = assetUrl('credits');
     <main id="main-content" class="noscript-banner">
       <h1>3D Body</h1>
       <p>
-        The interactive 3D anatomy viewer requires JavaScript and WebGL. Enable JavaScript in your
-        browser to load the atlas workbench.
+        The interactive 3D anatomy viewer requires JavaScript and WebGL. You can still read all
+        published anatomical structures, relationships, and citations in the static text browser.
       </p>
       <div class="noscript-links">
+        <a href={browseHref}>Text Anatomy Browser</a>
         <a href={aboutHref}>About &amp; Educational Disclaimer</a>
         <a href={creditsHref}>Credits &amp; Licenses</a>
       </div>

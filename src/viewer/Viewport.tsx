@@ -1,25 +1,62 @@
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Canvas, useThree } from '@react-three/fiber';
-import { GizmoHelper, GizmoViewport, OrbitControls, useProgress } from '@react-three/drei';
+import * as THREE from 'three';
+import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
+import { GizmoHelper, GizmoViewport, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
+import type { AtlasIndex, Id, RegionProxy, Vec3 } from '@/lib/anatomy/index';
 import { assetUrl } from '@/lib/paths';
+import type { AtlasState } from '@/state/atlas';
+import { ManagedAnatomyAsset } from './AnatomyAsset';
+import { buildRelatedDepthMap } from './appearance';
+import {
+  getRequestedAssetEntries,
+  shouldRenderSkeletonContext,
+} from './bundles';
+import {
+  computeCameraPresetPose,
+  computeFocusPose,
+  easeOutCubic,
+  FOCUS_TWEEN_DURATION_MS,
+  type CameraPose,
+} from './focus';
+import { DEFAULT_CAMERA_POSITION, MODEL_FRAME, type CameraViewPreset } from './frame';
+import { Labels } from './Labels';
+import { AnatomyMaterialLibrary } from './materials';
+import { PointerGestureTracker, supportsFinePointerHover } from './picking';
+import { RegionProxies } from './RegionProxies';
+import { SceneRegistry } from './sceneRegistry';
 import './Viewport.css';
 
 export type ViewportTheme = 'light' | 'dark';
 
+export interface CameraPresetCommand {
+  readonly preset: CameraViewPreset;
+  readonly nonce: number;
+}
+
 export interface ViewportProps {
-  theme: ViewportTheme;
-  resetSignal: number;
-  isMobile: boolean;
+  readonly index: AtlasIndex;
+  readonly atlasState: AtlasState;
+  readonly regionProxies: readonly RegionProxy[];
+  readonly theme: ViewportTheme;
+  readonly cameraCommand: CameraPresetCommand | null;
+  readonly isMobile: boolean;
+  readonly bottomSheetOpen: boolean;
+  readonly contextOpacity: number;
+  readonly showSkeletonContext: boolean;
+  readonly showLabels: boolean;
+  readonly regionPickMode: boolean;
+  readonly onSelectStructure: (structureId: Id | null) => void;
+  readonly onSelectRegion: (regionId: Id | null) => void;
 }
 
 interface ScenePalette {
-  background: string;
-  sky: string;
-  ground: string;
-  gridMajor: string;
-  gridMinor: string;
-  gizmoLabel: string;
+  readonly background: string;
+  readonly sky: string;
+  readonly ground: string;
+  readonly gridMajor: string;
+  readonly gridMinor: string;
+  readonly gizmoLabel: string;
 }
 
 const SCENE_PALETTES: Record<ViewportTheme, ScenePalette> = {
@@ -41,7 +78,14 @@ const SCENE_PALETTES: Record<ViewportTheme, ScenePalette> = {
   },
 };
 
-const DEFAULT_CAMERA_POSITION: [number, number, number] = [0, 1.35, 3.2];
+const ORBIT_TOUCHES = {
+  ONE: THREE.TOUCH.ROTATE,
+  TWO: THREE.TOUCH.DOLLY_PAN,
+};
+
+const MOBILE_SHEET_OCCLUSION = 0.44;
+const STRUCTURE_TARGET_PREFIX = 'struct:';
+const REGION_TARGET_PREFIX = 'region:';
 
 function detectWebGLSupport(): boolean {
   if (typeof window === 'undefined' || typeof document === 'undefined') {
@@ -74,36 +118,544 @@ function detectWebGLSupport(): boolean {
   }
 }
 
-interface StudioSceneProps {
-  palette: ScenePalette;
-  resetSignal: number;
-  isMobile: boolean;
-  prefersReducedMotion: boolean;
+interface CameraTween {
+  readonly startPosition: THREE.Vector3;
+  readonly startTarget: THREE.Vector3;
+  readonly endPosition: THREE.Vector3;
+  readonly endTarget: THREE.Vector3;
+  readonly endPose: CameraPose;
+  readonly startTimeMs: number;
+  readonly durationMs: number;
 }
 
-function StudioScene({
+interface StampRecord {
+  readonly targetKey: string;
+  readonly timeStamp: number;
+}
+
+interface AtlasSceneProps {
+  readonly index: AtlasIndex;
+  readonly atlasState: AtlasState;
+  readonly regionProxies: readonly RegionProxy[];
+  readonly theme: ViewportTheme;
+  readonly palette: ScenePalette;
+  readonly cameraCommand: CameraPresetCommand | null;
+  readonly isMobile: boolean;
+  readonly bottomSheetOpen: boolean;
+  readonly prefersReducedMotion: boolean;
+  readonly contextOpacity: number;
+  readonly showSkeletonContext: boolean;
+  readonly showLabels: boolean;
+  readonly regionPickMode: boolean;
+  readonly retryNonce: number;
+  readonly onSelectStructure: (structureId: Id | null) => void;
+  readonly onSelectRegion: (regionId: Id | null) => void;
+  readonly onAssetLoaded: (assetId: Id) => void;
+  readonly onAssetError: (assetId: Id, error: Error) => void;
+}
+
+function AtlasScene({
+  index,
+  atlasState,
+  regionProxies,
+  theme,
   palette,
-  resetSignal,
+  cameraCommand,
   isMobile,
+  bottomSheetOpen,
   prefersReducedMotion,
-}: StudioSceneProps) {
+  contextOpacity,
+  showSkeletonContext,
+  showLabels,
+  regionPickMode,
+  retryNonce,
+  onSelectStructure,
+  onSelectRegion,
+  onAssetLoaded,
+  onAssetError,
+}: AtlasSceneProps) {
   const controlsRef = useRef<OrbitControlsImpl | null>(null);
-  const { camera, invalidate } = useThree();
+  const tweenRef = useRef<CameraTween | null>(null);
+  const gestureTrackerRef = useRef<PointerGestureTracker>(new PointerGestureTracker());
+  const downStampRef = useRef<StampRecord | null>(null);
+  const upStampRef = useRef<StampRecord | null>(null);
+  const pendingFocusRef = useRef<{ readonly kind: 'structure' | 'region'; readonly id: Id } | null>(
+    null,
+  );
+  const lastFocusedSelectionRef = useRef<Id | null>(null);
+  const lastFocusedRegionRef = useRef<Id | null>(null);
+
+  const [hoveredId, setHoveredId] = useState<Id | null>(null);
+  const [registryVersion, setRegistryVersion] = useState(0);
+
+  const { camera, gl, size, invalidate } = useThree();
+
+  const registry = useMemo(() => new SceneRegistry(), []);
+  useEffect(() => {
+    return registry.subscribe(() => {
+      setRegistryVersion(registry.getVersion());
+    });
+  }, [registry]);
+
+  const materialLibrary = useMemo(
+    () => new AnatomyMaterialLibrary(index.systems, contextOpacity, theme === 'dark'),
+    // Recreate only if index.systems identity changes; theme & opacity update in place.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [index.systems],
+  );
+
+  useEffect(() => {
+    return () => {
+      materialLibrary.dispose();
+    };
+  }, [materialLibrary]);
+
+  useEffect(() => {
+    materialLibrary.refreshTheme(theme === 'dark');
+    invalidate();
+  }, [theme, materialLibrary, invalidate]);
+
+  useEffect(() => {
+    materialLibrary.setGhostOpacity(contextOpacity);
+    invalidate();
+  }, [contextOpacity, materialLibrary, invalidate]);
+
+  useEffect(() => {
+    if (regionPickMode) {
+      setHoveredId(null);
+    }
+  }, [regionPickMode]);
+
+  const relatedDepthById = useMemo(
+    () => buildRelatedDepthMap(atlasState, index),
+    [atlasState, index],
+  );
+
+  const requestedEntries = useMemo(
+    () => getRequestedAssetEntries(atlasState, index),
+    [atlasState, index],
+  );
+
+  const requestedAssetIds = useMemo(
+    () => new Set<Id>(requestedEntries.map((e) => e.id)),
+    [requestedEntries],
+  );
+
+  const renderSkeletonContext = useMemo(
+    () => shouldRenderSkeletonContext(atlasState.activeSystemIds, showSkeletonContext, index),
+    [atlasState.activeSystemIds, showSkeletonContext, index],
+  );
+
+  // Apply camera pose either immediately (reduced motion) or with <= 600 ms cubic tween.
+  const applyCameraPose = useCallback(
+    (pose: CameraPose) => {
+      const controls = controlsRef.current;
+      const persp = camera instanceof THREE.PerspectiveCamera ? camera : null;
+
+      if (persp) {
+        persp.near = pose.near;
+        persp.far = pose.far;
+        persp.updateProjectionMatrix();
+      }
+      if (controls) {
+        controls.minDistance = pose.minDistance;
+        controls.maxDistance = pose.maxDistance;
+      }
+
+      if (prefersReducedMotion || !controls) {
+        tweenRef.current = null;
+        camera.position.set(pose.position[0], pose.position[1], pose.position[2]);
+        if (controls) {
+          controls.target.set(pose.target[0], pose.target[1], pose.target[2]);
+          controls.update();
+        } else {
+          camera.lookAt(pose.target[0], pose.target[1], pose.target[2]);
+        }
+        invalidate();
+        return;
+      }
+
+      tweenRef.current = {
+        startPosition: camera.position.clone(),
+        startTarget: controls.target.clone(),
+        endPosition: new THREE.Vector3(pose.position[0], pose.position[1], pose.position[2]),
+        endTarget: new THREE.Vector3(pose.target[0], pose.target[1], pose.target[2]),
+        endPose: pose,
+        startTimeMs: performance.now(),
+        durationMs: FOCUS_TWEEN_DURATION_MS,
+      };
+      invalidate();
+    },
+    [camera, prefersReducedMotion, invalidate],
+  );
+
+  // Advance active focus tween on demand frames.
+  useFrame(() => {
+    const tween = tweenRef.current;
+    const controls = controlsRef.current;
+    if (!tween || !controls) return;
+
+    const elapsed = performance.now() - tween.startTimeMs;
+    const t = tween.durationMs <= 0 ? 1 : Math.min(elapsed / tween.durationMs, 1);
+    const eased = easeOutCubic(t);
+
+    camera.position.lerpVectors(tween.startPosition, tween.endPosition, eased);
+    controls.target.lerpVectors(tween.startTarget, tween.endTarget, eased);
+    controls.update();
+
+    if (t >= 1) {
+      tweenRef.current = null;
+    } else {
+      invalidate();
+    }
+  });
+
+  // Cancel any active camera focus animation immediately on user OrbitControls interaction.
+  useEffect(() => {
+    const controls = controlsRef.current;
+    if (!controls) return;
+    const handleStart = () => {
+      tweenRef.current = null;
+      pendingFocusRef.current = null;
+    };
+    controls.addEventListener('start', handleStart);
+    return () => {
+      controls.removeEventListener('start', handleStart);
+    };
+  }, []);
+
+  const getFocusMetrics = useCallback(() => {
+    const persp = camera instanceof THREE.PerspectiveCamera ? camera : null;
+    const fov = persp?.fov ?? 40;
+    const aspect = size.height > 0 ? size.width / size.height : 1;
+    const controls = controlsRef.current;
+    const eye: Vec3 = [camera.position.x, camera.position.y, camera.position.z];
+    const target: Vec3 = controls
+      ? [controls.target.x, controls.target.y, controls.target.z]
+      : MODEL_FRAME.defaultTarget;
+    const sceneSphere = registry.computeVisibleSceneSphere();
+    const bottomOcclusionFraction = isMobile && bottomSheetOpen ? MOBILE_SHEET_OCCLUSION : 0;
+    return {
+      fov,
+      aspect,
+      eye,
+      target,
+      sceneRadius: sceneSphere?.radius ?? MODEL_FRAME.defaultRadius,
+      bottomOcclusionFraction,
+    };
+  }, [camera, size.width, size.height, registry, isMobile, bottomSheetOpen]);
+
+  const focusStructureNow = useCallback(
+    (structureId: Id): boolean => {
+      const structure = index.structuresById.get(structureId);
+      // Text-only records open without camera motion (architecture §5).
+      if (!structure || structure.geometry === 'text_only') {
+        return true;
+      }
+
+      const expectedBindings = index.bindingsByStructureId.get(structureId);
+      const mountedMeshes = registry.getMeshes(structureId);
+      if (mountedMeshes.length === 0) {
+        return false;
+      }
+      if (expectedBindings && mountedMeshes.length < expectedBindings.length) {
+        return false;
+      }
+
+      const sphere = registry.computeUnionSphereForStructures([structureId]);
+      if (!sphere) {
+        return false;
+      }
+
+      const m = getFocusMetrics();
+      const pose = computeFocusPose(
+        sphere.center,
+        sphere.radius,
+        m.eye,
+        m.target,
+        m.fov,
+        m.aspect,
+        {
+          bottomOcclusionFraction: m.bottomOcclusionFraction,
+          sceneRadius: m.sceneRadius,
+        },
+      );
+      if (pose) {
+        applyCameraPose(pose);
+      }
+      return true;
+    },
+    [index, registry, getFocusMetrics, applyCameraPose],
+  );
+
+  const focusRegionNow = useCallback(
+    (regionId: Id): boolean => {
+      const members = index.regions.getExpandedMembers(regionId);
+      let sphere = registry.computeUnionSphereForStructures(members);
+
+      if (!sphere) {
+        const proxy = regionProxies.find((p) => p.regionId === regionId);
+        if (proxy) {
+          const mid: Vec3 = [
+            (proxy.a[0] + proxy.b[0]) * 0.5,
+            (proxy.a[1] + proxy.b[1]) * 0.5,
+            (proxy.a[2] + proxy.b[2]) * 0.5,
+          ];
+          const halfLen =
+            Math.hypot(
+              proxy.b[0] - proxy.a[0],
+              proxy.b[1] - proxy.a[1],
+              proxy.b[2] - proxy.a[2],
+            ) * 0.5;
+          sphere = { center: mid, radius: halfLen + proxy.radius };
+        }
+      }
+
+      if (!sphere) {
+        return false;
+      }
+
+      const m = getFocusMetrics();
+      const pose = computeFocusPose(
+        sphere.center,
+        sphere.radius,
+        m.eye,
+        m.target,
+        m.fov,
+        m.aspect,
+        {
+          bottomOcclusionFraction: m.bottomOcclusionFraction,
+          sceneRadius: m.sceneRadius,
+        },
+      );
+      if (pose) {
+        applyCameraPose(pose);
+      }
+      return true;
+    },
+    [index, registry, regionProxies, getFocusMetrics, applyCameraPose],
+  );
+
+  // Trigger focus when selectedId changes.
+  useEffect(() => {
+    const selectedId = atlasState.selectedId;
+    if (selectedId === lastFocusedSelectionRef.current) {
+      return;
+    }
+    lastFocusedSelectionRef.current = selectedId;
+
+    if (selectedId === null) {
+      pendingFocusRef.current = null;
+      return;
+    }
+
+    if (!focusStructureNow(selectedId)) {
+      pendingFocusRef.current = { kind: 'structure', id: selectedId };
+    } else {
+      pendingFocusRef.current = null;
+    }
+  }, [atlasState.selectedId, focusStructureNow]);
+
+  // Trigger focus when regionId changes (and no specific structure is selected).
+  useEffect(() => {
+    const regionId = atlasState.regionId;
+    if (regionId === lastFocusedRegionRef.current) {
+      return;
+    }
+    lastFocusedRegionRef.current = regionId;
+
+    if (regionId === null || atlasState.selectedId !== null) {
+      return;
+    }
+
+    if (!focusRegionNow(regionId)) {
+      pendingFocusRef.current = { kind: 'region', id: regionId };
+    } else {
+      pendingFocusRef.current = null;
+    }
+  }, [atlasState.regionId, atlasState.selectedId, focusRegionNow]);
+
+  // Complete any pending focus once the newly requested bundle mounts its meshes.
+  useEffect(() => {
+    const pending = pendingFocusRef.current;
+    if (!pending) return;
+
+    if (pending.kind === 'structure') {
+      if (atlasState.selectedId !== pending.id) {
+        pendingFocusRef.current = null;
+        return;
+      }
+      if (focusStructureNow(pending.id)) {
+        pendingFocusRef.current = null;
+      }
+    } else {
+      if (atlasState.regionId !== pending.id || atlasState.selectedId !== null) {
+        pendingFocusRef.current = null;
+        return;
+      }
+      if (focusRegionNow(pending.id)) {
+        pendingFocusRef.current = null;
+      }
+    }
+  }, [registryVersion, atlasState.selectedId, atlasState.regionId, focusStructureNow, focusRegionNow]);
+
+  // Re-frame gently when the mobile bottom sheet opens over an active selection.
+  useEffect(() => {
+    if (!isMobile || !bottomSheetOpen || atlasState.selectedId === null) {
+      return;
+    }
+    focusStructureNow(atlasState.selectedId);
+  }, [isMobile, bottomSheetOpen, atlasState.selectedId, focusStructureNow]);
+
+  // Handle toolbar view preset commands (Front / Back / Left / Right / Reset).
+  useEffect(() => {
+    if (!cameraCommand) return;
+    pendingFocusRef.current = null;
+
+    const m = getFocusMetrics();
+    const visibleSphere =
+      cameraCommand.preset === 'reset'
+        ? registry.computeVisibleSceneSphere()
+        : atlasState.selectedId !== null
+          ? registry.computeUnionSphereForStructures([atlasState.selectedId]) ??
+            registry.computeVisibleSceneSphere()
+          : atlasState.regionId !== null
+            ? registry.computeUnionSphereForStructures(
+                index.regions.getExpandedMembers(atlasState.regionId),
+              ) ?? registry.computeVisibleSceneSphere()
+            : registry.computeVisibleSceneSphere();
+
+    const pose = computeCameraPresetPose(
+      cameraCommand.preset,
+      visibleSphere?.center ?? MODEL_FRAME.defaultTarget,
+      visibleSphere?.radius ?? MODEL_FRAME.defaultRadius,
+      m.fov,
+      m.aspect,
+      {
+        bottomOcclusionFraction: m.bottomOcclusionFraction,
+        sceneRadius: m.sceneRadius,
+      },
+    );
+    applyCameraPose(pose);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cameraCommand]);
 
   useEffect(() => {
     invalidate();
   }, [palette, isMobile, invalidate]);
 
+  // Wire pointer gesture tracker onto the canvas DOM element to track max displacement
+  // across the whole canvas (including empty space) and cancel on drag/multi-touch/leave.
   useEffect(() => {
-    if (resetSignal === 0) return;
-    camera.position.set(...DEFAULT_CAMERA_POSITION);
-    camera.lookAt(0, 0, 0);
-    if (controlsRef.current) {
-      controlsRef.current.target.set(0, 0, 0);
-      controlsRef.current.update();
-    }
-    invalidate();
-  }, [resetSignal, camera, invalidate]);
+    const domElement = gl.domElement;
+    const tracker = gestureTrackerRef.current;
+
+    const handleDomPointerDown = (event: PointerEvent) => {
+      const stamped =
+        downStampRef.current && downStampRef.current.timeStamp === event.timeStamp
+          ? downStampRef.current.targetKey
+          : null;
+      tracker.begin(event.pointerId, event.clientX, event.clientY, stamped, event.isPrimary);
+    };
+
+    const handleDomPointerMove = (event: PointerEvent) => {
+      tracker.move(event.pointerId, event.clientX, event.clientY);
+    };
+
+    const handleDomPointerUp = (event: PointerEvent) => {
+      const stamped =
+        upStampRef.current && upStampRef.current.timeStamp === event.timeStamp
+          ? upStampRef.current.targetKey
+          : null;
+      const result = tracker.end(event.pointerId, event.clientX, event.clientY, stamped);
+
+      if (result.kind === 'select') {
+        if (result.id.startsWith(STRUCTURE_TARGET_PREFIX)) {
+          onSelectStructure(result.id.slice(STRUCTURE_TARGET_PREFIX.length));
+        } else if (result.id.startsWith(REGION_TARGET_PREFIX)) {
+          onSelectRegion(result.id.slice(REGION_TARGET_PREFIX.length));
+        }
+      } else if (result.kind === 'deselect') {
+        if (!regionPickMode) {
+          onSelectStructure(null);
+        }
+      }
+    };
+
+    const handleDomPointerCancel = (event: PointerEvent) => {
+      tracker.cancel(event.pointerId);
+    };
+
+    const handleDomPointerLeave = (event: PointerEvent) => {
+      tracker.cancel(event.pointerId);
+      setHoveredId(null);
+    };
+
+    domElement.addEventListener('pointerdown', handleDomPointerDown);
+    domElement.addEventListener('pointermove', handleDomPointerMove);
+    domElement.addEventListener('pointerup', handleDomPointerUp);
+    domElement.addEventListener('pointercancel', handleDomPointerCancel);
+    domElement.addEventListener('lostpointercapture', handleDomPointerCancel);
+    domElement.addEventListener('pointerleave', handleDomPointerLeave);
+
+    return () => {
+      domElement.removeEventListener('pointerdown', handleDomPointerDown);
+      domElement.removeEventListener('pointermove', handleDomPointerMove);
+      domElement.removeEventListener('pointerup', handleDomPointerUp);
+      domElement.removeEventListener('pointercancel', handleDomPointerCancel);
+      domElement.removeEventListener('lostpointercapture', handleDomPointerCancel);
+      domElement.removeEventListener('pointerleave', handleDomPointerLeave);
+    };
+  }, [gl.domElement, regionPickMode, onSelectStructure, onSelectRegion]);
+
+  const handlePointerDownStructure = useCallback(
+    (structureId: Id, event: ThreeEvent<PointerEvent>) => {
+      downStampRef.current = {
+        targetKey: `${STRUCTURE_TARGET_PREFIX}${structureId}`,
+        timeStamp: event.nativeEvent.timeStamp,
+      };
+    },
+    [],
+  );
+
+  const handlePointerUpStructure = useCallback(
+    (structureId: Id, event: ThreeEvent<PointerEvent>) => {
+      upStampRef.current = {
+        targetKey: `${STRUCTURE_TARGET_PREFIX}${structureId}`,
+        timeStamp: event.nativeEvent.timeStamp,
+      };
+    },
+    [],
+  );
+
+  const handlePointerOverStructure = useCallback((structureId: Id) => {
+    if (!supportsFinePointerHover()) return;
+    setHoveredId(structureId);
+  }, []);
+
+  const handlePointerOutStructure = useCallback((structureId: Id) => {
+    setHoveredId((current) => (current === structureId ? null : current));
+  }, []);
+
+  const handlePointerDownRegion = useCallback(
+    (regionId: Id, event: ThreeEvent<PointerEvent>) => {
+      downStampRef.current = {
+        targetKey: `${REGION_TARGET_PREFIX}${regionId}`,
+        timeStamp: event.nativeEvent.timeStamp,
+      };
+    },
+    [],
+  );
+
+  const handlePointerUpRegion = useCallback(
+    (regionId: Id, event: ThreeEvent<PointerEvent>) => {
+      upStampRef.current = {
+        targetKey: `${REGION_TARGET_PREFIX}${regionId}`,
+        timeStamp: event.nativeEvent.timeStamp,
+      };
+    },
+    [],
+  );
 
   const gizmoMargin: [number, number] = isMobile ? [56, 112] : [64, 64];
 
@@ -114,15 +666,65 @@ function StudioScene({
       <directionalLight position={[4, 6, 5]} intensity={1.05} />
       <directionalLight position={[-4, 3, -4]} intensity={0.4} />
       <gridHelper args={[6, 12, palette.gridMajor, palette.gridMinor]} position={[0, 0, 0]} />
+
+      {requestedEntries.map((entry) => (
+        <ManagedAnatomyAsset
+          key={entry.id}
+          entry={entry}
+          index={index}
+          atlasState={atlasState}
+          relatedDepthById={relatedDepthById}
+          hoveredId={hoveredId}
+          contextOpacity={contextOpacity}
+          showSkeletonContext={renderSkeletonContext}
+          regionPickMode={regionPickMode}
+          requestedAssetIds={requestedAssetIds}
+          materialLibrary={materialLibrary}
+          registry={registry}
+          retryNonce={retryNonce}
+          onPointerDownStructure={handlePointerDownStructure}
+          onPointerUpStructure={handlePointerUpStructure}
+          onPointerOverStructure={handlePointerOverStructure}
+          onPointerOutStructure={handlePointerOutStructure}
+          onAssetLoaded={onAssetLoaded}
+          onAssetError={onAssetError}
+        />
+      ))}
+
+      <RegionProxies
+        proxies={regionProxies}
+        activeRegionId={atlasState.regionId}
+        regionPickMode={regionPickMode}
+        onPointerDownRegion={handlePointerDownRegion}
+        onPointerUpRegion={handlePointerUpRegion}
+      />
+
+      <Labels
+        visible={showLabels}
+        selectedId={atlasState.selectedId}
+        relatedDepthById={relatedDepthById}
+        index={index}
+        registry={registry}
+        registryVersion={registryVersion}
+        onSelectStructure={(id) => onSelectStructure(id)}
+      />
+
       <OrbitControls
         ref={controlsRef}
         makeDefault
+        target={[
+          MODEL_FRAME.defaultTarget[0],
+          MODEL_FRAME.defaultTarget[1],
+          MODEL_FRAME.defaultTarget[2],
+        ]}
         enableDamping={!prefersReducedMotion}
         dampingFactor={0.08}
         enablePan
-        minDistance={0.6}
+        touches={ORBIT_TOUCHES}
+        minDistance={0.15}
         maxDistance={12}
       />
+
       <GizmoHelper alignment="bottom-right" margin={gizmoMargin}>
         <GizmoViewport
           axisColors={['#c42b2b', '#3d7d52', '#2b5fa8']}
@@ -156,10 +758,26 @@ function LoadingOverlay() {
   );
 }
 
-export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
+export function Viewport({
+  index,
+  atlasState,
+  regionProxies,
+  theme,
+  cameraCommand,
+  isMobile,
+  bottomSheetOpen,
+  contextOpacity,
+  showSkeletonContext,
+  showLabels,
+  regionPickMode,
+  onSelectStructure,
+  onSelectRegion,
+}: ViewportProps) {
   const [webglSupported] = useState<boolean>(() => detectWebGLSupport());
   const [contextLost, setContextLost] = useState(false);
   const [canvasKey, setCanvasKey] = useState(0);
+  const [retryNonce, setRetryNonce] = useState(0);
+  const [failedAssets, setFailedAssets] = useState<readonly Id[]>([]);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState<boolean>(() => {
     if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
       return false;
@@ -199,6 +817,27 @@ export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
     setCanvasKey((current) => current + 1);
   }, []);
 
+  const handleAssetLoaded = useCallback((assetId: Id) => {
+    setFailedAssets((prev) => (prev.includes(assetId) ? prev.filter((id) => id !== assetId) : prev));
+  }, []);
+
+  const handleAssetError = useCallback((assetId: Id) => {
+    setFailedAssets((prev) => (prev.includes(assetId) ? prev : [...prev, assetId]));
+  }, []);
+
+  const handleRetryFailedAssets = useCallback(() => {
+    for (const assetId of failedAssets) {
+      const entry = index.manifest.assets.find((a) => a.id === assetId);
+      if (entry) {
+        useGLTF.clear(assetUrl(entry.path));
+      }
+    }
+    setFailedAssets([]);
+    setRetryNonce((n) => n + 1);
+  }, [failedAssets, index.manifest.assets]);
+
+  const browseHref = assetUrl('browse');
+
   if (!webglSupported) {
     return (
       <div className="viewport-root" role="region" aria-label="3D anatomy viewport unavailable">
@@ -210,10 +849,11 @@ export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
               atlas viewport.
             </p>
             <p>
-              Use the text browser in the Systems and Regions panel once anatomy datasets are
-              loaded, or check browser hardware acceleration settings.
+              You can still browse all published anatomical structures, relationships, and
+              references using the sidebar lists or the static text browser.
             </p>
             <div className="viewport-message-actions">
+              <a href={browseHref}>Open text anatomy browser</a>
               <a href={assetUrl('about')}>About 3D Body</a>
               <a href={assetUrl('credits')}>Credits &amp; Licenses</a>
             </div>
@@ -230,7 +870,16 @@ export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
           key={canvasKey}
           frameloop="demand"
           dpr={[1, 2]}
-          camera={{ position: DEFAULT_CAMERA_POSITION, fov: 40, near: 0.05, far: 100 }}
+          camera={{
+            position: [
+              DEFAULT_CAMERA_POSITION[0],
+              DEFAULT_CAMERA_POSITION[1],
+              DEFAULT_CAMERA_POSITION[2],
+            ],
+            fov: 40,
+            near: 0.02,
+            far: 100,
+          }}
           gl={{ antialias: true, powerPreference: 'high-performance' }}
           onCreated={({ gl, invalidate }) => {
             cleanupContextListenersRef.current?.();
@@ -256,17 +905,53 @@ export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
           }}
         >
           <Suspense fallback={null}>
-            <StudioScene
+            <AtlasScene
+              index={index}
+              atlasState={atlasState}
+              regionProxies={regionProxies}
+              theme={theme}
               palette={palette}
-              resetSignal={resetSignal}
+              cameraCommand={cameraCommand}
               isMobile={isMobile}
+              bottomSheetOpen={bottomSheetOpen}
               prefersReducedMotion={prefersReducedMotion}
+              contextOpacity={contextOpacity}
+              showSkeletonContext={showSkeletonContext}
+              showLabels={showLabels}
+              regionPickMode={regionPickMode}
+              retryNonce={retryNonce}
+              onSelectStructure={onSelectStructure}
+              onSelectRegion={onSelectRegion}
+              onAssetLoaded={handleAssetLoaded}
+              onAssetError={handleAssetError}
             />
           </Suspense>
         </Canvas>
       </div>
 
       <LoadingOverlay />
+
+      {failedAssets.length > 0 ? (
+        <div className="viewport-banner" role="alert">
+          <span>
+            Failed to load {failedAssets.length}{' '}
+            {failedAssets.length === 1 ? '3D bundle' : '3D bundles'}: {failedAssets.join(', ')}.
+          </span>
+          <button
+            type="button"
+            className="viewport-action-btn"
+            onClick={handleRetryFailedAssets}
+          >
+            Retry
+          </button>
+        </div>
+      ) : null}
+
+      {regionPickMode ? (
+        <div className="viewport-mode-banner" role="status">
+          Region pick mode active — select a highlighted region volume
+        </div>
+      ) : null}
 
       {contextLost ? (
         <div className="viewport-overlay" role="alert">
@@ -284,6 +969,7 @@ export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
               >
                 Restore viewport
               </button>
+              <a href={browseHref}>Open text browser</a>
             </div>
           </div>
         </div>
@@ -291,7 +977,7 @@ export function Viewport({ theme, resetSignal, isMobile }: ViewportProps) {
 
       <div className="viewport-hint" aria-hidden="true">
         {isMobile
-          ? 'Drag to orbit · Pinch to zoom'
+          ? '1-finger orbit · 2-finger pan & pinch'
           : 'Drag to orbit · Scroll to zoom · Right-drag to pan'}
       </div>
     </div>

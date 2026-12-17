@@ -1,0 +1,486 @@
+---
+import Base from '@/layouts/Base.astro';
+import {
+  formatNodeLabel,
+  formatVerificationLabel,
+  getStructureDetails,
+  type AnatomicalStructure,
+  type Details,
+  type Id,
+  type Links,
+  type Prose,
+  type Side,
+  type Source,
+  type SourceRef,
+  type SystemDef,
+} from '@/lib/anatomy/index';
+import { assetUrl } from '@/lib/paths';
+import { buildStaticAtlasBundle } from '@/state/atlasData';
+
+const { index } = buildStaticAtlasBundle();
+
+const atlasHref = assetUrl('');
+const browseHref = assetUrl('browse');
+const aboutHref = assetUrl('about');
+const creditsHref = assetUrl('credits');
+
+function formatSide(side: Side): string {
+  switch (side) {
+    case 'left':
+      return 'Left';
+    case 'right':
+      return 'Right';
+    case 'midline':
+      return 'Midline';
+    case 'unpaired':
+      return 'Unpaired';
+  }
+}
+
+interface IndexedRef {
+  readonly number: number;
+  readonly sourceId: Id;
+  readonly locator: string;
+  readonly source: Source | undefined;
+}
+
+const refKeyToNumber = new Map<string, number>();
+const allRefs: IndexedRef[] = [];
+
+function registerRefs(refs: readonly SourceRef[]): readonly number[] {
+  const nums: number[] = [];
+  for (const ref of refs) {
+    const key = `${ref.sourceId}::${ref.locator}`;
+    let num = refKeyToNumber.get(key);
+    if (num === undefined) {
+      num = allRefs.length + 1;
+      refKeyToNumber.set(key, num);
+      allRefs.push({
+        number: num,
+        sourceId: ref.sourceId,
+        locator: ref.locator,
+        source: index.sourcesById.get(ref.sourceId),
+      });
+    }
+    if (!nums.includes(num)) {
+      nums.push(num);
+    }
+  }
+  return nums;
+}
+
+interface ProseBlock {
+  readonly heading: string;
+  readonly claims: readonly { readonly value: string; readonly refs: readonly number[] }[];
+}
+
+interface LinkBlock {
+  readonly heading: string;
+  readonly items: readonly {
+    readonly structureId: Id;
+    readonly label: string;
+    readonly relationLabel: string;
+    readonly showRelation: boolean;
+    readonly refs: readonly number[];
+  }[];
+}
+
+interface StructureRenderModel {
+  readonly structure: AnatomicalStructure;
+  readonly name: string;
+  readonly latinName: string | undefined;
+  readonly sideLabel: string;
+  readonly systems: readonly SystemDef[];
+  readonly verificationLabel: string;
+  readonly fma: { readonly value: string; readonly refs: readonly number[] } | undefined;
+  readonly proseBlocks: readonly ProseBlock[];
+  readonly linkBlocks: readonly LinkBlock[];
+  readonly hasSourcedDetails: boolean;
+  readonly atlasLink: string;
+}
+
+function buildStructureModel(structure: AnatomicalStructure): StructureRenderModel {
+  const concept = index.conceptsById.get(structure.conceptId);
+  const details: Details | null = getStructureDetails(structure.id, index);
+
+  const proseBlocks: ProseBlock[] = [];
+  const pushProse = (heading: string, prose: Prose | undefined) => {
+    if (!prose) return;
+    proseBlocks.push({
+      heading,
+      claims: prose.map((c) => ({ value: c.value, refs: registerRefs(c.sources) })),
+    });
+  };
+
+  const linkBlocks: LinkBlock[] = [];
+  const pushLinks = (heading: string, links: Links | undefined, showRelation = false) => {
+    if (!links || links.length === 0) return;
+    linkBlocks.push({
+      heading,
+      items: links.map((link) => {
+        const rel = index.relationshipsById.get(link.edgeId);
+        return {
+          structureId: link.structureId,
+          label: formatNodeLabel(link.structureId, index),
+          relationLabel: link.relationLabel,
+          showRelation,
+          refs: rel ? registerRefs(rel.sources) : [],
+        };
+      }),
+    });
+  };
+
+  const fma = structure.fma
+    ? { value: structure.fma.value, refs: registerRefs(structure.fma.sources) }
+    : undefined;
+
+  if (details) {
+    pushProse('Summary', details.summary);
+    switch (details.kind) {
+      case 'nerve':
+        pushProse('Course', details.course);
+        pushProse('Sensory territory', details.sensory);
+        pushLinks('Origin', details.origin, true);
+        pushLinks('Branches', details.branches);
+        pushLinks('Innervates (motor)', details.motor);
+        break;
+      case 'artery':
+        pushLinks('Branches', details.branches);
+        pushLinks('Supplies', details.supplies);
+        break;
+      case 'vein':
+        pushLinks('Drains into', details.drainsInto);
+        pushLinks('Tributaries', details.tributaries);
+        pushLinks('Drains', details.drains);
+        break;
+      case 'muscle':
+        pushProse('Action', details.action);
+        pushLinks('Origin', details.origin);
+        pushLinks('Insertion', details.insertion);
+        pushLinks('Innervated by', details.innervation);
+        pushLinks('Supplied by', details.arterialSupply);
+        pushLinks('Drained by', details.venousDrainage);
+        break;
+      case 'bone':
+        pushLinks('Articulations', details.articulations);
+        break;
+      case 'tendon':
+      case 'ligament':
+        pushLinks('Attachments', details.attachments);
+        break;
+      default:
+        break;
+    }
+  }
+
+  if (concept) {
+    registerRefs(concept.name.sources);
+  }
+  registerRefs(structure.sources);
+
+  const systems = structure.systems
+    .map((sysId) => index.systemsById.get(sysId))
+    .filter((def): def is SystemDef => def !== undefined);
+
+  return {
+    structure,
+    name: concept?.name.value ?? structure.id,
+    latinName: concept?.latinName?.value,
+    sideLabel: formatSide(structure.side),
+    systems,
+    verificationLabel: formatVerificationLabel(structure.verification),
+    fma,
+    proseBlocks,
+    linkBlocks,
+    hasSourcedDetails: proseBlocks.length > 0 || linkBlocks.length > 0,
+    atlasLink: `${atlasHref}?structure=${encodeURIComponent(structure.id)}`,
+  };
+}
+
+interface SystemGroup {
+  readonly system: SystemDef | null;
+  readonly label: string;
+  readonly structures: readonly StructureRenderModel[];
+}
+
+interface RegionGroup {
+  readonly id: string;
+  readonly label: string;
+  readonly sideLabel: string | null;
+  readonly systemGroups: readonly SystemGroup[];
+}
+
+function groupBySystem(structures: readonly AnatomicalStructure[]): readonly SystemGroup[] {
+  const bySys = new Map<Id, AnatomicalStructure[]>();
+  for (const s of structures) {
+    const primarySys = s.systems[0] ?? 'other';
+    const list = bySys.get(primarySys);
+    if (list) {
+      list.push(s);
+    } else {
+      bySys.set(primarySys, [s]);
+    }
+  }
+
+  const groups: SystemGroup[] = [];
+  for (const sys of index.systems) {
+    const list = bySys.get(sys.id);
+    if (!list || list.length === 0) continue;
+    const models = list
+      .map(buildStructureModel)
+      .sort((a, b) => a.name.localeCompare(b.name));
+    groups.push({ system: sys, label: sys.label, structures: models });
+    bySys.delete(sys.id);
+  }
+  for (const [sysId, list] of bySys.entries()) {
+    const models = list
+      .map(buildStructureModel)
+      .sort((a, b) => a.name.localeCompare(b.name));
+    groups.push({ system: null, label: sysId, structures: models });
+  }
+  return groups;
+}
+
+// Assign each published structure to its primary leaf/direct region (keeping one unique anchor per structure),
+// plus an "Other structures" group for structures not assigned to any region.
+const placedIds = new Set<Id>();
+const regionGroups: RegionGroup[] = [];
+
+// Prefer leaf regions first (those with no children) so structures appear under their most specific region.
+const sortedRegions = index.regions.regions.slice().sort((a, b) => {
+  const aChildren = (index.regions.childrenByParentId.get(a.id) ?? []).length;
+  const bChildren = (index.regions.childrenByParentId.get(b.id) ?? []).length;
+  if (aChildren !== bChildren) return aChildren - bChildren;
+  return a.label.localeCompare(b.label);
+});
+
+for (const region of sortedRegions) {
+  const directMembers = index.regions.getDirectMembers(region.id);
+  const regionStructures: AnatomicalStructure[] = [];
+  for (const sId of directMembers) {
+    if (placedIds.has(sId)) continue;
+    const s = index.structuresById.get(sId);
+    if (!s) continue;
+    placedIds.add(sId);
+    regionStructures.push(s);
+  }
+  if (regionStructures.length === 0) continue;
+  regionGroups.push({
+    id: `region-${region.id}`,
+    label: region.label,
+    sideLabel: formatSide(region.side),
+    systemGroups: groupBySystem(regionStructures),
+  });
+}
+
+const unplacedStructures = index.structures.filter((s) => !placedIds.has(s.id));
+if (unplacedStructures.length > 0) {
+  regionGroups.push({
+    id: 'region-unassigned',
+    label: 'General / Unassigned region',
+    sideLabel: null,
+    systemGroups: groupBySystem(unplacedStructures),
+  });
+}
+
+const totalPublishedStructures = index.structures.length;
+---
+
+<Base
+  title="Text Anatomy Browser — 3D Body"
+  description="Static, accessible text reference of all published anatomical structures, relationships, and citations in 3D Body."
+>
+  <header class="doc-header">
+    <div class="doc-header-inner">
+      <a class="doc-brand" href={atlasHref}>
+        <img src={assetUrl('favicon.svg')} alt="" width="20" height="20" />
+        <span>3D Body</span>
+      </a>
+      <nav class="doc-nav" aria-label="Site navigation">
+        <a href={atlasHref}>Atlas</a>
+        <a href={browseHref} aria-current="page">Browse</a>
+        <a href={aboutHref}>About</a>
+        <a href={creditsHref}>Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="doc-main">
+    <h1 class="doc-title">Text Anatomy Browser</h1>
+    <p class="doc-lead">
+      Static reference index of all published anatomical structures, sourced descriptions, derived
+      relationships, and citations. Works without JavaScript or WebGL.
+    </p>
+
+    {totalPublishedStructures === 0 ? (
+      <section class="doc-section" aria-labelledby="empty-browser-heading">
+        <h2 id="empty-browser-heading">No structures published yet</h2>
+        <p>
+          No anatomical structure records are published in this build yet. Once verified anatomy
+          datasets are added, every structure will appear here grouped by region and system with
+          sourced descriptions, relationship links, and full references.
+        </p>
+        <p>
+          You can return to the <a href={atlasHref}>3D Atlas</a>, review the{' '}
+          <a href={aboutHref}>Educational-Use Disclaimer</a>, or inspect{' '}
+          <a href={creditsHref}>Credits &amp; Licensing</a>.
+        </p>
+      </section>
+    ) : (
+      <>
+        <nav class="doc-section" aria-labelledby="browse-toc-heading">
+          <h2 id="browse-toc-heading">Regions ({regionGroups.length})</h2>
+          <ul class="doc-list">
+            {regionGroups.map((group) => (
+              <li>
+                <a href={`#${group.id}`}>{group.label}</a>
+                {group.sideLabel ? ` (${group.sideLabel})` : ''}
+              </li>
+            ))}
+            {allRefs.length > 0 ? (
+              <li>
+                <a href="#browse-references">References ({allRefs.length})</a>
+              </li>
+            ) : null}
+          </ul>
+        </nav>
+
+        {regionGroups.map((group) => (
+          <section id={group.id} class="doc-section browse-region-section">
+            <h2>
+              {group.label}
+              {group.sideLabel ? <span class="browse-side-meta"> — {group.sideLabel}</span> : null}
+            </h2>
+
+            {group.systemGroups.map((sysGroup) => (
+              <div class="browse-system-block">
+                <h3 class="browse-system-heading">{sysGroup.label}</h3>
+
+                {sysGroup.structures.map((item) => (
+                  <article id={item.structure.id} class="browse-structure">
+                    <header class="browse-structure-header">
+                      <div>
+                        <h4 class="browse-structure-title">
+                          {item.name} ({item.sideLabel})
+                        </h4>
+                        {item.latinName ? <p class="browse-latin">{item.latinName}</p> : null}
+                      </div>
+                      <a class="browse-open-link" href={item.atlasLink}>
+                        Open in 3D Atlas
+                      </a>
+                    </header>
+
+                    <dl class="browse-meta">
+                      <div>
+                        <dt>Systems</dt>
+                        <dd>{item.systems.map((s) => s.label).join(', ')}</dd>
+                      </div>
+                      <div>
+                        <dt>Review</dt>
+                        <dd>{item.verificationLabel}</dd>
+                      </div>
+                      {item.fma ? (
+                        <div>
+                          <dt>FMA</dt>
+                          <dd>
+                            <code>{item.fma.value}</code>
+                            {item.fma.refs.map((n) => (
+                              <a class="browse-cite" href={`#browse-ref-${n}`}>
+                                [{n}]
+                              </a>
+                            ))}
+                          </dd>
+                        </div>
+                      ) : null}
+                    </dl>
+
+                    {!item.hasSourcedDetails ? (
+                      <p class="doc-empty">No sourced information yet for this structure.</p>
+                    ) : (
+                      <>
+                        {item.proseBlocks.map((block) => (
+                          <div class="browse-detail-block">
+                            <h5>{block.heading}</h5>
+                            <ul class="doc-list">
+                              {block.claims.map((claim) => (
+                                <li>
+                                  {claim.value}
+                                  {claim.refs.map((n) => (
+                                    <a class="browse-cite" href={`#browse-ref-${n}`}>
+                                      [{n}]
+                                    </a>
+                                  ))}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+
+                        {item.linkBlocks.map((block) => (
+                          <div class="browse-detail-block">
+                            <h5>{block.heading}</h5>
+                            <ul class="doc-list">
+                              {block.items.map((link) => (
+                                <li>
+                                  {link.showRelation ? `${link.relationLabel}: ` : ''}
+                                  <a href={`#${link.structureId}`}>{link.label}</a>
+                                  {link.refs.map((n) => (
+                                    <a class="browse-cite" href={`#browse-ref-${n}`}>
+                                      [{n}]
+                                    </a>
+                                  ))}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </>
+                    )}
+                  </article>
+                ))}
+              </div>
+            ))}
+          </section>
+        ))}
+
+        {allRefs.length > 0 ? (
+          <section id="browse-references" class="doc-section">
+            <h2>References</h2>
+            <ol class="browse-ref-list">
+              {allRefs.map((ref) => (
+                <li id={`browse-ref-${ref.number}`} class="browse-ref-item">
+                  {ref.source ? (
+                    <>
+                      <strong>
+                        {ref.source.url ? (
+                          <a href={ref.source.url} rel="noopener noreferrer">
+                            {ref.source.title}
+                          </a>
+                        ) : (
+                          ref.source.title
+                        )}
+                      </strong>
+                      {' — '}
+                      {ref.source.author}
+                      {ref.source.version ? ` (${ref.source.version})` : ''}
+                      {ref.source.doi ? `, DOI: ${ref.source.doi}` : ''}
+                      {ref.source.isbn ? `, ISBN: ${ref.source.isbn}` : ''}
+                      {`. Locator: ${ref.locator}.`}
+                    </>
+                  ) : (
+                    `${ref.sourceId} — ${ref.locator}`
+                  )}
+                </li>
+              ))}
+            </ol>
+          </section>
+        ) : null}
+      </>
+    )}
+  </main>
+
+  <footer class="doc-footer">
+    <span>3D Body — Open educational anatomy atlas</span>
+    <a href={aboutHref}>Educational Disclaimer</a>
+  </footer>
+</Base>

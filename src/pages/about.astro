@@ -3,6 +3,7 @@ import Base from '@/layouts/Base.astro';
 import { assetUrl } from '@/lib/paths';
 
 const atlasHref = assetUrl('');
+const browseHref = assetUrl('browse');
 const aboutHref = assetUrl('about');
 const creditsHref = assetUrl('credits');
 ---
@@ -19,6 +20,7 @@ const creditsHref = assetUrl('credits');
       </a>
       <nav class="doc-nav" aria-label="Site navigation">
         <a href={atlasHref}>Atlas</a>
+        <a href={browseHref}>Browse</a>
         <a href={aboutHref} aria-current="page">About</a>
         <a href={creditsHref}>Credits</a>
       </nav>
