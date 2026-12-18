@@ -3,14 +3,17 @@ import * as THREE from 'three';
 import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
 import { GizmoHelper, GizmoViewport, OrbitControls, useGLTF, useProgress } from '@react-three/drei';
 import type { OrbitControls as OrbitControlsImpl } from 'three-stdlib';
-import type { AtlasIndex, Id, RegionProxy, Vec3 } from '@/lib/anatomy/index';
+import type { AssetManifestEntry, AtlasIndex, Id, RegionProxy, Vec3 } from '@/lib/anatomy/index';
 import { assetUrl } from '@/lib/paths';
 import type { AtlasState } from '@/state/atlas';
 import { ManagedAnatomyAsset } from './AnatomyAsset';
 import { buildRelatedDepthMap, FOCUS_ONLY_OPACITY } from './appearance';
 import {
+  createMountedBundleCache,
   getRequestedAssetEntries,
+  reconcileMountedBundles,
   shouldRenderSkeletonContext,
+  type MountedBundleCache,
 } from './bundles';
 import {
   computeCameraPresetPose,
@@ -247,6 +250,51 @@ function AtlasScene({
     () => new Set<Id>(requestedEntries.map((e) => e.id)),
     [requestedEntries],
   );
+
+  const requestedKey = useMemo(
+    () => requestedEntries.map((e) => e.id).join('\0'),
+    [requestedEntries],
+  );
+
+  const [mountedCacheState, setMountedCacheState] = useState<{
+    readonly index: AtlasIndex;
+    readonly requestedKey: string;
+    readonly cache: MountedBundleCache;
+    readonly mountedEntries: readonly AssetManifestEntry[];
+    readonly evictedEntries: readonly AssetManifestEntry[];
+  }>(() => {
+    const initial = reconcileMountedBundles(createMountedBundleCache(), requestedEntries);
+    return {
+      index,
+      requestedKey,
+      cache: initial.cache,
+      mountedEntries: initial.mountedEntries,
+      evictedEntries: initial.evictedEntries,
+    };
+  });
+
+  if (mountedCacheState.index !== index || mountedCacheState.requestedKey !== requestedKey) {
+    const baseCache =
+      mountedCacheState.index === index ? mountedCacheState.cache : createMountedBundleCache();
+    const next = reconcileMountedBundles(baseCache, requestedEntries);
+    setMountedCacheState({
+      index,
+      requestedKey,
+      cache: next.cache,
+      mountedEntries: next.mountedEntries,
+      evictedEntries: next.evictedEntries,
+    });
+  }
+
+  useEffect(() => {
+    if (mountedCacheState.evictedEntries.length === 0) return;
+    const mountedPaths = new Set(mountedCacheState.mountedEntries.map((entry) => entry.path));
+    for (const evicted of mountedCacheState.evictedEntries) {
+      if (!mountedPaths.has(evicted.path)) {
+        useGLTF.clear(assetUrl(evicted.path));
+      }
+    }
+  }, [mountedCacheState]);
 
   const renderSkeletonContext = useMemo(
     () => shouldRenderSkeletonContext(atlasState.activeSystemIds, showSkeletonContext, index),
@@ -685,7 +733,7 @@ function AtlasScene({
       <directionalLight position={[-4, 3, -4]} intensity={0.4} />
       <gridHelper args={[6, 12, palette.gridMajor, palette.gridMinor]} position={[0, 0, 0]} />
 
-      {requestedEntries.map((entry) => (
+      {mountedCacheState.mountedEntries.map((entry) => (
         <ManagedAnatomyAsset
           key={entry.id}
           entry={entry}

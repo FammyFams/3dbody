@@ -105,6 +105,10 @@ function AnatomyAssetContent({
       const originalRaycast = obj.raycast.bind(obj);
       const structureId = resolveStructureIdFromObject(obj, nodeMap);
 
+      // Start hidden and non-pickable so late loads of unrequested bundles never flash.
+      obj.visible = false;
+      obj.raycast = NOOP_RAYCAST;
+
       if (structureId !== null && index.structuresById.has(structureId)) {
         const structure = index.structuresById.get(structureId);
         const primarySystemId = structure?.systems[0] ?? 'skeletal';
@@ -118,10 +122,6 @@ function AnatomyAssetContent({
         });
       } else if (entry.id === OVERVIEW_ASSET_ID) {
         overviewFallback.push({ mesh: obj, originalRaycast });
-      } else {
-        // Hide unbound rogue meshes defensively.
-        obj.visible = false;
-        obj.raycast = NOOP_RAYCAST;
       }
     });
 
@@ -132,9 +132,11 @@ function AnatomyAssetContent({
     };
   }, [gltf.scene, entry.id, index]);
 
-  // Register meshes into the scene registry on mount (only if still requested); unregister on unmount.
+  const isRequested = reconcileLoadedAsset(entry.id, requestedAssetIds);
+
+  // Register meshes into the scene registry while requested; unregister when unrequested or unmounted.
   useEffect(() => {
-    if (!reconcileLoadedAsset(entry.id, requestedAssetIds)) {
+    if (!isRequested) {
       return;
     }
 
@@ -154,15 +156,14 @@ function AnatomyAssetContent({
       registry.unregisterAsset(entry.id);
       invalidate();
     };
-  }, [entry.id, requestedAssetIds, boundMeshes, overviewMeshes, registry, onAssetLoaded, invalidate]);
+  }, [entry.id, isRequested, boundMeshes, overviewMeshes, registry, onAssetLoaded, invalidate]);
 
   // Resolve and apply cached materials, visibility, and raycastability whenever state changes.
   useEffect(() => {
-    const stillRequested = reconcileLoadedAsset(entry.id, requestedAssetIds);
     const isOverview = entry.id === OVERVIEW_ASSET_ID;
 
     for (const rec of boundMeshes) {
-      if (!stillRequested) {
+      if (!isRequested) {
         rec.mesh.visible = false;
         rec.mesh.raycast = NOOP_RAYCAST;
         continue;
@@ -209,7 +210,7 @@ function AnatomyAssetContent({
     }
 
     for (const rec of overviewMeshes) {
-      if (stillRequested && showSkeletonContext) {
+      if (isRequested && showSkeletonContext) {
         rec.mesh.visible = true;
         rec.mesh.material = materialLibrary.getMaterial('skeletal', 'skeleton_context');
       } else {
@@ -221,7 +222,7 @@ function AnatomyAssetContent({
     invalidate();
   }, [
     entry.id,
-    requestedAssetIds,
+    isRequested,
     boundMeshes,
     overviewMeshes,
     atlasState,
