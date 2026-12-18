@@ -753,12 +753,39 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "pmc_diabetic_foot_spread_2012",
+      "title": "From the diabetic foot ulcer and beyond: how do foot infections spread in patients with diabetes?",
+      "author": "Javier Aragón-Sánchez; Jose Luis Lázaro-Martínez; Juan Pulido-Duque; Manuel Maynar",
+      "version": "Diabetic Foot & Ankle 3 (2012, PMC3464072)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3464072/",
+      "doi": "10.3402/dfa.v3i0.18693",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_dorsalis_pedis_variations_2021",
       "title": "Variations in the origin, course and branching pattern of dorsalis pedis artery with clinical significance",
       "author": "Hemamalini; H. N. Manjunatha",
       "version": "Scientific Reports 11 (2021, PMC7809105)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809105/",
       "doi": "10.1038/s41598-020-80555-z",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_dpn_muscular_branches_2025",
+      "title": "The muscular branching characteristics of the deep peroneal nerve in adult human cadavers",
+      "author": "Kıvanç Goral; Tania Marur",
+      "version": "Anatomy & Cell Biology 58 (2025, PMC12519018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12519018/",
+      "doi": "10.5115/acb.25.017",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_edl_ultrasound_2026",
+      "title": "Diagnostic Musculoskeletal Ultrasound in the Evaluation of the Extensor Digitorum Longus",
+      "author": "Robert C. Manske; Chris Wolfe; Phil Page; Michael Voight",
+      "version": "International Journal of Sports Physical Therapy 21 (2026, PMC13735510)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735510/",
+      "doi": "10.26603/001c.172997",
       "accessedOn": "2026-12-18"
     },
     {
@@ -807,6 +834,15 @@
       "doi": "10.1590/0100-3984.2021.0031"
     },
     {
+      "id": "pmc_forefoot_fasciae_2015",
+      "title": "The role of fasciae in Civinini-Morton's syndrome",
+      "author": "Carla Stecco; Ilaria Fantoni; Veronica Macchi; Mario Del Borrello; Andrea Porzionato; Carlo Biz; Raffaele De Caro",
+      "version": "Journal of Anatomy 227 (2015, PMC4609200)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4609200/",
+      "doi": "10.1111/joa.12371",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_forefoot_ultrasound_2022",
       "title": "High-Resolution Ultrasound of the Forefoot and Common Pathologies",
       "author": "Xiangmei Chen, Guangjin Zhou, Heng Xue, Run Wang, Stephen Bird, Desheng Sun, Ligang Cui",
@@ -840,6 +876,15 @@
       "version": "Journal of Personalized Medicine 15 (2025, PMC12387510)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387510/",
       "doi": "10.3390/jpm15080342",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_hallux_valgus_nerves_2025",
+      "title": "Sensory Nerves at Risk During Hallux Valgus Surgery: Anatomical Insights and Preventive Strategies-A Systematic Review",
+      "author": "Paul Chanzy; Agathe Yvinou; Hugues Pascal-Moussellard; Laura Marie-Hardy; Grégoire Rougereau",
+      "version": "Foot & Ankle Orthopaedics 11 (2026, PMC13242606)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13242606/",
+      "doi": "10.1177/24730114261451225",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1083,6 +1128,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5474404/",
       "accessedOn": "2026-12-17",
       "doi": "10.1590/1413-785220172501164801"
+    },
+    {
+      "id": "pmc_plantar_nerves_2025",
+      "title": "Diagnostic advancements in early detection of diabetic neuropathy: comparative analysis of medial and lateral plantar nerve degeneration",
+      "author": "Ghazi Uddin Ahmed; Aliza Ahmed; Ahmed Asad Raza; Abdullah Bin Hameedullah; Syed Owais Akhtar; Amna Shakeel; Muhammad Bin Mobin; Abedin Samadi",
+      "version": "Annals of Medicine and Surgery 87 (2025, PMC12369803)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369803/",
+      "doi": "10.1097/MS9.0000000000003441",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_popliteal_variations_2026",
@@ -1346,6 +1400,14 @@
       "doi": "10.1053/jhsu.1999.0359"
     },
     {
+      "id": "statpearls_achilles_tendon",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Achilles Tendon",
+      "author": "Michael Wong; Achraf H. Jardaly; John Kiel",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK499917/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_adductor_magnus",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle",
       "author": "Susan H. Jeno; Marjorie V. Launico",
@@ -1511,6 +1573,14 @@
       "author": "Carolina Guillot; Travis Smith",
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560912/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_foot_fascia",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Fascia",
+      "author": "Matthew Bourne; Aditi Talkad; Matthew A. Varacallo",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526043/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1728,6 +1798,14 @@
       "version": "Updated 2026-06-08",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK531508/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_iliotibial_band",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Iliotibial Band (Tract)",
+      "author": "Scott Hyland; Steven B. Graefe; Matthew A. Varacallo",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537097/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_inferior_gluteal_nerve",

@@ -1058,13 +1058,99 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The anterior branch (anterior division) of the obturator nerve is a mixed motor and sensory branch supplying medial thigh adductors, articular twigs to the hip joint, and a terminal cutaneous branch to the medial thigh.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function; Nerves"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 2 Anatomy of the Obturator Nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "After separating from the obturator trunk near the obturator canal, it passes anterior to the obturator externus, travels between the pectineus and adductor brevis, and continues distally in the fascial plane between the adductor longus and adductor brevis.",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 2 Anatomy of the Obturator Nerve"
+              },
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Its terminal cutaneous branch supplies skin over the medial thigh extending just above the medial knee, though cutaneous innervation from the obturator nerve is absent in more than 50% of individuals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function; Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 2 Anatomy of the Obturator Nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The anterior branch is the primary site of distal obturator entrapment in athletes with groin or medial thigh pain, and it is specifically targeted during distal ultrasound-guided obturator nerve blocks, including for painless gracilis tendon harvest.",
+            "sources": [
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "Section 5.2 Anatomy, etiology, and pathophysiology"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 3.2; Section 5.1 Distal ONB Approach"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "It typically divides into three muscular branches (to adductor longus, adductor brevis, and gracilis, 66.6% in one series), but may give two branches (excluding adductor brevis, 28.57%) or four branches (adding a twig to pectineus, 4.76%).",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_variations_2024",
+                "locator": "Discussion: Variations Related to Muscle Innervation by the Obturator Nerve"
+              },
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Anterior division of obturator nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_obturator_nerve",
+              "locator": "Structure and Function; Nerves"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "anterior_branch_of_renal_artery",
@@ -1223,12 +1309,72 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Arising from the femoral nerve's anterior division, these purely sensory nerves comprise the thigh's intermediate and medial cutaneous nerves.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thigh_nerves",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function (Anterior Division); Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "They diverge from the femoral nerve's anterior division below the inguinal ligament in the proximal thigh and enter the subcutaneous tissue of the anteromedial thigh.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function (In the Pelvis; Anterior Division)"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Together, the intermediate and medial cutaneous nerves of the thigh provide cutaneous sensation to the anterior and medial surfaces of the thigh.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function (Anterior Division); Clinical Significance (Femoral Nerve Damage)"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Nerves (Femoral nerve)"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Injury to the proximal femoral nerve produces sensory loss across the anterior and medial thigh in the distribution of these branches alongside quadriceps weakness.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Clinical Significance (Femoral Nerve Damage)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -1753,12 +1899,27 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Anatomical sources describe the posterior femoral cutaneous nerve as receiving fibers from the anterior (ventral) divisions of S2 and S3 alongside posterior divisions of S1 and S2 within the sacral plexus, rather than naming a distinct anterior root structure.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              },
+              {
+                "sourceId": "pmc_pfcn_anatomy_2023",
+                "locator": "Discussion: PFC composition"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3814,13 +3975,89 @@
         ]
       },
       "description": {
-        "kind": "tendon"
+        "kind": "tendon",
+        "summary": [
+          {
+            "value": "The calcaneal (Achilles) tendon is the thickest human tendon; it unites the distal aponeuroses of gastrocnemius and soleus in the posterior leg and attaches to the middle posterior calcaneus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_achilles_tendon",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "Paragraph [25] Tendo Calcaneus"
+              }
+            ]
+          },
+          {
+            "value": "Its fibers rotate roughly 90 degrees medially as they descend to transmit calf muscle force for ankle plantarflexion; instead of a true synovial sheath, a loose connective-tissue paratenon surrounds the tendon, and a bursa separates it from the upper posterior calcaneus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_achilles_tendon",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A relatively hypovascular midsection approximately 2 to 6 cm proximal to the calcaneal attachment predisposes the tendon to tendinopathy, degeneration, and rupture, which is assessed clinically with the Simmonds-Thompson calf squeeze test.",
+            "sources": [
+              {
+                "sourceId": "statpearls_achilles_tendon",
+                "locator": "Blood Supply and Lymphatics; Clinical Significance (Rupture)"
+              },
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Clinical Significance (Calcaneal Tendon Rupture Evaluation)"
+              }
+            ]
+          },
+          {
+            "value": "Percussion of the calcaneal tendon elicits the ankle plantarflexion reflex, testing the S1 and S2 sacral nerve roots.",
+            "sources": [
+              {
+                "sourceId": "statpearls_achilles_tendon",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Achilles tendon",
+          "sources": [
+            {
+              "sourceId": "statpearls_achilles_tendon",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "statpearls_gastrocnemius",
+              "locator": "Surgical Considerations (Achilles Tendon Disorders)"
+            }
+          ]
+        },
+        {
+          "value": "Tendo Achillis",
+          "sources": [
+            {
+              "sourceId": "gray_1918_leg",
+              "locator": "Paragraph [25] Tendo Calcaneus"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "calcaneus",
@@ -4863,12 +5100,72 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The common plantar digital branch of the lateral plantar nerve (fourth common plantar digital nerve) is a sensory branch of the superficial division of the lateral plantar nerve serving the fourth intermetatarsal space.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "Table 3; The lateral plantar nerve (Superficial branch)"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "Section 3.2 Anatomy, etiology, and pathophysiology"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Originating from the superficial branch near the fifth metatarsal base, it runs distally along the fourth intermetatarsal space beneath the deep transverse metatarsal ligament, links with the third common plantar digital nerve, and splits into two proper digital nerves.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The lateral plantar nerve (Anatomical course; Superficial branch); Table 3"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "Section 3.2 Anatomy, etiology, and pathophysiology"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Through its two terminal proper digital divisions, it supplies sensation to the fourth interdigital web space and the facing sides of the fourth and fifth toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "Table 3"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its communicating branch to the third common plantar digital nerve increases nerve caliber in the third intermetatarsal space, which is proposed to contribute to the predominance of Morton neuroma there.",
+            "sources": [
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "Section 3.2 Anatomy, etiology, and pathophysiology"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Digital nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -4896,12 +5193,95 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Three common plantar digital branches arise as distal terminal branches of the medial plantar nerve near the metatarsal bases, supplying plantar digital sensation to the first three interdigital web spaces.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The medial plantar nerve (Anatomical course; Branches); Table 1"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Medial plantar nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "They pass through the plantar aponeurosis toward the first, second, and third intermetatarsal spaces, run just plantar to the deep transverse metatarsal ligament, and bifurcate near the metatarsal heads into proper plantar digital nerves.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The medial plantar nerve (Anatomical course; Branches)"
+              },
+              {
+                "sourceId": "pmc_forefoot_fasciae_2015",
+                "locator": "Results: Macroscopic anatomy: dissection of plantar region"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Medial plantar nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Through their proper digital divisions, the first three common plantar digital nerves supply the adjacent plantar surfaces of the first and second, second and third, and third and fourth toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "Table 1; The medial plantar nerve (Anatomical course)"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Entrapment of these interdigital nerves between adjacent metatarsal heads beneath the deep transverse metatarsal ligament leads to non-neoplastic perineural fibrosis termed Morton neuroma, affecting the third common plantar digital nerve most frequently.",
+            "sources": [
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "Section 3.2 Anatomy, etiology, and pathophysiology"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Digital nerves"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Clinical Significance (Morton neuroma)"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Over 50% of feet show an anastomotic link from the lateral plantar nerve to the third common plantar digital nerve, though this communication can be absent or follow alternate courses between the third and fourth spaces.",
+            "sources": [
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "Section 3.2 Anatomy, etiology, and pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6933,12 +7313,87 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The dorsal digital branches of the deep fibular nerve are two purely sensory terminal nerves formed by division of the medial terminal branch of the deep fibular nerve on the dorsal forefoot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Deep peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Following the medial terminal branch laterally along the dorsalis pedis artery and beneath the extensor hallucis brevis tendon toward the first interosseous space, the nerve splits into two dorsal digital branches serving the first web space.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Deep peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "They supply cutaneous sensation exclusively to the first dorsal web space, covering the adjacent dorsal surfaces of the great toe and second toe.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "pmc_dpn_muscular_branches_2025",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Testing sensation in this small first dorsal web space specifically assesses deep fibular nerve integrity in suspected anterior compartment syndrome, common fibular injury, or anterior tarsal tunnel compression, and the branch to the dorsolateral hallux is at risk during hallux valgus surgery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Background; Results: Lateral dorsal cutaneous nerve"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Anastomoses between this deep fibular branch to the dorsolateral hallux and the medial dorsal cutaneous nerve's lateral division were observed in 57% of feet in one cited cadaveric study.",
+            "sources": [
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Results: Lateral dorsal cutaneous nerve; Table 2"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6966,12 +7421,64 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "These purely sensory cutaneous end-branches arise on the foot dorsum from the medial and intermediate dorsal cutaneous divisions of the superficial fibular nerve.",
+            "sources": [
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              },
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Distal to the ankle, branches from the medial dorsal cutaneous nerve course toward the medial foot border, hallux, and dorsal second and third toes, while branches from the intermediate dorsal cutaneous nerve extend toward the dorsal third, fourth, and fifth toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Together they supply cutaneous sensation to the dorsal aspects of the toes except for the first interdigital web space (supplied by the deep fibular nerve) and the lateral margin of the fifth toe (supplied by the sural nerve).",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The dorsomedial digital branch to the hallux runs close to the extensor hallucis longus tendon and is at risk of iatrogenic injury during dorsal Lapidus and hallux valgus procedures.",
+            "sources": [
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Results: Medial Dorsal Cutaneous Nerve; Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -13109,13 +13616,108 @@
         ]
       },
       "description": {
-        "kind": "tendon"
+        "kind": "tendon",
+        "summary": [
+          {
+            "value": "The iliotibial tract (iliotibial band) is a thickened longitudinal fibrous band of the lateral fascia lata that connects the ilium and the tendinous contributions of the tensor fasciae latae and gluteus maximus distally to Gerdy's tubercle on the anterolateral proximal tibia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliotibial_band",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "Proximally it forms from three layered fascial attachments off the ilium and supra-acetabular fossa that merge near the greater trochanter, while distally it also anchors to the lateral femoral intermuscular septum and supracondylar tubercle to help stabilize the lateral knee.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliotibial_band",
+                "locator": "Structure and Function (Proximal anatomy; Distal anatomy)"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "Paragraphs [42], [49], [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Excessive tension or friction of the iliotibial tract can cause external snapping hip over the greater trochanter proximally or iliotibial band syndrome with lateral knee pain near the lateral femoral epicondyle, evaluated clinically using the Ober test.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliotibial_band",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its distal tibial insertion onto Gerdy's tubercle is structurally consistent, though the length and insertion of the tensor fasciae latae belly into the tract vary between individuals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliotibial_band",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Iliotibial band",
+          "sources": [
+            {
+              "sourceId": "statpearls_iliotibial_band",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "gray_1918_thigh",
+              "locator": "Paragraph [49]"
+            }
+          ]
+        },
+        {
+          "value": "IT band",
+          "sources": [
+            {
+              "sourceId": "statpearls_iliotibial_band",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "statpearls_tensor_fasciae_latae",
+              "locator": "Introduction"
+            }
+          ]
+        },
+        {
+          "value": "Maissiat's band",
+          "sources": [
+            {
+              "sourceId": "statpearls_iliotibial_band",
+              "locator": "Introduction"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "inferior_alveolar_artery",
@@ -14366,12 +14968,87 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "This purely sensory cutaneous branch splits from the saphenous nerve near or above the medial knee to innervate skin over the anterior and medial knee.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It classically branches from the saphenous nerve after exiting the adductor canal near the medial femoral condyle and curves anteriorly across the medial knee joint line toward the region below the patella.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction; Results"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "It provides cutaneous sensory innervation to the skin overlying the anteroinferior, anterior, and medial aspects of the knee below the patella.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because of its superficial and variable trajectory across the medial knee, iatrogenic injury during knee arthroscopy, ACL hamstring harvest, or open tibial procedures is common and can cause numbness or neuropathic pain.",
+            "sources": [
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction; Discussion"
+              },
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Surgical Considerations (Iatrogenic saphenous nerve injury)"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Both its origin distance above the knee joint (from 0 to more than 20 cm) and branch count (one to three branches) vary considerably, precluding reliable universal surgical safe zones.",
+            "sources": [
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Results (Table 1); Discussion"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -14670,12 +15347,83 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The intermediate dorsal cutaneous nerve of the foot is the smaller of the two terminal sensory branches of the superficial fibular nerve, providing cutaneous innervation to the lateral dorsum of the foot and lateral toes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "After the superficial fibular nerve pierces the crural fascia in the distal anterolateral leg, the intermediate dorsal cutaneous nerve descends across the anterior ankle laterally and divides into dorsal digital branches to the third, fourth, and fifth toes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction; Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "It supplies sensory innervation to the lateral portion of the dorsal foot and, via its dorsal digital branches, to the dorsal surfaces of the third, fourth, and fifth toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              },
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The nerve is vulnerable to iatrogenic injury during anterior ankle arthroscopy, total ankle arthroplasty, or lateral malleolar approaches, particularly when it courses close to the distal fibula.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "While it most often branches off after the superficial fibular nerve pierces the crural fascia (82.7%), it may pierce the fascia independently (15.6%) or be absent altogether (1.8%).",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18416,12 +19164,91 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The medial dorsal cutaneous nerve of the foot is the larger of the two terminal sensory branches of the superficial fibular nerve, supplying skin over the medial dorsum of the foot and medial toes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Background"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Emerging from the superficial fibular nerve in the distal leg, it crosses the anterior ankle onto the medial dorsum of the foot and usually bifurcates near the first tarsometatarsal joint into a medial branch crossing the extensor hallucis longus tendon toward the hallux and a lateral branch toward the second and third toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Results: Medial Dorsal Cutaneous Nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "It provides cutaneous innervation to the medial border of the foot, the dorsomedial aspect of the great toe, and the dorsal surfaces of the second and third toes, excluding the first web space.",
+            "sources": [
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              },
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Background"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because it crosses the anterior ankle and medial first ray superficially, it is at high risk of injury during anterior ankle arthroscopy, dorsal Lapidus fusion, and hallux valgus correction, and can often be localized preoperatively by palpation during resisted hallux extension or with ultrasound.",
+            "sources": [
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Abstract; Results: Percutaneous and ultrasonography-guided localization techniques; Discussion"
+              },
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In 15.6% of individuals it pierces the crural fascia separately from the intermediate dorsal cutaneous nerve, and in 1.8% it is the sole dorsal cutaneous continuation of the superficial fibular nerve; distally, its medial branch splits into two dorsomedial hallux branches in 20% of feet.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Results: From the first metatarsal and the first metatarsophalangeal joint"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18887,12 +19714,87 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The medial sural cutaneous nerve is a purely sensory branch of the tibial nerve arising in the popliteal fossa that forms the medial component of the sural nerve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It runs posteriorly down the calf midline between both gastrocnemius heads, penetrates the crural fascia near mid-calf next to the small saphenous vein, and merges with the common fibular sural communicating branch to create the sural nerve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Sural nerve"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "It carries cutaneous sensation from the posterolateral leg and, after contributing to the sural nerve, participates in sensory innervation of the lateral ankle and lateral foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Function)"
+              },
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "During a posterior surgical approach to the knee, surgeons can identify the superficial medial sural cutaneous nerve and follow it proximally to locate and protect the tibial nerve in the popliteal fossa.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The level at which it joins the lateral communicating branch varies across the proximal to distal calf, and in some individuals the sural nerve continues directly from the medial sural cutaneous nerve without a fibular contribution.",
+            "sources": [
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -19787,12 +20689,68 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "These motor branches leave the deep fibular nerve inside the anterior leg compartment to innervate tibialis anterior, extensor digitorum longus, extensor hallucis longus, and fibularis tertius.",
+            "sources": [
+              {
+                "sourceId": "pmc_dpn_muscular_branches_2025",
+                "locator": "Introduction; Results"
+              },
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Most muscular branches separate from the deep fibular nerve in the proximal third of the leg (69.5% overall, including most branches to tibialis anterior, extensor digitorum longus, and fibularis tertius), whereas branches to extensor hallucis longus arise most often in the middle third of the leg (55.6%).",
+            "sources": [
+              {
+                "sourceId": "pmc_dpn_muscular_branches_2025",
+                "locator": "Abstract; Results"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because these branches originate predominantly in the proximal third of the leg and enter the lateral surface of tibialis anterior and medial surface of extensor digitorum longus, surgical exposure, retractor placement, or fibular osteotomy in the proximal leg carries elevated risk of anterior compartment weakness and foot drop.",
+            "sources": [
+              {
+                "sourceId": "pmc_dpn_muscular_branches_2025",
+                "locator": "Results; Discussion"
+              },
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Surgical Considerations; Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Single muscular branches occasionally divide to innervate two (20.8%) or three (1.7%) muscles in one cadaveric study; the fibularis tertius nerve usually shares a stem with extensor digitorum longus branches, and 4 of 16 limbs (25%) showed an additional deep fibular muscular branch entering fibularis longus.",
+            "sources": [
+              {
+                "sourceId": "pmc_dpn_muscular_branches_2025",
+                "locator": "Results"
+              },
+              {
+                "sourceId": "pmc_common_fibular_anatomy_2026",
+                "locator": "Results; Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20299,12 +21257,53 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The nerve to the piriformis consists of short motor branches arising from the sacral plexus, predominantly from the posterior divisions of the S1 and S2 ventral rami, to innervate the piriformis muscle.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Muscles (Short External Rotators: Piriformis)"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It travels a short intrapelvic course from the sacral plexus directly into the anterior (pelvic) surface of the piriformis muscle.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Innervation of the piriformis is often multiple rather than a single trunk: in one 20-side cadaveric study, two or three supplying nerves were present in 80% of sides, with contributions from S1 (85%), S2 (70%), the superior gluteal nerve (70%), and occasionally L5 or the inferior gluteal nerve (5% each).",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Section 5.8 Nerve(s) to Piriformis"
+              },
+              {
+                "sourceId": "statpearls_piriformis_muscle",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20332,12 +21331,76 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The nerve to the quadratus femoris is a motor and articular branch of the sacral plexus (anterior divisions of L4 to S1) that innervates the quadratus femoris and inferior gemellus muscles and gives articular twigs to the posterior hip joint capsule.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Section 3.2; Table 1; Section 5.7 Nerve to Quadratus Femoris"
+              },
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_quadratus_femoris_2025",
+                "locator": "Section 1 Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Exiting the pelvis beneath piriformis via the greater sciatic foramen, it runs anterior to the sciatic nerve and underneath the obturator internus tendon, innervates inferior gemellus en route, and ends on the deep surface of quadratus femoris.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Section 3.2; Table 1"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Although it has no cutaneous territory, it supplies sensory articular branches to the posterior and posterolateral hip joint capsule (identified in 15 of 18 hips in one cadaveric series).",
+            "sources": [
+              {
+                "sourceId": "pmc_quadratus_femoris_2025",
+                "locator": "Section 1 Introduction"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Section 5.7 Nerve to Quadratus Femoris"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 3.3 ONB for Hip Surgery"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its spinal root origin varies (most often L5-S1 in 61.5% of 39 sides, or L4-S1 in 17.9%), it frequently shares a proximal common root with the nerve to obturator internus (84.6%), and it co-innervates the superior gemellus in 60.4% of human pelvic halves.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Section 5.6 Nerve to Obturator Internus; Section 5.7 Nerve to Quadratus Femoris"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22797,13 +23860,67 @@
         ]
       },
       "description": {
-        "kind": "tendon"
+        "kind": "tendon",
+        "summary": [
+          {
+            "value": "The plantar aponeurosis is the thick central band of the deep plantar fascia, anchored proximally to the medial process of the calcaneal tuberosity and fanning distally into five digital slips that blend with the flexor tendon sheaths and skin near the metatarsophalangeal joints.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_fascia",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Paragraphs [6]-[7] Plantar Aponeurosis"
+              }
+            ]
+          },
+          {
+            "value": "Through the windlass mechanism, toe dorsiflexion tightens the plantar aponeurosis across the sole to support the medial longitudinal arch, while vertical intermuscular septa extending upward from its margins partition the medial, central, and lateral plantar foot compartments.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_fascia",
+                "locator": "Introduction; Structure and Function (Windlass mechanism)"
+              },
+              {
+                "sourceId": "pmc_diabetic_foot_spread_2012",
+                "locator": "Anatomical principles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Repetitive microtrauma at its calcaneal attachment causes plantar fasciitis with medial heel pain, whereas acute tears produce sudden plantar pain and swelling and plantar fibromatosis forms benign fibrous nodules along the medial sole.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_fascia",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Plantar fascia",
+          "sources": [
+            {
+              "sourceId": "statpearls_foot_fascia",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "gray_1918_foot",
+              "locator": "Paragraph [6] Plantar Aponeurosis"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "plantar_arch",
@@ -23835,13 +24952,95 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The obturator nerve's posterior division (posterior branch) carries motor fibers to deep medial thigh adductors and obturator externus, plus articular twigs serving the hip and knee.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 2 Anatomy of the Obturator Nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "After leaving the obturator canal, it passes over or through fibers of obturator externus and descends within the fascial plane separating adductor brevis anteriorly from adductor magnus posteriorly.",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 2 Anatomy of the Obturator Nerve; Section 5.2"
+              },
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "It lacks a cutaneous territory, instead giving off articular filaments that can supply the hip joint capsule and, in some individuals, terminal articular twigs to the knee joint capsule.",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 2 Anatomy of the Obturator Nerve"
+              },
+              {
+                "sourceId": "pmc_obturator_variations_2024",
+                "locator": "Results"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "During a distal ultrasound-guided obturator block, local anesthetic is placed into the deeper fascial layer separating adductor brevis from adductor magnus to anesthetize the posterior division independently of the anterior division.",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "Section 5.1 Distal ONB Approach"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its course relative to obturator externus varies (anterior in 61% of an 18-specimen series, piercing the muscle with distinct fiber separation in 22%, or with unclear separation in 17%), and it gives one to four muscular subdivisions, most often two branches to adductor magnus and adductor brevis (60.11%) and occasionally a twig to adductor longus (7.14%).",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_variations_2024",
+                "locator": "Discussion: Variations Related to the Origin; Variations Related to Muscle Innervation"
+              },
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Posterior division of obturator nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_obturator_nerve",
+              "locator": "Structure and Function; Nerves"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "posterior_branch_of_renal_artery",
@@ -24857,12 +26056,27 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Anatomical sources describe the posterior femoral cutaneous nerve as receiving fibers from the posterior (dorsal) divisions of S1 and S2 alongside anterior divisions of S2 and S3 within the sacral plexus, rather than naming a distinct posterior root structure.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              },
+              {
+                "sourceId": "pmc_pfcn_anatomy_2023",
+                "locator": "Discussion: PFC composition"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -25470,12 +26684,57 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The proper plantar digital branches of the lateral plantar nerve comprise a direct proper digital nerve from the superficial branch to the lateral side of the fifth toe (also supplying flexor digiti minimi brevis and fourth-space interossei) and two proper digital nerves arising from the fourth common plantar digital nerve.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "Table 3; The lateral plantar nerve (Anatomical course; Superficial branch)"
+              },
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "The direct proper digital nerve courses along the lateral border of the fifth toe, while the other two proper digital branches diverge from the fourth common plantar digital nerve to run along the adjacent borders of the fourth and fifth toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "Table 3; The lateral plantar nerve (Superficial branch)"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Digital nerves"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Collectively they supply cutaneous sensation to the plantar aspect, sides, and distal dorsal nail beds of the lateral one-and-a-half toes (lateral fourth toe and all of the fifth toe).",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The lateral plantar nerve (Anatomical course); Table 4"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -25503,12 +26762,76 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "These branches include a direct medial proper digital nerve to the hallux (which also innervates flexor hallucis brevis) plus six proper digital branches formed when the three common plantar digital nerves bifurcate.",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The medial plantar nerve (Anatomical course; Branches)"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Medial plantar nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "The medial hallucal proper digital nerve emerges from the medial intermuscular septum and runs plantar along the medial border of the first metatarsal head and medial sesamoid, while the remaining proper digital branches diverge distal to the deep transverse metatarsal ligament along the sides of toes 1 through 4.",
+            "sources": [
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Background; Results: Medial plantar collateral nerve"
+              },
+              {
+                "sourceId": "pmc_forefoot_fasciae_2015",
+                "locator": "Results: Macroscopic anatomy: dissection of plantar region"
+              },
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The medial plantar nerve (Branches)"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "They supply cutaneous sensation to the plantar surfaces, adjacent sides, and distal dorsal nail beds of the medial three and a half toes (digits 1 to 3 and the medial half of digit 4).",
+            "sources": [
+              {
+                "sourceId": "pmc_plantar_nerves_2025",
+                "locator": "The medial plantar nerve (Anatomical course); Table 2"
+              },
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Chronic irritation or trauma to the proper plantar digital nerve of the medial great toe causes Joplin neuroma, and this branch lies within roughly 3 to 4 mm of the first metatarsal head and medial sesamoid, placing it at risk during medial hallux valgus capsulotomy.",
+            "sources": [
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Medial plantar nerve"
+              },
+              {
+                "sourceId": "pmc_hallux_valgus_nerves_2025",
+                "locator": "Results: Medial plantar collateral nerve; Table 2"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -30383,12 +31706,51 @@
         ]
       },
       "description": {
-        "kind": "ligament"
+        "kind": "ligament",
+        "summary": [
+          {
+            "value": "The superficial transverse metatarsal ligament is a transverse fibrous band at the roots of the toes that interconnects and reinforces the five diverging digital slips of the plantar aponeurosis superficial to the deep forefoot structures.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_fasciae_2015",
+                "locator": "Results: Macroscopic anatomy: dissection of plantar region"
+              },
+              {
+                "sourceId": "statpearls_foot_fascia",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Unlike the deeper transverse metatarsal ligament uniting the metatarsal heads, these superficial transverse fasciculi bind the distal aponeurotic bands together and link them to the overlying plantar skin.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Paragraph [7] Plantar Aponeurosis"
+              },
+              {
+                "sourceId": "pmc_forefoot_fasciae_2015",
+                "locator": "Results: Macroscopic anatomy"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A transverse space in the forefoot lies between this ligament, which is deeper, and the superficial layer of the plantar aponeurosis's digital bands. Diabetic foot infections can spread through it.",
+            "sources": [
+              {
+                "sourceId": "pmc_diabetic_foot_spread_2012",
+                "locator": "Anatomical principles"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -31742,12 +33104,76 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The sural communicating branch (peroneal communicating nerve) is a purely sensory cutaneous nerve arising from the common fibular nerve or its lateral sural cutaneous branch that contributes the lateral component to the sural nerve.",
+            "sources": [
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arising near the popliteal fossa from the common fibular or lateral sural cutaneous nerve, it descends posteriorly in the calf to join the medial sural cutaneous nerve at a variable level and form the sural nerve.",
+            "sources": [
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy; Ultrasound evaluation of the SN"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Sural nerve"
+              },
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "By merging into the sural nerve, it contributes sensory fibers serving the posterolateral distal leg, lateral ankle, and lateral border of the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function (Gross Anatomy and Course)"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its origin (directly from the common fibular nerve versus from the lateral sural cutaneous nerve), level of fusion with the medial sural cutaneous nerve, and even presence vary widely, as the sural nerve can form from a tibial or fibular component alone.",
+            "sources": [
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       },
       "aliases": [
         {
@@ -31756,6 +33182,15 @@
             {
               "sourceId": "pmc_sural_nerve_imaging_2023",
               "locator": "Anatomy"
+            }
+          ]
+        },
+        {
+          "value": "Peroneal communicating branch",
+          "sources": [
+            {
+              "sourceId": "pmc_sural_nerve_imaging_2023",
+              "locator": "Ultrasound evaluation of the SN"
             }
           ]
         }
@@ -32238,12 +33673,70 @@
         ]
       },
       "description": {
-        "kind": "tendon"
+        "kind": "tendon",
+        "summary": [
+          {
+            "value": "The distal tendon of the extensor digitorum longus muscle passes beneath the superior and inferior extensor retinacula at the anterior ankle and divides into four slips that insert into the dorsal extensor expansions on the middle and distal phalanges of toes 2 through 5.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_edl_ultrasound_2026",
+                "locator": "Anatomy of the Extensor Digitorum Longus Muscle and Tendon"
+              }
+            ]
+          },
+          {
+            "value": "On the dorsal foot, extensor digitorum brevis tendons join the lateral margins of the slips to toes 2, 3, and 4, and lumbrical and interosseous fibers blend into the dorsal aponeuroses over the proximal phalanges.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "Paragraph [12] Extensor digitorum longus"
+              },
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Paragraphs [1], [28]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because the extensor digitorum longus tendons run superficially across the anterior ankle and dorsal foot with minimal overlying soft tissue, they are readily evaluated dynamically with musculoskeletal ultrasound for tendinosis, partial tears, or rare traumatic rupture.",
+            "sources": [
+              {
+                "sourceId": "pmc_edl_ultrasound_2026",
+                "locator": "Anatomy of the Extensor Digitorum Longus Muscle and Tendon; Pathologic Findings"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Distal slip architecture often varies, including doubled slips, absent slips (such as to the fourth toe), accessory slips to metatarsals or the hallux, and intertendinous connections with the fibularis tertius tendon (seen in 10.4% of limbs in one cadaveric series).",
+            "sources": [
+              {
+                "sourceId": "pmc_edl_ultrasound_2026",
+                "locator": "Anatomy of the Extensor Digitorum Longus Muscle and Tendon"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "Paragraph [13] Variations"
+              },
+              {
+                "sourceId": "pmc_common_fibular_anatomy_2026",
+                "locator": "Results"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {

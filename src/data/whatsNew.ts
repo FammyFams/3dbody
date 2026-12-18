@@ -13,6 +13,13 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'legs-complete',
+    date: '2026-12-18',
+    title: 'The legs are complete',
+    text: 'Every leg structure now has sourced facts, including its tendons and small nerve branches. Checked by AI only.',
+    regionId: 'lower_limb_right',
+  },
+  {
     id: 'leg-bone-facts',
     date: '2026-12-18',
     title: 'Leg bone facts',

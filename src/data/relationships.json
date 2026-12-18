@@ -7805,6 +7805,24 @@
       }
     },
     {
+      "id": "branches_from_proper_plantar_digital_branches_of_lateral_plantar_nerve_left_to_common_plantar_digital_branches_of_lateral_plantar_nerve_left",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
+      "to": "common_plantar_digital_branches_of_lateral_plantar_nerve_left",
+      "note": "fourth common plantar digital branch splits into two proper digital nerves supplying facing margins of toes 4 and 5",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "Table 3; The lateral plantar nerve (Superficial branch)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_proper_plantar_digital_branches_of_lateral_plantar_nerve_left_to_lateral_plantar_nerve_left",
       "type": "branches_from",
       "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
@@ -7824,6 +7842,24 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_lateral_plantar_nerve_right_to_common_plantar_digital_branches_of_lateral_plantar_nerve_right",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_right",
+      "to": "common_plantar_digital_branches_of_lateral_plantar_nerve_right",
+      "note": "fourth common plantar digital branch splits into two proper digital nerves supplying facing margins of toes 4 and 5",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "Table 3; The lateral plantar nerve (Superficial branch)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12903,6 +12939,174 @@
       }
     },
     {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_left_to_extensor_digitorum_longus_left",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_left",
+      "to": "extensor_digitorum_longus_left",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_left_to_extensor_hallucis_longus_left",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_left",
+      "to": "extensor_hallucis_longus_left",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_left_to_fibularis_tertius_left",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_left",
+      "to": "fibularis_tertius_left",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_left_to_tibialis_anterior_left",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_left",
+      "to": "tibialis_anterior_left",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_right_to_extensor_digitorum_longus_right",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_right",
+      "to": "extensor_digitorum_longus_right",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_right_to_extensor_hallucis_longus_right",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_right",
+      "to": "extensor_hallucis_longus_right",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_right_to_fibularis_tertius_right",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_right",
+      "to": "fibularis_tertius_right",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_deep_fibular_nerve_right_to_tibialis_anterior_right",
+      "type": "innervates",
+      "from": "muscular_branches_of_deep_fibular_nerve_right",
+      "to": "tibialis_anterior_right",
+      "sources": [
+        {
+          "sourceId": "pmc_dpn_muscular_branches_2025",
+          "locator": "Introduction; Results"
+        },
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_musculocutaneous_nerve_left_to_biceps_brachii_left",
       "type": "innervates",
       "from": "musculocutaneous_nerve_left",
@@ -13724,6 +13928,78 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_proper_plantar_digital_branches_of_lateral_plantar_nerve_left_to_flexor_digiti_minimi_of_foot_left",
+      "type": "innervates",
+      "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
+      "to": "flexor_digiti_minimi_of_foot_left",
+      "note": "supplied by the proper plantar digital nerve to the lateral fifth toe",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "Table 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_proper_plantar_digital_branches_of_lateral_plantar_nerve_right_to_flexor_digiti_minimi_of_foot_right",
+      "type": "innervates",
+      "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_right",
+      "to": "flexor_digiti_minimi_of_foot_right",
+      "note": "supplied by the proper plantar digital nerve to the lateral fifth toe",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "Table 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_proper_plantar_digital_branches_of_medial_plantar_nerve_left_to_flexor_hallucis_brevis_left",
+      "type": "innervates",
+      "from": "proper_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "to": "flexor_hallucis_brevis_left",
+      "note": "supplied by the proper plantar digital nerve to the medial side of the great toe",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "The medial plantar nerve (Anatomical course; Branches)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_proper_plantar_digital_branches_of_medial_plantar_nerve_right_to_flexor_hallucis_brevis_right",
+      "type": "innervates",
+      "from": "proper_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "to": "flexor_hallucis_brevis_right",
+      "note": "supplied by the proper plantar digital nerve to the medial side of the great toe",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "The medial plantar nerve (Anatomical course; Branches)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
