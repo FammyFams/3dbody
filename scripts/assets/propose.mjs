@@ -1265,6 +1265,7 @@ export function detectLikelyMuscleMerges(proposed) {
  * @param {Record<string, number>} deferredByReason
  */
 export function buildDeferredOutput(deferred, deferredByReason) {
+  /** @type {Record<string, number>} */
   const countsByReason = {};
   for (const reason of Object.keys(deferredByReason).sort(compareAscii)) {
     countsByReason[reason] = deferredByReason[reason];
@@ -1354,6 +1355,7 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
     }
   }
 
+  /** @type {Record<string, number>} */
   const totalMeshNodesByFile = {};
   let totalMeshNodes = 0;
 
@@ -1777,22 +1779,30 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
     .sort((a, b) => compareAscii(a.assetId, b.assetId));
 
   // Accounting summary
+  /** @type {Record<string, number>} */
   const skippedByReason = {};
   for (const s of skipped) {
     skippedByReason[s.reason] = (skippedByReason[s.reason] ?? 0) + 1;
   }
+  /** @type {Record<string, number>} */
   const deferredByReason = {};
   for (const d of deferred) {
     deferredByReason[d.reason] = (deferredByReason[d.reason] ?? 0) + 1;
   }
+  /** @type {Record<string, number>} */
   const reviewByReason = {};
   for (const r of review) {
     reviewByReason[r.reason] = (reviewByReason[r.reason] ?? 0) + 1;
   }
+  /** @type {Record<string, number>} */
   const proposedByRegion = {};
+  /** @type {Record<string, number>} */
   const proposedBySystem = {};
+  /** @type {Record<string, number>} */
   const proposedBySide = {};
+  /** @type {Record<string, number>} */
   const proposedByMethod = {};
+  /** @type {Record<string, number>} */
   const proposedBySideMethod = {};
   for (const item of proposed) {
     proposedByRegion[item.regionGroup] = (proposedByRegion[item.regionGroup] ?? 0) + 1;
