@@ -26,7 +26,7 @@ import {
   mergeSpheres,
   MIN_HEAD_FOCUS_RADIUS,
   regionViewEye,
-  ZONE_FOCUS_MARGIN,
+  zoneFocusMargin,
   shouldFocusStructureOnSelect,
   type CameraPose,
   type FocusSphere,
@@ -470,7 +470,7 @@ function AtlasScene({
       let sphere: FocusSphere | null;
       if (framing.length > 0) {
         const zone = framing.reduce(mergeSpheres);
-        sphere = { center: zone.center, radius: zone.radius * ZONE_FOCUS_MARGIN };
+        sphere = { center: zone.center, radius: zone.radius * zoneFocusMargin(regionId) };
       } else {
         sphere = registry.computeUnionSphereForStructures(members) ?? zonesOf([regionId])[0] ?? null;
       }

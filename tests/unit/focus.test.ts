@@ -8,6 +8,7 @@ import {
   isFramedByZone,
   mergeSpheres,
   regionViewEye,
+  zoneFocusMargin,
   shouldFocusStructureOnSelect,
 } from '@/viewer/focus';
 import { MODEL_FRAME } from '@/viewer/frame';
@@ -133,5 +134,11 @@ describe('focus distance math and camera presets (src/viewer/focus.ts & frame.ts
     expect(regionViewEye('back', behind, target)).toBe(behind);
     expect(regionViewEye('thorax', behind, target)).toEqual([0, 1, 1]);
     expect(regionViewEye('knee_left', behind, target)).toBe(behind);
+  });
+
+  it('leaves more room around the shoulder, so the brachial plexus is in view', () => {
+    expect(zoneFocusMargin('shoulder_left')).toBe(2);
+    expect(zoneFocusMargin('shoulder_right')).toBe(2);
+    for (const id of ['knee_left', 'neck', 'head_and_neck', 'elbow_right', 'shoulder']) expect(zoneFocusMargin(id), id).toBe(1.35);
   });
 });

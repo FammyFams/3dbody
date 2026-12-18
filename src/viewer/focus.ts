@@ -65,8 +65,16 @@ export function regionViewEye(regionId: string, eye: Vec3, target: Vec3): Vec3 {
  */
 export const MIN_HEAD_FOCUS_RADIUS = 0.05;
 
-/** Extra room around the click zone so the neighbouring structures stay in view. */
-export const ZONE_FOCUS_MARGIN = 1.35;
+/**
+ * Extra room around the click zone so the neighbouring structures stay in view,
+ * and more around the shoulder so the brachial plexus is in view.
+ */
+export function zoneFocusMargin(regionId: string): number {
+  if (regionId === 'shoulder_left' || regionId === 'shoulder_right') {
+    return 2;
+  }
+  return 1.35;
+}
 
 /**
  * Returns true when selecting a structure should animate the camera to frame its mesh.
