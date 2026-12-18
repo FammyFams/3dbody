@@ -248,6 +248,11 @@ export interface DecodedAssetInventory {
 
 export type GeometryInventory = readonly DecodedAssetInventory[];
 
+/** Review label for a structure that has a name and a model but no published facts. */
+export const IDENTITY_ONLY_REVIEW_LABEL = 'Name checked by AI; no facts yet';
+export const IDENTITY_ONLY_NOTE =
+  '3D model only. Sourced notes for this structure have not been written yet.';
+
 export function formatVerificationLabel(verification: Verification): string {
   switch (verification.status) {
     case 'ai_source_checked':

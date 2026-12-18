@@ -3,6 +3,8 @@ import {
   describePath,
   formatNodeLabel,
   formatVerificationLabel,
+  IDENTITY_ONLY_NOTE,
+  IDENTITY_ONLY_REVIEW_LABEL,
   getStructureDetails,
   ReferenceCollector,
   structureMatchesActiveSystems,
@@ -301,7 +303,11 @@ export function DetailsPanel({
           <dl className="details-facts-meta">
             <div className="details-fact-pair">
               <dt>Review</dt>
-              <dd>{formatVerificationLabel(selectedStructure.verification)}</dd>
+              <dd>
+                {hasSourcedDetails
+                  ? formatVerificationLabel(selectedStructure.verification)
+                  : IDENTITY_ONLY_REVIEW_LABEL}
+              </dd>
             </div>
             {selectedStructure.fma ? (
               <div className="details-fact-pair">
@@ -330,7 +336,9 @@ export function DetailsPanel({
         {!hasSourcedDetails ? (
           <section className="details-section">
             <p className="details-empty-body">
-              No sourced information yet for this structure.
+              {selectedStructure.geometry === 'text_only'
+                ? 'No sourced information yet for this structure.'
+                : IDENTITY_ONLY_NOTE}
             </p>
           </section>
         ) : (

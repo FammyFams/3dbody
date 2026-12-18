@@ -3,6 +3,8 @@ import Base from '@/layouts/Base.astro';
 import {
   formatNodeLabel,
   formatVerificationLabel,
+  IDENTITY_ONLY_NOTE,
+  IDENTITY_ONLY_REVIEW_LABEL,
   getStructureDetails,
   ReferenceCollector,
   type AnatomicalStructure,
@@ -357,7 +359,9 @@ const totalPublishedStructures = index.structures.length;
                       </div>
                       <div>
                         <dt>Review</dt>
-                        <dd>{item.verificationLabel}</dd>
+                        <dd>
+                          {item.hasSourcedDetails ? item.verificationLabel : IDENTITY_ONLY_REVIEW_LABEL}
+                        </dd>
                       </div>
                       {item.fma ? (
                         <div>
@@ -381,7 +385,11 @@ const totalPublishedStructures = index.structures.length;
                     ) : null}
 
                     {!item.hasSourcedDetails ? (
-                      <p class="doc-empty">No sourced information yet for this structure.</p>
+                      <p class="doc-empty">
+                        {item.structure.geometry === 'text_only'
+                          ? 'No sourced information yet for this structure.'
+                          : IDENTITY_ONLY_NOTE}
+                      </p>
                     ) : (
                       <>
                         {item.leadingProseBlocks.map((block) => (
