@@ -2,22 +2,35 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 
 /**
- * The viewer only needs to know which mesh belongs to which structure and whether that link is
- * published. The source notes of each binding stay in the repository, where the tests check them.
+ * Data the pages never show. It stays in the repository, where the tests check it, but is not sent to
+ * the browser: why each mesh belongs to its structure, and why each structure belongs to its region.
+ * The types `ViewerBinding` and `ViewerRegion` describe what is left.
  */
-const slimMeshBindings = {
-  name: 'slim-mesh-bindings',
-  enforce: 'pre',
-  transform(code, id) {
-    if (!id.split('?')[0].endsWith('/src/data/mesh-bindings.json')) return null;
-    const bindings = JSON.parse(code).bindings.map(({ structureId, side, assetId, nodeName, verification }) => ({
+const SLIM_DATA = {
+  '/src/data/mesh-bindings.json': ({ bindings }) => ({
+    bindings: bindings.map(({ structureId, side, assetId, nodeName, verification }) => ({
       structureId,
       side,
       assetId,
       nodeName,
       verification: { status: verification.status },
-    }));
-    return { code: JSON.stringify({ bindings }), map: null };
+    })),
+  }),
+  '/src/data/regions.json': ({ regions }) => ({
+    regions: regions.map(({ sources: _sources, members, ...region }) => ({
+      ...region,
+      members: members.map(({ value }) => ({ value })),
+    })),
+  }),
+};
+
+const slimData = {
+  name: 'slim-data',
+  enforce: 'pre',
+  transform(code, id) {
+    const file = id.split('?')[0];
+    const slim = Object.entries(SLIM_DATA).find(([path]) => file.endsWith(path))?.[1];
+    return slim ? { code: JSON.stringify(slim(JSON.parse(code))), map: null } : null;
   },
 };
 
@@ -27,5 +40,5 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'ignore',
   integrations: [react()],
-  vite: { plugins: [slimMeshBindings] },
+  vite: { plugins: [slimData] },
 });

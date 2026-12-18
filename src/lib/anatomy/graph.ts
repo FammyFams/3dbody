@@ -4,7 +4,7 @@ import type {
   EdgeType,
   Id,
   Many,
-  Region,
+  ViewerRegion,
   Relationship,
 } from './schema';
 import { EDGE_RULES, getEdgeLabel } from './rules';
@@ -285,7 +285,7 @@ export interface PathDescribeIndex {
   readonly structuresById: ReadonlyMap<Id, AnatomicalStructure>;
   readonly conceptsById: ReadonlyMap<Id, Concept>;
   readonly relationshipsById: ReadonlyMap<Id, Relationship>;
-  readonly regions: { readonly regionsById: ReadonlyMap<Id, Region> };
+  readonly regions: { readonly regionsById: ReadonlyMap<Id, ViewerRegion> };
 }
 
 export function formatNodeLabel(id: Id, index: PathDescribeIndex): string {

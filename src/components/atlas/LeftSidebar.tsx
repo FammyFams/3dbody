@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import type { AtlasIndex, Id, Region, Side } from '@/lib/anatomy/index';
+import type { AtlasIndex, Id, ViewerRegion, Side } from '@/lib/anatomy/index';
 import type { AtlasState, RelationScope } from '@/state/atlas';
 import { GHOST_OPACITY_THRESHOLD } from '@/viewer/appearance';
 
@@ -20,7 +20,7 @@ export interface LeftSidebarProps {
 }
 
 interface RegionTreeNode {
-  readonly region: Region;
+  readonly region: ViewerRegion;
   readonly children: readonly RegionTreeNode[];
 }
 
@@ -45,7 +45,7 @@ function buildRegionTreesBySide(index: AtlasIndex): readonly {
   readonly title: string;
   readonly roots: readonly RegionTreeNode[];
 }[] {
-  const bySide = new Map<Side, Region[]>();
+  const bySide = new Map<Side, ViewerRegion[]>();
   for (const region of index.regions.regions) {
     const list = bySide.get(region.side);
     if (list) {
@@ -55,7 +55,7 @@ function buildRegionTreesBySide(index: AtlasIndex): readonly {
     }
   }
 
-  const buildNode = (region: Region, visited: Set<Id>): RegionTreeNode => {
+  const buildNode = (region: ViewerRegion, visited: Set<Id>): RegionTreeNode => {
     const childIds = index.regions.childrenByParentId.get(region.id) ?? [];
     const children: RegionTreeNode[] = [];
     for (const childId of childIds) {

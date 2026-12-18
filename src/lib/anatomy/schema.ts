@@ -142,6 +142,11 @@ export interface Region {
   readonly verification: Verification;
 }
 
+/** The part of a region that reaches the browser; astro.config.mjs leaves the rest out. */
+export type ViewerRegion = Omit<Region, 'members' | 'sources'> & {
+  readonly members: readonly Pick<Claim<Id>, 'value'>[];
+};
+
 export type Vec3 = readonly [number, number, number];
 
 /** Click zone of a region: a capsule for limbs and the neck, an ellipsoid for the head and trunk. */

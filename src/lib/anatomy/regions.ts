@@ -1,8 +1,8 @@
-import { isPublished, type Id, type Region } from './schema';
+import { isPublished, type Id, type ViewerRegion } from './schema';
 
 export interface RegionIndex {
-  readonly regions: readonly Region[];
-  readonly regionsById: ReadonlyMap<Id, Region>;
+  readonly regions: readonly ViewerRegion[];
+  readonly regionsById: ReadonlyMap<Id, ViewerRegion>;
   readonly childrenByParentId: ReadonlyMap<Id, readonly Id[]>;
   getDirectMembers(regionId: Id): ReadonlySet<Id>;
   getExpandedMembers(regionId: Id): ReadonlySet<Id>;
@@ -20,7 +20,7 @@ function compareAscii(a: string, b: string): number {
 const EMPTY_SET: ReadonlySet<Id> = new Set();
 
 export function buildRegionIndex(
-  allRegions: readonly Region[],
+  allRegions: readonly ViewerRegion[],
   publishedStructureIds: ReadonlySet<Id>,
 ): RegionIndex {
   const publishedRegions = allRegions
@@ -28,7 +28,7 @@ export function buildRegionIndex(
     .slice()
     .sort((a, b) => compareAscii(a.id, b.id));
 
-  const regionsById = new Map<Id, Region>();
+  const regionsById = new Map<Id, ViewerRegion>();
   for (const region of publishedRegions) {
     regionsById.set(region.id, region);
   }
