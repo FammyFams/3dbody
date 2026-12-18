@@ -93,13 +93,6 @@ const systems = [
     background-color: rgb(15 20 26 / 0.28);
   }
 
-  /* Beside the body on wide screens, so it can be seen loading */
-  @media (min-width: 1200px) {
-    .welcome {
-      margin-left: max(var(--space-8), calc(50vw - 36rem));
-    }
-  }
-
   /* The pop-up reports loading itself; the viewer's own message would sit behind it. */
   :global(body:has(#welcome[open]) .viewport-overlay--loading) {
     visibility: hidden;

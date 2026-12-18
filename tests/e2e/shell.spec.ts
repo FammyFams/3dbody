@@ -400,4 +400,16 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     await expect(welcome).toBeHidden();
     tracker.assertClean();
   });
+
+  test('welcome pop-up is centered at every width', async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Sets its own sizes');
+    await setupIsolatedPage(page, { welcome: true });
+    for (const width of [390, 1100, 1440, 1920]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto('/3dbody/', { waitUntil: 'domcontentloaded' });
+      const box = (await page.getByRole('dialog', { name: '3D Body' }).boundingBox())!;
+      expect(Math.abs(box.x + box.width / 2 - width / 2), `left to right at ${width}px`).toBeLessThanOrEqual(1);
+      expect(Math.abs(box.y + box.height / 2 - 450), `top to bottom at ${width}px`).toBeLessThanOrEqual(1);
+    }
+  });
 });
