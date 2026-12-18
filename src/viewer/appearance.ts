@@ -19,10 +19,14 @@ export type StructureAppearance =
 /** Context opacity below this threshold switches dimmed context into transparent non-pickable ghost mode. */
 export const GHOST_OPACITY_THRESHOLD = 0.6;
 export const DEFAULT_CONTEXT_OPACITY = 0.85;
+/** Ghost opacity while `focusOnly` is active, so deep highlighted structures show through. */
+export const FOCUS_ONLY_OPACITY = 0.15;
 
 export interface ResolveAppearanceOptions {
   readonly hoveredId?: Id | null;
   readonly contextOpacity?: number;
+  /** Ghosts everything except selected, hovered and related structures, including region members. */
+  readonly focusOnly?: boolean;
   readonly relatedDepthById?: ReadonlyMap<Id, number>;
 }
 
@@ -58,6 +62,7 @@ export function buildRelatedDepthMap(
  *   a selection is active and `contextOpacity < 1` (dimmed at >= 0.6, ghost below 0.6).
  * - With an active region, structures inside the region resolve to `'region_member'` and
  *   structures outside resolve to `'dimmed'` (>= 0.6) or `'ghost'` (< 0.6).
+ * - With `focusOnly` and a selection, all remaining context (region members too) is `'ghost'`.
  */
 export function resolveAppearance(
   structureId: Id,
@@ -95,6 +100,10 @@ export function resolveAppearance(
   const relatedDepth = relatedMap.get(structureId);
   if (relatedDepth !== undefined && relatedDepth > 0) {
     return relatedDepth === 1 ? 'related_direct' : 'related_extended';
+  }
+
+  if (options?.focusOnly === true && state.selectedId !== null) {
+    return 'ghost';
   }
 
   const contextOpacity = options?.contextOpacity ?? 1;

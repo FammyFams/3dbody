@@ -7,7 +7,7 @@ import type { AtlasIndex, Id, RegionProxy, Vec3 } from '@/lib/anatomy/index';
 import { assetUrl } from '@/lib/paths';
 import type { AtlasState } from '@/state/atlas';
 import { ManagedAnatomyAsset } from './AnatomyAsset';
-import { buildRelatedDepthMap } from './appearance';
+import { buildRelatedDepthMap, FOCUS_ONLY_OPACITY } from './appearance';
 import {
   getRequestedAssetEntries,
   shouldRenderSkeletonContext,
@@ -44,6 +44,8 @@ export interface ViewportProps {
   readonly isMobile: boolean;
   readonly bottomSheetOpen: boolean;
   readonly contextOpacity: number;
+  /** Ghost everything except the highlighted structures (Identify mode). */
+  readonly focusOnly: boolean;
   readonly showSkeletonContext: boolean;
   readonly showLabels: boolean;
   readonly regionPickMode: boolean;
@@ -145,6 +147,8 @@ interface AtlasSceneProps {
   readonly bottomSheetOpen: boolean;
   readonly prefersReducedMotion: boolean;
   readonly contextOpacity: number;
+  /** Ghost everything except the highlighted structures (Identify mode). */
+  readonly focusOnly: boolean;
   readonly showSkeletonContext: boolean;
   readonly showLabels: boolean;
   readonly regionPickMode: boolean;
@@ -166,6 +170,7 @@ function AtlasScene({
   bottomSheetOpen,
   prefersReducedMotion,
   contextOpacity,
+  focusOnly,
   showSkeletonContext,
   showLabels,
   regionPickMode,
@@ -218,9 +223,9 @@ function AtlasScene({
   }, [theme, materialLibrary, invalidate]);
 
   useEffect(() => {
-    materialLibrary.setGhostOpacity(contextOpacity);
+    materialLibrary.setGhostOpacity(focusOnly ? FOCUS_ONLY_OPACITY : contextOpacity);
     invalidate();
-  }, [contextOpacity, materialLibrary, invalidate]);
+  }, [contextOpacity, focusOnly, materialLibrary, invalidate]);
 
   useEffect(() => {
     if (regionPickMode) {
@@ -689,6 +694,7 @@ function AtlasScene({
           relatedDepthById={relatedDepthById}
           hoveredId={hoveredId}
           contextOpacity={contextOpacity}
+          focusOnly={focusOnly}
           showSkeletonContext={renderSkeletonContext}
           regionPickMode={regionPickMode}
           requestedAssetIds={requestedAssetIds}
@@ -781,6 +787,7 @@ export function Viewport({
   isMobile,
   bottomSheetOpen,
   contextOpacity,
+  focusOnly,
   showSkeletonContext,
   showLabels,
   regionPickMode,
@@ -930,6 +937,7 @@ export function Viewport({
               bottomSheetOpen={bottomSheetOpen}
               prefersReducedMotion={prefersReducedMotion}
               contextOpacity={contextOpacity}
+              focusOnly={focusOnly}
               showSkeletonContext={showSkeletonContext}
               showLabels={showLabels}
               regionPickMode={regionPickMode}

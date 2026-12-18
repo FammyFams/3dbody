@@ -136,4 +136,28 @@ describe('appearance resolution (src/viewer/appearance.ts)', () => {
       'ghost',
     );
   });
+
+  it('focusOnly ghosts region members and context but keeps selected and related structures', () => {
+    const index = makeIndex();
+    const store = createAtlasStore(index);
+    store.getState().toggleSystem('muscular');
+    store.getState().setRegion('test_region_upper_right');
+    store.getState().setRelationScope('selected');
+    const focus = { contextOpacity: 0.85, focusOnly: true };
+
+    // Nothing is highlighted yet, so there is nothing to focus on.
+    expect(resolveAppearance('test_muscle_a_right', store.getState(), index, focus)).toBe(
+      'region_member',
+    );
+
+    store.getState().select('test_nerve_a_right');
+    expect(resolveAppearance('test_nerve_a_right', store.getState(), index, focus)).toBe('selected');
+    expect(resolveAppearance('test_muscle_a_right', store.getState(), index, focus)).toBe('ghost');
+    expect(resolveAppearance('test_nerve_a_left', store.getState(), index, focus)).toBe('ghost');
+
+    store.getState().setRelationScope('direct');
+    expect(resolveAppearance('test_muscle_a_right', store.getState(), index, focus)).toBe(
+      'related_direct',
+    );
+  });
 });

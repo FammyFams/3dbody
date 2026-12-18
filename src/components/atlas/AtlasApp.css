@@ -1011,7 +1011,7 @@
 }
 
 .details-link-note {
-  color: var(--color-text-muted, inherit);
+  color: var(--text-muted);
   font-size: 0.875em;
 }
 

@@ -27,6 +27,7 @@ export interface AnatomyAssetProps {
   readonly relatedDepthById: ReadonlyMap<Id, number>;
   readonly hoveredId: Id | null;
   readonly contextOpacity: number;
+  readonly focusOnly: boolean;
   readonly showSkeletonContext: boolean;
   readonly regionPickMode: boolean;
   readonly requestedAssetIds: ReadonlySet<Id>;
@@ -72,6 +73,7 @@ function AnatomyAssetContent({
   relatedDepthById,
   hoveredId,
   contextOpacity,
+  focusOnly,
   showSkeletonContext,
   regionPickMode,
   requestedAssetIds,
@@ -173,6 +175,7 @@ function AnatomyAssetContent({
         {
           hoveredId,
           contextOpacity,
+          focusOnly,
           relatedDepthById,
         },
       );
@@ -225,6 +228,7 @@ function AnatomyAssetContent({
     index,
     hoveredId,
     contextOpacity,
+    focusOnly,
     relatedDepthById,
     showSkeletonContext,
     regionPickMode,

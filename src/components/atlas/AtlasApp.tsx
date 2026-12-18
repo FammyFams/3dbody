@@ -715,6 +715,7 @@ export function AtlasApp() {
             isMobile={isMobile}
             bottomSheetOpen={isMobile && sheetOpen}
             contextOpacity={contextOpacity}
+            focusOnly={studyMode === 'identify'}
             showSkeletonContext={showSkeletonContext}
             showLabels={showLabels && studyMode !== 'identify'}
             regionPickMode={regionPickMode}
