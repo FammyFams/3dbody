@@ -1014,3 +1014,265 @@
   color: var(--color-text-muted, inherit);
   font-size: 0.875em;
 }
+
+/* Study modes: Explore / Identify / Quiz / Flashcards */
+.study-mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 2px;
+  padding: 2px;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+}
+
+.study-mode-tab {
+  min-height: 28px;
+  padding: 0 var(--space-1);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-xs);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.study-mode-tab:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-hover);
+}
+
+.study-mode-tab.is-active {
+  background-color: var(--bg-surface);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sheet-body > .study-mode-tabs {
+  margin: var(--space-3) var(--space-4);
+}
+
+.study-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+.study-notice,
+.study-progress-line,
+.study-also,
+.study-card-hint,
+.sidebar-empty {
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+  color: var(--text-muted);
+}
+
+.study-progress-line {
+  margin-bottom: var(--space-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.study-empty {
+  color: var(--text-secondary);
+}
+
+.study-prompt,
+.study-card-title {
+  font-size: var(--text-base);
+  line-height: var(--leading-tight);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.study-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.study-option {
+  width: 100%;
+  min-height: 40px;
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--bg-app);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  line-height: var(--leading-tight);
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.study-option:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+.study-option:disabled {
+  color: var(--text-secondary);
+}
+
+.study-option.is-correct {
+  background-color: var(--color-correct-subtle);
+  border-color: var(--color-correct);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.study-option.is-wrong {
+  background-color: var(--color-wrong-subtle);
+  border-color: var(--color-wrong);
+  color: var(--text-primary);
+}
+
+.study-option-tag {
+  font-size: var(--text-xs);
+  font-weight: 500;
+}
+
+.study-feedback {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.study-verdict {
+  font-weight: 600;
+}
+
+.study-verdict.is-correct {
+  color: var(--color-correct);
+}
+
+.study-verdict.is-wrong {
+  color: var(--color-wrong);
+}
+
+.study-sources {
+  padding-left: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.study-actions .tool-btn {
+  min-height: 36px;
+  padding: 0 var(--space-3);
+}
+
+.study-score {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.study-mistakes {
+  list-style: none;
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.study-mistakes li {
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.study-card {
+  padding: var(--space-4);
+  background-color: var(--bg-app);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+}
+
+.study-card-hint {
+  margin-top: var(--space-3);
+}
+
+.study-card-back {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.study-card-section h5 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.study-card-section ul {
+  padding-left: var(--space-4);
+}
+
+.study-list-heading {
+  margin: var(--space-3) 0 var(--space-1);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.study-list {
+  list-style: none;
+  padding: 0;
+}
+
+.study-list .details-structure-btn {
+  min-height: 24px;
+}
+
+.study-reset {
+  margin-top: var(--space-4);
+}
+
+.details-bookmark-btn {
+  flex-shrink: 0;
+  min-height: 24px;
+  margin-left: auto;
+  padding: 0 var(--space-2);
+  background-color: var(--bg-app);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xs);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.details-bookmark-btn:hover {
+  background-color: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+.details-bookmark-btn.is-active {
+  background-color: var(--color-selection-subtle);
+  border-color: var(--color-selection);
+}
+
+@media (max-width: 1023px) {
+  .study-mode-tab,
+  .study-option,
+  .study-actions .tool-btn {
+    min-height: 44px;
+  }
+
+  .details-bookmark-btn,
+  .study-list .details-structure-btn {
+    min-height: 32px;
+  }
+}

@@ -364,22 +364,20 @@ export function AtlasApp() {
 
   const handleChangeStudyMode = useCallback(
     (next: StudyMode) => {
-      setStudyMode((prev) => {
-        if (prev === next) return prev;
-        if (prev === 'explore') {
-          exploreScopeRef.current = store.getState().relationScope;
-        } else if (next === 'explore' && exploreScopeRef.current !== null) {
-          store.getState().setRelationScope(exploreScopeRef.current);
-        }
-        return next;
-      });
+      if (next === studyMode) return;
+      if (studyMode === 'explore') {
+        exploreScopeRef.current = store.getState().relationScope;
+      } else if (next === 'explore' && exploreScopeRef.current !== null) {
+        store.getState().setRelationScope(exploreScopeRef.current);
+      }
+      setStudyMode(next);
       setLiveAnnouncement(`${STUDY_MODES.find((m) => m.id === next)?.label ?? next} mode`);
       if (next !== 'explore' && isMobile) {
         setDrawerOpen(false);
         setSheetOpen(true);
       }
     },
-    [store, isMobile],
+    [store, isMobile, studyMode],
   );
 
   const handleStudyFocus = useCallback(
@@ -393,10 +391,22 @@ export function AtlasApp() {
 
   const handleShowInAtlas = useCallback(
     (structureId: Id) => {
+      if (studyMode === 'explore') {
+        handleSelectStructure(structureId);
+        return;
+      }
       pendingSelectRef.current = structureId;
       handleChangeStudyMode('explore');
     },
-    [handleChangeStudyMode],
+    [handleChangeStudyMode, handleSelectStructure, studyMode],
+  );
+
+  // The question or card owns the 3D selection during a study session, so ignore model clicks.
+  const handleViewportSelect = useCallback(
+    (structureId: Id | null) => {
+      if (studyMode === 'explore') handleSelectStructure(structureId);
+    },
+    [handleSelectStructure, studyMode],
   );
 
   const handleToggleBookmark = useCallback(
@@ -417,6 +427,7 @@ export function AtlasApp() {
 
   // Summary text for the collapsed mobile bottom-sheet bar.
   const sheetSummary = useMemo(() => {
+    if (studyMode !== 'explore') return studyScopeLabel;
     if (selectedId !== null) {
       const structure = bundle.index.structuresById.get(selectedId);
       const concept = structure ? bundle.index.conceptsById.get(structure.conceptId) : undefined;
@@ -431,7 +442,7 @@ export function AtlasApp() {
       if (region) return region.label;
     }
     return 'Select a structure or region';
-  }, [selectedId, regionId, bundle.index]);
+  }, [selectedId, regionId, bundle.index, studyMode, studyScopeLabel]);
 
   const browseHref = assetUrl('browse');
   const aboutHref = assetUrl('about');
@@ -489,7 +500,7 @@ export function AtlasApp() {
           <SearchCombobox
             index={bundle.index}
             inputId="atlas-search-input"
-            onSelectStructure={(id) => handleSelectStructure(id)}
+            onSelectStructure={handleShowInAtlas}
           />
         </div>
 
@@ -617,7 +628,7 @@ export function AtlasApp() {
                 <SearchCombobox
                   index={bundle.index}
                   inputId="atlas-mobile-search-input"
-                  onSelectStructure={(id) => handleSelectStructure(id)}
+                  onSelectStructure={handleShowInAtlas}
                 />
                 <div className="mobile-drawer-modes" role="group" aria-label="Viewport controls">
                   <button
@@ -707,7 +718,7 @@ export function AtlasApp() {
             showSkeletonContext={showSkeletonContext}
             showLabels={showLabels && studyMode !== 'identify'}
             regionPickMode={regionPickMode}
-            onSelectStructure={handleSelectStructure}
+            onSelectStructure={handleViewportSelect}
             onSelectRegion={handleSelectRegion}
           />
         </main>
@@ -727,7 +738,7 @@ export function AtlasApp() {
               isBookmarked={hasBookmark}
               onToggleBookmark={handleToggleBookmark}
             />
-          ) : (
+          ) : !isMobile ? (
             <StudyPanel
               mode={studyMode}
               index={bundle.index}
@@ -738,7 +749,7 @@ export function AtlasApp() {
               onFocus={handleStudyFocus}
               onShowInAtlas={handleShowInAtlas}
             />
-          )}
+          ) : null}
         </aside>
 
         <section
@@ -780,7 +791,7 @@ export function AtlasApp() {
               isBookmarked={hasBookmark}
               onToggleBookmark={handleToggleBookmark}
             />
-          ) : (
+          ) : isMobile ? (
             <StudyPanel
               mode={studyMode}
               index={bundle.index}
@@ -791,7 +802,7 @@ export function AtlasApp() {
               onFocus={handleStudyFocus}
               onShowInAtlas={handleShowInAtlas}
             />
-          )}
+          ) : null}
           </div>
         </section>
       </div>

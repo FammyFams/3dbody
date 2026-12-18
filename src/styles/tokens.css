@@ -84,6 +84,12 @@
   --color-related: #0d9488;
   --color-related-subtle: #e2f5f3;
 
+  /* Study answer feedback (always paired with text) */
+  --color-correct: #1a7f37;
+  --color-correct-subtle: #e6f4ea;
+  --color-wrong: #b42318;
+  --color-wrong-subtle: #fdecea;
+
   /* 3D viewport neutral palette */
   --viewport-grid-major: #b7c3cf;
   --viewport-grid-minor: #d5dde5;
@@ -131,6 +137,10 @@
     --color-selection-subtle: #10323c;
     --color-related: #2dd4bf;
     --color-related-subtle: #113331;
+    --color-correct: #4ade80;
+    --color-correct-subtle: #12301f;
+    --color-wrong: #f87171;
+    --color-wrong-subtle: #3a1a1a;
 
     --viewport-grid-major: #344456;
     --viewport-grid-minor: #202a36;
@@ -178,6 +188,10 @@
   --color-selection-subtle: #10323c;
   --color-related: #2dd4bf;
   --color-related-subtle: #113331;
+  --color-correct: #4ade80;
+  --color-correct-subtle: #12301f;
+  --color-wrong: #f87171;
+  --color-wrong-subtle: #3a1a1a;
 
   --viewport-grid-major: #344456;
   --viewport-grid-minor: #202a36;
