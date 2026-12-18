@@ -11411,6 +11411,42 @@
       }
     },
     {
+      "id": "innervates_common_plantar_digital_branches_of_medial_plantar_nerve_left_to_lumbrical_muscles_of_foot_left",
+      "type": "innervates",
+      "from": "common_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "to": "lumbrical_muscles_of_foot_left",
+      "note": "first lumbrical muscle, supplied by the first common plantar digital nerve",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "The medial plantar nerve (Branches)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_common_plantar_digital_branches_of_medial_plantar_nerve_right_to_lumbrical_muscles_of_foot_right",
+      "type": "innervates",
+      "from": "common_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "to": "lumbrical_muscles_of_foot_right",
+      "note": "first lumbrical muscle, supplied by the first common plantar digital nerve",
+      "sources": [
+        {
+          "sourceId": "pmc_plantar_nerves_2025",
+          "locator": "The medial plantar nerve (Branches)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_deep_branch_of_radial_nerve_left_to_extensor_carpi_radialis_brevis_left",
       "type": "innervates",
       "from": "deep_branch_of_radial_nerve_left",
