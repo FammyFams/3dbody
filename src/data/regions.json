@@ -2099,6 +2099,15 @@
           ]
         },
         {
+          "value": "inferior_ulnar_collateral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "median_cubital_vein_left",
           "sources": [
             {
@@ -2131,6 +2140,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "radial_collateral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -2171,6 +2189,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "recurrent_interosseous_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "superior_ulnar_collateral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -2346,6 +2382,15 @@
           ]
         },
         {
+          "value": "inferior_ulnar_collateral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "median_cubital_vein_right",
           "sources": [
             {
@@ -2378,6 +2423,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "radial_collateral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -2418,6 +2472,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "recurrent_interosseous_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "superior_ulnar_collateral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -4121,6 +4193,15 @@
           ]
         },
         {
+          "value": "recurrent_interosseous_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "superficial_branch_of_radial_nerve_left",
           "sources": [
             {
@@ -4518,6 +4599,15 @@
           ]
         },
         {
+          "value": "recurrent_interosseous_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "superficial_branch_of_radial_nerve_right",
           "sources": [
             {
@@ -4618,6 +4708,15 @@
           ]
         },
         {
+          "value": "dorsal_interossei_muscles_of_hand_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "fifth_metacarpal_bone_left",
           "sources": [
             {
@@ -4654,6 +4753,15 @@
           ]
         },
         {
+          "value": "lumbrical_muscles_of_hand_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "lunate_bone_left",
           "sources": [
             {
@@ -4668,6 +4776,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "palmar_interossei_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
             }
           ]
         },
@@ -4835,6 +4952,15 @@
           ]
         },
         {
+          "value": "dorsal_interossei_muscles_of_hand_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "fifth_metacarpal_bone_right",
           "sources": [
             {
@@ -4871,6 +4997,15 @@
           ]
         },
         {
+          "value": "lumbrical_muscles_of_hand_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "lunate_bone_right",
           "sources": [
             {
@@ -4885,6 +5020,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "palmar_interossei_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
             }
           ]
         },
@@ -12666,6 +12810,51 @@
       "parentId": "upper_limb_left",
       "members": [
         {
+          "value": "anterior_circumflex_humeral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_circumflex_humeral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_middle_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_superior_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "axillary_artery_left",
           "sources": [
             {
@@ -12711,6 +12900,24 @@
           ]
         },
         {
+          "value": "circumflex_scapular_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "circumflex_scapular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "clavicle_left",
           "sources": [
             {
@@ -12738,6 +12945,15 @@
           ]
         },
         {
+          "value": "dorsal_scapular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "humerus_left",
           "sources": [
             {
@@ -12751,11 +12967,92 @@
           ]
         },
         {
+          "value": "inferior_subscapular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "infraspinatus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_pectoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "latissimus_dorsi_left",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "long_thoracic_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "medial_pectoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "middle_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "muscular_branches_of_axillary_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "pectoral_branches_of_thoraco_acromial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -12778,6 +13075,51 @@
           ]
         },
         {
+          "value": "posterior_circumflex_humeral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_circumflex_humeral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_middle_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_superior_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "rhomboid_major_left",
           "sources": [
             {
@@ -12792,6 +13134,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "roots_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
             }
           ]
         },
@@ -12827,11 +13178,155 @@
           ]
         },
         {
+          "value": "subclavian_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "subclavius_left",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "subscapular_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "subscapular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "subscapularis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "superior_subscapular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "superior_trunk_of_brachial_plexus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "suprascapular_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "suprascapular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "suprascapular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "supraspinatus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "teres_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "teres_minor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "thoraco_acromial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "thoracodorsal_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "thoracodorsal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "thoracodorsal_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -12872,6 +13367,51 @@
       "side": "right",
       "parentId": "upper_limb_right",
       "members": [
+        {
+          "value": "anterior_circumflex_humeral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_circumflex_humeral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_middle_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_superior_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
         {
           "value": "axillary_artery_right",
           "sources": [
@@ -12918,6 +13458,24 @@
           ]
         },
         {
+          "value": "circumflex_scapular_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "circumflex_scapular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "clavicle_right",
           "sources": [
             {
@@ -12945,6 +13503,15 @@
           ]
         },
         {
+          "value": "dorsal_scapular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "humerus_right",
           "sources": [
             {
@@ -12958,11 +13525,92 @@
           ]
         },
         {
+          "value": "inferior_subscapular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "infraspinatus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_pectoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "latissimus_dorsi_right",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "long_thoracic_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "medial_pectoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "middle_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "muscular_branches_of_axillary_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "pectoral_branches_of_thoraco_acromial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -12985,6 +13633,51 @@
           ]
         },
         {
+          "value": "posterior_circumflex_humeral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_circumflex_humeral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_middle_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_superior_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "rhomboid_major_right",
           "sources": [
             {
@@ -12999,6 +13692,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "roots_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
             }
           ]
         },
@@ -13034,11 +13736,155 @@
           ]
         },
         {
+          "value": "subclavian_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
           "value": "subclavius_right",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "subscapular_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "subscapular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "subscapularis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "superior_subscapular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "superior_trunk_of_brachial_plexus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "suprascapular_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "suprascapular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "suprascapular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "supraspinatus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "teres_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "teres_minor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "thoraco_acromial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "thoracodorsal_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "thoracodorsal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "thoracodorsal_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -15151,6 +15997,15 @@
           ]
         },
         {
+          "value": "inferior_ulnar_collateral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "medial_antebrachial_cutaneous_nerve_left",
           "sources": [
             {
@@ -15187,11 +16042,38 @@
           ]
         },
         {
+          "value": "posterior_circumflex_humeral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "radial_collateral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "radial_nerve_left",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "superior_ulnar_collateral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },
@@ -15323,6 +16205,15 @@
           ]
         },
         {
+          "value": "inferior_ulnar_collateral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "medial_antebrachial_cutaneous_nerve_right",
           "sources": [
             {
@@ -15359,11 +16250,38 @@
           ]
         },
         {
+          "value": "posterior_circumflex_humeral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
+          "value": "radial_collateral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
+            }
+          ]
+        },
+        {
           "value": "radial_nerve_right",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "superior_ulnar_collateral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Upper Limb Vessels)"
             }
           ]
         },

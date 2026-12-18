@@ -10,8 +10,8 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 701,
-    "foundStructureCount": 1302,
+    "foundConceptCount": 747,
+    "foundStructureCount": 1394,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
@@ -447,6 +447,50 @@
       }
     },
     {
+      "conceptId": "anterior_circumflex_humeral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anterior_circumflex_humeral_artery_right",
+          "nodes": [
+            "Anterior circumflex humeral artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "anterior_circumflex_humeral_artery_left",
+          "nodes": [
+            "Anterior circumflex humeral artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_circumflex_humeral_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anterior_circumflex_humeral_vein_right",
+          "nodes": [
+            "Anterior circumflex humeral vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "anterior_circumflex_humeral_vein_left",
+          "nodes": [
+            "Anterior circumflex humeral vein.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_communicating_artery",
       "kind": "artery",
       "systems": [
@@ -507,6 +551,28 @@
       }
     },
     {
+      "conceptId": "anterior_division_of_inferior_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Anterior division of inferior trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Anterior division of inferior trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_division_of_internal_iliac_artery",
       "kind": "artery",
       "systems": [
@@ -551,6 +617,28 @@
       }
     },
     {
+      "conceptId": "anterior_division_of_middle_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anterior_division_of_middle_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Anterior division of middle trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "anterior_division_of_middle_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Anterior division of middle trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_division_of_retromandibular_vein",
       "kind": "vein",
       "systems": [
@@ -568,6 +656,28 @@
           "structureId": "anterior_division_of_retromandibular_vein_right",
           "nodes": [
             "Anterior division of retromandibular vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_division_of_superior_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "anterior_division_of_superior_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Anterior division of superior trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "anterior_division_of_superior_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Anterior division of superior trunk of brachial plexus.l"
           ]
         }
       }
@@ -1682,6 +1792,50 @@
           "structureId": "chorda_tympani_right",
           "nodes": [
             "Chorda tympani.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "circumflex_scapular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "circumflex_scapular_artery_right",
+          "nodes": [
+            "Circumflex scapular artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "circumflex_scapular_artery_left",
+          "nodes": [
+            "Circumflex scapular artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "circumflex_scapular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "circumflex_scapular_vein_right",
+          "nodes": [
+            "Circumflex scapular vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "circumflex_scapular_vein_left",
+          "nodes": [
+            "Circumflex scapular vein.l"
           ]
         }
       }
@@ -2935,6 +3089,28 @@
       }
     },
     {
+      "conceptId": "dorsal_interossei_muscles_of_hand",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "dorsal_interossei_muscles_of_hand_right",
+          "nodes": [
+            "Dorsal interossei muscles of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "dorsal_interossei_muscles_of_hand_left",
+          "nodes": [
+            "Dorsal interossei muscles of hand.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "dorsal_metatarsal_arteries",
       "kind": "artery",
       "systems": [
@@ -2974,6 +3150,28 @@
           "structureId": "dorsal_metatarsal_veins_right",
           "nodes": [
             "Dorsal metatarsal veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_scapular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "dorsal_scapular_nerve_right",
+          "nodes": [
+            "Dorsal scapular nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "dorsal_scapular_nerve_left",
+          "nodes": [
+            "Dorsal scapular nerve.l"
           ]
         }
       }
@@ -5557,6 +5755,28 @@
       }
     },
     {
+      "conceptId": "inferior_subscapular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "inferior_subscapular_nerve_right",
+          "nodes": [
+            "Inferior subscapular nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "inferior_subscapular_nerve_left",
+          "nodes": [
+            "Inferior subscapular nerve.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_suprarenal_artery",
       "kind": "artery",
       "systems": [
@@ -5596,6 +5816,50 @@
           "structureId": "inferior_thyroid_artery_right",
           "nodes": [
             "Inferior thyroid artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "inferior_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Inferior trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "inferior_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Inferior trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_ulnar_collateral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "inferior_ulnar_collateral_artery_right",
+          "nodes": [
+            "Inferior ulnar collateral artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "inferior_ulnar_collateral_artery_left",
+          "nodes": [
+            "Inferior ulnar collateral artery.l"
           ]
         }
       }
@@ -5657,6 +5921,28 @@
           "structureId": "infrapatellar_branch_of_saphenous_nerve_right",
           "nodes": [
             "Infrapatellar branch of saphenous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "infraspinatus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "infraspinatus_right",
+          "nodes": [
+            "Infraspinatus muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "infraspinatus_left",
+          "nodes": [
+            "Infraspinatus muscle.l"
           ]
         }
       }
@@ -6328,6 +6614,28 @@
       }
     },
     {
+      "conceptId": "lateral_pectoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "lateral_pectoral_nerve_right",
+          "nodes": [
+            "Lateral pectoral nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "lateral_pectoral_nerve_left",
+          "nodes": [
+            "Lateral pectoral nerve.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_plantar_artery",
       "kind": "artery",
       "systems": [
@@ -6880,6 +7188,28 @@
       }
     },
     {
+      "conceptId": "long_thoracic_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "long_thoracic_nerve_right",
+          "nodes": [
+            "Long thoracic nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "long_thoracic_nerve_left",
+          "nodes": [
+            "Long thoracic nerve.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "longissimus",
       "kind": "muscle",
       "systems": [
@@ -7187,6 +7517,28 @@
           "structureId": "lumbrical_muscles_of_foot_right",
           "nodes": [
             "Lumbrical muscles of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lumbrical_muscles_of_hand",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "lumbrical_muscles_of_hand_right",
+          "nodes": [
+            "Lumbrical muscles of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "lumbrical_muscles_of_hand_left",
+          "nodes": [
+            "Lumbrical muscles of hand.l"
           ]
         }
       }
@@ -7549,6 +7901,28 @@
           "structureId": "medial_occipital_artery_right",
           "nodes": [
             "Medial occipital artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_pectoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "medial_pectoral_nerve_right",
+          "nodes": [
+            "Medial pectoral nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "medial_pectoral_nerve_left",
+          "nodes": [
+            "Medial pectoral nerve.l"
           ]
         }
       }
@@ -8042,6 +8416,28 @@
       }
     },
     {
+      "conceptId": "middle_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "middle_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Middle trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "middle_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Middle trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "motor_root_of_trigeminal_nerve",
       "kind": "nerve",
       "systems": [
@@ -8085,6 +8481,28 @@
             "Multifidus colli muscle.r",
             "Multifidus thoracis muscle.r",
             "Multifidus lumborum muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "muscular_branches_of_axillary_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "muscular_branches_of_axillary_nerve_right",
+          "nodes": [
+            "Muscular branches of axillary nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "muscular_branches_of_axillary_nerve_left",
+          "nodes": [
+            "Muscular branches of axillary nerve.l"
           ]
         }
       }
@@ -8927,6 +9345,28 @@
       }
     },
     {
+      "conceptId": "palmar_interossei",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "palmar_interossei_right",
+          "nodes": [
+            "Palmar interossei muscles.r"
+          ]
+        },
+        "left": {
+          "structureId": "palmar_interossei_left",
+          "nodes": [
+            "Palmar interossei muscles.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "palmaris_longus",
       "kind": "muscle",
       "systems": [
@@ -9076,6 +9516,28 @@
           "structureId": "pectineus_right",
           "nodes": [
             "Pectineus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pectoral_branches_of_thoraco_acromial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "pectoral_branches_of_thoraco_acromial_artery_right",
+          "nodes": [
+            "Pectoral branches of thoraco-acromial artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "pectoral_branches_of_thoraco_acromial_artery_left",
+          "nodes": [
+            "Pectoral branches of thoraco-acromial artery.l"
           ]
         }
       }
@@ -9913,6 +10375,50 @@
       }
     },
     {
+      "conceptId": "posterior_circumflex_humeral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_circumflex_humeral_artery_right",
+          "nodes": [
+            "Posterior circumflex humeral artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_circumflex_humeral_artery_left",
+          "nodes": [
+            "Posterior circumflex humeral artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_circumflex_humeral_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_circumflex_humeral_vein_right",
+          "nodes": [
+            "Posterior circumflex humeral vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_circumflex_humeral_vein_left",
+          "nodes": [
+            "Posterior circumflex humeral vein.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_communicating_artery",
       "kind": "artery",
       "systems": [
@@ -10001,6 +10507,28 @@
       }
     },
     {
+      "conceptId": "posterior_division_of_inferior_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Posterior division of inferior trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Posterior division of inferior trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_division_of_internal_iliac_artery",
       "kind": "artery",
       "systems": [
@@ -10045,6 +10573,28 @@
       }
     },
     {
+      "conceptId": "posterior_division_of_middle_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_division_of_middle_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Posterior division of middle trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_division_of_middle_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Posterior division of middle trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_division_of_retromandibular_vein",
       "kind": "vein",
       "systems": [
@@ -10062,6 +10612,28 @@
           "structureId": "posterior_division_of_retromandibular_vein_right",
           "nodes": [
             "Posterior division of retromandibular vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_division_of_superior_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "posterior_division_of_superior_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Posterior division of superior trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "posterior_division_of_superior_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Posterior division of superior trunk of brachial plexus.l"
           ]
         }
       }
@@ -10800,6 +11372,28 @@
       }
     },
     {
+      "conceptId": "radial_collateral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "radial_collateral_artery_right",
+          "nodes": [
+            "Radial collateral artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "radial_collateral_artery_left",
+          "nodes": [
+            "Radial collateral artery.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "radial_nerve",
       "kind": "nerve",
       "systems": [
@@ -10998,6 +11592,28 @@
       }
     },
     {
+      "conceptId": "recurrent_interosseous_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "recurrent_interosseous_artery_right",
+          "nodes": [
+            "Recurrent interosseous artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "recurrent_interosseous_artery_left",
+          "nodes": [
+            "Recurrent interosseous artery.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "renal_artery",
       "kind": "artery",
       "systems": [
@@ -11173,6 +11789,28 @@
           "structureId": "risorius_right",
           "nodes": [
             "Risorius muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "roots_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "roots_of_brachial_plexus_right",
+          "nodes": [
+            "Roots of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "roots_of_brachial_plexus_left",
+          "nodes": [
+            "Roots of brachial plexus.l"
           ]
         }
       }
@@ -12206,6 +12844,28 @@
       }
     },
     {
+      "conceptId": "subclavian_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "subclavian_nerve_right",
+          "nodes": [
+            "Subclavian nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "subclavian_nerve_left",
+          "nodes": [
+            "Subclavian nerve.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "subclavius",
       "kind": "muscle",
       "systems": [
@@ -12311,6 +12971,72 @@
           "structureId": "submental_vein_right",
           "nodes": [
             "Submental vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subscapular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "subscapular_artery_right",
+          "nodes": [
+            "Subscapular artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "subscapular_artery_left",
+          "nodes": [
+            "Subscapular artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subscapular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "subscapular_vein_right",
+          "nodes": [
+            "Subscapular vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "subscapular_vein_left",
+          "nodes": [
+            "Subscapular vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subscapularis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "subscapularis_right",
+          "nodes": [
+            "Subscapularis muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "subscapularis_left",
+          "nodes": [
+            "Subscapularis muscle.l"
           ]
         }
       }
@@ -13066,6 +13792,28 @@
       }
     },
     {
+      "conceptId": "superior_subscapular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "superior_subscapular_nerve_right",
+          "nodes": [
+            "Superior subscapular nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "superior_subscapular_nerve_left",
+          "nodes": [
+            "Superior subscapular nerve.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_thyroid_vein",
       "kind": "vein",
       "systems": [
@@ -13083,6 +13831,50 @@
           "structureId": "superior_thyroid_vein_right",
           "nodes": [
             "Superior thyroid vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_trunk_of_brachial_plexus",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "superior_trunk_of_brachial_plexus_right",
+          "nodes": [
+            "Superior trunk of brachial plexus.r"
+          ]
+        },
+        "left": {
+          "structureId": "superior_trunk_of_brachial_plexus_left",
+          "nodes": [
+            "Superior trunk of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_ulnar_collateral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "superior_ulnar_collateral_artery_right",
+          "nodes": [
+            "Superior ulnar collateral artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "superior_ulnar_collateral_artery_left",
+          "nodes": [
+            "Superior ulnar collateral artery.l"
           ]
         }
       }
@@ -13143,6 +13935,94 @@
           "structureId": "supra_orbital_artery_right",
           "nodes": [
             "Supra-orbital artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "suprascapular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "suprascapular_artery_right",
+          "nodes": [
+            "Suprascapular artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "suprascapular_artery_left",
+          "nodes": [
+            "Suprascapular artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "suprascapular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "suprascapular_nerve_right",
+          "nodes": [
+            "Suprascapular nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "suprascapular_nerve_left",
+          "nodes": [
+            "Suprascapular nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "suprascapular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "suprascapular_vein_right",
+          "nodes": [
+            "Suprascapular vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "suprascapular_vein_left",
+          "nodes": [
+            "Suprascapular vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supraspinatus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "supraspinatus_right",
+          "nodes": [
+            "Supraspinatus muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "supraspinatus_left",
+          "nodes": [
+            "Supraspinatus muscle.l"
           ]
         }
       }
@@ -13458,6 +14338,50 @@
       }
     },
     {
+      "conceptId": "teres_major",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "teres_major_right",
+          "nodes": [
+            "Teres major muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "teres_major_left",
+          "nodes": [
+            "Teres major muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "teres_minor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "teres_minor_right",
+          "nodes": [
+            "Teres minor muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "teres_minor_left",
+          "nodes": [
+            "Teres minor muscle.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "testicular_artery",
       "kind": "artery",
       "systems": [
@@ -13579,6 +14503,94 @@
           "structureId": "thoracic_aorta_unpaired",
           "nodes": [
             "Thoracic aorta"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thoraco_acromial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "thoraco_acromial_artery_right",
+          "nodes": [
+            "Thoraco-acromial artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "thoraco_acromial_artery_left",
+          "nodes": [
+            "Thoraco-acromial artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thoracodorsal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "thoracodorsal_artery_right",
+          "nodes": [
+            "Thoracodorsal artery.r"
+          ]
+        },
+        "left": {
+          "structureId": "thoracodorsal_artery_left",
+          "nodes": [
+            "Thoracodorsal artery.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thoracodorsal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "thoracodorsal_nerve_right",
+          "nodes": [
+            "Thoracodorsal nerve.r"
+          ]
+        },
+        "left": {
+          "structureId": "thoracodorsal_nerve_left",
+          "nodes": [
+            "Thoracodorsal nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thoracodorsal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "thoracodorsal_vein_right",
+          "nodes": [
+            "Thoracodorsal vein.r"
+          ]
+        },
+        "left": {
+          "structureId": "thoracodorsal_vein_left",
+          "nodes": [
+            "Thoracodorsal vein.l"
           ]
         }
       }

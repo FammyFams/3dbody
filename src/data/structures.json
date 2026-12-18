@@ -1008,6 +1008,138 @@
       }
     },
     {
+      "id": "anterior_circumflex_humeral_artery_left",
+      "conceptId": "anterior_circumflex_humeral_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22683",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 894 (\"left anterior circumflex humeral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 894 (FMA22683: \"left anterior circumflex humeral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "anterior_circumflex_humeral_artery_right",
+      "conceptId": "anterior_circumflex_humeral_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22682",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 893 (\"right anterior circumflex humeral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 893 (FMA22682: \"right anterior circumflex humeral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "anterior_circumflex_humeral_vein_left",
+      "conceptId": "anterior_circumflex_humeral_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:77955",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2757 (\"left anterior circumflex humeral vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2757 (FMA77955: \"left anterior circumflex humeral vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "anterior_circumflex_humeral_vein_right",
+      "conceptId": "anterior_circumflex_humeral_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:77954",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2756 (\"right anterior circumflex humeral vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2756 (FMA77954: \"right anterior circumflex humeral vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "anterior_communicating_artery_midline",
       "conceptId": "anterior_communicating_artery",
       "side": "midline",
@@ -1121,6 +1253,46 @@
       }
     },
     {
+      "id": "anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "conceptId": "anterior_division_of_inferior_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of inferior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "conceptId": "anterior_division_of_inferior_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of inferior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "anterior_division_of_internal_iliac_artery_left",
       "conceptId": "anterior_division_of_internal_iliac_artery",
       "side": "left",
@@ -1201,6 +1373,46 @@
       }
     },
     {
+      "id": "anterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "conceptId": "anterior_division_of_middle_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of middle trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "anterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "conceptId": "anterior_division_of_middle_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of middle trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "anterior_division_of_retromandibular_vein_left",
       "conceptId": "anterior_division_of_retromandibular_vein",
       "side": "left",
@@ -1238,6 +1450,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "conceptId": "anterior_division_of_superior_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of superior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "anterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "conceptId": "anterior_division_of_superior_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of superior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3706,6 +3958,138 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "circumflex_scapular_artery_left",
+      "conceptId": "circumflex_scapular_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:23181",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1083 (\"left circumflex scapular artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1083 (FMA23181: \"left circumflex scapular artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "circumflex_scapular_artery_right",
+      "conceptId": "circumflex_scapular_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:23180",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1082 (\"right circumflex scapular artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1082 (FMA23180: \"right circumflex scapular artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "circumflex_scapular_vein_left",
+      "conceptId": "circumflex_scapular_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:77950",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2755 (\"left circumflex scapular vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2755 (FMA77950: \"left circumflex scapular vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "circumflex_scapular_vein_right",
+      "conceptId": "circumflex_scapular_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:77949",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2754 (\"right circumflex scapular vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2754 (FMA77949: \"right circumflex scapular vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6455,6 +6839,46 @@
       }
     },
     {
+      "id": "dorsal_interossei_muscles_of_hand_left",
+      "conceptId": "dorsal_interossei_muscles_of_hand",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Dorsal interossei muscles of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "dorsal_interossei_muscles_of_hand_right",
+      "conceptId": "dorsal_interossei_muscles_of_hand",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Dorsal interossei muscles of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "dorsal_metatarsal_arteries_left",
       "conceptId": "dorsal_metatarsal_arteries",
       "side": "left",
@@ -6532,6 +6956,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "dorsal_scapular_nerve_left",
+      "conceptId": "dorsal_scapular_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Dorsal scapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "dorsal_scapular_nerve_right",
+      "conceptId": "dorsal_scapular_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Dorsal scapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12891,6 +13355,46 @@
       }
     },
     {
+      "id": "inferior_subscapular_nerve_left",
+      "conceptId": "inferior_subscapular_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior subscapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inferior_subscapular_nerve_right",
+      "conceptId": "inferior_subscapular_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior subscapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "inferior_suprarenal_artery_left",
       "conceptId": "inferior_suprarenal_artery",
       "side": "left",
@@ -13023,6 +13527,112 @@
       }
     },
     {
+      "id": "inferior_trunk_of_brachial_plexus_left",
+      "conceptId": "inferior_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inferior_trunk_of_brachial_plexus_right",
+      "conceptId": "inferior_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inferior_ulnar_collateral_artery_left",
+      "conceptId": "inferior_ulnar_collateral_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22713",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 915 (\"left inferior ulnar collateral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Inferior ulnar collateral artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 915 (FMA22713: \"left inferior ulnar collateral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inferior_ulnar_collateral_artery_right",
+      "conceptId": "inferior_ulnar_collateral_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22712",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 914 (\"right inferior ulnar collateral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Inferior ulnar collateral artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 914 (FMA22712: \"right inferior ulnar collateral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "inferior_vena_cava_unpaired",
       "conceptId": "inferior_vena_cava",
       "side": "unpaired",
@@ -13133,6 +13743,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "infraspinatus_left",
+      "conceptId": "infraspinatus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32548",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1256 (\"left infraspinatus muscle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Infraspinatus muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1256 (FMA32548: \"left infraspinatus muscle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "infraspinatus_right",
+      "conceptId": "infraspinatus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32547",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1255 (\"right infraspinatus muscle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Infraspinatus muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1255 (FMA32547: \"right infraspinatus muscle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -14722,6 +15398,46 @@
       }
     },
     {
+      "id": "lateral_pectoral_nerve_left",
+      "conceptId": "lateral_pectoral_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral pectoral nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "lateral_pectoral_nerve_right",
+      "conceptId": "lateral_pectoral_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral pectoral nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "lateral_plantar_artery_left",
       "conceptId": "lateral_plantar_artery",
       "side": "left",
@@ -15903,6 +16619,46 @@
       }
     },
     {
+      "id": "long_thoracic_nerve_left",
+      "conceptId": "long_thoracic_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Long thoracic nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "long_thoracic_nerve_right",
+      "conceptId": "long_thoracic_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Long thoracic nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "longissimus_left",
       "conceptId": "longissimus",
       "side": "left",
@@ -16486,6 +17242,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lumbrical_muscles_of_hand_left",
+      "conceptId": "lumbrical_muscles_of_hand",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Lumbrical muscles of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "lumbrical_muscles_of_hand_right",
+      "conceptId": "lumbrical_muscles_of_hand",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Lumbrical muscles of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -17297,6 +18093,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "medial_pectoral_nerve_left",
+      "conceptId": "medial_pectoral_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial pectoral nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "medial_pectoral_nerve_right",
+      "conceptId": "medial_pectoral_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial pectoral nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18342,6 +19178,46 @@
       }
     },
     {
+      "id": "middle_trunk_of_brachial_plexus_left",
+      "conceptId": "middle_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Middle trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "middle_trunk_of_brachial_plexus_right",
+      "conceptId": "middle_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Middle trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "motor_root_of_trigeminal_nerve_left",
       "conceptId": "motor_root_of_trigeminal_nerve",
       "side": "left",
@@ -18419,6 +19295,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "muscular_branches_of_axillary_nerve_left",
+      "conceptId": "muscular_branches_of_axillary_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Muscular branches of axillary nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "muscular_branches_of_axillary_nerve_right",
+      "conceptId": "muscular_branches_of_axillary_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Muscular branches of axillary nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20266,6 +21182,46 @@
       }
     },
     {
+      "id": "palmar_interossei_left",
+      "conceptId": "palmar_interossei",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmar interossei muscles.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "palmar_interossei_right",
+      "conceptId": "palmar_interossei",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmar interossei muscles.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "palmaris_longus_left",
       "conceptId": "palmaris_longus",
       "side": "left",
@@ -20647,6 +21603,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pectoral_branches_of_thoraco_acromial_artery_left",
+      "conceptId": "pectoral_branches_of_thoraco_acromial_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Pectoral branches of thoraco-acromial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "pectoral_branches_of_thoraco_acromial_artery_right",
+      "conceptId": "pectoral_branches_of_thoraco_acromial_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Pectoral branches of thoraco-acromial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22350,6 +23346,112 @@
       }
     },
     {
+      "id": "posterior_circumflex_humeral_artery_left",
+      "conceptId": "posterior_circumflex_humeral_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22687",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 897 (\"left posterior circumflex humeral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 897 (FMA22687: \"left posterior circumflex humeral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "posterior_circumflex_humeral_artery_right",
+      "conceptId": "posterior_circumflex_humeral_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22685",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 896 (\"right posterior circumflex humeral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 896 (FMA22685: \"right posterior circumflex humeral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "posterior_circumflex_humeral_vein_left",
+      "conceptId": "posterior_circumflex_humeral_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "posterior_circumflex_humeral_vein_right",
+      "conceptId": "posterior_circumflex_humeral_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "posterior_communicating_artery_left",
       "conceptId": "posterior_communicating_artery",
       "side": "left",
@@ -22562,6 +23664,46 @@
       }
     },
     {
+      "id": "posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "conceptId": "posterior_division_of_inferior_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of inferior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "conceptId": "posterior_division_of_inferior_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of inferior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "posterior_division_of_internal_iliac_artery_left",
       "conceptId": "posterior_division_of_internal_iliac_artery",
       "side": "left",
@@ -22642,6 +23784,46 @@
       }
     },
     {
+      "id": "posterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "conceptId": "posterior_division_of_middle_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of middle trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "posterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "conceptId": "posterior_division_of_middle_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of middle trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "posterior_division_of_retromandibular_vein_left",
       "conceptId": "posterior_division_of_retromandibular_vein",
       "side": "left",
@@ -22679,6 +23861,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "conceptId": "posterior_division_of_superior_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of superior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "posterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "conceptId": "posterior_division_of_superior_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of superior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -24255,6 +25477,46 @@
       }
     },
     {
+      "id": "radial_collateral_artery_left",
+      "conceptId": "radial_collateral_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial collateral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "radial_collateral_artery_right",
+      "conceptId": "radial_collateral_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial collateral artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "radial_nerve_left",
       "conceptId": "radial_nerve",
       "side": "left",
@@ -24741,6 +26003,72 @@
       }
     },
     {
+      "id": "recurrent_interosseous_artery_left",
+      "conceptId": "recurrent_interosseous_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:268669",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2904 (\"left recurrent interosseous artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Recurrent interosseous artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2904 (FMA268669: \"left recurrent interosseous artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "recurrent_interosseous_artery_right",
+      "conceptId": "recurrent_interosseous_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:268667",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2903 (\"right recurrent interosseous artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Recurrent interosseous artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2903 (FMA268667: \"right recurrent interosseous artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "renal_artery_left",
       "conceptId": "renal_artery",
       "side": "left",
@@ -25168,6 +26496,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "roots_of_brachial_plexus_left",
+      "conceptId": "roots_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Roots of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "roots_of_brachial_plexus_right",
+      "conceptId": "roots_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Roots of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27705,6 +29073,46 @@
       }
     },
     {
+      "id": "subclavian_nerve_left",
+      "conceptId": "subclavian_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Subclavian nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "subclavian_nerve_right",
+      "conceptId": "subclavian_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Subclavian nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "subclavius_left",
       "conceptId": "subclavius",
       "side": "left",
@@ -27980,6 +29388,204 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "subscapular_artery_left",
+      "conceptId": "subscapular_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22679",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 890 (\"left subscapular artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 890 (FMA22679: \"left subscapular artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "subscapular_artery_right",
+      "conceptId": "subscapular_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22678",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 889 (\"right subscapular artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 889 (FMA22678: \"right subscapular artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "subscapular_vein_left",
+      "conceptId": "subscapular_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:23115",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1071 (\"left subscapular vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1071 (FMA23115: \"left subscapular vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "subscapular_vein_right",
+      "conceptId": "subscapular_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:23114",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1070 (\"right subscapular vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1070 (FMA23114: \"right subscapular vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "subscapularis_left",
+      "conceptId": "subscapularis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:13415",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 462 (\"left subscapularis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Subscapularis muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 462 (FMA13415: \"left subscapularis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "subscapularis_right",
+      "conceptId": "subscapularis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:13414",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 461 (\"right subscapularis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Subscapularis muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 461 (FMA13414: \"right subscapularis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -29569,6 +31175,46 @@
       }
     },
     {
+      "id": "superior_subscapular_nerve_left",
+      "conceptId": "superior_subscapular_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior subscapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "superior_subscapular_nerve_right",
+      "conceptId": "superior_subscapular_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior subscapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "superior_thyroid_vein_left",
       "conceptId": "superior_thyroid_vein",
       "side": "left",
@@ -29606,6 +31252,112 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_trunk_of_brachial_plexus_left",
+      "conceptId": "superior_trunk_of_brachial_plexus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "superior_trunk_of_brachial_plexus_right",
+      "conceptId": "superior_trunk_of_brachial_plexus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "superior_ulnar_collateral_artery_left",
+      "conceptId": "superior_ulnar_collateral_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22708",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 910 (\"left superior ulnar collateral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superior ulnar collateral artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 910 (FMA22708: \"left superior ulnar collateral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "superior_ulnar_collateral_artery_right",
+      "conceptId": "superior_ulnar_collateral_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:22707",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 909 (\"right superior ulnar collateral artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superior ulnar collateral artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 909 (FMA22707: \"right superior ulnar collateral artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -29745,6 +31497,244 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "suprascapular_artery_left",
+      "conceptId": "suprascapular_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:10681",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 349 (\"left suprascapular artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 349 (FMA10681: \"left suprascapular artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "suprascapular_artery_right",
+      "conceptId": "suprascapular_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:10698",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 354 (\"right suprascapular artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 354 (FMA10698: \"right suprascapular artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "suprascapular_nerve_left",
+      "conceptId": "suprascapular_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Suprascapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "suprascapular_nerve_right",
+      "conceptId": "suprascapular_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Suprascapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "suprascapular_vein_left",
+      "conceptId": "suprascapular_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:50860",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1982 (\"left suprascapular vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1982 (FMA50860: \"left suprascapular vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "suprascapular_vein_right",
+      "conceptId": "suprascapular_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:50859",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1981 (\"right suprascapular vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1981 (FMA50859: \"right suprascapular vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "supraspinatus_left",
+      "conceptId": "supraspinatus",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32545",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1253 (\"left supraspinatus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supraspinatus muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1253 (FMA32545: \"left supraspinatus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "supraspinatus_right",
+      "conceptId": "supraspinatus",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32544",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1252 (\"right supraspinatus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supraspinatus muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1252 (FMA32544: \"right supraspinatus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -30412,6 +32402,138 @@
       }
     },
     {
+      "id": "teres_major_left",
+      "conceptId": "teres_major",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32552",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1260 (\"left teres major\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres major muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1260 (FMA32552: \"left teres major\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "teres_major_right",
+      "conceptId": "teres_major",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32551",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1259 (\"right teres major\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres major muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1259 (FMA32551: \"right teres major\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "teres_minor_left",
+      "conceptId": "teres_minor",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32554",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1262 (\"left teres minor\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres minor muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1262 (FMA32554: \"left teres minor\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "teres_minor_right",
+      "conceptId": "teres_minor",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:32553",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1261 (\"right teres minor\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres minor muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1261 (FMA32553: \"right teres minor\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "testicular_artery_left",
       "conceptId": "testicular_artery",
       "side": "left",
@@ -30759,6 +32881,218 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thoraco_acromial_artery_left",
+      "conceptId": "thoraco_acromial_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoraco-acromial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoraco_acromial_artery_right",
+      "conceptId": "thoraco_acromial_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoraco-acromial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoracodorsal_artery_left",
+      "conceptId": "thoracodorsal_artery",
+      "side": "left",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:66322",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2372 (\"left thoracodorsal artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal artery.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2372 (FMA66322: \"left thoracodorsal artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoracodorsal_artery_right",
+      "conceptId": "thoracodorsal_artery",
+      "side": "right",
+      "systems": [
+        "arterial"
+      ],
+      "fma": {
+        "value": "FMA:66321",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2371 (\"right thoracodorsal artery\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal artery.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2371 (FMA66321: \"right thoracodorsal artery\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoracodorsal_nerve_left",
+      "conceptId": "thoracodorsal_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Thoracodorsal nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoracodorsal_nerve_right",
+      "conceptId": "thoracodorsal_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Thoracodorsal nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoracodorsal_vein_left",
+      "conceptId": "thoracodorsal_vein",
+      "side": "left",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:71215",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2603 (\"left thoracodorsal vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal vein.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2603 (FMA71215: \"left thoracodorsal vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "thoracodorsal_vein_right",
+      "conceptId": "thoracodorsal_vein",
+      "side": "right",
+      "systems": [
+        "venous"
+      ],
+      "fma": {
+        "value": "FMA:71214",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2602 (\"right thoracodorsal vein\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal vein.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2602 (FMA71214: \"right thoracodorsal vein\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {

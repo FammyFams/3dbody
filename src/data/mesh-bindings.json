@@ -21907,6 +21907,24 @@
       }
     },
     {
+      "structureId": "anterior_circumflex_humeral_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__anterior_circumflex_humeral_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Anterior circumflex humeral artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "axillary_artery_left",
       "side": "left",
       "assetId": "upper_limb_left_arterial",
@@ -21934,6 +21952,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Brachial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "circumflex_scapular_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__circumflex_scapular_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Circumflex scapular artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular artery.l"
         }
       ],
       "verification": {
@@ -21997,6 +22033,60 @@
       }
     },
     {
+      "structureId": "inferior_ulnar_collateral_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__inferior_ulnar_collateral_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Inferior ulnar collateral artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Inferior ulnar collateral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pectoral_branches_of_thoraco_acromial_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__pectoral_branches_of_thoraco_acromial_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Pectoral branches of thoraco-acromial artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Pectoral branches of thoraco-acromial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_circumflex_humeral_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__posterior_circumflex_humeral_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Posterior circumflex humeral artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "posterior_interosseous_artery_left",
       "side": "left",
       "assetId": "upper_limb_left_arterial",
@@ -22033,6 +22123,42 @@
       }
     },
     {
+      "structureId": "radial_collateral_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__radial_collateral_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Radial collateral artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial collateral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "recurrent_interosseous_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__recurrent_interosseous_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Recurrent interosseous artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Recurrent interosseous artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "subclavian_artery_left",
       "side": "left",
       "assetId": "upper_limb_left_arterial",
@@ -22051,6 +22177,24 @@
       }
     },
     {
+      "structureId": "subscapular_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__subscapular_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Subscapular artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "superficial_palmar_arch_left",
       "side": "left",
       "assetId": "upper_limb_left_arterial",
@@ -22060,6 +22204,78 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Superficial palmar arch.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_ulnar_collateral_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__superior_ulnar_collateral_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Superior ulnar collateral artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superior ulnar collateral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "suprascapular_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__suprascapular_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Suprascapular artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoraco_acromial_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__thoraco_acromial_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Thoraco-acromial artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoraco-acromial artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoracodorsal_artery_left",
+      "side": "left",
+      "assetId": "upper_limb_left_arterial",
+      "nodeName": "s__thoracodorsal_artery_left__0",
+      "sourcePart": "CardioVascular41.fbx: Thoracodorsal artery.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal artery.l"
         }
       ],
       "verification": {
@@ -22276,6 +22492,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Scapular spinal part of deltoid muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "dorsal_interossei_muscles_of_hand_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__dorsal_interossei_muscles_of_hand_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Dorsal interossei muscles of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Dorsal interossei muscles of hand.l"
         }
       ],
       "verification": {
@@ -22573,6 +22807,60 @@
       }
     },
     {
+      "structureId": "infraspinatus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__infraspinatus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Infraspinatus muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Infraspinatus muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbrical_muscles_of_hand_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__lumbrical_muscles_of_hand_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Lumbrical muscles of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Lumbrical muscles of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "palmar_interossei_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__palmar_interossei_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Palmar interossei muscles.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmar interossei muscles.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "palmaris_longus_left",
       "side": "left",
       "assetId": "upper_limb_left_muscular",
@@ -22645,6 +22933,24 @@
       }
     },
     {
+      "structureId": "subscapularis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__subscapularis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Subscapularis muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Subscapularis muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "supinator_left",
       "side": "left",
       "assetId": "upper_limb_left_muscular",
@@ -22654,6 +22960,60 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Supinator.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supraspinatus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__supraspinatus_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Supraspinatus muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supraspinatus muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "teres_major_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__teres_major_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Teres major muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres major muscle.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "teres_minor_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__teres_minor_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Teres minor muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres minor muscle.l"
         }
       ],
       "verification": {
@@ -22717,6 +23077,60 @@
       }
     },
     {
+      "structureId": "anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__anterior_division_of_inferior_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior division of inferior trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of inferior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__anterior_division_of_middle_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior division of middle trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of middle trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__anterior_division_of_superior_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior division of superior trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of superior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "anterior_interosseous_nerve_left",
       "side": "left",
       "assetId": "upper_limb_left_nervous",
@@ -22771,6 +23185,60 @@
       }
     },
     {
+      "structureId": "dorsal_scapular_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__dorsal_scapular_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Dorsal scapular nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Dorsal scapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_subscapular_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__inferior_subscapular_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Inferior subscapular nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior subscapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__inferior_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Inferior trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "lateral_antebrachial_cutaneous_nerve_left",
       "side": "left",
       "assetId": "upper_limb_left_nervous",
@@ -22780,6 +23248,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_pectoral_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__lateral_pectoral_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Lateral pectoral nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral pectoral nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "long_thoracic_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__long_thoracic_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Long thoracic nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Long thoracic nerve.l"
         }
       ],
       "verification": {
@@ -22861,6 +23365,24 @@
       }
     },
     {
+      "structureId": "medial_pectoral_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__medial_pectoral_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Medial pectoral nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial pectoral nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "median_nerve_left",
       "side": "left",
       "assetId": "upper_limb_left_nervous",
@@ -22870,6 +23392,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Median nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__middle_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Middle trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Middle trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "muscular_branches_of_axillary_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__muscular_branches_of_axillary_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Muscular branches of axillary nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Muscular branches of axillary nerve.l"
         }
       ],
       "verification": {
@@ -22933,6 +23491,60 @@
       }
     },
     {
+      "structureId": "posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__posterior_division_of_inferior_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior division of inferior trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of inferior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__posterior_division_of_middle_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior division of middle trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of middle trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__posterior_division_of_superior_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior division of superior trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of superior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "posterior_interosseous_nerve_left",
       "side": "left",
       "assetId": "upper_limb_left_nervous",
@@ -22969,6 +23581,42 @@
       }
     },
     {
+      "structureId": "roots_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__roots_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Roots of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Roots of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "subclavian_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__subclavian_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Subclavian nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Subclavian nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "superficial_branch_of_radial_nerve_left",
       "side": "left",
       "assetId": "upper_limb_left_nervous",
@@ -22978,6 +23626,78 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Superficial branch of radial nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_subscapular_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__superior_subscapular_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Superior subscapular nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior subscapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_trunk_of_brachial_plexus_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__superior_trunk_of_brachial_plexus_left__0",
+      "sourcePart": "NervousSystem100.fbx: Superior trunk of brachial plexus.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior trunk of brachial plexus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "suprascapular_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__suprascapular_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Suprascapular nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Suprascapular nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoracodorsal_nerve_left",
+      "side": "left",
+      "assetId": "upper_limb_left_nervous",
+      "nodeName": "s__thoracodorsal_nerve_left__0",
+      "sourcePart": "NervousSystem100.fbx: Thoracodorsal nerve.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Thoracodorsal nerve.l"
         }
       ],
       "verification": {
@@ -23581,6 +24301,24 @@
       }
     },
     {
+      "structureId": "anterior_circumflex_humeral_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__anterior_circumflex_humeral_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Anterior circumflex humeral vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "axillary_vein_left",
       "side": "left",
       "assetId": "upper_limb_left_venous",
@@ -23653,6 +24391,24 @@
       }
     },
     {
+      "structureId": "circumflex_scapular_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__circumflex_scapular_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Circumflex scapular vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "median_antebrachial_vein_left",
       "side": "left",
       "assetId": "upper_limb_left_venous",
@@ -23689,6 +24445,24 @@
       }
     },
     {
+      "structureId": "posterior_circumflex_humeral_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__posterior_circumflex_humeral_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Posterior circumflex humeral vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "radial_veins_left",
       "side": "left",
       "assetId": "upper_limb_left_venous",
@@ -23707,6 +24481,60 @@
       }
     },
     {
+      "structureId": "subscapular_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__subscapular_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Subscapular vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "suprascapular_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__suprascapular_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Suprascapular vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoracodorsal_vein_left",
+      "side": "left",
+      "assetId": "upper_limb_left_venous",
+      "nodeName": "s__thoracodorsal_vein_left__0",
+      "sourcePart": "CardioVascular41.fbx: Thoracodorsal vein.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal vein.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "ulnar_veins_left",
       "side": "left",
       "assetId": "upper_limb_left_venous",
@@ -23716,6 +24544,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Ulnar veins.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_circumflex_humeral_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__anterior_circumflex_humeral_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Anterior circumflex humeral artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral artery.r"
         }
       ],
       "verification": {
@@ -23752,6 +24598,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Brachial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "circumflex_scapular_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__circumflex_scapular_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Circumflex scapular artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular artery.r"
         }
       ],
       "verification": {
@@ -23815,6 +24679,60 @@
       }
     },
     {
+      "structureId": "inferior_ulnar_collateral_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__inferior_ulnar_collateral_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Inferior ulnar collateral artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Inferior ulnar collateral artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pectoral_branches_of_thoraco_acromial_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__pectoral_branches_of_thoraco_acromial_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Pectoral branches of thoraco-acromial artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Pectoral branches of thoraco-acromial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_circumflex_humeral_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__posterior_circumflex_humeral_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Posterior circumflex humeral artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "posterior_interosseous_artery_right",
       "side": "right",
       "assetId": "upper_limb_right_arterial",
@@ -23851,6 +24769,42 @@
       }
     },
     {
+      "structureId": "radial_collateral_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__radial_collateral_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Radial collateral artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Radial collateral artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "recurrent_interosseous_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__recurrent_interosseous_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Recurrent interosseous artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Recurrent interosseous artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "subclavian_artery_right",
       "side": "right",
       "assetId": "upper_limb_right_arterial",
@@ -23869,6 +24823,24 @@
       }
     },
     {
+      "structureId": "subscapular_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__subscapular_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Subscapular artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "superficial_palmar_arch_right",
       "side": "right",
       "assetId": "upper_limb_right_arterial",
@@ -23878,6 +24850,78 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Superficial palmar arch.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_ulnar_collateral_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__superior_ulnar_collateral_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Superior ulnar collateral artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Superior ulnar collateral artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "suprascapular_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__suprascapular_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Suprascapular artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoraco_acromial_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__thoraco_acromial_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Thoraco-acromial artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoraco-acromial artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoracodorsal_artery_right",
+      "side": "right",
+      "assetId": "upper_limb_right_arterial",
+      "nodeName": "s__thoracodorsal_artery_right__0",
+      "sourcePart": "CardioVascular41.fbx: Thoracodorsal artery.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal artery.r"
         }
       ],
       "verification": {
@@ -24094,6 +25138,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Scapular spinal part of deltoid muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "dorsal_interossei_muscles_of_hand_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__dorsal_interossei_muscles_of_hand_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Dorsal interossei muscles of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Dorsal interossei muscles of hand.r"
         }
       ],
       "verification": {
@@ -24391,6 +25453,60 @@
       }
     },
     {
+      "structureId": "infraspinatus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__infraspinatus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Infraspinatus muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Infraspinatus muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbrical_muscles_of_hand_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__lumbrical_muscles_of_hand_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Lumbrical muscles of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Lumbrical muscles of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "palmar_interossei_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__palmar_interossei_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Palmar interossei muscles.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Palmar interossei muscles.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "palmaris_longus_right",
       "side": "right",
       "assetId": "upper_limb_right_muscular",
@@ -24463,6 +25579,24 @@
       }
     },
     {
+      "structureId": "subscapularis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__subscapularis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Subscapularis muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Subscapularis muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "supinator_right",
       "side": "right",
       "assetId": "upper_limb_right_muscular",
@@ -24472,6 +25606,60 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Supinator.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supraspinatus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__supraspinatus_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Supraspinatus muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Supraspinatus muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "teres_major_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__teres_major_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Teres major muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres major muscle.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "teres_minor_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__teres_minor_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Teres minor muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Teres minor muscle.r"
         }
       ],
       "verification": {
@@ -24535,6 +25723,60 @@
       }
     },
     {
+      "structureId": "anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__anterior_division_of_inferior_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior division of inferior trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of inferior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__anterior_division_of_middle_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior division of middle trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of middle trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__anterior_division_of_superior_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Anterior division of superior trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Anterior division of superior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "anterior_interosseous_nerve_right",
       "side": "right",
       "assetId": "upper_limb_right_nervous",
@@ -24589,6 +25831,60 @@
       }
     },
     {
+      "structureId": "dorsal_scapular_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__dorsal_scapular_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Dorsal scapular nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Dorsal scapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_subscapular_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__inferior_subscapular_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Inferior subscapular nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior subscapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__inferior_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Inferior trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Inferior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "lateral_antebrachial_cutaneous_nerve_right",
       "side": "right",
       "assetId": "upper_limb_right_nervous",
@@ -24598,6 +25894,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Lateral antebrachial cutaneous nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_pectoral_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__lateral_pectoral_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Lateral pectoral nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Lateral pectoral nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "long_thoracic_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__long_thoracic_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Long thoracic nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Long thoracic nerve.r"
         }
       ],
       "verification": {
@@ -24679,6 +26011,24 @@
       }
     },
     {
+      "structureId": "medial_pectoral_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__medial_pectoral_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Medial pectoral nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Medial pectoral nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "median_nerve_right",
       "side": "right",
       "assetId": "upper_limb_right_nervous",
@@ -24688,6 +26038,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Median nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__middle_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Middle trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Middle trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "muscular_branches_of_axillary_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__muscular_branches_of_axillary_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Muscular branches of axillary nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Muscular branches of axillary nerve.r"
         }
       ],
       "verification": {
@@ -24751,6 +26137,60 @@
       }
     },
     {
+      "structureId": "posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__posterior_division_of_inferior_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior division of inferior trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of inferior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__posterior_division_of_middle_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior division of middle trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of middle trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__posterior_division_of_superior_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Posterior division of superior trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Posterior division of superior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "posterior_interosseous_nerve_right",
       "side": "right",
       "assetId": "upper_limb_right_nervous",
@@ -24787,6 +26227,42 @@
       }
     },
     {
+      "structureId": "roots_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__roots_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Roots of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Roots of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "subclavian_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__subclavian_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Subclavian nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Subclavian nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "superficial_branch_of_radial_nerve_right",
       "side": "right",
       "assetId": "upper_limb_right_nervous",
@@ -24796,6 +26272,78 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Superficial branch of radial nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_subscapular_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__superior_subscapular_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Superior subscapular nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior subscapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_trunk_of_brachial_plexus_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__superior_trunk_of_brachial_plexus_right__0",
+      "sourcePart": "NervousSystem100.fbx: Superior trunk of brachial plexus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Superior trunk of brachial plexus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "suprascapular_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__suprascapular_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Suprascapular nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Suprascapular nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoracodorsal_nerve_right",
+      "side": "right",
+      "assetId": "upper_limb_right_nervous",
+      "nodeName": "s__thoracodorsal_nerve_right__0",
+      "sourcePart": "NervousSystem100.fbx: Thoracodorsal nerve.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "NervousSystem100.fbx: Thoracodorsal nerve.r"
         }
       ],
       "verification": {
@@ -25399,6 +26947,24 @@
       }
     },
     {
+      "structureId": "anterior_circumflex_humeral_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__anterior_circumflex_humeral_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Anterior circumflex humeral vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior circumflex humeral vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "axillary_vein_right",
       "side": "right",
       "assetId": "upper_limb_right_venous",
@@ -25471,6 +27037,24 @@
       }
     },
     {
+      "structureId": "circumflex_scapular_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__circumflex_scapular_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Circumflex scapular vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex scapular vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "median_antebrachial_vein_right",
       "side": "right",
       "assetId": "upper_limb_right_venous",
@@ -25507,6 +27091,24 @@
       }
     },
     {
+      "structureId": "posterior_circumflex_humeral_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__posterior_circumflex_humeral_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Posterior circumflex humeral vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Posterior circumflex humeral vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "radial_veins_right",
       "side": "right",
       "assetId": "upper_limb_right_venous",
@@ -25516,6 +27118,60 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Radial veins.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "subscapular_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__subscapular_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Subscapular vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Subscapular vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "suprascapular_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__suprascapular_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Suprascapular vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Suprascapular vein.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thoracodorsal_vein_right",
+      "side": "right",
+      "assetId": "upper_limb_right_venous",
+      "nodeName": "s__thoracodorsal_vein_right__0",
+      "sourcePart": "CardioVascular41.fbx: Thoracodorsal vein.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Thoracodorsal vein.r"
         }
       ],
       "verification": {
