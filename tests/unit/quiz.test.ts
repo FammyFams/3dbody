@@ -6,6 +6,7 @@ import {
   generateQuiz,
   OPTION_COUNT,
   UNSAFE_ATTACHMENTS,
+  VARIABLE_DRAINAGE,
   type QuizQuestion,
 } from '@/lib/study/quiz';
 import { createRng, shuffle } from '@/lib/study/random';
@@ -157,6 +158,32 @@ describe('quiz generation on the real atlas', () => {
         asked += 1;
         for (const option of q.options) {
           if (!q.correctIds.includes(option.structureId)) expect(unsafe, q.key).not.toContain(concept(option.structureId));
+        }
+      }
+    }
+    expect(asked).toBeGreaterThan(0);
+  });
+
+  it('never marks a vein further along the route, or a known variant ending, as a wrong answer', () => {
+    for (const [vein, endings] of Object.entries(VARIABLE_DRAINAGE)) {
+      for (const id of [vein, ...endings]) expect(index.conceptsById.get(id)?.description.kind, id).toBe('vein');
+    }
+    const next = (id: string) => index.relationships.filter((r) => r.type === 'drains_into' && r.from === id).map((r) => r.to);
+    let asked = 0;
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['drains_into'] })) {
+        asked += 1;
+        const route = new Set<string>();
+        for (const queue = next(q.subjectId); queue.length > 0; ) {
+          const id = queue.pop()!;
+          if (!route.has(id)) queue.push(...next(id));
+          route.add(id);
+        }
+        const variable = VARIABLE_DRAINAGE[index.structuresById.get(q.subjectId)!.conceptId] ?? [];
+        for (const { structureId } of q.options) {
+          if (q.correctIds.includes(structureId)) continue;
+          expect(route.has(structureId), `${q.key} offers ${structureId}`).toBe(false);
+          expect(variable, q.key).not.toContain(index.structuresById.get(structureId)!.conceptId);
         }
       }
     }

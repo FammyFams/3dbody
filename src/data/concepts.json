@@ -1885,12 +1885,98 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A terminal branch of the popliteal artery that perfuses the anterior compartment of the leg and continues onto the foot dorsum as the dorsalis pedis artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_anterior_tibial_artery",
+                "locator": "Opening paragraph"
+              },
+              {
+                "sourceId": "statpearls_tibial_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arising near the inferior margin of the popliteus, it passes anteriorly through the upper aperture of the interosseous membrane between the tibia and fibula, then descends along the anterior surface of that membrane alongside paired venae comitantes and the deep fibular nerve.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_anterior_tibial_artery",
+                "locator": "Opening paragraph and Relations"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Anterior Compartment of the Leg"
+              }
+            ]
+          },
+          {
+            "value": "Proximally it lies between tibialis anterior and extensor digitorum longus, then between tibialis anterior and extensor hallucis longus, before becoming more superficial across the anterior tibia and ankle joint where it transitions into the dorsalis pedis artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_anterior_tibial_artery",
+                "locator": "Relations"
+              },
+              {
+                "sourceId": "statpearls_tibial_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Acute swelling inside the rigid anterior crural fascia after tibial fracture, trauma, or reperfusion can compress this vessel and cause anterior compartment syndrome requiring urgent fasciotomy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Clinical Significance — Compartment Syndromes"
+              },
+              {
+                "sourceId": "statpearls_tibial_artery",
+                "locator": "Clinical Significance — Acute Compartment Syndrome"
+              }
+            ]
+          },
+          {
+            "value": "Embolic, thrombotic, or atherosclerotic occlusion of the vessel can produce severe distal limb ischemia and associated peroneal nerve ischemia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_artery",
+                "locator": "Clinical Significance — Anterior Tibial Artery Occlusion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Originating from a high popliteal division near or proximal to the knee joint—sometimes passing anterior to popliteus against the posterior tibial cortex—or appearing hypoplastic or absent with compensation from fibular or posterior tibial perforating branches are documented variants.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_anterior_tibial_artery",
+                "locator": "Peculiarities in Size"
+              },
+              {
+                "sourceId": "pmc_popliteal_variations_2026",
+                "locator": "Introduction (Kim type II variants)"
+              },
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -1918,12 +2004,46 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Paired deep venae comitantes continuing proximally from the deep dorsal foot veins to drain the anterior compartment of the leg into the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity — The anterior tibial veins"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Ascending on either side of the anterior tibial artery along the interosseous membrane, they pass posteriorly over the upper margin of the membrane between the tibia and fibula to join the posterior tibial veins and form the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The anterior tibial veins"
+              },
+              {
+                "sourceId": "gray_1918_anterior_tibial_artery",
+                "locator": "Relations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -2017,12 +2137,57 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A lateral branch of the dorsalis pedis artery that curves across the dorsal metatarsal bases to give off dorsal metatarsal arteries 2 through 4.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Branches — The arcuate artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Originating near the tarsometatarsal line slightly distal to the lateral tarsal artery, it curves laterally over the metatarsal bases deep to the extensor digitorum brevis tendons and joins anastomoses linking the lateral plantar and lateral tarsal vessels.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Branches — The arcuate artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Cadaveric series report that the arcuate artery can be absent; when missing, dorsal metatarsal arteries 2 through 4 may instead arise from the lateral tarsal artery, the plantar arch, or directly from the dorsalis pedis artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Results — Variation in the branching pattern of dorsalis pedis artery; Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3523,12 +3688,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Terminal lateral calcaneal branches of the fibular artery that perfuse the posterolateral heel and anastomose with medial calcaneal and lateral malleolar vessels.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The peroneal artery — Lateral Calcaneal"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "They emerge from the distal fibular artery behind the inferior tibiofibular syndesmosis and ramify across the posterolateral calcaneus to join the calcaneal anastomosis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The peroneal artery"
+              },
+              {
+                "sourceId": "statpearls_peroneal_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3556,12 +3751,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Medial calcaneal branches arising from the distal posterior tibial artery near the medial malleolus to perfuse the medial heel, fat pad, skin around the calcaneal tendon, and adjacent medial plantar muscles.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The medial calcaneal"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Branching just proximal to the plantar bifurcation, they pierce the flexor retinaculum to reach the medial calcaneus and anastomose posteriorly with the lateral calcaneal branches of the fibular artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The medial calcaneal"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -4521,12 +4746,27 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Distal plantar forefoot vessels that continue the plantar metatarsal branches and divide toward the clefts between the toes to supply them. They are often described together with the plantar metatarsal arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The Plantar Metatarsal Arteries"
+              },
+              {
+                "sourceId": "pmc_medial_plantar_flaps_2025",
+                "locator": "Discussion (metatarsal/common plantar digital vessels)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -5603,12 +5843,97 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Also called the profunda femoris, this large branch of the femoral artery supplies deep thigh musculature, the hip region, and the femoral shaft via circumflex and perforating branches.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The profunda femoris artery"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Originating posterolaterally or posteriorly from the femoral artery below the inguinal ligament, it initially lies lateral to the parent trunk before descending behind the femoral vessels and adductor longus across iliacus, pectineus, and both adductor brevis and adductor magnus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The profunda femoris artery — Relations"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Abstract and Introduction"
+              }
+            ]
+          },
+          {
+            "value": "After giving off its medial and lateral circumflex branches and three perforating arteries, it ends in the distal thigh by piercing adductor magnus as a terminal fourth perforating branch supplying the hamstrings.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The profunda femoris artery and The Perforating Arteries"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In chronic occlusion of the common or superficial femoral artery, collateral channels through the deep femoral artery help preserve distal lower-limb perfusion; conversely, hip fractures, arthroplasty, or femoral puncture can cause pseudoaneurysm or avulsion hemorrhage.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hip_arteries",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Both the distance of its origin below the inguinal ligament and its circumferential aspect on the femoral artery vary substantially, with posterior, posterolateral, lateral, posteromedial, and medial origins documented; high origin, duplication, or absence may occur.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The profunda femoris artery — Peculiarities"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Results — Prevalence of variation (Tables 1 and 4)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -5636,12 +5961,64 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "A major deep vein of the thigh (profunda femoris vein) accompanying the deep femoral artery to drain the deep thigh muscles into the femoral vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Femoral Vein"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Veins Draining the Lower Limbs"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_vein_2025",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Receiving the medial and lateral circumflex femoral veins and perforating venous tributaries that communicate with the popliteal vein inferiorly and inferior gluteal vein superiorly, it ascends beside the deep femoral artery to join the femoral vein below the inguinal ligament.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The femoral vein and The Deep Femoral Vein"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Variant enlargements or atypical connections of the deep femoral vein can complicate duplex ultrasound evaluation for deep vein thrombosis and may cause missed diagnoses or recurrent varicose veins.",
+            "sources": [
+              {
+                "sourceId": "pmc_deep_femoral_vein_2025",
+                "locator": "Article Highlights and Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In a dissection series of 126 limbs, variations occurred in 11.9%, most commonly anomalous drainage or communication from the small saphenous vein (7.14%) or popliteal vein (3.96%), and rarely multiple deep femoral veins (0.79%).",
+            "sources": [
+              {
+                "sourceId": "pmc_deep_femoral_vein_2025",
+                "locator": "Abstract and Results"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -5922,12 +6299,57 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A terminal descending branch of the dorsalis pedis artery that enters the sole to unite with the lateral plantar artery and complete the plantar arch.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "The deep plantar artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Interosseous Compartment of the Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "At the proximal first intermetatarsal space, it dives plantarward through the two heads of the first dorsal interosseous muscle to join the lateral plantar artery, establishing the main pedal-plantar anastomotic loop.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "The deep plantar artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its contribution to the plantar arch varies relative to the lateral plantar artery, and rarely it enters the sole through the second intermetatarsal space instead of the first.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Surgical Considerations — Risks of Dorsalis Pedis Artery Anomalies"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Results — Variation in the course of dorsalis pedis artery"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6132,12 +6554,64 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "An inferior division of the lateral circumflex femoral artery that supplies quadriceps musculature and anterolateral thigh skin and contributes to the anastomotic network around the knee.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Lateral Femoral Circumflex Artery — The descending branch"
+              },
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Structure and Function — Descending Branch"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Descending posterior to rectus femoris along vastus lateralis alongside the motor nerve to vastus lateralis, it sends perforating and septocutaneous branches laterally and medial branches to rectus femoris, while a long continuation reaches the knee to anastomose with the superior lateral genicular artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Lateral Femoral Circumflex Artery — The descending branch"
+              },
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Structure and Function — Descending Branch"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its septocutaneous and musculocutaneous perforators form the vascular pedicle for anterolateral thigh reconstructive flaps, and the trunk can be harvested as an arterial bypass graft.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Instead of sharing a common lateral circumflex trunk with the ascending branch, the descending branch may arise independently from the deep, common, or superficial femoral artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Physiologic Variants (Tomaszewski Type 5)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6297,12 +6771,27 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Small paired terminal branches arising from the dorsal metatarsal arteries at the interdigital clefts to supply the adjacent dorsal sides of the toes.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Branches — The arcuate artery and The first dorsal metatarsal artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6396,12 +6885,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Superficial veins along the dorsal aspect of the toes that receive intercapitular veins in the web spaces and merge proximally into dorsal metatarsal vessels and the dorsal venous arch.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Superficial Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6492,12 +6996,68 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Four dorsal forefoot arteries running forward over the dorsal interossei to supply the interosseous spaces, metatarsals, and dorsal digital branches to the toes.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Branches — The arcuate artery and The first dorsal metatarsal artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Interosseous Compartment of the Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Typically the first dorsal metatarsal artery arises directly from the dorsalis pedis artery and the second through fourth arise from the arcuate artery; they course forward on the dorsal interossei, receive proximal and distal perforating branches from the plantar vessels, and bifurcate into dorsal digital arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Branches — The arcuate artery and The first dorsal metatarsal artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The first dorsal metatarsal artery is widely utilized as an arterial pedicle in toe-to-hand microsurgical transfers.",
+            "sources": [
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Introduction and Conclusion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "When the arcuate artery is absent, the second through fourth dorsal metatarsal arteries may instead originate from the lateral tarsal artery, the plantar arch, or directly from the dorsalis pedis artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Results and Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6525,12 +7085,23 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Superficial veins on the forefoot dorsum formed by the confluence of dorsal digital veins that drain proximally into the dorsal venous arch and network.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6558,12 +7129,38 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "A superficial subcutaneous venous arch across the distal dorsal metatarsals that collects blood from the dorsal digital and dorsal metatarsal veins and drains medially toward the great saphenous vein and laterally toward the small saphenous vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Superficial Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The dorsal venous arch can exhibit asymmetry, partial absence, or duplication, with variable prominence of the marginal veins leaving its medial and lateral ends.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6591,12 +7188,85 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The direct distal continuation of the anterior tibial artery across the ankle joint that supplies the dorsum of the foot and anastomoses with the plantar circulation.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Opening paragraph"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Passing beneath the inferior extensor retinaculum, it runs superficially forward over the talus, navicular, and intermediate cuneiform between the extensor hallucis longus tendon medially and the extensor digitorum longus tendon and deep fibular nerve laterally, ending at the proximal first intermetatarsal space as the first dorsal metatarsal and deep plantar arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Opening paragraph and Relations"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because it lies superficially over the navicular bone, palpating the dorsalis pedis pulse and measuring its systolic pressure for the ankle-brachial index are standard assessments for peripheral arterial disease, though congenital absence can mimic occlusion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Clinical Significance — Peripheral Arterial Disease and Physical Exam"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Abstract"
+              }
+            ]
+          },
+          {
+            "value": "The vessel is vulnerable to iatrogenic injury or pseudoaneurysm during ankle arthroscopy and also serves as a pedicle for fasciocutaneous reconstructive flaps and pedal revascularization.",
+            "sources": [
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Introduction and Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its origin, course, and branching vary substantially across individuals: it may be absent, duplicated, laterally deviated, or replaced by an enlarged perforating branch of the fibular artery, and its tarsal and arcuate branches vary in presence and pattern.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "Peculiarities in Size and Position"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Results and Discussion (Table 1)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8149,12 +8819,93 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A large arterial trunk continuing from the external iliac artery beneath the inguinal ligament that delivers oxygenated blood to the lower limb.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "a. The Femoral Artery"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Arteries Serving the Lower Limbs"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Entering the femoral triangle deep to the inguinal ligament midway between the pubic symphysis and anterior superior iliac spine, it runs inside the femoral sheath between the medial femoral vein and lateral femoral nerve, giving off superficial branches and the deep femoral artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "a. The Femoral Artery and Relations"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_femoral_triangle",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Continuing distally as the superficial femoral artery, it descends anteromedially through the adductor canal deep to sartorius and between vastus medialis and the adductor muscles, traversing the adductor hiatus to transition into the popliteal artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The adductor canal and Relations"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Both the common and superficial femoral segments are frequent sites of atherosclerotic peripheral arterial disease causing claudication or limb ischemia, and the common femoral trunk overlying the femoral head is widely chosen for percutaneous endovascular catheterization.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Surgical Considerations, Clinical Significance, and Other Issues"
+              },
+              {
+                "sourceId": "statpearls_femoral_triangle",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Documented variants include variable bifurcation height relative to the inguinal crease, direct origin of circumflex femoral branches from the common or superficial femoral trunk, rare duplication of the superficial femoral artery, or replacement by a persistent sciatic artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "Peculiarities"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8370,12 +9121,80 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "The principal deep venous trunk of the thigh, continuing upward from the popliteal vein and becoming the external iliac vein deep to the inguinal ligament.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The femoral vein"
+              },
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Veins Draining the Lower Limbs"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Entering the thigh through the adductor hiatus, it accompanies the femoral artery through the adductor canal and femoral triangle—shifting from posterolateral distally to posterior and then medial to the artery within the femoral sheath—while receiving muscular tributaries, the deep femoral vein, and the great saphenous vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The femoral vein"
+              },
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "Relations of the Femoral Artery"
+              },
+              {
+                "sourceId": "statpearls_femoral_triangle",
+                "locator": "Introduction and Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Within the femoral triangle, this vein is a common site of deep vein thrombosis and serves for ultrasound-guided venous cannulation or catheterization when peripheral access fails.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_triangle",
+                "locator": "Clinical Significance and Other Issues"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Duplication or multiple femoral vein trunks are well-documented variants, and rarely the vein remains medial to the artery throughout the femoral triangle or is replaced by a persistent sciatic vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "Peculiarities"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_vein_2025",
+                "locator": "Discussion"
+              },
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8469,12 +9288,80 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A posterolateral branch of the proximal posterior tibial artery (tibioperoneal trunk), also known as the peroneal artery, that perfuses the lateral compartment of the leg, adjacent deep posterior muscles, fibula, and lateral heel.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The peroneal artery"
+              },
+              {
+                "sourceId": "statpearls_peroneal_artery",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Fibula and The Lateral Compartment of the Leg"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arising about 2 to 3 cm below the inferior margin of popliteus, it angles toward the fibula and descends along its medial side between tibialis posterior and flexor hallucis longus—or within flexor hallucis longus—before dividing behind the inferior tibiofibular syndesmosis into lateral calcaneal branches.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The peroneal artery"
+              },
+              {
+                "sourceId": "statpearls_peroneal_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The fibular artery is affected by peripheral arterial disease and provides the nutrient and periosteal blood supply that makes vascularized fibular bone grafts viable in reconstructive orthopedics.",
+            "sources": [
+              {
+                "sourceId": "statpearls_peroneal_artery",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Surgical Considerations — Vascularized Bone Grafting"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "It may arise high from the popliteal artery, in a trifurcation, or from the anterior tibial artery; in up to 5% of people an enlarged peronea magna variant dominates distal leg and foot perfusion when the tibial arteries are hypoplastic.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The peroneal artery — Peculiarities in Origin"
+              },
+              {
+                "sourceId": "statpearls_peroneal_artery",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_tibial_artery",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8502,12 +9389,50 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Deep venae comitantes (also termed peroneal veins) running alongside the fibular artery to drain the lateral and deep posterior leg compartments into the posterior tibial or popliteal veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The posterior tibial veins"
+              },
+              {
+                "sourceId": "statpearls_peroneal_artery",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Ascending posterolaterally along the fibular artery, they converge proximally with the posterior tibial veins or directly at the confluence forming the popliteal vein near the popliteus muscle.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The posterior tibial veins"
+              },
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Veins Draining the Lower Limbs"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -10341,12 +11266,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Deep articular veins accompanying the genicular branches of the popliteal artery around the knee that drain into the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Popliteal Vein"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -10903,12 +11843,89 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "The longest superficial vein in the body, ascending subcutaneously along the medial foot, leg, and thigh before emptying into the femoral vein via the saphenofemoral junction.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The great saphenous vein"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_gsv_topography_2026",
+                "locator": "Discussion"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Continuing from the medial marginal vein and dorsal venous arch, it passes anterior to the medial malleolus beside the saphenous nerve, ascends medially along the leg behind the medial tibial and femoral condyles, and traverses the saphenous opening in the fascia lata to enter the femoral vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The great saphenous vein"
+              },
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function and Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Valvular incompetence in the great saphenous vein is a frequent cause of varicose veins, chronic venous insufficiency, and medial gaiter-region venous ulcers treated with endovenous ablation or surgery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Surgical Considerations and Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Because of its length and caliber, it is widely harvested as an autologous conduit for coronary artery and peripheral arterial bypass grafting, while its distal segment near the medial malleolus is used for venous cutdown—requiring care to spare the adjacent saphenous nerve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Nerves and Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_gsv_topography_2026",
+                "locator": "Introduction and Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Accessory medial and lateral saphenous trunks, bifid or duplicated segments, variable tributary counts at the saphenofemoral junction, and differing saphenous nerve crossing patterns are common, making duplex ultrasound mapping essential before intervention.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_gsv_topography_2026",
+                "locator": "Results and Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -11933,12 +12950,76 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A terminal parietal artery arising from the internal iliac anterior division that perfuses gluteus maximus, deep external hip rotators, posterior thigh skin, and the sciatic nerve, while joining hip collateral anastomoses.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The inferior gluteal artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Gluteal Region"
+              },
+              {
+                "sourceId": "statpearls_internal_iliac_arteries",
+                "locator": "Structure and Function — Anterior Division"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Descending anteriorly across the sacral plexus and piriformis, it leaves the pelvis through the lower greater sciatic foramen below piriformis and runs deep to gluteus maximus between the greater trochanter and ischial tuberosity alongside the sciatic and posterior femoral cutaneous nerves.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The inferior gluteal artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Gluteal Region"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because it accompanies the sciatic nerve and crosses near the sacrospinous ligament, injury or rupture during gluteal injection, trauma, or sacrospinous ligament fixation can cause pseudoaneurysm, gluteal compartment syndrome, or sciatic nerve palsy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_internal_iliac_arteries",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In rare cases where the embryonic axial artery persists, an enlarged sciatic continuation from the inferior gluteal artery replaces a hypoplastic or absent femoral artery to supply the lower limb.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "Peculiarities"
+              },
+              {
+                "sourceId": "statpearls_femoral_artery",
+                "locator": "Embryology and Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12101,12 +13182,53 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Paired venae comitantes of the inferior gluteal artery that drain the posterior upper thigh and buttock into the internal iliac vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Veins of the Abdomen and Pelvis — 2. The Inferior Gluteal Veins"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arising in the upper posterior thigh—where they anastomose with medial circumflex femoral and first perforating veins—they enter the pelvis through the lower greater sciatic foramen below piriformis and unite into a single stem opening into the distal internal iliac vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "2. The Inferior Gluteal Veins"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Three-dimensional CT angiographic studies show that the inferior gluteal vein frequently drains into the internal pudendal venous trunk rather than directly into the main internal iliac vein.",
+            "sources": [
+              {
+                "sourceId": "pmc_internal_iliac_vessels_2023",
+                "locator": "Results (gluteal vein branching types)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12200,12 +13322,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A distal articular popliteal branch that supplies the lateral knee joint and joins the patellar anastomosis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The inferior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Originating beneath gastrocnemius, it passes laterally above the fibular head deep to the lateral gastrocnemius head, biceps femoris tendon, and fibular collateral ligament to reach the anterolateral knee, where it anastomoses with the anterior tibial recurrent, superior lateral genicular, and inferior medial genicular arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The inferior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12233,12 +13385,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A distal articular branch of the popliteal artery that supplies the popliteus, proximal medial tibia, and medial knee joint while joining the patellar anastomosis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The inferior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteus",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arising beneath gastrocnemius, it descends along the upper border of popliteus, winds anteriorly below the medial tibial condyle deep to the tibial collateral ligament, and ascends to anastomose with the inferior lateral and superior medial genicular arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The inferior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12899,12 +14081,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Short communicating veins traversing the interdigital web spaces between the metatarsal heads to connect the plantar digital venous network with the dorsal digital veins and dorsal venous system.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Superficial Veins and The Deep Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -13633,12 +14830,72 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A large lateral branch typically arising from the deep femoral artery that divides into ascending, transverse, and descending branches to supply the anterolateral thigh musculature, anterior hip capsule, proximal femur, and periarticular knee anastomoses.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Lateral Femoral Circumflex Artery"
+              },
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Emerging from the lateral side of the deep femoral artery, it courses horizontally between divisions of the femoral nerve deep to sartorius and rectus femoris before splitting into ascending, transverse, and descending branches.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Lateral Femoral Circumflex Artery"
+              },
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its anterior proximity to the hip joint places it at risk during femoral neck fractures, anterior hip surgery, femoral vascular access, and hip injections, while its branches are widely harvested for anterolateral thigh flaps and bypass grafts.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Surgical Considerations and Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Although it most often branches from the deep femoral artery, it can share a common trunk with the deep femoral artery, arise directly from the common or superficial femoral artery, or have ascending and descending branches that originate separately.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_circumflex_femoral_artery",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Results — Prevalence of variation (Table 3)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -13657,12 +14914,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Deep venae comitantes accompanying the lateral circumflex femoral artery around the proximal femur that drain into the deep femoral vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Femoral Vein"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Veins Draining the Lower Limbs"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -14085,12 +15357,53 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The larger terminal branch of the posterior tibial artery that supplies the lateral and deep plantar foot and curves medially as the deep plantar arch.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The lateral plantar artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Passing obliquely anterolaterally beneath abductor hallucis and then between flexor digitorum brevis and quadratus plantae, it reaches the fifth metatarsal base between flexor digitorum brevis and abductor digiti minimi before turning deeply and medially across the metatarsal bases to unite with the deep plantar artery as the plantar arch.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The lateral plantar artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Relative dominance between the lateral plantar artery and the dorsalis pedis deep plantar branch in forming the plantar arch varies across individuals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Surgical Considerations — Risks of Dorsalis Pedis Artery Anomalies"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -14263,12 +15576,53 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Paired deep veins accompanying the lateral plantar artery from the deep plantar venous arch posteriorly to unite with the medial plantar veins and form the posterior tibial veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Generally larger than the medial plantar veins, they form a major component of the deep plantar venous reservoir compressed during weight-bearing and gait before converging behind the medial malleolus into the posterior tibial veins.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function and Muscles"
+              },
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Plantar vein thrombosis, which can involve the deep plantar veins, is an uncommon cause of plantar pain and fullness that may be missed on routine leg ultrasound unless dedicated compression imaging of the sole is performed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -14452,12 +15806,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A lateral branch of the dorsalis pedis artery arising over the navicular bone that runs beneath extensor digitorum brevis to supply that muscle and the tarsal joints while anastomosing with the arcuate, lateral plantar, anterior lateral malleolar, and perforating fibular branches.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "The lateral tarsal artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its origin and number vary, and when the arcuate artery is absent the lateral tarsal artery may supply the second through fourth dorsal metatarsal arteries.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_dorsalis_pedis_variations_2021",
+                "locator": "Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16197,12 +17581,80 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A posteromedial branch typically arising from the deep femoral artery that supplies medial thigh muscles and provides the primary arterial supply to the adult femoral head and neck.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Medial Femoral Circumflex Artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Femur"
+              },
+              {
+                "sourceId": "pmc_mcfa_meta_analysis_2016",
+                "locator": "Abstract and Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Passing posteriorly between psoas major and pectineus and then between obturator externus and adductor brevis, it gives off muscular branches to the adductors and continues posteriorly around the femoral neck toward the trochanteric fossa, giving retinacular, acetabular, and anastomotic branches.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Medial Femoral Circumflex Artery"
+              },
+              {
+                "sourceId": "pmc_mcfa_meta_analysis_2016",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because its retinacular branches closely hug the femoral neck, disruption during femoral neck fracture, hip dislocation, acetabular surgery, or hip arthroplasty can cause avascular necrosis of the femoral head.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hip_arteries",
+                "locator": "Surgical Considerations and Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_mcfa_meta_analysis_2016",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A meta-analysis of 4,351 lower limbs found pooled origin prevalences of 64.6% from the deep femoral artery and 32.2% from the common femoral artery, with rarer origins from the superficial femoral, external iliac, or lateral circumflex femoral arteries.",
+            "sources": [
+              {
+                "sourceId": "pmc_mcfa_meta_analysis_2016",
+                "locator": "Abstract and Introduction"
+              },
+              {
+                "sourceId": "statpearls_hip_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_variations_2025",
+                "locator": "Results — Prevalence of variation (Table 2)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16230,12 +17682,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Deep venae comitantes accompanying the medial circumflex femoral artery that drain into the deep femoral vein and anastomose with the inferior gluteal veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Femoral Vein and 2. The Inferior Gluteal Veins"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16439,12 +17906,53 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The smaller terminal branch of the posterior tibial artery that perfuses the medial border of the sole, medial intrinsic foot muscles, and hallux.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The medial plantar artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Running forward deep to abductor hallucis and then along the interval between abductor hallucis and flexor digitorum brevis, it divides near the tarsometatarsal line into deep and superficial branches that supply the medial sole and anastomose with the first plantar metatarsal, first dorsal metatarsal, and medial tarsal arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The medial plantar artery"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Antegrade and retrograde-flow flaps pedicled on the medial plantar artery or its branches are used to reconstruct distal plantar forefoot and hallux soft-tissue defects.",
+            "sources": [
+              {
+                "sourceId": "pmc_medial_plantar_flaps_2025",
+                "locator": "Abstract and Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16645,12 +18153,38 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Paired deep veins accompanying the medial plantar artery from the deep plantar venous arch backward to join the lateral plantar veins behind the medial malleolus and form the posterior tibial veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Running along the medial sole, they also connect via selected medial perforating veins to the medial marginal vein when the foot venous pump activates.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -17497,12 +19031,27 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A small unpaired branch of the popliteal artery arising opposite the posterior knee joint that pierces the oblique popliteal ligament to supply the cruciate ligaments and intra-articular synovial membrane.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The middle genicular artery"
+              },
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Structure and Function — Blood Supply"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18290,12 +19839,84 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A parietal vessel that typically arises from the internal iliac anterior division, leaves the pelvis via the obturator canal, and supplies medial thigh muscles and part of the hip joint.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The obturator artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Medial Compartment of the Thigh"
+              },
+              {
+                "sourceId": "statpearls_internal_iliac_arteries",
+                "locator": "Structure and Function — Anterior Division"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Descending anteroinferiorly along the lateral pelvic wall below the obturator nerve, it traverses the obturator canal and divides under cover of obturator externus into anterior and posterior branches encircling the obturator foramen; the posterior branch gives an acetabular articular branch that enters the hip joint and runs along the ligamentum teres.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The obturator artery"
+              },
+              {
+                "sourceId": "statpearls_hip_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "An anastomotic or aberrant vessel bridging the obturator artery with external iliac or inferior epigastric vessels over the superior pubic ramus—the corona mortis—poses a serious risk of hemorrhage during pelvic fractures, acetabular fixation, or hernia repair.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Clinical Significance — The Corona Mortis"
+              },
+              {
+                "sourceId": "statpearls_external_iliac_arteries",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_obturator_artery_variations_2024",
+                "locator": "Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its origin varies widely: besides arising from the internal iliac anterior division, it may branch from the posterior division, main internal iliac trunk, superior gluteal artery, inferior epigastric artery, or external iliac artery, or rarely have a dual origin.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The obturator artery — Peculiarities"
+              },
+              {
+                "sourceId": "statpearls_internal_iliac_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_obturator_artery_variations_2024",
+                "locator": "Results (Tables 1 and 2)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -19482,12 +21103,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A superficial and deep periarticular arterial plexus around the patella and knee joint that provides collateral circulation across the distal femur and proximal tibia.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The Anastomosis Around the Knee-joint"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Popliteal Region and the Knee"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Fed by the four superior and inferior genicular branches of the popliteal artery together with the descending genicular artery, the lateral circumflex femoral descending branch, and the anterior tibial recurrent artery, it forms arches over the patella and a deeper network on the femoral and tibial condyles.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The Anastomosis Around the Knee-joint"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Popliteal Region and the Knee"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -19682,12 +21333,27 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Small distal anterior perforating branches arising near the bifurcation of the plantar metatarsal arteries that ascend through the intermetatarsal spaces to join the corresponding dorsal metatarsal arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The Plantar Metatarsal Arteries"
+              },
+              {
+                "sourceId": "gray_1918_dorsalis_pedis_artery",
+                "locator": "The arcuate artery"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -19715,12 +21381,46 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Three branches plus the terminal fourth continuation of the deep femoral artery that pierce the adductor magnus insertion to supply the posterior thigh muscles, adductor magnus, and femoral shaft.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Perforating Arteries"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Posterior Compartment of the Thigh"
+              },
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Passing posteriorly near the linea aspera through tendinous arches in adductor magnus, they divide into ascending and descending muscular branches that anastomose sequentially with one another, with the inferior gluteal and circumflex femoral arteries proximally, and with popliteal muscular branches distally.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Perforating Arteries"
+              },
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20256,12 +21956,49 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The deep arterial arch of the sole formed where the medial continuation of the lateral plantar artery meets the dorsalis pedis deep plantar branch, giving rise to plantar metatarsal and proximal perforating arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The lateral plantar artery and Branches"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Interosseous Compartment of the Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Extending convexly forward from the fifth metatarsal base to the proximal first intermetatarsal space, it lies deep beneath the bases of the second through fourth metatarsals and interossei upon the oblique head of adductor hallucis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The lateral plantar artery"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Cadaveric studies note variability in the arch's completeness and whether the lateral plantar artery, the dorsalis pedis deep plantar branch, or both equally dominate its supply.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Surgical Considerations — Risks of Dorsalis Pedis Artery Anomalies"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20289,12 +22026,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Deep and superficial veins arising from plantar plexuses of the toes that send intercapitular veins dorsally and unite proximally into the plantar metatarsal veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20385,12 +22137,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Branches of the plantar arch that travel distally along the intermetatarsal spaces to perfuse the interossei, metatarsals, and plantar digital branches to the toes.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The Plantar Metatarsal Arteries"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Interosseous Compartment of the Foot"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Running forward between the metatarsal bones in contact with the interossei, they give off distal anterior perforating branches to the dorsal metatarsal arteries and divide into paired plantar digital arteries for adjacent toes.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The Plantar Metatarsal Arteries"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20418,12 +22200,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Four deep veins running posteriorly in the intermetatarsal spaces from the plantar digital veins to the deep plantar venous arch while communicating with dorsal foot veins via perforating veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20451,12 +22248,27 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "A deep venous arch accompanying the plantar arterial arch that collects blood from the plantar metatarsal veins and drains posteriorly into the medial and lateral plantar veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20622,12 +22434,101 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The continuation of the femoral artery through the popliteal fossa behind the knee, supplying the knee joint via genicular branches and the distal lower extremity via its tibial terminal divisions.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "Opening paragraph"
+              },
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Arteries Serving the Lower Limbs"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Beginning at the adductor hiatus in adductor magnus, it descends obliquely to the intercondylar fossa and then vertically behind the knee capsule and popliteus muscle, lying deep (anterior) to the popliteal vein and tibial nerve before dividing at the lower border of popliteus into the anterior and posterior tibial arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "Opening paragraph and Relations"
+              },
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Tethered proximally at the adductor hiatus and distally by the soleal arch, the popliteal artery is susceptible to rupture during knee dislocations, iatrogenic injury during total knee arthroplasty, and compression in popliteal artery entrapment syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Clinical Significance — Popliteal Artery Laceration"
+              },
+              {
+                "sourceId": "pmc_popliteal_variations_2026",
+                "locator": "Abstract and Introduction"
+              }
+            ]
+          },
+          {
+            "value": "It is the most common site of true peripheral arterial aneurysms, which carry risks of thromboembolism and acute limb ischemia, and its pulse can be palpated deep in the flexed popliteal fossa.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Clinical Significance — Posterior Circulation and Popliteal Artery Aneurysms"
+              },
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Branching variations occur in roughly 10% of limbs, including high bifurcation above the knee joint line, trifurcation into anterior tibial, posterior tibial, and fibular arteries, an anterior tibioperoneal trunk, or hypoplasia/aplasia of a tibial branch.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "Peculiarities in Point of Division and Unusual Branches"
+              },
+              {
+                "sourceId": "pmc_popliteal_variations_2026",
+                "locator": "Introduction (Kim classification)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20655,12 +22556,76 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "A major deep vein traversing the popliteal fossa behind the knee that collects deep leg drainage and the small saphenous vein before continuing as the femoral vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Popliteal Vein"
+              },
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Veins Draining the Lower Limbs"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Formed at the lower border of popliteus where the anterior tibial, fibular, and posterior tibial veins unite, it ascends superficially (posterior) to the popliteal artery—crossing from its medial side distally to its lateral side proximally—receives genicular tributaries and the small saphenous vein, and passes through the adductor hiatus to become the femoral vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Popliteal Vein"
+              },
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Vein"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The popliteal vein is a frequent site for deep vein thrombosis capable of causing pulmonary embolism, and it can rarely undergo popliteal vein entrapment by anomalous gastrocnemius heads or develop venous aneurysms.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Clinical Significance and Other Issues"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Documented variants include high formation near the adductor hiatus, duplication of the popliteal vein, an aberrant branch draining into the deep femoral vein, an altered medial relation to the popliteal artery, or rare replacement by a persistent sciatic vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_vein_2025",
+                "locator": "Results — Type 2"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22150,12 +24115,81 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The larger terminal branch of the popliteal artery, supplying the posterior leg compartments, giving rise to the fibular artery, and terminating in the foot as the medial and lateral plantar arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "Opening paragraph"
+              },
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Introduction and Structure and Function"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Starting at the inferior border of popliteus, it descends obliquely with the tibial nerve and paired venae comitantes deep to soleus on the deep posterior muscles, becomes superficial behind the medial malleolus inside the tarsal tunnel, and splits beneath abductor hallucis to form medial and lateral plantar branches.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "Opening paragraph and Relations"
+              },
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because it lies superficially posterior to the medial malleolus, palpating the posterior tibial pulse and measuring its systolic pressure for the ankle-brachial index are key steps in peripheral arterial disease assessment.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The artery is at risk of laceration or pseudoaneurysm in distal tibial or malleolar fractures, may be compressed in posterior compartment syndrome, and serves as the basis for posterior tibial perforator flaps.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Clinical Significance and Other Issues"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "It may have a high origin from the popliteal artery, arise in a trifurcation, or be hypoplastic or absent—in which case an enlarged fibular artery compensates for plantar foot perfusion.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "Peculiarities in Size"
+              },
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22183,12 +24217,46 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Paired deep venae comitantes formed behind the medial malleolus by the medial and lateral plantar veins that drain the sole and posterior leg into the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Deep Veins of the Lower Extremity — The posterior tibial veins"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_posterior_tibial_artery",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Ascending alongside the posterior tibial artery through the deep posterior compartment—where calf muscle contraction compresses them to drive venous return—they receive the fibular veins and join the anterior tibial veins near the inferior margin of popliteus to form the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The posterior tibial veins and The Popliteal Vein"
+              },
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Muscles"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22465,12 +24533,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Paired terminal plantar digital arteries arising from the plantar metatarsal vessels to perfuse the adjacent plantar sides and pulp of the toes.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_posterior_tibial_artery",
+                "locator": "The Plantar Metatarsal Arteries"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "pmc_toe_pulp_vascular_review_2025",
+                "locator": "Toe pulp free flap anatomy"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Plantar digital arteries of the great and second toes provide the vascular pedicle for toe pulp free flaps used in finger pulp reconstruction.",
+            "sources": [
+              {
+                "sourceId": "pmc_toe_pulp_vascular_review_2025",
+                "locator": "Toe pulp free flap anatomy"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -25680,12 +27778,80 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "A superficial vein of the posterior calf continuing from the lateral marginal vein of the foot and typically terminating in the popliteal vein within the popliteal fossa.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The small saphenous vein"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Introduction and Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Veins Draining the Lower Limbs"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Beginning behind the lateral malleolus as a proximal continuation from the lateral marginal vein, it ascends subcutaneously along the lateral border of the calcaneal tendon and midline of the posterior calf closely adjacent to the sural nerve, then pierces the deep popliteal fascia between the gastrocnemius heads to enter the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The small saphenous vein"
+              },
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Structure and Function and Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Reflux in the small saphenous vein causes posterior calf varicosities and superficial venous thrombosis; because the sural nerve runs within millimeters of it in the distal calf, duplex ultrasound mapping is vital to prevent nerve injury during endovenous ablation or surgery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Nerves, Surgical Considerations, and Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_popliteal_vein",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its proximal termination is highly variable: it frequently continues upward into the posterior thigh via a thigh extension or intersaphenous Giacomini vein joining the great saphenous vein, may drain into the deep femoral or femoral vein, or may lack a conventional saphenopopliteal junction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_veins",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_giacomini_ssv_2026",
+                "locator": "Introduction and Diagnostic criteria"
+              },
+              {
+                "sourceId": "pmc_deep_femoral_vein_2025",
+                "locator": "Results — Type 1"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -26532,12 +28698,38 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A superficial terminal division of the medial plantar artery that courses along the medial border of the foot, supplying medial plantar skin and communicating with the medial tarsal and first plantar metatarsal vessels.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_arteries",
+                "locator": "Structure and Function — Vasculature of the Plantar Foot"
+              },
+              {
+                "sourceId": "pmc_medial_plantar_flaps_2025",
+                "locator": "Abstract and Surgical anatomy"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Through its distal anastomoses with the first plantar metatarsal artery, this branch serves as a vascular pedicle for distally based reverse medialis pedis flaps covering medial forefoot defects.",
+            "sources": [
+              {
+                "sourceId": "pmc_medial_plantar_flaps_2025",
+                "locator": "Abstract, Introduction, and Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27445,12 +29637,68 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "Continuing the posterior division as the largest internal iliac branch, it leaves the pelvis to perfuse gluteus medius, gluteus minimus, tensor fasciae latae, and upper gluteus maximus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The superior gluteal artery"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Gluteal Region"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Running posteriorly between the lumbosacral trunk and first sacral nerve, it exits the greater sciatic foramen superior to piriformis and divides into a superficial branch entering gluteus maximus and a deep branch coursing between gluteus medius and gluteus minimus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_arteries",
+                "locator": "The superior gluteal artery"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its acute exit angle across the greater sciatic notch places it at risk of shearing injury during displaced pelvic or acetabular fractures, percutaneous iliosacral screw placement, and gluteal injections.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics and Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "It may occasionally share a direct trunk from the internal iliac artery with the inferior gluteal artery, or rarely arise from the internal pudendal artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27622,12 +29870,53 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Paired venae comitantes of the superior gluteal artery that drain superficial and deep gluteal tissues into the internal iliac vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "1. The Superior Gluteal Veins"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Accompanying the superior gluteal artery through the suprapiriform part of the greater sciatic foramen, they commonly unite into a single trunk before terminating in the internal iliac vein and anastomose with the inferior gluteal veins.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "1. The Superior Gluteal Veins"
+              },
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Three-dimensional CT angiographic studies show that while the superior gluteal vein most often drains into the main internal iliac vein, it can also terminate in the internal pudendal venous trunk.",
+            "sources": [
+              {
+                "sourceId": "pmc_internal_iliac_vessels_2023",
+                "locator": "Results (gluteal vein branching types)"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27741,12 +30030,42 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A proximal articular branch of the popliteal artery that perfuses the lateral femoral condyle, vastus lateralis, and lateral knee joint while joining the patellar anastomosis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The superior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_lower_limb_arteries",
+                "locator": "Structure and Function — The Femur and The Popliteal Region and the Knee"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Winding anteriorly above the lateral femoral condyle deep to the biceps femoris tendon, it splits into superficial and deep branches that anastomose with adjacent genicular vessels and the lateral circumflex femoral descending branch.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The superior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27774,12 +30093,53 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "A proximal articular popliteal branch that supplies vastus medialis, the distal medial femur, and the medial knee joint while joining the patellar anastomosis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The superior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Passing anteriorly in front of semimembranosus and semitendinosus, superior to the medial gastrocnemius head and deep to the adductor magnus tendon, it divides into branches anastomosing with the superior lateral, inferior medial, and descending genicular arteries.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The superior genicular arteries"
+              },
+              {
+                "sourceId": "statpearls_popliteal_region",
+                "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its caliber is often small when compensated by an enlarged descending (highest) genicular artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_popliteal_artery",
+                "locator": "The superior genicular arteries"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {

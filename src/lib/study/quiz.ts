@@ -13,6 +13,8 @@
  *   innervate": unlisted means unknown, and N might truly supply it.
  * - Attachments that sources dispute, or that are indirect or variable, are never wrong answers
  *   (see `UNSAFE_ATTACHMENTS`).
+ * - For "into which vein does V drain", veins further along the same route are never wrong answers
+ *   (the blood does reach them), nor are known variant endings (see `VARIABLE_DRAINAGE`).
  * - Arterial-supply questions are not generated: supply data is known to be incomplete, so an
  *   unlisted artery might truly supply the structure and must not be presented as wrong.
  */
@@ -113,6 +115,12 @@ export const UNSAFE_ATTACHMENTS: Readonly<Record<Id, readonly Id[]>> = {
   vastus_medialis: ['tibia'],
 };
 
+/** Veins that a vein drains into in some people, although the data lists its usual ending. */
+export const VARIABLE_DRAINAGE: Readonly<Record<Id, readonly Id[]>> = {
+  small_saphenous_vein: ['great_saphenous_vein', 'deep_femoral_vein', 'femoral_vein', 'inferior_gluteal_veins'],
+  popliteal_vein: ['deep_femoral_vein'],
+};
+
 interface Adjacency {
   readonly edges: readonly Relationship[];
   readonly byNode: ReadonlyMap<Id, readonly Relationship[]>;
@@ -154,6 +162,21 @@ function continuityClosure(adj: Adjacency, ids: readonly Id[]): Set<Id> {
         seen.add(other);
         queue.push(other);
       }
+    }
+  }
+  return seen;
+}
+
+/** Every vein that blood from `id` passes through on its way. */
+function downstreamVeins(adj: Adjacency, id: Id): Set<Id> {
+  const seen = new Set<Id>();
+  const queue = [id];
+  while (queue.length > 0) {
+    const current = queue.shift() as Id;
+    for (const rel of adj.byNode.get(current) ?? []) {
+      if (rel.type !== 'drains_into' || rel.from !== current || seen.has(rel.to)) continue;
+      seen.add(rel.to);
+      queue.push(rel.to);
     }
   }
   return seen;
@@ -225,6 +248,11 @@ function buildFromTemplate(
   if (template.kind === 'origin' || template.kind === 'insertion') {
     const unsafe = UNSAFE_ATTACHMENTS[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
     for (const s of index.structures) if (unsafe.includes(s.conceptId)) excluded.add(s.id);
+  }
+  if (template.kind === 'drains_into') {
+    for (const id of downstreamVeins(adj, subjectId)) excluded.add(id);
+    const variable = VARIABLE_DRAINAGE[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
+    for (const s of index.structures) if (variable.includes(s.conceptId)) excluded.add(s.id);
   }
   const pool = sortedIds(
     index.structures

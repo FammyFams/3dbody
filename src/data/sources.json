@@ -37,6 +37,14 @@
       "doi": "10.1177/1558944721999734"
     },
     {
+      "id": "gray_1918_anterior_tibial_artery",
+      "title": "Anatomy of the Human Body — 6d The Anterior Tibial Artery",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6d-the-anterior-tibial-artery/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_arm",
       "title": "Anatomy of the Human Body — 7d The Muscles and Fasciæ of the Arm",
       "author": "Henry Gray, revised by W. H. Lewis",
@@ -51,6 +59,22 @@
       "version": "20th edition (1918)",
       "url": "https://anatomie.cosminpopa.ro/en/6b-the-hand-1-the-carpus/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "gray_1918_dorsalis_pedis_artery",
+      "title": "Anatomy of the Human Body — 6e The Arteria Dorsalis Pedis",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6e-the-arteria-dorsalis-pedis/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_femoral_artery",
+      "title": "Anatomy of the Human Body — 6 The Arteries of the Lower Extremity (a. The Femoral Artery)",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6-the-arteries-of-the-lower-extremity/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "gray_1918_foot",
@@ -69,6 +93,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "gray_1918_iliac_arteries",
+      "title": "Anatomy of the Human Body — 5b The Common Iliac Arteries",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/5b-the-common-iliac-arteries/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_iliac_region",
       "title": "Anatomy of the Human Body — 8a The Muscles and Fasciæ of the Iliac Region",
       "author": "Henry Gray, revised by W. H. Lewis",
@@ -85,12 +117,36 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "gray_1918_lower_limb_veins",
+      "title": "Anatomy of the Human Body — 3d The Veins of the Lower Extremity, Abdomen, and Pelvis",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/3d-the-veins-of-the-lower-extremity-abdomen-and-pelvis/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_metacarpus",
       "title": "Anatomy of the Human Body — 6b.2 The Metacarpus",
       "author": "Henry Gray, revised by W. H. Lewis",
       "version": "20th edition (1918)",
       "url": "https://anatomie.cosminpopa.ro/en/6b-2-the-metacarpus/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "gray_1918_popliteal_artery",
+      "title": "Anatomy of the Human Body — 6c The Popliteal Artery",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6c-the-popliteal-artery/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_posterior_tibial_artery",
+      "title": "Anatomy of the Human Body — 6f The Posterior Tibial Artery",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/1f-the-posterior-tibial-artery/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "gray_1918_thigh",
@@ -151,6 +207,15 @@
       "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
       "version": "2e",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch20_5",
+      "title": "Anatomy and Physiology 2e — Section 20.5 Circulatory Pathways",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
       "isbn": "978-1-711494-06-7",
       "accessedOn": "2026-12-18"
     },
@@ -587,6 +652,33 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc_deep_femoral_variations_2025",
+      "title": "Anatomical variations of the deep femoral artery: a dissection-based study",
+      "author": "Elsje Louise de Villiers; Kerri Keet",
+      "version": "Surgical and Radiologic Anatomy 47 (2025, PMC12436538)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12436538/",
+      "doi": "10.1007/s00276-025-03702-z",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_deep_femoral_vein_2025",
+      "title": "Anatomical variation types of the deep femoral vein and its tributaries",
+      "author": "Shiyu Tang; Mengxi Yang; Qicheng Shu; Liujun Yong",
+      "version": "Journal of Vascular Surgery: Venous and Lymphatic Disorders 13 (2025, PMC11764913)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764913/",
+      "doi": "10.1016/j.jvsv.2024.101966",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_dorsalis_pedis_variations_2021",
+      "title": "Variations in the origin, course and branching pattern of dorsalis pedis artery with clinical significance",
+      "author": "Hemamalini; H. N. Manjunatha",
+      "version": "Scientific Reports 11 (2021, PMC7809105)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809105/",
+      "doi": "10.1038/s41598-020-80555-z",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_femoral_iatrogenic_2021",
       "title": "Iatrogenic femoral nerve injuries: Analysis of medico-legal issues through a scoping review approach",
       "author": "Filippo Gibelli, Giovanna Ricci, Ascanio Sirignano, Paolo Bailo, Domenico De Leo",
@@ -638,6 +730,33 @@
       "version": "Diagnostics 12 (2022, PMC9322853)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322853/",
       "doi": "10.3390/diagnostics12071541",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_giacomini_ssv_2026",
+      "title": "Ultrasound evaluation of the anatomy and hemodynamics of the Giacomini vein",
+      "author": "Hong Xie; Bin Wang; Jin-Ming Yang; Yuan-Yuan Hao; Yong Liu; Jun Guo",
+      "version": "Quantitative Imaging in Medicine and Surgery 16 (2026, PMC13545580)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13545580/",
+      "doi": "10.21037/qims-2026-0526",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_gsv_topography_2026",
+      "title": "Clinically relevant topography of the great saphenous vein and saphenofemoral junction, a study from adult embalmed cadavers",
+      "author": "Latha V. Prabhu; B. V. Murlimanju; M. Praveen Shenoy; Mangala M. Pai; Mamatha Tonse; Ashwin R. Rai",
+      "version": "F1000Research 15 (2026, PMC13555047)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13555047/",
+      "doi": "10.12688/f1000research.178143.2",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_internal_iliac_vessels_2023",
+      "title": "Anatomical Validation of Internal Iliac Vessels Assessed by Three-dimensional Angiographic Analysis",
+      "author": "Yuya Takenaka; Naohito Beppu; Masaki Otani; Kazuma Ito; Ayako Imada; Takaaki Matsubara; Jihyung Song; Kei Kimura; Kozo Kataoka; Motoi Uchino; Hiroki Ikeuchi; Masataka Ikeda",
+      "version": "Journal of the Anus, Rectum and Colon 7 (2023, PMC10368437)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368437/",
+      "doi": "10.23922/jarc.2022-066",
       "accessedOn": "2026-12-18"
     },
     {
@@ -739,6 +858,24 @@
       "doi": "10.5115/acb.25.142"
     },
     {
+      "id": "pmc_mcfa_meta_analysis_2016",
+      "title": "The origin of the medial circumflex femoral artery: a meta-analysis and proposal of a new classification system",
+      "author": "Krzysztof A. Tomaszewski; Brandon M. Henry; Jens Vikse; Joyeeta Roy; Przemysław A. Pękala; Maren Svensen; Daniel L. Guay; Karolina Saganiak; Jerzy A. Walocha",
+      "version": "PeerJ 4 (2016, PMC4782729)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4782729/",
+      "doi": "10.7717/peerj.1726",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_medial_plantar_flaps_2025",
+      "title": "Reverse-flow Flaps of the Medial Plantar Region: Review of the Literature With Case Report",
+      "author": "James C. Yuen; Humam M. Shahare; Evan D. Hicks",
+      "version": "Plastic and Reconstructive Surgery Global Open 13 (2025, PMC11771655)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11771655/",
+      "doi": "10.1097/GOX.0000000000006471",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_median_brachial_plexus_2022",
       "title": "Anatomical variation of median nerve: cadaveric study in brachial plexus",
       "author": "Ghosh B, Dilkash MNA, Prasad S, Sinha SK",
@@ -782,6 +919,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11184416/",
       "accessedOn": "2026-12-17",
       "doi": "10.5115/acb.24.032"
+    },
+    {
+      "id": "pmc_obturator_artery_variations_2024",
+      "title": "Reappraisal of the Variations in the Origin of the Obturator Artery With Clinical and Developmental Perspectives: A Cadaveric Analysis",
+      "author": "Apurba Patra; Navita Aggarwal; Priti Chaudhary; Vandana Tiwari",
+      "version": "Cureus 16 (2024, PMC11454843)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11454843/",
+      "doi": "10.7759/cureus.68728",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_obturator_block_anatomy_2017",
@@ -836,6 +982,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5474404/",
       "accessedOn": "2026-12-17",
       "doi": "10.1590/1413-785220172501164801"
+    },
+    {
+      "id": "pmc_popliteal_variations_2026",
+      "title": "Popliteal Artery Injury Risk in Total Knee Arthroplasty Related to Anatomic Variations: A Scoping Review",
+      "author": "Hiren Parekh; Bohdanna Zazulak; Adam V. Daniel; Kinjal Vasavada; Elie Mansour; Michael Medvecky",
+      "version": "Arthroplasty Today 38 (2026, PMC12954335)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12954335/",
+      "doi": "10.1016/j.artd.2026.101975",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_posterior_cord_2013",
@@ -980,6 +1135,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3718430/",
       "doi": "10.1590/S1413-78522012000300005",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc_toe_pulp_vascular_review_2025",
+      "title": "Radial artery superficial palmar branch free flap versus toe pulp free flap for finger pulp reconstruction: a narrative review",
+      "author": "Daihun Kang",
+      "version": "Journal of Yeungnam Medical Science 42 (2025, PMC12800544)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800544/",
+      "doi": "10.12701/jyms.2025.42.56",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_triceps_innervation_2025",
@@ -1145,6 +1309,22 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_external_iliac_arteries",
+      "title": "Anatomy, Abdomen and Pelvis: External Iliac Arteries",
+      "author": "Eric Hammond; Ali Nassereddin; Michael Costanza",
+      "version": "Updated 2023-08-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519552/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_femoral_artery",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Femoral Artery",
+      "author": "Hilary Swift; Bruno Bordoni",
+      "version": "Updated 2023-11-29",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538262/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_femoral_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Femoral Nerve",
       "author": "Nader A. Refai; Asa C. Black; Prasanna Tadi",
@@ -1153,11 +1333,27 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_femoral_triangle",
+      "title": "Anatomy, Abdomen and Pelvis: Femoral Triangle",
+      "author": "Hayden Basinger; Jeffery P. Hogg",
+      "version": "Updated 2023-03-11",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541140/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_flexor_hallucis_longus",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Flexor Hallucis Longus Muscle",
       "author": "Christopher J. Murdock; Akul Munjal; Kofi Agyeman",
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539776/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_foot_arteries",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Foot Arteries",
+      "author": "Carolina Guillot; Travis Smith",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560912/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1175,6 +1371,14 @@
       "version": "Updated 2023-08-08",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537292/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_foot_veins",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Veins",
+      "author": "Bradley Lezak; Adegbenro O. Fakoya",
+      "version": "Updated 2026-10-09",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542295/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_forearm_arteries",
@@ -1337,6 +1541,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_hip_arteries",
+      "title": "Anatomy, Abdomen and Pelvis: Hip Arteries",
+      "author": "James A. Jordan; Bracken Burns",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542174/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_iliopsoas_muscle",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle",
       "author": "Bruno Bordoni; Matthew A. Varacallo",
@@ -1359,6 +1571,22 @@
       "version": "Updated 2023-09-04",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK558966/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_internal_iliac_arteries",
+      "title": "Anatomy, Abdomen and Pelvis: Internal Iliac Arteries",
+      "author": "Nicolas Zaunbrecher; Tafline C. Arbor; Navdeep S. Samra",
+      "version": "Updated 2023-01-17",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537311/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_lateral_circumflex_femoral_artery",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Lateral Circumflex Femoral Artery",
+      "author": "Haley Prough; Marjorie V. Launico; Khalid Alsayouri",
+      "version": "Updated 2023-10-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546684/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_lateral_femoral_cutaneous_nerve",
@@ -1393,6 +1621,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_lower_limb_arteries",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Arteries",
+      "author": "Daniel G. Arias; Raghavendra Marappa-Ganeshan",
+      "version": "Updated 2023-12-09",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544319/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_medial_thigh_muscles",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Thigh Muscles",
       "author": "Jordan L. Ramage; Matthew A. Varacallo",
@@ -1417,12 +1653,52 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_pelvis_veins",
+      "title": "Anatomy, Abdomen and Pelvis: Veins",
+      "author": "Adekunle E. Omole; Patrick H. Le",
+      "version": "Updated 2026-10-09",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK554574/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_peroneal_artery",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Peroneal Artery",
+      "author": "Hajira Basit; Benjamin J. Eovaldi; Sandeep Sharma",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538280/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_piriformis_muscle",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Piriformis Muscle",
       "author": "Susan H. Jeno; Matthew A. Varacallo",
       "version": "Updated 2026-10-25",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519497/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_popliteal_artery",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteal Artery",
+      "author": "Zach Bowers; Ali Nassereddin; Margaret A. Sinkler; Bruno Bordoni",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537125/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_popliteal_region",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteal Region",
+      "author": "Scott Hyland; Margaret A. Sinkler; Matthew A. Varacallo",
+      "version": "Updated 2023-07-25",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532891/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_popliteal_vein",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteal Vein",
+      "author": "Ethan Sawyer; Margaret A. Sinkler; Prasanna Tadi",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541078/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_popliteus",
@@ -1447,6 +1723,14 @@
       "version": "Updated 2023-08-21",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542215/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_posterior_tibial_artery",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Posterior Tibial Artery",
+      "author": "Bradley Lezak; Marjorie V. Launico",
+      "version": "Updated 2026-05-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536981/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_profunda_brachii_artery",
@@ -1559,6 +1843,14 @@
       "version": "Updated 2023-07-31",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482225/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_tibial_artery",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Tibial Artery",
+      "author": "Mohammad Azam; Chase J. Wehrle; Palma M. Shaw",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532871/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_tibial_nerve",

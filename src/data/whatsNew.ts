@@ -13,6 +13,13 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'leg-vessel-facts',
+    date: '2026-12-18',
+    title: 'Leg artery and vein facts',
+    text: 'Where 57 leg vessels run, branch and drain, and which muscles they supply, with sources. Checked by AI only.',
+    regionId: 'lower_limb_right',
+  },
+  {
     id: 'leg-muscle-facts',
     date: '2026-12-18',
     title: 'Leg muscle facts',
