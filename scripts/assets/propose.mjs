@@ -172,22 +172,96 @@ export function getExcludedSuffixReason(nodeName) {
 }
 
 // ---------------------------------------------------------------------------
-// 3. Naming / Slugification
+// 3. Naming, Aliases & Slugification
 // ---------------------------------------------------------------------------
+
+/**
+ * Explicit conceptId alias table for Z-Anatomy spelling variants representing the
+ * same anatomical concept across left/right nodes (no fuzzy matching).
+ */
+export const CONCEPT_ID_ALIASES = Object.freeze({
+  // Z-Anatomy names the right mesh "... (M2).r" and the left mesh "... (M2-segment).l".
+  insular_branches_of_middle_cerebral_artery_m2_segment:
+    'insular_branches_of_middle_cerebral_artery_m2',
+});
+
+const LEADING_SIDE_WORD_RE = /^(Left|Right)\s+(.+)$/i;
+/**
+ * Vessels whose "Left"/"Right" versions are different structures, not a mirrored pair (the left colic
+ * artery arises from the inferior mesenteric artery, the right colic from the superior). The side
+ * word is part of their name, so they go to review instead of becoming `colic_artery_left/right`.
+ */
+const DISTINCT_LEFT_RIGHT_RE = /^(?:colic|gastric|gastro-omental|coronary)\b/i;
+const TRAILING_NERVE_NUMERAL_RE = /\s*\((?:XII|XI|IX|IV|VIII|VII|VI|III|II|X|V|I)\)\s*$/i;
+
+/**
+ * Extract a leading `"Left "` or `"Right "` side word from a node name (ignoring `.r`/`.l`).
+ *
+ * @param {string} nodeName
+ * @returns {{ side: 'left' | 'right', strippedName: string } | null}
+ */
+export function extractLeadingSideWord(nodeName) {
+  const withoutSuffix = nodeName.replace(/\.[rl]$/, '');
+  const match = withoutSuffix.match(LEADING_SIDE_WORD_RE);
+  if (!match || DISTINCT_LEFT_RIGHT_RE.test(match[2])) {
+    return null;
+  }
+  return {
+    side: /** @type {'left' | 'right'} */ (match[1].toLowerCase()),
+    strippedName: match[2],
+  };
+}
 
 /**
  * Convert a Z-Anatomy node name (with `.r`/`.l` already stripped or still attached)
  * into a deterministic lowercase snake_case `conceptId`.
  *
+ * Options:
+ * - `stripLeadingSide`: remove a leading `"Left "` / `"Right "` word before slugifying.
+ * - `kind`: when `'nerve'`, drop trailing cranial nerve Roman numerals like ` (X)`.
+ * - `stripMuscleSuffix`: when `true` (and `kind === 'muscle'`), drop trailing `_muscle`/`_muscles`.
+ * - `applyAliases`: apply `CONCEPT_ID_ALIASES` (default `true`).
+ *
  * @param {string} nodeName
+ * @param {{ stripLeadingSide?: boolean, kind?: string | null, stripMuscleSuffix?: boolean, applyAliases?: boolean }} [options]
  * @returns {string}
  */
-export function toConceptId(nodeName) {
-  const withoutSide = nodeName.replace(/\.[rl]$/, '');
-  return withoutSide
+export function toConceptId(nodeName, options = {}) {
+  const {
+    stripLeadingSide = false,
+    kind = null,
+    stripMuscleSuffix = false,
+    applyAliases = true,
+  } = options;
+
+  let working = nodeName.replace(/\.[rl]$/, '');
+  if (stripLeadingSide) {
+    const leading = extractLeadingSideWord(working);
+    if (leading) {
+      working = leading.strippedName;
+    }
+  }
+  if (kind === 'nerve') {
+    working = working.replace(TRAILING_NERVE_NUMERAL_RE, '');
+  }
+
+  let slug = working
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '_')
     .replace(/^_+|_+$/g, '');
+
+  if (applyAliases && Object.prototype.hasOwnProperty.call(CONCEPT_ID_ALIASES, slug)) {
+    slug = CONCEPT_ID_ALIASES[slug];
+  }
+
+  if (stripMuscleSuffix && kind === 'muscle') {
+    const stripped = slug.replace(/_muscles?$/, '');
+    if (stripped.length > 0) {
+      slug = stripped;
+    }
+  }
+
+  return slug;
 }
 
 /**
@@ -212,65 +286,174 @@ export function getMalformedNameReason(nodeName) {
 // ---------------------------------------------------------------------------
 
 /**
- * Determine side from suffix (`.r` -> right, `.l` -> left, unsuffixed -> midline)
- * and verify against the world-space X bounding box (right = -X, left = +X).
+ * Determine side from suffix (`.r` -> right, `.l` -> left, unsuffixed -> midline or leading
+ * `"Left "`/`"Right "`) and verify against the world-space X bounding box (right = -X, left = +X).
+ *
+ * When `sameFileNodeNames` (non-excluded node names in the same FBX file) is provided:
+ * - Decision 1: an unsuffixed node sitting entirely on one side whose opposite-suffix twin exists
+ *   in the same file gets its side from geometry (`sideBy: 'geometry_twin'`).
+ * - Decision 2: a suffixed node that crosses the midline (X=0) whose opposite-suffix partner
+ *   exists in the same file trusts its suffix (`sideBy: 'suffix_crosses_midline'`).
+ * - Decision 3: a leading `"Left "`/`"Right "` in the name determines side when the bounding-box
+ *   centre is on that side (`sideBy: 'name_prefix'`, `stripLeadingSide: true`), even if it crosses
+ *   the midline; if name and centre disagree, it stays in review.
  *
  * @param {string} nodeName
  * @param {[number, number, number]} min
  * @param {[number, number, number]} max
- * @returns {{ side: 'left' | 'right' | 'midline' | null, suffixSide: 'left' | 'right' | 'midline', reviewReason: string | null, detail: string | null }}
+ * @param {ReadonlySet<string> | null} [sameFileNodeNames]
+ * @returns {{
+ *   side: 'left' | 'right' | 'midline' | null,
+ *   sideBy: 'suffix' | 'midline' | 'geometry_twin' | 'suffix_crosses_midline' | 'name_prefix' | null,
+ *   stripLeadingSide: boolean,
+ *   suffixSide: 'left' | 'right' | 'midline',
+ *   reviewReason: string | null,
+ *   detail: string | null,
+ * }}
  */
-export function classifySide(nodeName, min, max) {
+export function classifySide(nodeName, min, max, sameFileNodeNames = null) {
   const minX = min[0];
   const maxX = max[0];
   const centerX = (minX + maxX) / 2;
+  const leading = extractLeadingSideWord(nodeName);
 
-  if (nodeName.endsWith('.r')) {
-    if (centerX >= 0 || maxX > SIDE_CROSS_TOLERANCE_M) {
+  if (nodeName.endsWith('.r') || nodeName.endsWith('.l')) {
+    const suffixSide = nodeName.endsWith('.r') ? 'right' : 'left';
+    const baseName = nodeName.slice(0, -2);
+    const oppositeSuffix = suffixSide === 'right' ? '.l' : '.r';
+
+    if (leading && leading.side !== suffixSide) {
       return {
         side: null,
-        suffixSide: 'right',
+        sideBy: null,
+        stripLeadingSide: false,
+        suffixSide,
         reviewReason: 'side_geometry_mismatch',
-        detail: `suffix .r expects -X, but X=[${minX.toFixed(4)}, ${maxX.toFixed(4)}] (centerX=${centerX.toFixed(4)})`,
+        detail: `leading side "${leading.side}" disagrees with suffix "${nodeName.slice(-2)}"`,
       };
     }
-    return { side: 'right', suffixSide: 'right', reviewReason: null, detail: null };
-  }
 
-  if (nodeName.endsWith('.l')) {
-    if (centerX <= 0 || minX < -SIDE_CROSS_TOLERANCE_M) {
+    const normalOk =
+      suffixSide === 'right'
+        ? centerX < 0 && maxX <= SIDE_CROSS_TOLERANCE_M
+        : centerX > 0 && minX >= -SIDE_CROSS_TOLERANCE_M;
+
+    if (normalOk) {
       return {
-        side: null,
-        suffixSide: 'left',
-        reviewReason: 'side_geometry_mismatch',
-        detail: `suffix .l expects +X, but X=[${minX.toFixed(4)}, ${maxX.toFixed(4)}] (centerX=${centerX.toFixed(4)})`,
+        side: suffixSide,
+        sideBy: 'suffix',
+        stripLeadingSide: Boolean(leading),
+        suffixSide,
+        reviewReason: null,
+        detail: null,
       };
     }
-    return { side: 'left', suffixSide: 'left', reviewReason: null, detail: null };
+
+    // Decision 2: suffixed node crossing midline trusts suffix when opposite-suffix partner exists in same file
+    const crossesMidline = minX < 0 && maxX > 0;
+    const hasOppositePartner = Boolean(
+      sameFileNodeNames && sameFileNodeNames.has(`${baseName}${oppositeSuffix}`),
+    );
+    if (crossesMidline && hasOppositePartner) {
+      return {
+        side: suffixSide,
+        sideBy: 'suffix_crosses_midline',
+        stripLeadingSide: Boolean(leading),
+        suffixSide,
+        reviewReason: null,
+        detail: null,
+      };
+    }
+
+    const expectedAxis = suffixSide === 'right' ? '-X' : '+X';
+    return {
+      side: null,
+      sideBy: null,
+      stripLeadingSide: false,
+      suffixSide,
+      reviewReason: 'side_geometry_mismatch',
+      detail: `suffix ${nodeName.slice(-2)} expects ${expectedAxis}, but X=[${minX.toFixed(4)}, ${maxX.toFixed(4)}] (centerX=${centerX.toFixed(4)})`,
+    };
   }
 
-  // Unsuffixed -> midline candidate
+  // Unsuffixed node with a leading "Left " / "Right " word (Decision 3)
+  if (leading) {
+    const centreAgrees =
+      leading.side === 'right' ? centerX < 0 : centerX > 0;
+    if (centreAgrees) {
+      return {
+        side: leading.side,
+        sideBy: 'name_prefix',
+        stripLeadingSide: true,
+        suffixSide: 'midline',
+        reviewReason: null,
+        detail: null,
+      };
+    }
+    const expectedAxis = leading.side === 'right' ? '-X' : '+X';
+    return {
+      side: null,
+      sideBy: null,
+      stripLeadingSide: false,
+      suffixSide: 'midline',
+      reviewReason: 'side_name_geometry_mismatch',
+      detail: `leading "${leading.side}" expects centerX on ${expectedAxis}, but X=[${minX.toFixed(4)}, ${maxX.toFixed(4)}] (centerX=${centerX.toFixed(4)})`,
+    };
+  }
+
+  // Unsuffixed node sitting entirely on one side
   if (maxX < 0 || minX > 0) {
+    const geometrySide = maxX < 0 ? 'right' : 'left';
+    const oppositeSuffix = geometrySide === 'right' ? '.l' : '.r';
+    const sameSuffix = geometrySide === 'right' ? '.r' : '.l';
+
+    // Decision 1: unsuffixed twin of a sided node in the same file
+    if (
+      sameFileNodeNames &&
+      sameFileNodeNames.has(`${nodeName}${oppositeSuffix}`) &&
+      !sameFileNodeNames.has(`${nodeName}${sameSuffix}`)
+    ) {
+      return {
+        side: geometrySide,
+        sideBy: 'geometry_twin',
+        stripLeadingSide: false,
+        suffixSide: 'midline',
+        reviewReason: null,
+        detail: null,
+      };
+    }
+
     const actualSide = maxX < 0 ? 'right (-X)' : 'left (+X)';
     return {
       side: null,
+      sideBy: null,
+      stripLeadingSide: false,
       suffixSide: 'midline',
       reviewReason: 'unsuffixed_one_sided',
       detail: `unsuffixed node sits entirely on ${actualSide}: X=[${minX.toFixed(4)}, ${maxX.toFixed(4)}]`,
     };
   }
 
-  // Unsuffixed node whose bounding box straddles X=0, yet whose name explicitly claims Right or Left
+  // Unsuffixed node straddling X=0 whose name mentions left/right non-leading (e.g. "... of right lung")
   if (/\b(right|left)\b/i.test(nodeName)) {
     return {
       side: null,
+      sideBy: null,
+      stripLeadingSide: false,
       suffixSide: 'midline',
       reviewReason: 'unsuffixed_named_lateral',
       detail: `unsuffixed node name explicitly mentions left/right despite X=[${minX.toFixed(4)}, ${maxX.toFixed(4)}]`,
     };
   }
 
-  return { side: 'midline', suffixSide: 'midline', reviewReason: null, detail: null };
+  return {
+    side: 'midline',
+    sideBy: 'midline',
+    stripLeadingSide: false,
+    suffixSide: 'midline',
+    reviewReason: null,
+    detail: null,
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -380,9 +563,9 @@ export function classifySystemAndKind(file, nodeName, group = null) {
     let kind = 'muscle';
     if (/\bligament\b/i.test(baseName)) {
       kind = 'ligament';
-    } else if (/\b(tendon|synovial|fibrous)\s+sheath/i.test(baseName)) {
+    } else if (/\b(tendon|synovial|fibrous)\s+sheaths?/i.test(baseName)) {
       kind = 'other';
-    } else if (/\b(fascia|bursa|retinaculum|septum|trochlea)\b/i.test(baseName)) {
+    } else if (/\b(fascia|bursae?|retinaculum|retinacula|septum|septa|trochlea)\b/i.test(baseName)) {
       kind = 'other';
     } else if (/\b(tendon|tendinous|aponeurosis|tract|linea alba)\b/i.test(baseName)) {
       kind = 'tendon';
@@ -885,7 +1068,216 @@ export function classifyRegion(node) {
 }
 
 // ---------------------------------------------------------------------------
-// 7. Main Proposal Builder
+// 7. Deferral Rules (Decisions 6 & 7) & Multi-Part Muscle Merge Candidates (Decision 9)
+// ---------------------------------------------------------------------------
+
+const COVERING_STRUCTURE_PATTERN =
+  /\b(fascia|bursae?|sheaths?|retinaculum|retinacula|septum|septa)\b/i;
+
+const CNS_EYE_EAR_EXTRA_GROUPS = new Set(['Accessory visual structures.g']);
+
+/**
+ * Determine whether a non-upper-limb classified node should be moved out of proposals
+ * into `deferred.json` rather than emitted in a region proposal config.
+ *
+ * - Decision 6 (`covering_structure`): fasciae, bursae, tendon sheaths, retinacula,
+ *   and intermuscular septa in `MuscularSystem100.fbx` (kind `'other'`). Tendons,
+ *   ligaments, aponeuroses, trochlea, and muscles (e.g. `Tensor fasciae latae`) stay proposed.
+ * - Decision 7 (`cns_detail`): brain, spinal cord tracts, eye and ear parts in
+ *   `NervousSystem100.fbx` (kind `'organ'`/`'other'`, plus eye accessory ligaments).
+ *   Peripheral and cranial nerves (`kind === 'nerve'`) stay proposed.
+ *
+ * @param {string} file
+ * @param {string} nodeName
+ * @param {string | null} group
+ * @param {string} kind
+ * @returns {{ reason: 'covering_structure' | 'cns_detail', detail: string } | null}
+ */
+export function getDeferralReason(file, nodeName, group, kind) {
+  const baseName = nodeName.replace(/\.[rl]$/, '');
+
+  if (file === 'MuscularSystem100.fbx') {
+    if (kind === 'other' && COVERING_STRUCTURE_PATTERN.test(baseName)) {
+      return {
+        reason: 'covering_structure',
+        detail: `muscular covering (${group ?? 'MuscularSystem100.fbx'}) deferred so it does not occlude underlying muscles`,
+      };
+    }
+  }
+
+  if (file === 'NervousSystem100.fbx') {
+    if (kind === 'organ' || kind === 'other' || (group && CNS_EYE_EAR_EXTRA_GROUPS.has(group))) {
+      return {
+        reason: 'cns_detail',
+        detail: `CNS/sense-organ detail (kind=${kind}, group=${group ?? 'none'}) deferred to keep nerve bundles focused and under 5 MB`,
+      };
+    }
+  }
+
+  return null;
+}
+
+/**
+ * Named composite muscle groups whose parts have distinct anatomical names rather
+ * than sharing a `"<part> of <muscle>"` template (for `review.md` Decision 9 table).
+ */
+const COMPOSITE_MUSCLE_MERGE_CANDIDATES = [
+  {
+    targetConceptId: 'quadriceps_femoris',
+    regionGroup: 'lower_limb',
+    memberConceptIds: ['rectus_femoris', 'vastus_intermedius', 'vastus_lateralis', 'vastus_medialis'],
+    basis: 'named composite muscle (4 heads of quadriceps femoris)',
+  },
+  {
+    targetConceptId: 'iliopsoas',
+    regionGroup: 'lower_limb',
+    memberConceptIds: ['iliacus', 'psoas_major'],
+    basis: 'named composite muscle (Iliopsoas muscle.g)',
+  },
+  {
+    targetConceptId: 'levator_ani',
+    regionGroup: 'pelvis',
+    memberConceptIds: ['iliococcygeus', 'pubo_analis', 'pubococcygeus'],
+    basis: 'named composite muscle (Levator ani.g)',
+  },
+  {
+    targetConceptId: 'epicranius',
+    regionGroup: 'head_neck',
+    memberConceptIds: ['frontalis', 'occipitalis', 'temporoparietalis'],
+    basis: 'named composite muscle (Epicranius muscle.g)',
+  },
+  {
+    targetConceptId: 'iliocostalis',
+    regionGroup: 'back',
+    memberConceptIds: ['iliocostalis_colli', 'iliocostalis_lumborum', 'iliocostalis_thoracis'],
+    basis: 'regional divisions of one erector spinae column (Iliocostalis muscles.g)',
+  },
+  {
+    targetConceptId: 'longissimus',
+    regionGroup: 'back',
+    memberConceptIds: ['longissimus_capitis', 'longissimus_colli', 'longissimus_thoracis'],
+    basis: 'regional divisions of one erector spinae column (Longissimus muscles.g)',
+  },
+  {
+    targetConceptId: 'spinalis',
+    regionGroup: 'back',
+    memberConceptIds: ['spinalis_capitis', 'spinalis_colli', 'spinalis_thoracis'],
+    basis: 'regional divisions of one erector spinae column (Spinalis muscles.g)',
+  },
+  {
+    targetConceptId: 'multifidus',
+    regionGroup: 'back',
+    memberConceptIds: ['multifidus_colli', 'multifidus_lumborum', 'multifidus_thoracis'],
+    basis: 'regional divisions of multifidus (Multifidus muscles.g)',
+  },
+];
+
+const PART_OF_MUSCLE_RE =
+  /^\(?(?:anterior|posterior|superior|inferior|medial|lateral|long|short|deep|superficial|oblique|transverse|straight|ascending|descending|clavicular|sternocostal|abdominal|orbital|palpebral|external|internal|dorsal|ventral|thyro-epiglottic|ary-epiglottic)\s+(?:heads?|parts?|bell(?:y|ies))\s+of\s+(.+?)\)?$/i;
+
+/**
+ * Scan proposed muscle entries and return likely multi-part muscle merge candidates
+ * for a later review decision (without merging them in the proposed configs).
+ *
+ * @param {Array<{ node: { file: string, name: string, group: string | null }, regionGroup: string, entry: { conceptId: string, side: string, kind: string } }>} proposed
+ */
+export function detectLikelyMuscleMerges(proposed) {
+  const muscleItems = proposed.filter(
+    (p) => p.node.file === 'MuscularSystem100.fbx' && p.entry.kind === 'muscle',
+  );
+
+  // Deduplicate by (regionGroup, conceptId) while tracking sides and source base names
+  const byConcept = new Map();
+  for (const p of muscleItems) {
+    const key = `${p.regionGroup}::${p.entry.conceptId}`;
+    if (!byConcept.has(key)) {
+      byConcept.set(key, {
+        regionGroup: p.regionGroup,
+        conceptId: p.entry.conceptId,
+        baseName: p.node.name.replace(/\.[rl]$/, ''),
+        group: p.node.group,
+        sides: new Set(),
+      });
+    }
+    byConcept.get(key).sides.add(p.entry.side);
+  }
+
+  // 1. Automatic "<qualifier> head/part/belly of <parent muscle>" grouping
+  const byParent = new Map();
+  for (const rec of byConcept.values()) {
+    const match = rec.baseName.match(PART_OF_MUSCLE_RE);
+    if (!match) continue;
+    const parentConceptId = toConceptId(match[1], {
+      kind: 'muscle',
+      stripMuscleSuffix: true,
+    });
+    const key = `${rec.regionGroup}::${parentConceptId}`;
+    if (!byParent.has(key)) {
+      byParent.set(key, {
+        regionGroup: rec.regionGroup,
+        targetConceptId: parentConceptId,
+        members: [],
+        basis: 'shared "<head/part/belly> of <muscle>" naming pattern',
+      });
+    }
+    byParent.get(key).members.push(rec.conceptId);
+  }
+
+  const merges = [];
+  const seenTargets = new Set();
+  for (const rec of byParent.values()) {
+    if (rec.members.length < 2) continue;
+    rec.members.sort(compareAscii);
+    merges.push(rec);
+    seenTargets.add(`${rec.regionGroup}::${rec.targetConceptId}`);
+  }
+
+  // 2. Named composite muscles whose heads have distinct names (quadriceps, iliopsoas, etc.)
+  for (const spec of COMPOSITE_MUSCLE_MERGE_CANDIDATES) {
+    const targetKey = `${spec.regionGroup}::${spec.targetConceptId}`;
+    if (seenTargets.has(targetKey)) continue;
+    const presentMembers = spec.memberConceptIds
+      .filter((cid) => byConcept.has(`${spec.regionGroup}::${cid}`))
+      .sort(compareAscii);
+    if (presentMembers.length >= 2) {
+      merges.push({
+        regionGroup: spec.regionGroup,
+        targetConceptId: spec.targetConceptId,
+        members: presentMembers,
+        basis: spec.basis,
+      });
+    }
+  }
+
+  merges.sort(
+    (a, b) =>
+      compareAscii(a.regionGroup, b.regionGroup) ||
+      compareAscii(a.targetConceptId, b.targetConceptId),
+  );
+
+  return merges;
+}
+
+/**
+ * Build the deterministic JSON payload written to `deferred.json`.
+ *
+ * @param {Array<Record<string, any>>} deferred
+ * @param {Record<string, number>} deferredByReason
+ */
+export function buildDeferredOutput(deferred, deferredByReason) {
+  const countsByReason = {};
+  for (const reason of Object.keys(deferredByReason).sort(compareAscii)) {
+    countsByReason[reason] = deferredByReason[reason];
+  }
+  return {
+    total: deferred.length,
+    countsByReason,
+    items: deferred,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// 8. Main Proposal Builder
 // ---------------------------------------------------------------------------
 
 /**
@@ -932,8 +1324,9 @@ export function deriveSizeRates(sizeReport) {
 }
 
 /**
- * Generate per-region proposal configs, accounting stats, unpaired left/right partners,
- * bundle triangle/size estimates, and review items from an inventory text + existing upper-limb config.
+ * Generate per-region proposal configs, deferred structures (`deferred.json`), accounting stats,
+ * unpaired left/right partners, likely multi-part muscle merges, bundle triangle/size estimates,
+ * and review items from an inventory text + existing upper-limb config.
  *
  * @param {{
  *   inventoryText: string,
@@ -965,6 +1358,7 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
   let totalMeshNodes = 0;
 
   const skipped = [];
+  const deferred = [];
   const review = [];
   const candidateProposed = [];
 
@@ -972,6 +1366,14 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
     const section = sectionByFile.get(file);
     totalMeshNodesByFile[file] = section.meshNodes.length;
     totalMeshNodes += section.meshNodes.length;
+
+    // Build per-file set of non-excluded mesh node names for Decisions 1 & 2 twin/partner lookups
+    const sameFileNodeNames = new Set();
+    for (const n of section.meshNodes) {
+      if (!getExcludedSuffixReason(n.name)) {
+        sameFileNodeNames.add(n.name);
+      }
+    }
 
     for (const node of section.meshNodes) {
       // 1. Excluded non-anatomy suffixes
@@ -1034,8 +1436,8 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
         throw new Error(`Internal error: produced disallowed kind "${kindRes.kind}" for "${node.name}"`);
       }
 
-      // 5. Side & geometry consistency
-      const sideRes = classifySide(node.name, node.min, node.max);
+      // 5. Side & geometry consistency (Decisions 1, 2, 3)
+      const sideRes = classifySide(node.name, node.min, node.max, sameFileNodeNames);
       if (sideRes.reviewReason) {
         review.push({
           file: node.file,
@@ -1080,38 +1482,123 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
         continue;
       }
 
-      const conceptId = toConceptId(node.name);
-      const structureId = `${conceptId}_${sideRes.side}`;
+      // 7. Deferrals (Decision 6: muscular coverings; Decision 7: CNS/sense-organ detail)
+      const deferral = getDeferralReason(node.file, node.name, node.group, kindRes.kind);
+      if (deferral) {
+        deferred.push({
+          file: node.file,
+          nodeName: node.name,
+          group: node.group,
+          regionGroup: regionRes.region,
+          regionBy: regionRes.regionBy,
+          side: sideRes.side,
+          sideBy: sideRes.sideBy,
+          kind: kindRes.kind,
+          systems: kindRes.systems,
+          tris: node.tris,
+          reason: deferral.reason,
+          detail: deferral.detail,
+        });
+        continue;
+      }
+
+      // 8. Concept ID normalization (Decisions 3, 4, 5)
+      const baseConceptId = toConceptId(node.name, {
+        stripLeadingSide: sideRes.stripLeadingSide,
+        kind: kindRes.kind,
+        stripMuscleSuffix: false,
+        applyAliases: true,
+      });
+      const strippedConceptId = toConceptId(node.name, {
+        stripLeadingSide: sideRes.stripLeadingSide,
+        kind: kindRes.kind,
+        stripMuscleSuffix: kindRes.kind === 'muscle',
+        applyAliases: true,
+      });
+      const hasMuscleSuffix = kindRes.kind === 'muscle' && strippedConceptId !== baseConceptId;
 
       candidateProposed.push({
         node,
         regionGroup: regionRes.region,
         regionBy: regionRes.regionBy,
-        entry: {
-          structureId,
-          conceptId,
-          side: sideRes.side,
-          kind: kindRes.kind,
-          systems: kindRes.systems,
-          regionBy: regionRes.regionBy,
-          source: {
-            file: node.file,
-            nodes: [node.name],
-          },
-        },
+        sideBy: sideRes.sideBy,
+        baseConceptId,
+        strippedConceptId,
+        hasMuscleSuffix,
+        side: sideRes.side,
+        kind: kindRes.kind,
+        systems: kindRes.systems,
       });
     }
   }
 
-  // Detect any duplicate structureIds among candidates or colliding with upper-limb.config.json
-  const candidateCounts = new Map();
+  // Decision 5: drop trailing _muscle/_muscles from muscle conceptIds unless doing so collides
+  // with upper-limb.config.json or another candidate structureId (if any side collides, keep
+  // the suffix across that muscle concept so left/right pairs stay aligned, and list it).
+  const strippedIdCounts = new Map();
   for (const item of candidateProposed) {
+    const sid = `${item.strippedConceptId}_${item.side}`;
+    strippedIdCounts.set(sid, (strippedIdCounts.get(sid) ?? 0) + 1);
+  }
+
+  const collidingMuscleBaseConcepts = new Set();
+  for (const item of candidateProposed) {
+    if (!item.hasMuscleSuffix) continue;
+    const strippedSid = `${item.strippedConceptId}_${item.side}`;
+    if (existingStructureIds.has(strippedSid) || (strippedIdCounts.get(strippedSid) ?? 0) > 1) {
+      collidingMuscleBaseConcepts.add(`${item.node.file}::${item.baseConceptId}`);
+    }
+  }
+
+  const preservedMuscleSuffixes = [];
+  const finalizedCandidates = candidateProposed.map((item) => {
+    const keepSuffix =
+      item.hasMuscleSuffix &&
+      collidingMuscleBaseConcepts.has(`${item.node.file}::${item.baseConceptId}`);
+    const conceptId = keepSuffix ? item.baseConceptId : item.strippedConceptId;
+    const structureId = `${conceptId}_${item.side}`;
+
+    if (keepSuffix) {
+      preservedMuscleSuffixes.push({
+        file: item.node.file,
+        nodeName: item.node.name,
+        regionGroup: item.regionGroup,
+        keptConceptId: item.baseConceptId,
+        collidingStrippedId: `${item.strippedConceptId}_${item.side}`,
+        side: item.side,
+      });
+    }
+
+    return {
+      node: item.node,
+      regionGroup: item.regionGroup,
+      regionBy: item.regionBy,
+      sideBy: item.sideBy,
+      entry: {
+        structureId,
+        conceptId,
+        side: item.side,
+        kind: item.kind,
+        systems: item.systems,
+        regionBy: item.regionBy,
+        sideBy: item.sideBy,
+        source: {
+          file: item.node.file,
+          nodes: [item.node.name],
+        },
+      },
+    };
+  });
+
+  // Detect any remaining duplicate structureIds among candidates or colliding with upper-limb.config.json
+  const candidateCounts = new Map();
+  for (const item of finalizedCandidates) {
     const id = item.entry.structureId;
     candidateCounts.set(id, (candidateCounts.get(id) ?? 0) + 1);
   }
 
   const proposed = [];
-  for (const item of candidateProposed) {
+  for (const item of finalizedCandidates) {
     const id = item.entry.structureId;
     if (existingStructureIds.has(id)) {
       review.push({
@@ -1144,11 +1631,23 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
 
   // Sort deterministically
   skipped.sort((a, b) => compareAscii(a.file, b.file) || compareAscii(a.nodeName, b.nodeName));
+  deferred.sort(
+    (a, b) =>
+      compareAscii(a.reason, b.reason) ||
+      compareAscii(a.file, b.file) ||
+      compareAscii(a.nodeName, b.nodeName),
+  );
   review.sort((a, b) => compareAscii(a.file, b.file) || compareAscii(a.nodeName, b.nodeName));
   proposed.sort(
     (a, b) =>
       compareAscii(a.regionGroup, b.regionGroup) ||
       compareAscii(a.entry.structureId, b.entry.structureId),
+  );
+  preservedMuscleSuffixes.sort(
+    (a, b) =>
+      compareAscii(a.regionGroup, b.regionGroup) ||
+      compareAscii(a.keptConceptId, b.keptConceptId) ||
+      compareAscii(a.side, b.side),
   );
 
   // Build per-region config objects matching `scripts/assets/config.mjs`
@@ -1230,6 +1729,8 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
       compareAscii(a.conceptId, b.conceptId),
   );
 
+  const likelyMuscleMerges = detectLikelyMuscleMerges(proposed);
+
   // Estimate triangles and compressed GLB sizes per planned bundle
   const { ratesBySystem, basisDescription } = deriveSizeRates(sizeReport);
   const bundleStatsMap = new Map();
@@ -1280,6 +1781,10 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
   for (const s of skipped) {
     skippedByReason[s.reason] = (skippedByReason[s.reason] ?? 0) + 1;
   }
+  const deferredByReason = {};
+  for (const d of deferred) {
+    deferredByReason[d.reason] = (deferredByReason[d.reason] ?? 0) + 1;
+  }
   const reviewByReason = {};
   for (const r of review) {
     reviewByReason[r.reason] = (reviewByReason[r.reason] ?? 0) + 1;
@@ -1288,36 +1793,48 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
   const proposedBySystem = {};
   const proposedBySide = {};
   const proposedByMethod = {};
+  const proposedBySideMethod = {};
   for (const item of proposed) {
     proposedByRegion[item.regionGroup] = (proposedByRegion[item.regionGroup] ?? 0) + 1;
     const sys = item.entry.systems[0];
     proposedBySystem[sys] = (proposedBySystem[sys] ?? 0) + 1;
     proposedBySide[item.entry.side] = (proposedBySide[item.entry.side] ?? 0) + 1;
     proposedByMethod[item.regionBy] = (proposedByMethod[item.regionBy] ?? 0) + 1;
+    proposedBySideMethod[item.sideBy] = (proposedBySideMethod[item.sideBy] ?? 0) + 1;
   }
 
+  const sum = proposed.length + deferred.length + skipped.length + review.length;
   const accounting = {
     totalMeshNodes,
     totalMeshNodesByFile,
     proposedCount: proposed.length,
+    deferredCount: deferred.length,
     skippedCount: skipped.length,
     reviewCount: review.length,
-    sum: proposed.length + skipped.length + review.length,
-    balanced: proposed.length + skipped.length + review.length === totalMeshNodes,
+    sum,
+    balanced: sum === totalMeshNodes,
+    deferredByReason,
     skippedByReason,
     reviewByReason,
     proposedByRegion,
     proposedBySystem,
     proposedBySide,
     proposedByMethod,
+    proposedBySideMethod,
   };
+
+  const deferredOutput = buildDeferredOutput(deferred, deferredByReason);
 
   return {
     regionConfigs,
     proposed,
+    deferred,
+    deferredOutput,
     skipped,
     review,
     unpaired,
+    preservedMuscleSuffixes,
+    likelyMuscleMerges,
     bundleEstimates,
     sizeBasis: basisDescription,
     accounting,
@@ -1325,8 +1842,35 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
 }
 
 // ---------------------------------------------------------------------------
-// 8. Deterministic Markdown Review Report
+// 9. Deterministic Markdown Review Report
 // ---------------------------------------------------------------------------
+
+const UNPAIRED_VESSEL_REVIEW_REASONS = new Set([
+  'unsuffixed_one_sided',
+  'unsuffixed_named_lateral',
+  'side_name_geometry_mismatch',
+]);
+
+function renderReviewTable(lines, items) {
+  if (items.length === 0) {
+    lines.push('None.');
+    lines.push('');
+    return;
+  }
+  lines.push('| File | Node Name | Group | Tris | X Bounds (m) | Y Bounds (m) | Reason | Detail |');
+  lines.push('|---|---|---|---:|---|---|---|---|');
+  for (const r of items) {
+    const xStr = `[${r.min[0].toFixed(3)}, ${r.max[0].toFixed(3)}]`;
+    const yStr = `[${r.min[1].toFixed(3)}, ${r.max[1].toFixed(3)}]`;
+    const safeName = r.nodeName.replace(/\|/g, '\\|');
+    const safeGroup = (r.group ?? '-').replace(/\|/g, '\\|');
+    const safeDetail = (r.detail ?? '').replace(/\|/g, '\\|');
+    lines.push(
+      `| \`${r.file}\` | \`${safeName}\` | \`${safeGroup}\` | ${r.tris} | ${xStr} | ${yStr} | \`${r.reason}\` | ${safeDetail} |`,
+    );
+  }
+  lines.push('');
+}
 
 /**
  * Render `review.md` deterministically from `generateProposals()` output.
@@ -1335,7 +1879,16 @@ export function generateProposals({ inventoryText, existingConfig, sizeReport = 
  * @returns {string}
  */
 export function renderReviewMarkdown(result) {
-  const { accounting, regionConfigs, review, unpaired, bundleEstimates, sizeBasis } = result;
+  const {
+    accounting,
+    regionConfigs,
+    review,
+    unpaired,
+    preservedMuscleSuffixes,
+    likelyMuscleMerges,
+    bundleEstimates,
+    sizeBasis,
+  } = result;
   const lines = [];
 
   lines.push('# M20b Region Config Proposals — Review Report');
@@ -1351,9 +1904,10 @@ export function renderReviewMarkdown(result) {
   lines.push('| Category | Count |');
   lines.push('|---|---:|');
   lines.push(`| Proposed | ${accounting.proposedCount} |`);
+  lines.push(`| Deferred (\`deferred.json\`) | ${accounting.deferredCount} |`);
   lines.push(`| Skipped | ${accounting.skippedCount} |`);
   lines.push(`| Review list | ${accounting.reviewCount} |`);
-  lines.push(`| **Sum (proposed + skipped + review)** | **${accounting.sum}** |`);
+  lines.push(`| **Sum (proposed + deferred + skipped + review)** | **${accounting.sum}** |`);
   lines.push(`| **Total mesh nodes in 4 FBX files** | **${accounting.totalMeshNodes}** |`);
   lines.push(`| **Balanced** | **${accounting.balanced ? 'YES' : 'NO'}** |`);
   lines.push('');
@@ -1364,6 +1918,19 @@ export function renderReviewMarkdown(result) {
   lines.push('|---|---:|');
   for (const f of TARGET_FBX_FILES) {
     lines.push(`| \`${f}\` | ${accounting.totalMeshNodesByFile[f] ?? 0} |`);
+  }
+  lines.push('');
+
+  lines.push('### Deferred Breakdown (`deferred.json`)');
+  lines.push('');
+  if (Object.keys(accounting.deferredByReason).length === 0) {
+    lines.push('None.');
+  } else {
+    lines.push('| Reason | Count |');
+    lines.push('|---|---:|');
+    for (const reason of Object.keys(accounting.deferredByReason).sort(compareAscii)) {
+      lines.push(`| \`${reason}\` | ${accounting.deferredByReason[reason]} |`);
+    }
   }
   lines.push('');
 
@@ -1382,6 +1949,30 @@ export function renderReviewMarkdown(result) {
   lines.push('|---|---:|');
   for (const method of ['group', 'name', 'bbox']) {
     lines.push(`| \`${method}\` | ${accounting.proposedByMethod[method] ?? 0} |`);
+  }
+  lines.push('');
+
+  lines.push('### Side Assignment Method (`sideBy`)');
+  lines.push('');
+  lines.push('| Method | Proposed Structures |');
+  lines.push('|---|---:|');
+  for (const method of ['suffix', 'midline', 'name_prefix', 'geometry_twin', 'suffix_crosses_midline']) {
+    lines.push(`| \`${method}\` | ${accounting.proposedBySideMethod[method] ?? 0} |`);
+  }
+  lines.push('');
+
+  lines.push('### Preserved `_muscle` Suffixes (Collision Avoidance)');
+  lines.push('');
+  if (!preservedMuscleSuffixes || preservedMuscleSuffixes.length === 0) {
+    lines.push('None — dropping trailing `_muscle`/`_muscles` caused zero collisions.');
+  } else {
+    lines.push('| Region | Source Node | Kept Concept ID | Colliding Stripped ID |');
+    lines.push('|---|---|---|---|');
+    for (const item of preservedMuscleSuffixes) {
+      lines.push(
+        `| \`${item.regionGroup}\` | \`${item.nodeName}\` | \`${item.keptConceptId}\` | \`${item.collidingStrippedId}\` |`,
+      );
+    }
   }
   lines.push('');
 
@@ -1455,7 +2046,26 @@ export function renderReviewMarkdown(result) {
   }
   lines.push('');
 
-  // 5. Review List Summary & Full Table
+  // 5. Likely Multi-Part Muscle Merges (Decision 9 — not merged in proposals)
+  lines.push(`## Likely Multi-Part Muscle Merges (For Later Decision) (${likelyMuscleMerges.length})`);
+  lines.push('');
+  lines.push(
+    'Proposals currently keep one mesh node per structure. The multi-part muscles below are candidates to merge into single multi-node structures (matching `deltoid`, `biceps_brachii`, `triceps_brachii` in `upper-limb.config.json`) in a later pass.',
+  );
+  lines.push('');
+  if (likelyMuscleMerges.length === 0) {
+    lines.push('None.');
+  } else {
+    lines.push('| Region | Proposed Merged Concept ID | Current Proposed Concept IDs | Basis |');
+    lines.push('|---|---|---|---|');
+    for (const m of likelyMuscleMerges) {
+      const membersList = m.members.map((id) => `\`${id}\``).join(', ');
+      lines.push(`| \`${m.regionGroup}\` | \`${m.targetConceptId}\` | ${membersList} | ${m.basis} |`);
+    }
+  }
+  lines.push('');
+
+  // 6. Review List Summary & Grouped Tables (Decision 8)
   lines.push(`## Review List (${review.length} items)`);
   lines.push('');
   lines.push('### Review Counts by Reason');
@@ -1467,21 +2077,31 @@ export function renderReviewMarkdown(result) {
   }
   lines.push('');
 
-  lines.push('### All Review Items');
+  const unpairedVesselReview = review.filter((r) => UNPAIRED_VESSEL_REVIEW_REASONS.has(r.reason));
+  const upperLimbReview = review.filter((r) => r.reason === 'upper_limb_not_in_config');
+  const otherReview = review.filter(
+    (r) => !UNPAIRED_VESSEL_REVIEW_REASONS.has(r.reason) && r.reason !== 'upper_limb_not_in_config',
+  );
+
+  lines.push(`### Unpaired One-Sided Vessels and Viscera (${unpairedVesselReview.length})`);
   lines.push('');
-  lines.push('| File | Node Name | Group | Tris | X Bounds (m) | Y Bounds (m) | Reason | Detail |');
-  lines.push('|---|---|---|---:|---|---|---|---|');
-  for (const r of review) {
-    const xStr = `[${r.min[0].toFixed(3)}, ${r.max[0].toFixed(3)}]`;
-    const yStr = `[${r.min[1].toFixed(3)}, ${r.max[1].toFixed(3)}]`;
-    const safeName = r.nodeName.replace(/\|/g, '\\|');
-    const safeGroup = (r.group ?? '-').replace(/\|/g, '\\|');
-    const safeDetail = (r.detail ?? '').replace(/\|/g, '\\|');
-    lines.push(
-      `| \`${r.file}\` | \`${safeName}\` | \`${safeGroup}\` | ${r.tris} | ${xStr} | ${yStr} | \`${r.reason}\` | ${safeDetail} |`,
-    );
-  }
+  lines.push(
+    'Left in review per round-1 lead decision (coeliac trunk, azygos vein, venae cavae, mesenteric/hepatic/splenic vessels, segmental/lobar lung vessels, coronary/cardiac vessels, and lateral-named vessels whose bounding-box centre disagrees with their name).',
+  );
   lines.push('');
+  renderReviewTable(lines, unpairedVesselReview);
+
+  lines.push(`### Upper-Limb Structures Not in Upper-Limb Config (${upperLimbReview.length})`);
+  lines.push('');
+  lines.push(
+    'Left in review per round-1 lead decision so upper-limb expansion is decided separately from rest-of-body configs.',
+  );
+  lines.push('');
+  renderReviewTable(lines, upperLimbReview);
+
+  lines.push(`### Other Review Items (${otherReview.length})`);
+  lines.push('');
+  renderReviewTable(lines, otherReview);
 
   return lines.join('\n');
 }

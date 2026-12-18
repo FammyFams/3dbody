@@ -3,9 +3,10 @@
  * CLI entrypoint for M20b whole-body region config proposal generator.
  *
  * Reads `<BODY_CACHE>/phase0/z-anatomy-node-names.txt` and `scripts/assets/upper-limb.config.json`,
- * writes deterministic `<region>.proposed.json` files and `review.md` to `<BODY_CACHE>/proposals/`
- * (NOT into the repository), validates all proposals together with `upper-limb.config.json` via
- * `validateAndPlanConfigs`, and verifies exact mesh-node accounting (exiting 1 if unbalanced).
+ * writes deterministic `<region>.proposed.json`, `deferred.json`, and `review.md` to
+ * `<BODY_CACHE>/proposals/` (NOT into the repository), validates all proposals together with
+ * `upper-limb.config.json` via `validateAndPlanConfigs`, and verifies exact mesh-node accounting
+ * (`proposed + deferred + skipped + review = total`, exiting 1 if unbalanced).
  *
  * Usage:
  *   node scripts/assets/propose-config.mjs
@@ -55,11 +56,11 @@ function main() {
     sizeReport,
   });
 
-  const { accounting, regionConfigs, bundleEstimates, unpaired } = result;
+  const { accounting, regionConfigs, deferredOutput, bundleEstimates, unpaired } = result;
 
   // Accounting verification (must balance exactly)
   console.log(
-    `[accounting] proposed (${accounting.proposedCount}) + skipped (${accounting.skippedCount}) + review (${accounting.reviewCount}) = ${accounting.sum} / total (${accounting.totalMeshNodes}) -> ${accounting.balanced ? 'BALANCED' : 'UNBALANCED'}`,
+    `[accounting] proposed (${accounting.proposedCount}) + deferred (${accounting.deferredCount}) + skipped (${accounting.skippedCount}) + review (${accounting.reviewCount}) = ${accounting.sum} / total (${accounting.totalMeshNodes}) -> ${accounting.balanced ? 'BALANCED' : 'UNBALANCED'}`,
   );
   if (!accounting.balanced) {
     console.error('[propose-config] FAILED: mesh node accounting does not balance!');
@@ -91,6 +92,12 @@ function main() {
     );
   }
 
+  const deferredPath = path.join(PROPOSALS_OUT_DIR, 'deferred.json');
+  fs.writeFileSync(deferredPath, stableJson(deferredOutput), 'utf8');
+  console.log(
+    `[write] ${deferredPath} (${deferredOutput.total} deferred: ${JSON.stringify(deferredOutput.countsByReason)})`,
+  );
+
   const reviewPath = path.join(PROPOSALS_OUT_DIR, 'review.md');
   fs.writeFileSync(reviewPath, renderReviewMarkdown(result), 'utf8');
   console.log(`[write] ${reviewPath}`);
@@ -100,7 +107,7 @@ function main() {
     `[validate] validateAndPlanConfigs passed: ${plan.configs.length} configs, ${plan.allStructures.length} total structures, ${plan.bundles.length} planned bundles`,
   );
   console.log(
-    `[summary] regionBy=${JSON.stringify(accounting.proposedByMethod)} | unpaired=${unpaired.length} | flagged>5MB=${flaggedBundles.map((b) => `${b.assetId}(est ${b.estimatedMB}MB/cons ${b.conservativeMB}MB)`).join(', ') || 'none'}`,
+    `[summary] regionBy=${JSON.stringify(accounting.proposedByMethod)} | sideBy=${JSON.stringify(accounting.proposedBySideMethod)} | unpaired=${unpaired.length} | flagged>5MB=${flaggedBundles.map((b) => `${b.assetId}(est ${b.estimatedMB}MB/cons ${b.conservativeMB}MB)`).join(', ') || 'none'}`,
   );
 }
 
