@@ -81,7 +81,7 @@ function buildSyntheticInventory(): string {
     '[GROUP] Thoracic part of muscular system.g\tt=[0,0,0]\tr=[0,0,0,1]\ts=[1,1,1]',
     'Diaphragm\ttris=8000\tverts=4000\tmin=[-0.1258,1.0423,-0.0800]\tmax=[0.1250,1.2621,0.0800]',
     '[GROUP] Muscles of hand.g\tt=[0,0,0]\tr=[0,0,0,1]\ts=[1,1,1]',
-    'Abductor pollicis brevis.r\ttris=624\tverts=312\tmin=[-0.3130,0.8190,0.0200]\tmax=[-0.2720,0.8590,0.0500]',
+    'Palmaris brevis.r\ttris=624\tverts=312\tmin=[-0.3130,0.8190,0.0200]\tmax=[-0.2720,0.8590,0.0500]',
     '================================================================',
     'FILE: NervousSystem100.fbx (nodes=10, meshNodes=7)',
     '================================================================',

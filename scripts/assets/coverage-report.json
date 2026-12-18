@@ -10,8 +10,8 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 747,
-    "foundStructureCount": 1394,
+    "foundConceptCount": 754,
+    "foundStructureCount": 1408,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
@@ -77,6 +77,28 @@
       }
     },
     {
+      "conceptId": "abductor_digiti_minimi_of_hand",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "abductor_digiti_minimi_of_hand_right",
+          "nodes": [
+            "Abductor digiti minimi of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "abductor_digiti_minimi_of_hand_left",
+          "nodes": [
+            "Abductor digiti minimi of hand.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "abductor_hallucis",
       "kind": "muscle",
       "systems": [
@@ -94,6 +116,28 @@
           "structureId": "abductor_hallucis_right",
           "nodes": [
             "Abductor hallucis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "abductor_pollicis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "abductor_pollicis_brevis_right",
+          "nodes": [
+            "Abductor pollicis brevis.r"
+          ]
+        },
+        "left": {
+          "structureId": "abductor_pollicis_brevis_left",
+          "nodes": [
+            "Abductor pollicis brevis.l"
           ]
         }
       }
@@ -288,6 +332,30 @@
           "structureId": "adductor_minimus_right",
           "nodes": [
             "(Adductor minimus).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adductor_pollicis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "adductor_pollicis_right",
+          "nodes": [
+            "Oblique head of adductor pollicis.r",
+            "Transverse head of adductor pollicis.r"
+          ]
+        },
+        "left": {
+          "structureId": "adductor_pollicis_left",
+          "nodes": [
+            "Oblique head of adductor pollicis.l",
+            "Transverse head of adductor pollicis.l"
           ]
         }
       }
@@ -4275,6 +4343,28 @@
       }
     },
     {
+      "conceptId": "flexor_digiti_minimi_of_hand",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_digiti_minimi_of_hand_right",
+          "nodes": [
+            "Flexor digiti minimi of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_digiti_minimi_of_hand_left",
+          "nodes": [
+            "Flexor digiti minimi of hand.l"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "flexor_digitorum_brevis",
       "kind": "muscle",
       "systems": [
@@ -4406,6 +4496,30 @@
           "structureId": "flexor_hallucis_longus_right",
           "nodes": [
             "Flexor hallucis longus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_pollicis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "flexor_pollicis_brevis_right",
+          "nodes": [
+            "Superficial head of flexor pollicis brevis.r",
+            "Deep head of flexor pollicis brevis.r"
+          ]
+        },
+        "left": {
+          "structureId": "flexor_pollicis_brevis_left",
+          "nodes": [
+            "Superficial head of flexor pollicis brevis.l",
+            "Deep head of flexor pollicis brevis.l"
           ]
         }
       }
@@ -9167,6 +9281,50 @@
           "structureId": "opponens_digiti_minimi_muscle_of_foot_right",
           "nodes": [
             "(Opponens digiti minimi muscle of foot).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "opponens_digiti_minimi_muscle_of_hand",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "opponens_digiti_minimi_muscle_of_hand_right",
+          "nodes": [
+            "Opponens digiti minimi muscle of hand.r"
+          ]
+        },
+        "left": {
+          "structureId": "opponens_digiti_minimi_muscle_of_hand_left",
+          "nodes": [
+            "Opponens digiti minimi muscle of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "opponens_pollicis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "right": {
+          "structureId": "opponens_pollicis_right",
+          "nodes": [
+            "Opponens pollicis muscle.r"
+          ]
+        },
+        "left": {
+          "structureId": "opponens_pollicis_left",
+          "nodes": [
+            "Opponens pollicis muscle.l"
           ]
         }
       }

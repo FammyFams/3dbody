@@ -4690,6 +4690,33 @@
       "parentId": "upper_limb_left",
       "members": [
         {
+          "value": "abductor_digiti_minimi_of_hand_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "abductor_pollicis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_pollicis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "capitate_bone_left",
           "sources": [
             {
@@ -4735,6 +4762,24 @@
           ]
         },
         {
+          "value": "flexor_digiti_minimi_of_hand_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_pollicis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "fourth_metacarpal_bone_left",
           "sources": [
             {
@@ -4776,6 +4821,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "opponens_digiti_minimi_muscle_of_hand_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "opponens_pollicis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
             }
           ]
         },
@@ -4934,6 +4997,33 @@
       "parentId": "upper_limb_right",
       "members": [
         {
+          "value": "abductor_digiti_minimi_of_hand_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "abductor_pollicis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_pollicis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "capitate_bone_right",
           "sources": [
             {
@@ -4979,6 +5069,24 @@
           ]
         },
         {
+          "value": "flexor_digiti_minimi_of_hand_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_pollicis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
           "value": "fourth_metacarpal_bone_right",
           "sources": [
             {
@@ -5020,6 +5128,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Brachial Plexus)"
+            }
+          ]
+        },
+        {
+          "value": "opponens_digiti_minimi_muscle_of_hand_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
+            }
+          ]
+        },
+        {
+          "value": "opponens_pollicis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs)"
             }
           ]
         },

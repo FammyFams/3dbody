@@ -2624,6 +2624,21 @@
     ],
     "hand_left": [
       {
+        "structureId": "abductor_digiti_minimi_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "abductor_pollicis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.753
+      },
+      {
+        "structureId": "adductor_pollicis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
         "structureId": "capitate_bone_left",
         "kind": "bone",
         "fractionInside": 0.8036
@@ -2674,6 +2689,11 @@
         "fractionInside": 1
       },
       {
+        "structureId": "flexor_digiti_minimi_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
         "structureId": "flexor_digitorum_profundus_left",
         "kind": "muscle",
         "fractionInside": 0.44
@@ -2682,6 +2702,11 @@
         "structureId": "flexor_digitorum_superficialis_left",
         "kind": "muscle",
         "fractionInside": 0.3775
+      },
+      {
+        "structureId": "flexor_pollicis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.9726
       },
       {
         "structureId": "flexor_pollicis_longus_left",
@@ -2700,6 +2725,16 @@
       },
       {
         "structureId": "lumbrical_muscles_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "opponens_digiti_minimi_muscle_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "opponens_pollicis_left",
         "kind": "muscle",
         "fractionInside": 1
       },
@@ -2786,6 +2821,21 @@
     ],
     "hand_right": [
       {
+        "structureId": "abductor_digiti_minimi_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "abductor_pollicis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.753
+      },
+      {
+        "structureId": "adductor_pollicis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
         "structureId": "capitate_bone_right",
         "kind": "bone",
         "fractionInside": 0.8036
@@ -2836,6 +2886,11 @@
         "fractionInside": 1
       },
       {
+        "structureId": "flexor_digiti_minimi_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
         "structureId": "flexor_digitorum_profundus_right",
         "kind": "muscle",
         "fractionInside": 0.44
@@ -2844,6 +2899,11 @@
         "structureId": "flexor_digitorum_superficialis_right",
         "kind": "muscle",
         "fractionInside": 0.3775
+      },
+      {
+        "structureId": "flexor_pollicis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.9726
       },
       {
         "structureId": "flexor_pollicis_longus_right",
@@ -2862,6 +2922,16 @@
       },
       {
         "structureId": "lumbrical_muscles_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "opponens_digiti_minimi_muscle_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "opponens_pollicis_right",
         "kind": "muscle",
         "fractionInside": 1
       },
@@ -6520,9 +6590,24 @@
     ],
     "wrist_left": [
       {
+        "structureId": "abductor_digiti_minimi_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 0.4233
+      },
+      {
+        "structureId": "abductor_pollicis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.6707
+      },
+      {
         "structureId": "abductor_pollicis_longus_left",
         "kind": "muscle",
         "fractionInside": 0.3617
+      },
+      {
+        "structureId": "adductor_pollicis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5242
       },
       {
         "structureId": "anterior_interosseous_nerve_left",
@@ -6615,6 +6700,11 @@
         "fractionInside": 0.2057
       },
       {
+        "structureId": "flexor_digiti_minimi_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 0.4607
+      },
+      {
         "structureId": "flexor_digitorum_profundus_left",
         "kind": "muscle",
         "fractionInside": 0.3047
@@ -6623,6 +6713,11 @@
         "structureId": "flexor_digitorum_superficialis_left",
         "kind": "muscle",
         "fractionInside": 0.2174
+      },
+      {
+        "structureId": "flexor_pollicis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.7239
       },
       {
         "structureId": "flexor_pollicis_longus_left",
@@ -6653,6 +6748,16 @@
         "structureId": "median_antebrachial_vein_left",
         "kind": "vein",
         "fractionInside": 0.2877
+      },
+      {
+        "structureId": "opponens_digiti_minimi_muscle_of_hand_left",
+        "kind": "muscle",
+        "fractionInside": 0.5547
+      },
+      {
+        "structureId": "opponens_pollicis_left",
+        "kind": "muscle",
+        "fractionInside": 0.7452
       },
       {
         "structureId": "palmar_interossei_left",
@@ -6752,9 +6857,24 @@
     ],
     "wrist_right": [
       {
+        "structureId": "abductor_digiti_minimi_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 0.4233
+      },
+      {
+        "structureId": "abductor_pollicis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.6707
+      },
+      {
         "structureId": "abductor_pollicis_longus_right",
         "kind": "muscle",
         "fractionInside": 0.3617
+      },
+      {
+        "structureId": "adductor_pollicis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5242
       },
       {
         "structureId": "anterior_interosseous_nerve_right",
@@ -6847,6 +6967,11 @@
         "fractionInside": 0.2057
       },
       {
+        "structureId": "flexor_digiti_minimi_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 0.4607
+      },
+      {
         "structureId": "flexor_digitorum_profundus_right",
         "kind": "muscle",
         "fractionInside": 0.3047
@@ -6855,6 +6980,11 @@
         "structureId": "flexor_digitorum_superficialis_right",
         "kind": "muscle",
         "fractionInside": 0.2174
+      },
+      {
+        "structureId": "flexor_pollicis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.7239
       },
       {
         "structureId": "flexor_pollicis_longus_right",
@@ -6885,6 +7015,16 @@
         "structureId": "median_antebrachial_vein_right",
         "kind": "vein",
         "fractionInside": 0.2877
+      },
+      {
+        "structureId": "opponens_digiti_minimi_muscle_of_hand_right",
+        "kind": "muscle",
+        "fractionInside": 0.5547
+      },
+      {
+        "structureId": "opponens_pollicis_right",
+        "kind": "muscle",
+        "fractionInside": 0.7452
       },
       {
         "structureId": "palmar_interossei_right",

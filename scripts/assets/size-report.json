@@ -10,12 +10,12 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "totals": {
-    "regionBundlesBytes": 23091372,
-    "regionBundlesMegabytes": 22.022,
+    "regionBundlesBytes": 23191020,
+    "regionBundlesMegabytes": 22.117,
     "overviewBytes": 1247584,
     "overviewMegabytes": 1.19,
-    "allModelsBytes": 24338956,
-    "allModelsMegabytes": 23.211,
+    "allModelsBytes": 24438604,
+    "allModelsMegabytes": 23.306,
     "byRegionGroup": {
       "abdomen": {
         "bytes": 2653308,
@@ -42,8 +42,8 @@
         "megabytes": 3.487
       },
       "upper_limb": {
-        "bytes": 2800212,
-        "megabytes": 2.67
+        "bytes": 2899860,
+        "megabytes": 2.766
       }
     }
   },
@@ -925,13 +925,13 @@
     },
     {
       "assetId": "upper_limb_left_muscular",
-      "path": "models/upper-limb-left-muscular.c5cd2672.glb",
-      "bytes": 682152,
-      "megabytes": 0.651,
-      "structureCount": 33,
-      "nodeCount": 42,
-      "trianglesBefore": 117852,
-      "trianglesAfter": 90272,
+      "path": "models/upper-limb-left-muscular.b0943cb3.glb",
+      "bytes": 731932,
+      "megabytes": 0.698,
+      "structureCount": 40,
+      "nodeCount": 51,
+      "trianglesBefore": 122746,
+      "trianglesAfter": 95166,
       "simplifiedNodeCount": 13,
       "maxBboxErrorMm": 0.2906
     },
@@ -985,13 +985,13 @@
     },
     {
       "assetId": "upper_limb_right_muscular",
-      "path": "models/upper-limb-right-muscular.8d88242c.glb",
-      "bytes": 682296,
-      "megabytes": 0.651,
-      "structureCount": 33,
-      "nodeCount": 42,
-      "trianglesBefore": 117852,
-      "trianglesAfter": 90260,
+      "path": "models/upper-limb-right-muscular.5597a5eb.glb",
+      "bytes": 732164,
+      "megabytes": 0.698,
+      "structureCount": 40,
+      "nodeCount": 51,
+      "trianglesBefore": 122746,
+      "trianglesAfter": 95154,
       "simplifiedNodeCount": 13,
       "maxBboxErrorMm": 0.2906
     },

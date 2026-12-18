@@ -158,6 +158,8 @@ export const VARIABLE_INNERVATION: Readonly<Record<Id, readonly Id[]>> = {
   extensor_digitorum_brevis: ['superficial_fibular_nerve'],
   fibularis_longus: ['deep_fibular_nerve', 'muscular_branches_of_deep_fibular_nerve'],
   flexor_hallucis_brevis: ['lateral_plantar_nerve'],
+  flexor_pollicis_brevis: ['ulnar_nerve', 'median_nerve'],
+  opponens_pollicis: ['ulnar_nerve'],
   pectoralis_minor: ['lateral_pectoral_nerve'],
   teres_major: ['thoracodorsal_nerve', 'axillary_nerve'],
   triceps_brachii: ['axillary_nerve'],

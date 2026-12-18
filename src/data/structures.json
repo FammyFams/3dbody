@@ -140,6 +140,72 @@
       }
     },
     {
+      "id": "abductor_digiti_minimi_of_hand_left",
+      "conceptId": "abductor_digiti_minimi_of_hand",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37397",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1368 (\"abductor digiti minimi of left hand\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor digiti minimi of hand.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1368 (FMA37397: \"abductor digiti minimi of left hand\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "abductor_digiti_minimi_of_hand_right",
+      "conceptId": "abductor_digiti_minimi_of_hand",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37396",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1367 (\"abductor digiti minimi of right hand\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor digiti minimi of hand.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1367 (FMA37396: \"abductor digiti minimi of right hand\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "abductor_hallucis_left",
       "conceptId": "abductor_hallucis",
       "side": "left",
@@ -203,6 +269,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abductor_pollicis_brevis_left",
+      "conceptId": "abductor_pollicis_brevis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37387",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1362 (\"left abductor pollicis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis brevis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1362 (FMA37387: \"left abductor pollicis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "abductor_pollicis_brevis_right",
+      "conceptId": "abductor_pollicis_brevis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37386",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1361 (\"right abductor pollicis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis brevis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1361 (FMA37386: \"right abductor pollicis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -673,6 +805,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "adductor_pollicis_left",
+      "conceptId": "adductor_pollicis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Oblique head of adductor pollicis.l, Transverse head of adductor pollicis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "adductor_pollicis_right",
+      "conceptId": "adductor_pollicis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Oblique head of adductor pollicis.r, Transverse head of adductor pollicis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9811,6 +9983,46 @@
       }
     },
     {
+      "id": "flexor_digiti_minimi_of_hand_left",
+      "conceptId": "flexor_digiti_minimi_of_hand",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digiti minimi of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "flexor_digiti_minimi_of_hand_right",
+      "conceptId": "flexor_digiti_minimi_of_hand",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digiti minimi of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "flexor_digitorum_brevis_left",
       "conceptId": "flexor_digitorum_brevis",
       "side": "left",
@@ -10178,6 +10390,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "flexor_pollicis_brevis_left",
+      "conceptId": "flexor_pollicis_brevis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37389",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1364 (\"left flexor pollicis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.l, Deep head of flexor pollicis brevis.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1364 (FMA37389: \"left flexor pollicis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "flexor_pollicis_brevis_right",
+      "conceptId": "flexor_pollicis_brevis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37388",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1363 (\"right flexor pollicis brevis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.r, Deep head of flexor pollicis brevis.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1363 (FMA37388: \"right flexor pollicis brevis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20762,6 +21040,112 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "opponens_digiti_minimi_muscle_of_hand_left",
+      "conceptId": "opponens_digiti_minimi_muscle_of_hand",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "opponens_digiti_minimi_muscle_of_hand_right",
+      "conceptId": "opponens_digiti_minimi_muscle_of_hand",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "opponens_pollicis_left",
+      "conceptId": "opponens_pollicis",
+      "side": "left",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37391",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1366 (\"left opponens pollicis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens pollicis muscle.l"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1366 (FMA37391: \"left opponens pollicis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "opponens_pollicis_right",
+      "conceptId": "opponens_pollicis",
+      "side": "right",
+      "systems": [
+        "muscular"
+      ],
+      "fma": {
+        "value": "FMA:37390",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1365 (\"right opponens pollicis\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens pollicis muscle.r"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 1365 (FMA37390: \"right opponens pollicis\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {

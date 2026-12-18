@@ -22321,6 +22321,42 @@
       }
     },
     {
+      "structureId": "abductor_digiti_minimi_of_hand_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__abductor_digiti_minimi_of_hand_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Abductor digiti minimi of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor digiti minimi of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "abductor_pollicis_brevis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__abductor_pollicis_brevis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Abductor pollicis brevis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis brevis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "abductor_pollicis_longus_left",
       "side": "left",
       "assetId": "upper_limb_left_muscular",
@@ -22330,6 +22366,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Abductor pollicis longus.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "adductor_pollicis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__adductor_pollicis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Oblique head of adductor pollicis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Oblique head of adductor pollicis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "adductor_pollicis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__adductor_pollicis_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Transverse head of adductor pollicis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Transverse head of adductor pollicis.l"
         }
       ],
       "verification": {
@@ -22735,6 +22807,24 @@
       }
     },
     {
+      "structureId": "flexor_digiti_minimi_of_hand_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_digiti_minimi_of_hand_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor digiti minimi of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digiti minimi of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "flexor_digitorum_profundus_left",
       "side": "left",
       "assetId": "upper_limb_left_muscular",
@@ -22789,6 +22879,42 @@
       }
     },
     {
+      "structureId": "flexor_pollicis_brevis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_pollicis_brevis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_pollicis_brevis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__flexor_pollicis_brevis_left__1",
+      "sourcePart": "MuscularSystem100.fbx: Deep head of flexor pollicis brevis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Deep head of flexor pollicis brevis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "flexor_pollicis_longus_left",
       "side": "left",
       "assetId": "upper_limb_left_muscular",
@@ -22834,6 +22960,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Lumbrical muscles of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "opponens_digiti_minimi_muscle_of_hand_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__opponens_digiti_minimi_muscle_of_hand_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "opponens_pollicis_left",
+      "side": "left",
+      "assetId": "upper_limb_left_muscular",
+      "nodeName": "s__opponens_pollicis_left__0",
+      "sourcePart": "MuscularSystem100.fbx: Opponens pollicis muscle.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens pollicis muscle.l"
         }
       ],
       "verification": {
@@ -24967,6 +25129,42 @@
       }
     },
     {
+      "structureId": "abductor_digiti_minimi_of_hand_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__abductor_digiti_minimi_of_hand_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Abductor digiti minimi of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor digiti minimi of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "abductor_pollicis_brevis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__abductor_pollicis_brevis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Abductor pollicis brevis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Abductor pollicis brevis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "abductor_pollicis_longus_right",
       "side": "right",
       "assetId": "upper_limb_right_muscular",
@@ -24976,6 +25174,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Abductor pollicis longus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "adductor_pollicis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__adductor_pollicis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Oblique head of adductor pollicis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Oblique head of adductor pollicis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "adductor_pollicis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__adductor_pollicis_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Transverse head of adductor pollicis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Transverse head of adductor pollicis.r"
         }
       ],
       "verification": {
@@ -25381,6 +25615,24 @@
       }
     },
     {
+      "structureId": "flexor_digiti_minimi_of_hand_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_digiti_minimi_of_hand_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Flexor digiti minimi of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Flexor digiti minimi of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "flexor_digitorum_profundus_right",
       "side": "right",
       "assetId": "upper_limb_right_muscular",
@@ -25435,6 +25687,42 @@
       }
     },
     {
+      "structureId": "flexor_pollicis_brevis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_pollicis_brevis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "flexor_pollicis_brevis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__flexor_pollicis_brevis_right__1",
+      "sourcePart": "MuscularSystem100.fbx: Deep head of flexor pollicis brevis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Deep head of flexor pollicis brevis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "flexor_pollicis_longus_right",
       "side": "right",
       "assetId": "upper_limb_right_muscular",
@@ -25480,6 +25768,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Lumbrical muscles of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "opponens_digiti_minimi_muscle_of_hand_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__opponens_digiti_minimi_muscle_of_hand_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "opponens_pollicis_right",
+      "side": "right",
+      "assetId": "upper_limb_right_muscular",
+      "nodeName": "s__opponens_pollicis_right__0",
+      "sourcePart": "MuscularSystem100.fbx: Opponens pollicis muscle.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "MuscularSystem100.fbx: Opponens pollicis muscle.r"
         }
       ],
       "verification": {

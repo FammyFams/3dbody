@@ -160,6 +160,39 @@
       }
     },
     {
+      "id": "abductor_digiti_minimi_of_hand",
+      "name": {
+        "value": "Abductor digiti minimi of hand",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Abductor digiti minimi of hand.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1358 (FMA37382: \"abductor digiti minimi of hand\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Abductor digiti minimi manus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2627 (TA2ID 2529)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "abductor_hallucis",
       "name": {
         "value": "Abductor hallucis",
@@ -253,6 +286,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "abductor_pollicis_brevis",
+      "name": {
+        "value": "Abductor pollicis brevis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Abductor pollicis brevis.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1355 (FMA37373: \"abductor pollicis brevis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Abductor brevis pollicis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2619 (TA2ID 2521)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-18"
       }
     },
@@ -890,6 +956,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "adductor_pollicis",
+      "name": {
+        "value": "Adductor pollicis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Oblique head of adductor pollicis.r, Transverse head of adductor pollicis.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2624 (TA2ID 2526: \"Adductor pollicis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Adductor pollicis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2624 (TA2ID 2526)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-18"
       }
     },
@@ -11532,6 +11631,39 @@
       }
     },
     {
+      "id": "flexor_digiti_minimi_of_hand",
+      "name": {
+        "value": "Flexor digiti minimi of hand",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Flexor digiti minimi of hand.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2628 (TA2ID 2530: \"Flexor digiti minimi of hand\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Flexor digiti minimi manus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2628 (TA2ID 2530)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "flexor_digitorum_brevis",
       "name": {
         "value": "Flexor digitorum brevis",
@@ -12091,6 +12223,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "flexor_pollicis_brevis",
+      "name": {
+        "value": "Flexor pollicis brevis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Superficial head of flexor pollicis brevis.r, Deep head of flexor pollicis brevis.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1356 (FMA37378: \"flexor pollicis brevis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Flexor brevis pollicis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2620 (TA2ID 2522)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-18"
       }
     },
@@ -23874,6 +24039,72 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "opponens_digiti_minimi_muscle_of_hand",
+      "name": {
+        "value": "Opponens digiti minimi muscle of hand",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Opponens digiti minimi muscle of hand.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2629 (TA2ID 2531: \"Opponens digiti minimi muscle of hand\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus opponens digiti minimi manus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2629 (TA2ID 2531)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "opponens_pollicis",
+      "name": {
+        "value": "Opponens pollicis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Opponens pollicis muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1357 (FMA37379: \"opponens pollicis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus opponens pollicis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2623 (TA2ID 2525)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-18"
       }
     },
