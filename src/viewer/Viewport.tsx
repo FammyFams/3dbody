@@ -731,7 +731,7 @@ function AtlasScene({
       <color attach="background" args={[palette.background]} />
       <hemisphereLight args={[palette.sky, palette.ground, 0.9]} />
       <directionalLight position={[4, 6, 5]} intensity={1.05} />
-      <directionalLight position={[-4, 3, -4]} intensity={0.4} />
+      <directionalLight position={[-4, 4, -5]} intensity={0.9} />
       <gridHelper args={[6, 12, palette.gridMajor, palette.gridMinor]} position={[0, 0, 0]} />
 
       {mountedCacheState.mountedEntries.map((entry) => (
