@@ -123,12 +123,30 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc10235925_reversed_palmaris_longus",
+      "title": "Reversed Palmaris Longus: A Rare Anatomical Phenomenon Discovered",
+      "author": "Ayman Behiery, Mohamad Bakir, Ahmad Dawalibi, Asem H Elhossiny",
+      "version": "Cureus 15 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10235925/",
+      "doi": "10.7759/cureus.38424",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "pmc10300909_deep_brachial_flap",
       "title": "The Use of the Deep Brachial Artery as the Recipient Artery for Free Perforator Flap Transfer: An Anatomic Study and Clinical Applications",
       "author": "Hidehiko Yoshimatsu, Ryo Karakawa, Yuma Fuse, Tomoyuki Yano, Satoru Muro, Keiichi Akita",
       "version": "Medicina 59 (2023)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10300909/",
       "doi": "10.3390/medicina59061087",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc10395408_anconeus_flap_2023",
+      "title": "“Safe dissection parameters of the anconeus rotational flap for soft tissue coverage at the elbow”",
+      "author": "Victor E Greco, Andrew Wroblewski, Alexander Kharlamov, Mark Carl Miller, Nathan Winek, Jon E Hammarstedt, Steven Regal",
+      "version": "Shoulder & Elbow 15 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395408/",
+      "doi": "10.1177/17585732221095492",
       "accessedOn": "2026-12-17"
     },
     {
@@ -195,6 +213,24 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc12147573_middle_collateral_artery",
+      "title": "The Medial Collateral Artery is Not Medial",
+      "author": "Casey N. Urban, Daniel A. Osei, Scott W. Wolfe",
+      "version": "Journal of Hand Surgery Global Online 7 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12147573/",
+      "doi": "10.1016/j.jhsg.2025.02.005",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc12213023_palmaris_longus_graft",
+      "title": "Vascularized Palmaris Longus Tendon Graft in Delayed Tendon Injuries of Hand",
+      "author": "Yog Raj Handoo",
+      "version": "Indian Journal of Plastic Surgery 58 (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12213023/",
+      "doi": "10.1055/s-0044-1792128",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "pmc12310064_ulnar_artery_review",
       "title": "Clinical implications of a superficial ulnar artery: A case report and literature review",
       "author": "Khalid Khalil, Steven Labib, Aswin Appukuttan",
@@ -237,6 +273,24 @@
       "version": "Case Reports in Plastic Surgery & Hand Surgery 12 (2025)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12509288/",
       "doi": "10.1080/23320885.2025.2572842",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc13234908_extensor_indicis_2026",
+      "title": "Anomalous Extensor Indicis With an Intermediate Tendon: Surgical and Functional Considerations",
+      "author": "Nidhi Sunhare, Padamjeet Panchal",
+      "version": "Cureus 18 (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234908/",
+      "doi": "10.7759/cureus.110229",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc13255971_apl_epb_2026",
+      "title": "A Case of Bilateral Interconnected Abductor Pollicis Longus Accessory Tendon and Abductor Pollicis Brevis Accessory Head, With Absent Extensor Pollicis Brevis",
+      "author": "Brittney L Tatchell, Sarah E McConnell",
+      "version": "Cureus 18 (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13255971/",
+      "doi": "10.7759/cureus.108719",
       "accessedOn": "2026-12-17"
     },
     {
@@ -309,6 +363,15 @@
       "version": "PLoS ONE 14 (2019)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328140/",
       "doi": "10.1371/journal.pone.0210464",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc7808791_extensor_indicis_2020",
+      "title": "Ultrasonographic Analysis of Optimal Needle Placement for Extensor Indicis",
+      "author": "Jin Young Kim, Hyun Seok, Sang-Hyun Kim, Yoon-Hee Choi, Jun Young Ahn, Seung Yeol Lee",
+      "version": "Annals of Rehabilitation Medicine 44 (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808791/",
+      "doi": "10.5535/arm.20035",
       "accessedOn": "2026-12-17"
     },
     {
@@ -399,6 +462,15 @@
       "version": "Jornal Vascular Brasileiro 22 (2023)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968513/",
       "doi": "10.1590/1677-5449.202101512",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc9995099_vascularized_fds_2023",
+      "title": "Reconstruction of the Flexor Pollicis Longus Tendon with Vascularized Tendon with Ulnar Artery Preservation",
+      "author": "Pedro C. Cavadas, Beatriz Padial",
+      "version": "Plastic and Reconstructive Surgery Global Open 11 (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9995099/",
+      "doi": "10.1097/GOX.0000000000004853",
       "accessedOn": "2026-12-17"
     },
     {
@@ -680,6 +752,51 @@
       "doi": "10.7759/cureus.10224"
     },
     {
+      "id": "pubmed_12457361_fcr_radial_flap",
+      "title": "The distally based radial artery/flexor carpi radialis muscle flap for dorsal hand reconstruction: a clinical and cadaver study",
+      "author": "Alexandrina S Saulis; Samir S Sukkar; Gregory A Dumanian",
+      "version": "J Hand Surg Am 27(6) (2002), 1081-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12457361/",
+      "doi": "10.1053/jhsu.2002.35869",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pubmed_1946753_forearm_muscles_vascular",
+      "title": "Vascular anatomy of the forearm muscles: a study of 50 dissections",
+      "author": "M P Revol; L Lantieri; S Loy; H Guérin-Surville",
+      "version": "Plast Reconstr Surg 88(6) (1991), 1026-33",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1946753/",
+      "doi": "10.1097/00006534-199112000-00012",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pubmed_26142883_fds_synovial_flap",
+      "title": "Arterial vascularization of the flexor digitorum superficialis synovial flap. An anatomical study",
+      "author": "P Pelissier; J-M Alet; A Morchikh; H Choughri; V Casoli",
+      "version": "Chir Main 34(4) (2015), 193-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26142883/",
+      "doi": "10.1016/j.main.2015.04.004",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pubmed_31173896_edm_flap_2019",
+      "title": "Extensor digiti minimi muscular flap: From a clinical case to an anatomical study",
+      "author": "M Abellan Lopez; M Cegarra-Escolano; P Faglin; R Legré",
+      "version": "Hand Surg Rehabil 38(4) (2019), 268-272",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31173896/",
+      "doi": "10.1016/j.hansur.2019.05.005",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pubmed_32042238_fpl_blood_supply",
+      "title": "An anatomical study of flexor pollicis longus blood supply with specific reference to volar locking plate surgery",
+      "author": "Yuki Kikuchi; Kotaro Sato; Minoru Doita",
+      "version": "J Orthop 20 (2020), 119-121",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32042238/",
+      "doi": "10.1016/j.jor.2020.01.022",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "rosskopf_hand_tendons_2021",
       "title": "Sonography of tendon pathology in the hand and wrist",
       "author": "Andrea B Rosskopf; Carlo Martinoli; Luca M Sconfienza; Salvatore Gitto; Mihra S Taljanovic; Riccardo Picasso; Andrea Klauser",
@@ -706,6 +823,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_brachial_artery",
+      "title": "Anatomy, Shoulder and Upper Limb, Brachial Artery",
+      "author": "Thomas N. Epperson; Matthew A. Varacallo",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537145/",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "statpearls_deltoid_muscle",
       "title": "Anatomy, Shoulder and Upper Limb, Deltoid Muscle",
       "author": "Adel Elzanie; Matthew A. Varacallo",
@@ -722,11 +847,27 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_forearm_arteries",
+      "title": "Anatomy, Shoulder and Upper Limb, Forearm Arteries",
+      "author": "David R. Berezovsky; Bruno Bordoni",
+      "version": "Updated 2023-07-31",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545155/",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "statpearls_forearm_compartments",
       "title": "Anatomy, Shoulder and Upper Limb, Forearm Compartments",
       "author": "Zayed L. Fazal; Ayesha M. Hafeez; Margaret A. Sinkler; Abdul Arain",
       "version": "Updated 2023-07-31",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539784/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_forearm_extensor_carpi_ulnaris_muscle",
+      "title": "Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Ulnaris Muscle",
+      "author": "Ethan Sawyer; Hussain Sajjad; Prasanna Tadi",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539760/",
       "accessedOn": "2026-12-17"
     },
     {
@@ -762,6 +903,22 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_hand_extensor_pollicis_longus_muscle",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Extensor Pollicis Longus Muscle",
+      "author": "Irfan A. Khan; Marjorie V. Launico",
+      "version": "Updated 2026-05-13",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544294/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_flexor_digitorum_profundus_muscle",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle",
+      "author": "Brandon E. Lung; Bracken Burns",
+      "version": "Updated 2023-11-13",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526046/",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "statpearls_hand_flexor_digitorum_superficialis_muscle",
       "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Superficialis Muscle",
       "author": "Lauren Okafor; Matthew A. Varacallo",
@@ -778,6 +935,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_hand_long_flexor_tendons",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Long Flexor Tendons and Sheaths",
+      "author": "John D. Nguyen; Hieu Duong",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546607/",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "statpearls_hand_palmaris_tendon",
       "title": "Anatomy, Shoulder and Upper Limb, Hand Palmaris Tendon",
       "author": "David W. Cooper; Bracken Burns",
@@ -786,11 +951,43 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_profunda_brachii_artery",
+      "title": "Anatomy, Shoulder and Upper Limb, Profunda Brachii Artery",
+      "author": "Grant Breeland; Hind A. Alshuqayfi",
+      "version": "Updated 2023-11-05",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542225/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_pronator_teres",
+      "title": "Anatomy, Shoulder and Upper Limb, Pronator Teres",
+      "author": "Dylan Luxenburg; Michael G. Rizzo",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK580564/",
+      "accessedOn": "2026-12-17"
+    },
+    {
       "id": "statpearls_scapula",
       "title": "Anatomy, Thorax, Scapula",
       "author": "Mohammed A. Miniato; Andrew Mudreac; Judith Borger",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538319/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_scapulohumeral_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Scapulohumeral Muscles",
+      "author": "Jonathan G. Wu; Bruno Bordoni",
+      "version": "Updated 2023-05-19",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546633/",
+      "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_ulnar_artery",
+      "title": "Anatomy, Shoulder and Upper Limb, Ulnar Artery",
+      "author": "Erik Marques; Bruno Bordoni",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546619/",
       "accessedOn": "2026-12-17"
     },
     {

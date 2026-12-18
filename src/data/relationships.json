@@ -7705,6 +7705,119 @@
       }
     },
     {
+      "id": "supplies_anterior_interosseous_artery_left_to_abductor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_left",
+      "to": "abductor_pollicis_longus_left",
+      "note": "distal muscular supply",
+      "sources": [
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_left_to_extensor_pollicis_brevis_left",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_left",
+      "to": "extensor_pollicis_brevis_left",
+      "note": "distal supply",
+      "sources": [
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_left_to_extensor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_left",
+      "to": "extensor_pollicis_longus_left",
+      "note": "muscle belly and proximal tendon via muscular and posterior branches",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_extensor_pollicis_longus_muscle",
+          "locator": "Introduction, paragraph 1 & Blood Supply and Lymphatics, paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_left_to_flexor_digitorum_profundus_left",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_left",
+      "to": "flexor_digitorum_profundus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_flexor_digitorum_profundus_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Anterior Interosseous Artery) & Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_left_to_flexor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_left",
+      "to": "flexor_pollicis_longus_left",
+      "note": "muscular feeder averaging 4.0 branches in cadaveric dissection",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_flexor_pollicis_longus_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Anterior Interosseous Artery) & Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_flexor_digitorum_profundus_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pubmed_32042238_fpl_blood_supply",
+          "locator": "Abstract"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_anterior_interosseous_artery_left_to_pronator_quadratus_left",
       "type": "supplies",
       "from": "anterior_interosseous_artery_left",
@@ -7714,6 +7827,119 @@
         {
           "sourceId": "pmc8012782_pronator_quadratus_aia",
           "locator": "Abstract, Results, & Discussion, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_right_to_abductor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_right",
+      "to": "abductor_pollicis_longus_right",
+      "note": "distal muscular supply",
+      "sources": [
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_right_to_extensor_pollicis_brevis_right",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_right",
+      "to": "extensor_pollicis_brevis_right",
+      "note": "distal supply",
+      "sources": [
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_right_to_extensor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_right",
+      "to": "extensor_pollicis_longus_right",
+      "note": "muscle belly and proximal tendon via muscular and posterior branches",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_extensor_pollicis_longus_muscle",
+          "locator": "Introduction, paragraph 1 & Blood Supply and Lymphatics, paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_right_to_flexor_digitorum_profundus_right",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_right",
+      "to": "flexor_digitorum_profundus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_flexor_digitorum_profundus_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Anterior Interosseous Artery) & Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interosseous_artery_right_to_flexor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "anterior_interosseous_artery_right",
+      "to": "flexor_pollicis_longus_right",
+      "note": "muscular feeder averaging 4.0 branches in cadaveric dissection",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_flexor_pollicis_longus_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Anterior Interosseous Artery) & Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_flexor_digitorum_profundus_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pubmed_32042238_fpl_blood_supply",
+          "locator": "Abstract"
         }
       ],
       "verification": {
@@ -7821,6 +8047,27 @@
       }
     },
     {
+      "id": "supplies_brachial_artery_left_to_coracobrachialis_left",
+      "type": "supplies",
+      "from": "brachial_artery_left",
+      "to": "coracobrachialis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_artery",
+          "locator": "Introduction, paragraph 2 & Muscles (Brachial artery)"
+        },
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Blood Supply and Lymphatics (Coracobrachialis)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_brachial_artery_right_to_biceps_brachii_right",
       "type": "supplies",
       "from": "brachial_artery_right",
@@ -7856,6 +8103,65 @@
         {
           "sourceId": "pmc10514101_brachial_artery_review",
           "locator": "Superficial brachial artery (muscular branches)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_brachial_artery_right_to_coracobrachialis_right",
+      "type": "supplies",
+      "from": "brachial_artery_right",
+      "to": "coracobrachialis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_artery",
+          "locator": "Introduction, paragraph 2 & Muscles (Brachial artery)"
+        },
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Blood Supply and Lymphatics (Coracobrachialis)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_deep_brachial_artery_left_to_anconeus_left",
+      "type": "supplies",
+      "from": "deep_brachial_artery_left",
+      "to": "anconeus_left",
+      "note": "via middle collateral and posterior radial collateral branches (latter found in 3 of 8 cadaveric arms)",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_artery",
+          "locator": "Muscles (Profunda brachii artery)"
+        },
+        {
+          "sourceId": "statpearls_profunda_brachii_artery",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "pmc12147573_middle_collateral_artery",
+          "locator": "Body, paragraphs 1–3 & Results (Cadaveric dissections and computed tomography)"
+        },
+        {
+          "sourceId": "pmc10395408_anconeus_flap_2023",
+          "locator": "Abstract (Background & Results)"
+        },
+        {
+          "sourceId": "pmc5621817_anconeus_blood_supply",
+          "locator": "Operative technique & Discussion, paragraph 1"
+        },
+        {
+          "sourceId": "pmc10514101_brachial_artery_review",
+          "locator": "Branches of the BA (middle and radial collateral origins)"
         }
       ],
       "verification": {
@@ -7901,6 +8207,44 @@
       }
     },
     {
+      "id": "supplies_deep_brachial_artery_right_to_anconeus_right",
+      "type": "supplies",
+      "from": "deep_brachial_artery_right",
+      "to": "anconeus_right",
+      "note": "via middle collateral and posterior radial collateral branches (latter found in 3 of 8 cadaveric arms)",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_artery",
+          "locator": "Muscles (Profunda brachii artery)"
+        },
+        {
+          "sourceId": "statpearls_profunda_brachii_artery",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "pmc12147573_middle_collateral_artery",
+          "locator": "Body, paragraphs 1–3 & Results (Cadaveric dissections and computed tomography)"
+        },
+        {
+          "sourceId": "pmc10395408_anconeus_flap_2023",
+          "locator": "Abstract (Background & Results)"
+        },
+        {
+          "sourceId": "pmc5621817_anconeus_blood_supply",
+          "locator": "Operative technique & Discussion, paragraph 1"
+        },
+        {
+          "sourceId": "pmc10514101_brachial_artery_review",
+          "locator": "Branches of the BA (middle and radial collateral origins)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_deep_brachial_artery_right_to_deltoid_right",
       "type": "supplies",
       "from": "deep_brachial_artery_right",
@@ -7937,6 +8281,388 @@
       }
     },
     {
+      "id": "supplies_posterior_interosseous_artery_left_to_abductor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "abductor_pollicis_longus_left",
+      "note": "proximal muscular supply",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Posterior Interosseous Artery) & Muscles"
+        },
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 1 & Case presentation (Findings)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_left_to_extensor_carpi_ulnaris_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "extensor_carpi_ulnaris_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "statpearls_forearm_extensor_carpi_ulnaris_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_left_to_extensor_digiti_minimi_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "extensor_digiti_minimi_left",
+      "note": "multiple segmental muscular branches (5 cadaveric limbs)",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "pubmed_31173896_edm_flap_2019",
+          "locator": "Abstract (5 cadaver limbs)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_left_to_extensor_digitorum_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "extensor_digitorum_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_left_to_extensor_indicis_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "extensor_indicis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "pmc7808791_extensor_indicis_2020",
+          "locator": "Introduction, paragraph 1"
+        },
+        {
+          "sourceId": "pmc13234908_extensor_indicis_2026",
+          "locator": "Introduction, paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_left_to_extensor_pollicis_brevis_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "extensor_pollicis_brevis_left",
+      "note": "proximal supply",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_left_to_extensor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_left",
+      "to": "extensor_pollicis_longus_left",
+      "note": "forearm supply plus anastomotic contribution to proximal tendon via dorsal carpal arch",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "statpearls_hand_extensor_pollicis_longus_muscle",
+          "locator": "Introduction, paragraph 1 & Blood Supply and Lymphatics, paragraph 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_abductor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "abductor_pollicis_longus_right",
+      "note": "proximal muscular supply",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Posterior Interosseous Artery) & Muscles"
+        },
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 1 & Case presentation (Findings)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_extensor_carpi_ulnaris_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "extensor_carpi_ulnaris_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "statpearls_forearm_extensor_carpi_ulnaris_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_extensor_digiti_minimi_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "extensor_digiti_minimi_right",
+      "note": "multiple segmental muscular branches (5 cadaveric limbs)",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "pubmed_31173896_edm_flap_2019",
+          "locator": "Abstract (5 cadaver limbs)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_extensor_digitorum_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "extensor_digitorum_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_extensor_indicis_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "extensor_indicis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "pmc7808791_extensor_indicis_2020",
+          "locator": "Introduction, paragraph 1"
+        },
+        {
+          "sourceId": "pmc13234908_extensor_indicis_2026",
+          "locator": "Introduction, paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_extensor_pollicis_brevis_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "extensor_pollicis_brevis_right",
+      "note": "proximal supply",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "pmc13255971_apl_epb_2026",
+          "locator": "Introduction, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_posterior_interosseous_artery_right_to_extensor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "posterior_interosseous_artery_right",
+      "to": "extensor_pollicis_longus_right",
+      "note": "forearm supply plus anastomotic contribution to proximal tendon via dorsal carpal arch",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Posterior Interosseous Artery)"
+        },
+        {
+          "sourceId": "statpearls_hand_extensor_pollicis_longus_muscle",
+          "locator": "Introduction, paragraph 1 & Blood Supply and Lymphatics, paragraph 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_left_to_extensor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "radial_artery_left",
+      "to": "extensor_pollicis_longus_left",
+      "note": "direct supply to distal tendon over first metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_extensor_pollicis_longus_muscle",
+          "locator": "Introduction, paragraph 1 & Blood Supply and Lymphatics, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_left_to_flexor_carpi_radialis_left",
+      "type": "supplies",
+      "from": "radial_artery_left",
+      "to": "flexor_carpi_radialis_left",
+      "note": "multiple transverse branches feeding middle and distal segments",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Radial Artery)"
+        },
+        {
+          "sourceId": "pubmed_1946753_forearm_muscles_vascular",
+          "locator": "Abstract (50 cadaver upper extremities)"
+        },
+        {
+          "sourceId": "pubmed_12457361_fcr_radial_flap",
+          "locator": "Abstract (6 cadaver forearm dissections)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_left_to_flexor_digitorum_superficialis_left",
+      "type": "supplies",
+      "from": "radial_artery_left",
+      "to": "flexor_digitorum_superficialis_left",
+      "note": "additional forearm contribution",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Radial Artery)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_left_to_flexor_pollicis_longus_left",
+      "type": "supplies",
+      "from": "radial_artery_left",
+      "to": "flexor_pollicis_longus_left",
+      "note": "muscular feeder averaging 2.0 branches in cadaveric dissection",
+      "sources": [
+        {
+          "sourceId": "pubmed_32042238_fpl_blood_supply",
+          "locator": "Abstract"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_radial_artery_left_to_pronator_quadratus_left",
       "type": "supplies",
       "from": "radial_artery_left",
@@ -7946,6 +8672,86 @@
         {
           "sourceId": "pmc8012782_pronator_quadratus_aia",
           "locator": "Abstract, Results, & Discussion, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_right_to_extensor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "radial_artery_right",
+      "to": "extensor_pollicis_longus_right",
+      "note": "direct supply to distal tendon over first metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_extensor_pollicis_longus_muscle",
+          "locator": "Introduction, paragraph 1 & Blood Supply and Lymphatics, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_right_to_flexor_carpi_radialis_right",
+      "type": "supplies",
+      "from": "radial_artery_right",
+      "to": "flexor_carpi_radialis_right",
+      "note": "multiple transverse branches feeding middle and distal segments",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Radial Artery)"
+        },
+        {
+          "sourceId": "pubmed_1946753_forearm_muscles_vascular",
+          "locator": "Abstract (50 cadaver upper extremities)"
+        },
+        {
+          "sourceId": "pubmed_12457361_fcr_radial_flap",
+          "locator": "Abstract (6 cadaver forearm dissections)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_right_to_flexor_digitorum_superficialis_right",
+      "type": "supplies",
+      "from": "radial_artery_right",
+      "to": "flexor_digitorum_superficialis_right",
+      "note": "additional forearm contribution",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Radial Artery)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_radial_artery_right_to_flexor_pollicis_longus_right",
+      "type": "supplies",
+      "from": "radial_artery_right",
+      "to": "flexor_pollicis_longus_right",
+      "note": "muscular feeder averaging 2.0 branches in cadaveric dissection",
+      "sources": [
+        {
+          "sourceId": "pubmed_32042238_fpl_blood_supply",
+          "locator": "Abstract"
         }
       ],
       "verification": {
@@ -8151,6 +8957,48 @@
       }
     },
     {
+      "id": "supplies_ulnar_artery_left_to_extensor_carpi_ulnaris_left",
+      "type": "supplies",
+      "from": "ulnar_artery_left",
+      "to": "extensor_carpi_ulnaris_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_forearm_extensor_carpi_ulnaris_muscle",
+          "locator": "Introduction, paragraph 2 & Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_left_to_flexor_carpi_radialis_left",
+      "type": "supplies",
+      "from": "ulnar_artery_left",
+      "to": "flexor_carpi_radialis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_ulnar_artery_left_to_flexor_carpi_ulnaris_left",
       "type": "supplies",
       "from": "ulnar_artery_left",
@@ -8160,6 +9008,99 @@
         {
           "sourceId": "pmc4220581_fcu_blood_supply",
           "locator": "Case 1 & Discussion, paragraph 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_left_to_flexor_digitorum_profundus_left",
+      "type": "supplies",
+      "from": "ulnar_artery_left",
+      "to": "flexor_digitorum_profundus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Ulnar Artery)"
+        },
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_left_to_flexor_digitorum_superficialis_left",
+      "type": "supplies",
+      "from": "ulnar_artery_left",
+      "to": "flexor_digitorum_superficialis_left",
+      "note": "primary muscular supply plus consistent distal pedicle to tendon synovial sheath",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_flexor_digitorum_superficialis_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Ulnar Artery)"
+        },
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc9995099_vascularized_fds_2023",
+          "locator": "Abstract (Methods), Introduction, & Surgical Technique"
+        },
+        {
+          "sourceId": "pubmed_26142883_fds_synovial_flap",
+          "locator": "Abstract (24 fresh upper limbs)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_left_to_palmaris_longus_left",
+      "type": "supplies",
+      "from": "ulnar_artery_left",
+      "to": "palmaris_longus_left",
+      "note": "primary supply via multiple small muscular pedicles",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_palmaris_tendon",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc12213023_palmaris_longus_graft",
+          "locator": "Introduction, paragraph 2 & Technique, paragraph 1"
+        },
+        {
+          "sourceId": "pmc10235925_reversed_palmaris_longus",
+          "locator": "Introduction, paragraph 2"
         }
       ],
       "verification": {
@@ -8187,6 +9128,48 @@
       }
     },
     {
+      "id": "supplies_ulnar_artery_right_to_extensor_carpi_ulnaris_right",
+      "type": "supplies",
+      "from": "ulnar_artery_right",
+      "to": "extensor_carpi_ulnaris_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_forearm_extensor_carpi_ulnaris_muscle",
+          "locator": "Introduction, paragraph 2 & Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_right_to_flexor_carpi_radialis_right",
+      "type": "supplies",
+      "from": "ulnar_artery_right",
+      "to": "flexor_carpi_radialis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_ulnar_artery_right_to_flexor_carpi_ulnaris_right",
       "type": "supplies",
       "from": "ulnar_artery_right",
@@ -8205,6 +9188,99 @@
       }
     },
     {
+      "id": "supplies_ulnar_artery_right_to_flexor_digitorum_profundus_right",
+      "type": "supplies",
+      "from": "ulnar_artery_right",
+      "to": "flexor_digitorum_profundus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Ulnar Artery)"
+        },
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_right_to_flexor_digitorum_superficialis_right",
+      "type": "supplies",
+      "from": "ulnar_artery_right",
+      "to": "flexor_digitorum_superficialis_right",
+      "note": "primary muscular supply plus consistent distal pedicle to tendon synovial sheath",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_flexor_digitorum_superficialis_muscle",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Muscles (Ulnar Artery)"
+        },
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc9995099_vascularized_fds_2023",
+          "locator": "Abstract (Methods), Introduction, & Surgical Technique"
+        },
+        {
+          "sourceId": "pubmed_26142883_fds_synovial_flap",
+          "locator": "Abstract (24 fresh upper limbs)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_artery_right_to_palmaris_longus_right",
+      "type": "supplies",
+      "from": "ulnar_artery_right",
+      "to": "palmaris_longus_right",
+      "note": "primary supply via multiple small muscular pedicles",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_palmaris_tendon",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_ulnar_artery",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_long_flexor_tendons",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc12213023_palmaris_longus_graft",
+          "locator": "Introduction, paragraph 2 & Technique, paragraph 1"
+        },
+        {
+          "sourceId": "pmc10235925_reversed_palmaris_longus",
+          "locator": "Introduction, paragraph 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "supplies_ulnar_artery_right_to_pronator_quadratus_right",
       "type": "supplies",
       "from": "ulnar_artery_right",
@@ -8214,6 +9290,130 @@
         {
           "sourceId": "pmc8012782_pronator_quadratus_aia",
           "locator": "Abstract, Results, & Discussion, paragraph 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_recurrent_artery_left_to_flexor_carpi_radialis_left",
+      "type": "supplies",
+      "from": "ulnar_recurrent_artery_left",
+      "to": "flexor_carpi_radialis_left",
+      "note": "variable dominant pedicle via anterior ulnar recurrent or ulnar recurrent trunk (50 cadaveric limbs)",
+      "sources": [
+        {
+          "sourceId": "pubmed_1946753_forearm_muscles_vascular",
+          "locator": "Abstract (50 cadaver upper extremities)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_recurrent_artery_left_to_palmaris_longus_left",
+      "type": "supplies",
+      "from": "ulnar_recurrent_artery_left",
+      "to": "palmaris_longus_left",
+      "note": "via posterior ulnar recurrent branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Posterior Ulnar Recurrent Artery) & Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_recurrent_artery_left_to_pronator_teres_left",
+      "type": "supplies",
+      "from": "ulnar_recurrent_artery_left",
+      "to": "pronator_teres_left",
+      "note": "via anterior ulnar recurrent branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_muscles",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Anterior Ulnar Recurrent Artery) & Muscles"
+        },
+        {
+          "sourceId": "statpearls_pronator_teres",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_recurrent_artery_right_to_flexor_carpi_radialis_right",
+      "type": "supplies",
+      "from": "ulnar_recurrent_artery_right",
+      "to": "flexor_carpi_radialis_right",
+      "note": "variable dominant pedicle via anterior ulnar recurrent or ulnar recurrent trunk (50 cadaveric limbs)",
+      "sources": [
+        {
+          "sourceId": "pubmed_1946753_forearm_muscles_vascular",
+          "locator": "Abstract (50 cadaver upper extremities)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_recurrent_artery_right_to_palmaris_longus_right",
+      "type": "supplies",
+      "from": "ulnar_recurrent_artery_right",
+      "to": "palmaris_longus_right",
+      "note": "via posterior ulnar recurrent branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Posterior Ulnar Recurrent Artery) & Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_ulnar_recurrent_artery_right_to_pronator_teres_right",
+      "type": "supplies",
+      "from": "ulnar_recurrent_artery_right",
+      "to": "pronator_teres_right",
+      "note": "via anterior ulnar recurrent branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_muscles",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Structure and Function (Anterior Ulnar Recurrent Artery) & Muscles"
+        },
+        {
+          "sourceId": "statpearls_pronator_teres",
+          "locator": "Blood Supply and Lymphatics"
         }
       ],
       "verification": {
