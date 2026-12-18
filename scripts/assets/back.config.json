@@ -6,7 +6,7 @@
     "right",
     "midline"
   ],
-  "proxies": "none",
+  "proxies": "back",
   "sourceRelease": {
     "repo": "Z-Anatomy/Unity-app_Z-Anatomy",
     "branch": "PC-Version",

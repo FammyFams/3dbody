@@ -245,4 +245,17 @@ test.describe('3D Body WebGL viewer, labels, picking, and visibility tools', () 
     await page.screenshot({ path: `test-results/${isMobile ? 'mobile' : 'desktop'}-labels.png` });
     tracker.assertClean();
   });
+
+  test('Pick region selects the thorax when the chest is clicked', async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Desktop toolbar');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+
+    await page.getByRole('button', { name: 'Pick region' }).click();
+    const box = (await page.locator('#main-content').boundingBox())!;
+    await page.mouse.click(box.x + box.width / 2, box.y + box.height * 0.33);
+    await expect(page).toHaveURL(/region=thorax/);
+    tracker.assertClean();
+  });
 });

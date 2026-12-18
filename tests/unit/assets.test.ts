@@ -13,6 +13,7 @@ import {
   type DecodedAssetInventory,
   type DecodedMeshNode,
   type GeometryInventory,
+  type RegionProxy,
 } from '@/lib/anatomy/index';
 import {
   ALLOWED_SIDES,
@@ -205,7 +206,36 @@ describe('3D model assets and mesh bindings verification', () => {
 });
 
 describe('region click zones (src/data/region-proxies.json)', () => {
-  const zones = new Map(regionProxiesJson.regionProxies.map((p) => [p.regionId, p]));
+  const all = regionProxiesJson.regionProxies as unknown as readonly RegionProxy[];
+  const zones = new Map(all.flatMap((p) => (p.kind === 'capsule' ? [[p.regionId, p] as const] : [])));
+  const ellipsoids = new Map(all.flatMap((p) => (p.kind === 'ellipsoid' ? [[p.regionId, p] as const] : [])));
+
+  it('gives every region a zone except the groups that only hold other regions', () => {
+    const groups = ['head_and_neck', 'lower_limb_left', 'lower_limb_right', 'trunk', 'upper_limb_left', 'upper_limb_right'];
+    const withZone = new Set(all.map((p) => p.regionId));
+    expect(regionsJson.regions.map((r) => r.id).filter((id) => !withZone.has(id)).sort()).toEqual(groups);
+  });
+
+  it('picks the head and trunk regions a viewer would expect from the front and from behind', () => {
+    expect([...ellipsoids.keys()].sort()).toEqual(['abdomen', 'back', 'head', 'pelvis', 'thorax']);
+    /** Nearest zone along a straight line through (x, y), looking from +z (front) or -z (behind). */
+    const pick = (x: number, y: number, from: 1 | -1) => {
+      let best: { id: string; depth: number } | undefined;
+      for (const { regionId, center, radii } of ellipsoids.values()) {
+        const rest = 1 - ((x - center[0]) / radii[0]) ** 2 - ((y - center[1]) / radii[1]) ** 2;
+        if (rest < 0) continue;
+        const depth = from * center[2] + radii[2] * Math.sqrt(rest);
+        if (!best || depth > best.depth) best = { id: regionId, depth };
+      }
+      return best?.id;
+    };
+    const front = [['head', 1.6], ['thorax', 1.4], ['thorax', 1.25], ['abdomen', 1.06], ['pelvis', 0.88]] as const;
+    for (const [id, y] of front) expect(pick(0, y, 1), `front at height ${y}`).toBe(id);
+    for (const x of [-0.1, 0.1]) expect(pick(x, 1.25, 1)).toBe('thorax');
+    for (const y of [1.4, 1.2, 1.02]) expect(pick(0.05, y, -1), `behind at height ${y}`).toBe('back');
+    expect(pick(0, 1.6, -1)).toBe('head');
+    expect(pick(0, 0.86, -1)).toBe('pelvis');
+  });
 
   it('covers every limb region on both sides, on the correct side, as mirror images', () => {
     for (const region of ['shoulder', 'upper_arm', 'elbow', 'forearm', 'wrist', 'hand', 'hip', 'thigh', 'knee', 'leg', 'ankle', 'foot']) {
@@ -286,12 +316,12 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
 
     expect(ALLOWED_SIDES).toEqual(['left', 'right', 'midline', 'unpaired']);
     expect(plan.configs.map((c) => [c.regionGroup, c.filePrefix, c.proxies])).toEqual([
-      ['abdomen', 'abdomen', 'none'],
-      ['back', 'back', 'none'],
+      ['abdomen', 'abdomen', 'abdomen'],
+      ['back', 'back', 'back'],
       ['head_neck', 'head-neck', 'head_neck'],
       ['lower_limb', 'lower-limb', 'lower_limb'],
-      ['pelvis', 'pelvis', 'none'],
-      ['thorax', 'thorax', 'none'],
+      ['pelvis', 'pelvis', 'pelvis'],
+      ['thorax', 'thorax', 'thorax'],
       ['upper_limb', 'upper-limb', 'upper_limb'],
     ]);
     const systems = ['arterial', 'muscular', 'nervous', 'skeletal', 'venous'];
@@ -496,7 +526,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
               regionGroup: 'lower_limb',
               filePrefix: 'lower-limb',
               sides: ['left'],
-              proxies: 'thorax',
+              proxies: 'not_a_mode',
               sourceRelease: baseRelease,
               structures: [makeStructure()],
             },
@@ -504,7 +534,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
         ],
         validSystemIds,
       ),
-    ).toThrow(/invalid proxies "thorax"/);
+    ).toThrow(/invalid proxies "not_a_mode"/);
 
     expect(() =>
       validateAndPlanConfigs(

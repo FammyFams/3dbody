@@ -1,4 +1,4 @@
-import type { GeometryMode, Vec3 } from '@/lib/anatomy/schema';
+import type { GeometryMode, RegionProxy, Vec3 } from '@/lib/anatomy/schema';
 import { MODEL_FRAME, VIEW_PRESET_DIRECTIONS, type CameraViewPreset } from './frame';
 
 /**
@@ -8,6 +8,18 @@ import { MODEL_FRAME, VIEW_PRESET_DIRECTIONS, type CameraViewPreset } from './fr
  */
 export function isFramedByZone(regionId: string): boolean {
   return /^(?:neck|(?:shoulder|elbow|wrist|hip|knee|ankle)_(?:left|right))$/.test(regionId);
+}
+
+/** Sphere that encloses a region's click zone. */
+export function zoneSphere(zone: RegionProxy): { center: Vec3; radius: number } {
+  if (zone.kind === 'ellipsoid') {
+    return { center: zone.center, radius: Math.max(...zone.radii) };
+  }
+  const { a, b } = zone;
+  return {
+    center: [(a[0] + b[0]) * 0.5, (a[1] + b[1]) * 0.5, (a[2] + b[2]) * 0.5],
+    radius: Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) * 0.5 + zone.radius,
+  };
 }
 
 /** Extra room around the click zone so the neighbouring structures stay in view. */

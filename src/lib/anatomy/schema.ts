@@ -144,13 +144,25 @@ export interface Region {
 
 export type Vec3 = readonly [number, number, number];
 
-export interface RegionProxy {
+/** Click zone of a region: a capsule for limbs and the neck, an ellipsoid for the head and trunk. */
+export type RegionProxy = CapsuleRegionProxy | EllipsoidRegionProxy;
+
+export interface CapsuleRegionProxy {
   readonly regionId: Id;
   readonly side: Side;
   readonly kind: 'capsule';
   readonly a: Vec3;
   readonly b: Vec3;
   readonly radius: number;
+}
+
+export interface EllipsoidRegionProxy {
+  readonly regionId: Id;
+  readonly side: Side;
+  readonly kind: 'ellipsoid';
+  readonly center: Vec3;
+  /** Half-widths along x, y and z. */
+  readonly radii: Vec3;
 }
 
 export interface SystemDef {

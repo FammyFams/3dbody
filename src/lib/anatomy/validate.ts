@@ -119,7 +119,8 @@ const BINDING_KEYS = new Set([
   'sources',
   'verification',
 ]);
-const REGION_PROXY_KEYS = new Set(['regionId', 'side', 'kind', 'a', 'b', 'radius']);
+const CAPSULE_PROXY_KEYS = new Set(['regionId', 'side', 'kind', 'a', 'b', 'radius']);
+const ELLIPSOID_PROXY_KEYS = new Set(['regionId', 'side', 'kind', 'center', 'radii']);
 
 const VERIFICATION_KEYS_BY_STATUS: Readonly<Record<string, ReadonlySet<string>>> = {
   draft: new Set(['status']),
@@ -2010,7 +2011,8 @@ export function validateAtlas(data: unknown): ValidationIssue[] {
       }
       const recordId =
         typeof rec['regionId'] === 'string' && rec['regionId'] ? rec['regionId'] : fallbackId;
-      checkUnknownKeys(rec, REGION_PROXY_KEYS, 'region-proxies.json', recordId, '', issues);
+      const isEllipsoid = rec['kind'] === 'ellipsoid';
+      checkUnknownKeys(rec, isEllipsoid ? ELLIPSOID_PROXY_KEYS : CAPSULE_PROXY_KEYS, 'region-proxies.json', recordId, '', issues);
 
       const regionId = rec['regionId'];
       let rMeta: RegionMeta | undefined;
@@ -2050,12 +2052,32 @@ export function validateAtlas(data: unknown): ValidationIssue[] {
         });
       }
 
+      if (isEllipsoid) {
+        if (!isFiniteVec3(rec['center'])) {
+          issues.push({
+            file: 'region-proxies.json',
+            recordId,
+            field: 'center',
+            reason: 'RegionProxy center must be a [x, y, z] tuple of finite numbers',
+          });
+        }
+        const radii = rec['radii'];
+        if (!isFiniteVec3(radii) || (radii as readonly number[]).some((r) => r <= 0)) {
+          issues.push({
+            file: 'region-proxies.json',
+            recordId,
+            field: 'radii',
+            reason: 'RegionProxy radii must be a [x, y, z] tuple of positive finite numbers',
+          });
+        }
+        continue;
+      }
       if (rec['kind'] !== 'capsule') {
         issues.push({
           file: 'region-proxies.json',
           recordId,
           field: 'kind',
-          reason: 'RegionProxy kind must be "capsule"',
+          reason: 'RegionProxy kind must be "capsule" or "ellipsoid"',
         });
       }
       if (!isFiniteVec3(rec['a'])) {

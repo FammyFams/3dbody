@@ -745,8 +745,71 @@ function computeLowerLimbRegionProxies(config, bakedByStructureId) {
   return proxies;
 }
 
-/** The neck is close to a cylinder around the cervical spine; the head is not, so it gets no zone. */
+/** Positions of midline structures, or of both sides of paired ones. Throws when one is missing. */
+function zonePoints(bakedByStructureId, conceptIds) {
+  return conceptIds.flatMap((id) => {
+    const parts = [`${id}_midline`, `${id}_left`, `${id}_right`].flatMap((s) => bakedByStructureId.get(s) ?? []);
+    if (parts.length === 0) throw new Error(`Click zones need "${id}"`);
+    return parts.map((p) => p.positions);
+  });
+}
+
+function extent(pointsList, axis) {
+  let min = Infinity, max = -Infinity;
+  for (const arr of pointsList) {
+    for (let i = axis; i < arr.length; i += 3) {
+      if (arr[i] < min) min = arr[i];
+      if (arr[i] > max) max = arr[i];
+    }
+  }
+  return { min, max };
+}
+
+/**
+ * Ellipsoid on the midline whose width, height and depth each follow the named structures, times
+ * `grow`. Neighbouring zones overlap on purpose: a click picks the zone nearest to the viewer.
+ */
+function midlineEllipsoid(bakedByStructureId, regionId, { x, y, z, grow }) {
+  const [ex, ey, ez] = [x, y, z].map((ids, axis) => extent(zonePoints(bakedByStructureId, ids), axis));
+  return {
+    regionId,
+    side: 'midline',
+    kind: 'ellipsoid',
+    center: [0, (ey.min + ey.max) / 2, (ez.min + ez.max) / 2].map(round4),
+    radii: [
+      Math.max(-ex.min, ex.max) * grow[0],
+      ((ey.max - ey.min) / 2) * grow[1],
+      ((ez.max - ez.min) / 2) * grow[2],
+    ].map(round4),
+  };
+}
+
+const RIB_CAGE = ['first_rib', 'fifth_rib', 'eighth_rib', 'tenth_rib', 'manubrium_of_sternum', 'body_of_sternum'];
+
+function computeThoraxRegionProxies(config, baked) {
+  return [midlineEllipsoid(baked, 'thorax', { x: RIB_CAGE, y: RIB_CAGE, z: RIB_CAGE, grow: [1.08, 1, 1.05] })];
+}
+
+function computeAbdomenRegionProxies(config, baked) {
+  const wall = ['external_abdominal_oblique', 'rectus_abdominis'];
+  // The wall muscles reach up over the ribs and down to the pubis, so the lumbar spine sets the height.
+  return [midlineEllipsoid(baked, 'abdomen', { x: wall, y: ['vertebra_l1', 'vertebra_l5'], z: wall, grow: [1.05, 1.5, 1.05] })];
+}
+
+function computePelvisRegionProxies(config, baked) {
+  const ring = ['hip_bone', 'sacrum'];
+  return [midlineEllipsoid(baked, 'pelvis', { x: ring, y: ring, z: ring, grow: [1.1, 1.1, 1.15] })];
+}
+
+/** A flat zone behind the rib cage, so the back is picked from behind and the chest from the front. */
+function computeBackRegionProxies(config, baked) {
+  const surface = ['trapezius', 'latissimus_dorsi'];
+  return [midlineEllipsoid(baked, 'back', { x: ['tenth_rib'], y: ['vertebra_t1', 'vertebra_l5'], z: surface, grow: [1.15, 1.05, 1] })];
+}
+
+/** The neck is close to a cylinder around the cervical spine; the skull is closer to an ellipsoid. */
 function computeHeadNeckRegionProxies(config, bakedByStructureId) {
+  const skull = ['frontal_bone', 'parietal_bone', 'occipital_bone', 'mandible'];
   const pts = (...ids) =>
     ids.flatMap((id) => {
       const parts = bakedByStructureId.get(id);
@@ -769,6 +832,7 @@ function computeHeadNeckRegionProxies(config, bakedByStructureId) {
       b: bottom.map(round4),
       radius: round4(enclosingRadius(around, top, bottom, 0.95, 0.005)),
     },
+    midlineEllipsoid(bakedByStructureId, 'head', { x: skull, y: skull, z: skull, grow: [1.12, 1.08, 1.12] }),
   ];
 }
 
@@ -776,6 +840,10 @@ const PROXY_GENERATORS = {
   upper_limb: computeUpperLimbRegionProxies,
   lower_limb: computeLowerLimbRegionProxies,
   head_neck: computeHeadNeckRegionProxies,
+  thorax: computeThoraxRegionProxies,
+  abdomen: computeAbdomenRegionProxies,
+  pelvis: computePelvisRegionProxies,
+  back: computeBackRegionProxies,
 };
 
 function computeAllRegionProxies(configs, bakedByStructureId) {
@@ -802,6 +870,16 @@ function computeAllRegionProxies(configs, bakedByStructureId) {
   return proxies;
 }
 
+/** True when a point is inside the zone, or within `margin` metres of it (approximate for ellipsoids). */
+function insideZone(proxy, x, y, z, margin) {
+  if (proxy.kind === 'ellipsoid') {
+    const [rx, ry, rz] = proxy.radii;
+    const [cx, cy, cz] = proxy.center;
+    return Math.hypot((x - cx) / (rx + margin), (y - cy) / (ry + margin), (z - cz) / (rz + margin)) <= 1;
+  }
+  return pointToSegmentDist(x, y, z, proxy.a, proxy.b).dist <= proxy.radius + margin;
+}
+
 function computeRegionMembershipSuggestions(allStructures, bakedByStructureId, proxies) {
   const byRegion = {};
   for (const p of proxies) {
@@ -817,12 +895,11 @@ function computeRegionMembershipSuggestions(allStructures, bakedByStructureId, p
     const sideProxies = proxies.filter((p) => p.side === entry.side);
     for (const proxy of sideProxies) {
       let inside = 0;
-      const effectiveR = proxy.radius + 0.015; // 15 mm soft-tissue margin for superficial vessels/nerves
       for (const part of parts) {
         const pos = part.positions;
         for (let i = 0; i < pos.length; i += 3) {
-          const { dist } = pointToSegmentDist(pos[i], pos[i + 1], pos[i + 2], proxy.a, proxy.b);
-          if (dist <= effectiveR) inside++;
+          // 15 mm soft-tissue margin for superficial vessels/nerves
+          if (insideZone(proxy, pos[i], pos[i + 1], pos[i + 2], 0.015)) inside++;
         }
       }
       const fraction = inside / totalVerts;

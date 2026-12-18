@@ -382,6 +382,16 @@ describe('validateAtlas on synthetic fixture and single-mutation rejections', ()
     expect(
       validateAtlas(d).some((i) => i.file === 'region-proxies.json' && i.field === 'radius'),
     ).toBe(true);
+
+    const { regionId, side } = d.regionProxies[0]!;
+    const zoneIssues = (zone: Record<string, unknown>) => {
+      d.regionProxies[0] = { regionId, side, ...zone };
+      return validateAtlas(d).filter((i) => i.file === 'region-proxies.json').map((i) => i.field);
+    };
+    expect(zoneIssues({ kind: 'ellipsoid', center: [0, 1, 0], radii: [0.1, 0.2, 0.1] })).toEqual([]);
+    expect(zoneIssues({ kind: 'ellipsoid', center: [0, 1], radii: [0.1, 0, 0.1] })).toEqual(['center', 'radii']);
+    expect(zoneIssues({ kind: 'ellipsoid', center: [0, 1, 0], radii: [0.1, 0.2, 0.1], radius: 1 })).toEqual(['radius']);
+    expect(zoneIssues({ kind: 'box' })).toContain('kind');
   });
 });
 

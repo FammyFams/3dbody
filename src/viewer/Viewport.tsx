@@ -24,6 +24,7 @@ import {
   ZONE_FOCUS_MARGIN,
   shouldFocusStructureOnSelect,
   type CameraPose,
+  zoneSphere,
 } from './focus';
 import { DEFAULT_CAMERA_POSITION, MODEL_FRAME, type CameraViewPreset } from './frame';
 import { Labels } from './Labels';
@@ -461,21 +462,8 @@ function AtlasScene({
       // Joints and the neck always frame their click zone; other regions only when no member is loaded.
       if (!sphere || frameZone) {
         if (proxy) {
-          const mid: Vec3 = [
-            (proxy.a[0] + proxy.b[0]) * 0.5,
-            (proxy.a[1] + proxy.b[1]) * 0.5,
-            (proxy.a[2] + proxy.b[2]) * 0.5,
-          ];
-          const halfLen =
-            Math.hypot(
-              proxy.b[0] - proxy.a[0],
-              proxy.b[1] - proxy.a[1],
-              proxy.b[2] - proxy.a[2],
-            ) * 0.5;
-          sphere = {
-            center: mid,
-            radius: (halfLen + proxy.radius) * (frameZone ? ZONE_FOCUS_MARGIN : 1),
-          };
+          const zone = zoneSphere(proxy);
+          sphere = { center: zone.center, radius: zone.radius * (frameZone ? ZONE_FOCUS_MARGIN : 1) };
         }
       }
 

@@ -7,7 +7,7 @@
     "midline",
     "unpaired"
   ],
-  "proxies": "none",
+  "proxies": "thorax",
   "sourceRelease": {
     "repo": "Z-Anatomy/Unity-app_Z-Anatomy",
     "branch": "PC-Version",

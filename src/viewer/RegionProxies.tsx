@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import * as THREE from 'three';
 import { useThree, type ThreeEvent } from '@react-three/fiber';
-import type { Id, RegionProxy } from '@/lib/anatomy/schema';
+import type { CapsuleRegionProxy, Id, RegionProxy } from '@/lib/anatomy/schema';
 import { supportsFinePointerHover } from './picking';
 
 export interface RegionProxiesProps {
@@ -12,31 +12,45 @@ export interface RegionProxiesProps {
   readonly onPointerUpRegion: (regionId: Id, event: ThreeEvent<PointerEvent>) => void;
 }
 
-interface CapsuleTransform {
+interface ZoneTransform {
   readonly position: [number, number, number];
   readonly quaternion: THREE.Quaternion;
-  readonly cylinderLength: number;
-  readonly radius: number;
+  /** Ellipsoids are a unit sphere stretched to their radii. */
+  readonly scale: [number, number, number];
 }
 
 const UP_VEC = new THREE.Vector3(0, 1, 0);
 
-function computeCapsuleTransform(proxy: RegionProxy): CapsuleTransform {
+function capsuleLength(proxy: CapsuleRegionProxy): number {
+  return Math.hypot(proxy.b[0] - proxy.a[0], proxy.b[1] - proxy.a[1], proxy.b[2] - proxy.a[2]);
+}
+
+function computeZoneTransform(proxy: RegionProxy): ZoneTransform {
+  if (proxy.kind === 'ellipsoid') {
+    return { position: [...proxy.center], quaternion: new THREE.Quaternion(), scale: [...proxy.radii] };
+  }
   const a = new THREE.Vector3(proxy.a[0], proxy.a[1], proxy.a[2]);
   const b = new THREE.Vector3(proxy.b[0], proxy.b[1], proxy.b[2]);
   const mid = a.clone().add(b).multiplyScalar(0.5);
   const delta = b.clone().sub(a);
-  const cylinderLength = delta.length();
   const quaternion = new THREE.Quaternion();
-  if (cylinderLength > 1e-5) {
+  if (delta.length() > 1e-5) {
     quaternion.setFromUnitVectors(UP_VEC, delta.normalize());
   }
   return {
     position: [mid.x, mid.y, mid.z],
     quaternion,
-    cylinderLength,
-    radius: proxy.radius,
+    scale: [1, 1, 1],
   };
+}
+
+/** Click shape, or the slightly larger and coarser outline drawn around it on hover. */
+function ZoneGeometry({ proxy, outline = false }: { readonly proxy: RegionProxy; readonly outline?: boolean }) {
+  if (proxy.kind === 'ellipsoid') {
+    return <sphereGeometry args={outline ? [1.03, 16, 12] : [1, 32, 24]} />;
+  }
+  const length = capsuleLength(proxy);
+  return <capsuleGeometry args={outline ? [proxy.radius * 1.03, length, 6, 12] : [proxy.radius, length, 8, 16]} />;
 }
 
 /**
@@ -67,7 +81,7 @@ export function RegionProxies({
     () =>
       proxies.map((proxy) => ({
         proxy,
-        transform: computeCapsuleTransform(proxy),
+        transform: computeZoneTransform(proxy),
       })),
     [proxies],
   );
@@ -147,6 +161,7 @@ export function RegionProxies({
             key={`${proxy.regionId}__${proxy.side}`}
             position={transform.position}
             quaternion={transform.quaternion}
+            scale={transform.scale}
           >
             <mesh
               name={`region__${proxy.regionId}`}
@@ -177,12 +192,12 @@ export function RegionProxies({
                 setHoveredRegionId((current) => (current === proxy.regionId ? null : current));
               }}
             >
-              <capsuleGeometry args={[transform.radius, transform.cylinderLength, 8, 16]} />
+              <ZoneGeometry proxy={proxy} />
             </mesh>
 
             {isHovered ? (
               <mesh material={materials.hoveredOutline} raycast={() => {}}>
-                <capsuleGeometry args={[transform.radius * 1.03, transform.cylinderLength, 6, 12]} />
+                <ZoneGeometry proxy={proxy} outline />
               </mesh>
             ) : null}
           </group>

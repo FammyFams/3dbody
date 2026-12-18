@@ -2,6 +2,63 @@
   "note": "Geometry-derived capsule intersection suggestions ONLY. Do not publish directly; curate anatomically standard memberships in src/data/regions.json with textbook citations.",
   "generatedFrom": "Z-Anatomy baked glTF world geometry vs region-proxies.json capsules (+15 mm superficial margin)",
   "regions": {
+    "abdomen": [
+      {
+        "structureId": "cauda_equina_midline",
+        "kind": "nerve",
+        "fractionInside": 0.4812
+      },
+      {
+        "structureId": "diaphragm_midline",
+        "kind": "muscle",
+        "fractionInside": 0.2814
+      },
+      {
+        "structureId": "linea_alba_midline",
+        "kind": "tendon",
+        "fractionInside": 0.3977
+      },
+      {
+        "structureId": "median_sacral_artery_midline",
+        "kind": "artery",
+        "fractionInside": 0.466
+      },
+      {
+        "structureId": "sacrum_midline",
+        "kind": "bone",
+        "fractionInside": 0.228
+      },
+      {
+        "structureId": "vertebra_l1_midline",
+        "kind": "bone",
+        "fractionInside": 0.9751
+      },
+      {
+        "structureId": "vertebra_l2_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_l3_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_l4_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_l5_midline",
+        "kind": "bone",
+        "fractionInside": 0.9786
+      },
+      {
+        "structureId": "vertebra_t12_midline",
+        "kind": "bone",
+        "fractionInside": 0.5431
+      }
+    ],
     "ankle_left": [
       {
         "structureId": "abductor_digiti_minimi_of_foot_left",
@@ -664,6 +721,113 @@
         "structureId": "tibialis_posterior_right",
         "kind": "muscle",
         "fractionInside": 0.5648
+      }
+    ],
+    "back": [
+      {
+        "structureId": "cauda_equina_midline",
+        "kind": "nerve",
+        "fractionInside": 0.6794
+      },
+      {
+        "structureId": "diaphragm_midline",
+        "kind": "muscle",
+        "fractionInside": 0.4814
+      },
+      {
+        "structureId": "sacrum_midline",
+        "kind": "bone",
+        "fractionInside": 0.353
+      },
+      {
+        "structureId": "vertebra_c7_midline",
+        "kind": "bone",
+        "fractionInside": 0.3126
+      },
+      {
+        "structureId": "vertebra_l1_midline",
+        "kind": "bone",
+        "fractionInside": 0.984
+      },
+      {
+        "structureId": "vertebra_l2_midline",
+        "kind": "bone",
+        "fractionInside": 0.9302
+      },
+      {
+        "structureId": "vertebra_l3_midline",
+        "kind": "bone",
+        "fractionInside": 0.9283
+      },
+      {
+        "structureId": "vertebra_l4_midline",
+        "kind": "bone",
+        "fractionInside": 0.8815
+      },
+      {
+        "structureId": "vertebra_l5_midline",
+        "kind": "bone",
+        "fractionInside": 0.8191
+      },
+      {
+        "structureId": "vertebra_t1_midline",
+        "kind": "bone",
+        "fractionInside": 0.9181
+      },
+      {
+        "structureId": "vertebra_t10_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t11_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t12_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t2_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t3_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t4_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t5_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t6_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t7_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t8_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t9_midline",
+        "kind": "bone",
+        "fractionInside": 1
       }
     ],
     "elbow_left": [
@@ -2672,6 +2836,143 @@
         "fractionInside": 0.5484
       }
     ],
+    "head": [
+      {
+        "structureId": "anterior_communicating_artery_midline",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_intercavernous_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "atlas_c1_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "axis_c2_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "basilar_artery_midline",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "basilar_venous_plexus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "ethmoid_bone_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "frontal_bone_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "hyoid_bone_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_sagittal_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "mandible_midline",
+        "kind": "bone",
+        "fractionInside": 0.8478
+      },
+      {
+        "structureId": "nasal_septal_cartilage_midline",
+        "kind": "other",
+        "fractionInside": 0.8297
+      },
+      {
+        "structureId": "occipital_bone_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "occipital_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "optic_chiasm_midline",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_intercavernous_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sinus_of_frontal_bone_midline",
+        "kind": "other",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sinus_of_sphenoid_bone_midline",
+        "kind": "other",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sphenoid_bone_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "straight_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_sagittal_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "thyroid_cartilage_midline",
+        "kind": "other",
+        "fractionInside": 0.5338
+      },
+      {
+        "structureId": "transverse_arytenoid_midline",
+        "kind": "muscle",
+        "fractionInside": 0.9474
+      },
+      {
+        "structureId": "vertebra_c3_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c4_midline",
+        "kind": "bone",
+        "fractionInside": 0.9759
+      },
+      {
+        "structureId": "vertebra_c5_midline",
+        "kind": "bone",
+        "fractionInside": 0.6105
+      },
+      {
+        "structureId": "vomer_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      }
+    ],
     "hip_left": [
       {
         "structureId": "adductor_brevis_left",
@@ -4396,6 +4697,58 @@
         "fractionInside": 0.2086
       }
     ],
+    "pelvis": [
+      {
+        "structureId": "cauda_equina_midline",
+        "kind": "nerve",
+        "fractionInside": 0.8249
+      },
+      {
+        "structureId": "coccyx_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_dorsal_vein_of_penis_midline",
+        "kind": "vein",
+        "fractionInside": 0.4689
+      },
+      {
+        "structureId": "linea_alba_midline",
+        "kind": "tendon",
+        "fractionInside": 0.2456
+      },
+      {
+        "structureId": "median_sacral_artery_midline",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sacrum_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_dorsal_veins_of_penis_midline",
+        "kind": "vein",
+        "fractionInside": 0.1686
+      },
+      {
+        "structureId": "vertebra_l3_midline",
+        "kind": "bone",
+        "fractionInside": 0.2529
+      },
+      {
+        "structureId": "vertebra_l4_midline",
+        "kind": "bone",
+        "fractionInside": 0.9676
+      },
+      {
+        "structureId": "vertebra_l5_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      }
+    ],
     "shoulder_left": [
       {
         "structureId": "axillary_artery_left",
@@ -5232,6 +5585,113 @@
         "structureId": "vastus_medialis_right",
         "kind": "muscle",
         "fractionInside": 0.9579
+      }
+    ],
+    "thorax": [
+      {
+        "structureId": "body_of_sternum_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cricoid_cartilage_midline",
+        "kind": "other",
+        "fractionInside": 0.419
+      },
+      {
+        "structureId": "diaphragm_midline",
+        "kind": "muscle",
+        "fractionInside": 0.8209
+      },
+      {
+        "structureId": "linea_alba_midline",
+        "kind": "tendon",
+        "fractionInside": 0.4211
+      },
+      {
+        "structureId": "manubrium_of_sternum_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c7_midline",
+        "kind": "bone",
+        "fractionInside": 0.3673
+      },
+      {
+        "structureId": "vertebra_l1_midline",
+        "kind": "bone",
+        "fractionInside": 0.9384
+      },
+      {
+        "structureId": "vertebra_l2_midline",
+        "kind": "bone",
+        "fractionInside": 0.6833
+      },
+      {
+        "structureId": "vertebra_t1_midline",
+        "kind": "bone",
+        "fractionInside": 0.6678
+      },
+      {
+        "structureId": "vertebra_t10_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t11_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t12_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t2_midline",
+        "kind": "bone",
+        "fractionInside": 0.8589
+      },
+      {
+        "structureId": "vertebra_t3_midline",
+        "kind": "bone",
+        "fractionInside": 0.9319
+      },
+      {
+        "structureId": "vertebra_t4_midline",
+        "kind": "bone",
+        "fractionInside": 0.9824
+      },
+      {
+        "structureId": "vertebra_t5_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t6_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t7_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t8_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_t9_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "xiphoid_process_midline",
+        "kind": "bone",
+        "fractionInside": 1
       }
     ],
     "upper_arm_left": [

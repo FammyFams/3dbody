@@ -1,6 +1,21 @@
 {
   "regionProxies": [
     {
+      "regionId": "abdomen",
+      "side": "midline",
+      "kind": "ellipsoid",
+      "center": [
+        0,
+        1.0456,
+        0.0353
+      ],
+      "radii": [
+        0.1481,
+        0.132,
+        0.0945
+      ]
+    },
+    {
       "regionId": "ankle_left",
       "side": "left",
       "kind": "capsule",
@@ -31,6 +46,21 @@
         -0.0354
       ],
       "radius": 0.0498
+    },
+    {
+      "regionId": "back",
+      "side": "midline",
+      "kind": "ellipsoid",
+      "center": [
+        0,
+        1.2055,
+        -0.0649
+      ],
+      "radii": [
+        0.1512,
+        0.2603,
+        0.0653
+      ]
     },
     {
       "regionId": "elbow_left",
@@ -161,6 +191,21 @@
       "radius": 0.0608
     },
     {
+      "regionId": "head",
+      "side": "midline",
+      "kind": "ellipsoid",
+      "center": [
+        0,
+        1.6009,
+        -0.0081
+      ],
+      "radii": [
+        0.0833,
+        0.1129,
+        0.1067
+      ]
+    },
+    {
       "regionId": "hip_left",
       "side": "left",
       "kind": "capsule",
@@ -273,6 +318,21 @@
       "radius": 0.0522
     },
     {
+      "regionId": "pelvis",
+      "side": "midline",
+      "kind": "ellipsoid",
+      "center": [
+        0,
+        0.9046,
+        -0.0195
+      ],
+      "radii": [
+        0.1484,
+        0.118,
+        0.0869
+      ]
+    },
+    {
       "regionId": "shoulder_left",
       "side": "left",
       "kind": "capsule",
@@ -335,6 +395,21 @@
         -0.0288
       ],
       "radius": 0.0794
+    },
+    {
+      "regionId": "thorax",
+      "side": "midline",
+      "kind": "ellipsoid",
+      "center": [
+        0,
+        1.2595,
+        0.0079
+      ],
+      "radii": [
+        0.1461,
+        0.1871,
+        0.1095
+      ]
     },
     {
       "regionId": "upper_arm_left",

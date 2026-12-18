@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 export const ALLOWED_SIDES = Object.freeze(['left', 'right', 'midline', 'unpaired']);
-export const ALLOWED_PROXY_MODES = Object.freeze(['upper_limb', 'lower_limb', 'head_neck', 'none']);
+export const ALLOWED_PROXY_MODES = Object.freeze(['upper_limb', 'lower_limb', 'head_neck', 'thorax', 'abdomen', 'pelvis', 'back', 'none']);
 
 const ALLOWED_SIDES_SET = new Set(ALLOWED_SIDES);
 const ALLOWED_PROXY_MODES_SET = new Set(ALLOWED_PROXY_MODES);
@@ -65,7 +65,7 @@ export function loadValidSystemIds(systemsJsonPath) {
  * - Unique `regionGroup` and `filePrefix` across configs (never `overview`)
  * - `sides` and every structure's `side` are in `ALLOWED_SIDES` (`left`, `right`, `midline`, `unpaired`)
  * - Every structure's `side` is declared in its config's `sides`
- * - `proxies`, when set, is in `ALLOWED_PROXY_MODES` (`upper_limb`, `lower_limb`, `head_neck`, `none`)
+ * - `proxies`, when set, is in `ALLOWED_PROXY_MODES` (for example `upper_limb` or `none`)
  * - Every system in `config.systems`, `structure.systems`, and `absent.systems` exists in `validSystemIds`
  * - Globally unique `structureId` across all configs
  * - Globally unique bundle `assetId` (`<regionGroup>_<side>_<system>`) and `filePrefix` (`<filePrefix>-<side>-<system>`)

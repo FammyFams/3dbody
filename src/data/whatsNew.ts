@@ -13,6 +13,12 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'pick-region-whole-body',
+    date: '2026-12-18',
+    title: 'Pick region covers the whole body',
+    text: 'Turn on Pick region, then click the head, thorax, abdomen, pelvis or back.',
+  },
+  {
     id: 'head-and-neck',
     date: '2026-12-17',
     title: 'Head and neck in 3D',
