@@ -1617,6 +1617,110 @@
       }
     },
     {
+      "id": "articulates_with_calcaneus_left_to_cuboid_bone_left",
+      "type": "articulates_with",
+      "from": "calcaneus_left",
+      "to": "cuboid_bone_left",
+      "note": "Calcaneocuboid joint (lateral part of transverse tarsal joint)",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_calcaneus",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_calcaneus_left_to_talus_left",
+      "type": "articulates_with",
+      "from": "calcaneus_left",
+      "to": "talus_left",
+      "note": "Subtalar (talocalcaneal) joint across the anterior, middle, and posterior facets",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_foot_talus",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_calcaneus",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_calcaneus_right_to_cuboid_bone_right",
+      "type": "articulates_with",
+      "from": "calcaneus_right",
+      "to": "cuboid_bone_right",
+      "note": "Calcaneocuboid joint (lateral part of transverse tarsal joint)",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_calcaneus",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_calcaneus_right_to_talus_right",
+      "type": "articulates_with",
+      "from": "calcaneus_right",
+      "to": "talus_right",
+      "note": "Subtalar (talocalcaneal) joint across the anterior, middle, and posterior facets",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_foot_talus",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_calcaneus",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "articulates_with_capitate_bone_left_to_fourth_metacarpal_bone_left",
       "type": "articulates_with",
       "from": "capitate_bone_left",
@@ -1977,6 +2081,490 @@
       }
     },
     {
+      "id": "articulates_with_cuboid_bone_left_to_fifth_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "cuboid_bone_left",
+      "to": "fifth_metatarsal_bone_left",
+      "note": "Fifth tarsometatarsal joint between the lateral anterior facet of the cuboid and fifth metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_cuboid_stress_fractures",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+          "locator": "Body, paragraph 3"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Cuboid Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_left_to_fourth_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "cuboid_bone_left",
+      "to": "fourth_metatarsal_bone_left",
+      "note": "Fourth tarsometatarsal joint between the medial anterior facet of the cuboid and fourth metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_cuboid_stress_fractures",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Cuboid Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_left_to_lateral_cuneiform_bone_left",
+      "type": "articulates_with",
+      "from": "cuboid_bone_left",
+      "to": "lateral_cuneiform_bone_left",
+      "note": "Cuneocuboid joint between the lateral cuneiform and medial surface of the cuboid",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Cuboid Bone & The Third Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_intertarsal",
+          "locator": "Intercuneiform and Cuneocuboid Articulations"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_left_to_navicular_bone_left",
+      "type": "articulates_with",
+      "from": "cuboid_bone_left",
+      "to": "navicular_bone_left",
+      "note": "Cuboideonavicular joint between the lateral navicular and medial cuboid (direct articular facet variable)",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Introduction & Structure and Function — Lateral End"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_intertarsal",
+          "locator": "Cuboideonavicular Articulation"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_right_to_fifth_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "cuboid_bone_right",
+      "to": "fifth_metatarsal_bone_right",
+      "note": "Fifth tarsometatarsal joint between the lateral anterior facet of the cuboid and fifth metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_cuboid_stress_fractures",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+          "locator": "Body, paragraph 3"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Cuboid Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_right_to_fourth_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "cuboid_bone_right",
+      "to": "fourth_metatarsal_bone_right",
+      "note": "Fourth tarsometatarsal joint between the medial anterior facet of the cuboid and fourth metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_cuboid_stress_fractures",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Cuboid Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_right_to_lateral_cuneiform_bone_right",
+      "type": "articulates_with",
+      "from": "cuboid_bone_right",
+      "to": "lateral_cuneiform_bone_right",
+      "note": "Cuneocuboid joint between the lateral cuneiform and medial surface of the cuboid",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Cuboid Bone & The Third Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_intertarsal",
+          "locator": "Intercuneiform and Cuneocuboid Articulations"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_cuboid_bone_right_to_navicular_bone_right",
+      "type": "articulates_with",
+      "from": "cuboid_bone_right",
+      "to": "navicular_bone_right",
+      "note": "Cuboideonavicular joint between the lateral navicular and medial cuboid (direct articular facet variable)",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Introduction & Structure and Function — Lateral End"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_intertarsal",
+          "locator": "Cuboideonavicular Articulation"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_femur_left_to_hip_bone_left",
+      "type": "articulates_with",
+      "from": "femur_left",
+      "to": "hip_bone_left",
+      "note": "Hip joint (acetabulofemoral joint) between the acetabulum and femoral head",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Hip Joint"
+        },
+        {
+          "sourceId": "statpearls_hip",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_femur",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_femur_left_to_patella_left",
+      "type": "articulates_with",
+      "from": "femur_left",
+      "to": "patella_left",
+      "note": "Patellofemoral joint between the distal femoral patellar surface (trochlea) and posterior patellar facets",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Knee Joint"
+        },
+        {
+          "sourceId": "statpearls_knee",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_patella",
+          "locator": "Structure and Function & Physiologic Variants"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_femur_left_to_tibia_left",
+      "type": "articulates_with",
+      "from": "femur_left",
+      "to": "tibia_left",
+      "note": "Tibiofemoral joint (medial and lateral compartments) between the femoral and tibial condyles",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Knee Joint"
+        },
+        {
+          "sourceId": "statpearls_knee",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_femur",
+          "locator": "Introduction & Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_femur_right_to_hip_bone_right",
+      "type": "articulates_with",
+      "from": "femur_right",
+      "to": "hip_bone_right",
+      "note": "Hip joint (acetabulofemoral joint) between the acetabulum and femoral head",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Hip Joint"
+        },
+        {
+          "sourceId": "statpearls_hip",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_femur",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_femur_right_to_patella_right",
+      "type": "articulates_with",
+      "from": "femur_right",
+      "to": "patella_right",
+      "note": "Patellofemoral joint between the distal femoral patellar surface (trochlea) and posterior patellar facets",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Knee Joint"
+        },
+        {
+          "sourceId": "statpearls_knee",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_patella",
+          "locator": "Structure and Function & Physiologic Variants"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_femur_right_to_tibia_right",
+      "type": "articulates_with",
+      "from": "femur_right",
+      "to": "tibia_right",
+      "note": "Tibiofemoral joint (medial and lateral compartments) between the femoral and tibial condyles",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Knee Joint"
+        },
+        {
+          "sourceId": "statpearls_knee",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_femur",
+          "locator": "Introduction & Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fibula_left_to_talus_left",
+      "type": "articulates_with",
+      "from": "fibula_left",
+      "to": "talus_left",
+      "note": "Talocrural (ankle) joint between the lateral malleolus and the lateral facet of the talus",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_ankle_joint",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_talus",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fibula_left_to_tibia_left",
+      "type": "articulates_with",
+      "from": "fibula_left",
+      "to": "tibia_left",
+      "note": "Proximal tibiofibular joint (fibular head and lateral tibial condyle) and distal tibiofibular syndesmosis (distal fibula and fibular notch of tibia)",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tibia & Fibula"
+        },
+        {
+          "sourceId": "statpearls_fibula",
+          "locator": "Introduction & Clinical Significance — Neurologically"
+        },
+        {
+          "sourceId": "statpearls_distal_tibiofibular_joint",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fibula_right_to_talus_right",
+      "type": "articulates_with",
+      "from": "fibula_right",
+      "to": "talus_right",
+      "note": "Talocrural (ankle) joint between the lateral malleolus and the lateral facet of the talus",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_ankle_joint",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_talus",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fibula_right_to_tibia_right",
+      "type": "articulates_with",
+      "from": "fibula_right",
+      "to": "tibia_right",
+      "note": "Proximal tibiofibular joint (fibular head and lateral tibial condyle) and distal tibiofibular syndesmosis (distal fibula and fibular notch of tibia)",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tibia & Fibula"
+        },
+        {
+          "sourceId": "statpearls_fibula",
+          "locator": "Introduction & Clinical Significance — Neurologically"
+        },
+        {
+          "sourceId": "statpearls_distal_tibiofibular_joint",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "articulates_with_fifth_metacarpal_bone_left_to_fourth_metacarpal_bone_left",
       "type": "articulates_with",
       "from": "fifth_metacarpal_bone_left",
@@ -2109,6 +2697,126 @@
       }
     },
     {
+      "id": "articulates_with_fifth_metatarsal_bone_left_to_fourth_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "fifth_metatarsal_bone_left",
+      "to": "fourth_metatarsal_bone_left",
+      "note": "Intermetatarsal joint between the adjacent bases of the fourth and fifth metatarsals",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Clinical Significance"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+          "locator": "Methods — Procedure"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Fourth Metatarsal Bone & The Fifth Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fifth_metatarsal_bone_left_to_phalanges_of_little_toe_left",
+      "type": "articulates_with",
+      "from": "fifth_metatarsal_bone_left",
+      "to": "phalanges_of_little_toe_left",
+      "note": "Fifth metatarsophalangeal joint between the fifth metatarsal head and proximal phalanx base of the little toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fifth_metatarsal_bone_right_to_fourth_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "fifth_metatarsal_bone_right",
+      "to": "fourth_metatarsal_bone_right",
+      "note": "Intermetatarsal joint between the adjacent bases of the fourth and fifth metatarsals",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Clinical Significance"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+          "locator": "Methods — Procedure"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Fourth Metatarsal Bone & The Fifth Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fifth_metatarsal_bone_right_to_phalanges_of_little_toe_right",
+      "type": "articulates_with",
+      "from": "fifth_metatarsal_bone_right",
+      "to": "phalanges_of_little_toe_right",
+      "note": "Fifth metatarsophalangeal joint between the fifth metatarsal head and proximal phalanx base of the little toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "articulates_with_first_metacarpal_bone_left_to_phalanges_of_thumb_left",
       "type": "articulates_with",
       "from": "first_metacarpal_bone_left",
@@ -2202,6 +2910,170 @@
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "articulates_with_first_metatarsal_bone_left_to_medial_cuneiform_bone_left",
+      "type": "articulates_with",
+      "from": "first_metatarsal_bone_left",
+      "to": "medial_cuneiform_bone_left",
+      "note": "First tarsometatarsal joint between the front of the medial cuneiform and the first metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The First Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_first_metatarsal_bone_left_to_phalanges_of_great_toe_left",
+      "type": "articulates_with",
+      "from": "first_metatarsal_bone_left",
+      "to": "phalanges_of_great_toe_left",
+      "note": "First metatarsophalangeal joint between the first metatarsal head and proximal phalanx base of the great toe",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_first_metatarsal_bone_left_to_sesamoid_bones_of_foot_left",
+      "type": "articulates_with",
+      "from": "first_metatarsal_bone_left",
+      "to": "sesamoid_bones_of_foot_left",
+      "note": "First metatarsal-sesamoid joint where the tibial and fibular hallux sesamoids glide along two plantar grooved facets on the first metatarsal head",
+      "sources": [
+        {
+          "sourceId": "pmc_hallux_sesamoid_2025",
+          "locator": "Section 4 — Discussion, paragraph 3"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The First Metatarsal Bone"
+        },
+        {
+          "sourceId": "statpearls_sesamoid_bones",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_first_metatarsal_bone_right_to_medial_cuneiform_bone_right",
+      "type": "articulates_with",
+      "from": "first_metatarsal_bone_right",
+      "to": "medial_cuneiform_bone_right",
+      "note": "First tarsometatarsal joint between the front of the medial cuneiform and the first metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The First Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_first_metatarsal_bone_right_to_phalanges_of_great_toe_right",
+      "type": "articulates_with",
+      "from": "first_metatarsal_bone_right",
+      "to": "phalanges_of_great_toe_right",
+      "note": "First metatarsophalangeal joint between the first metatarsal head and proximal phalanx base of the great toe",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_first_metatarsal_bone_right_to_sesamoid_bones_of_foot_right",
+      "type": "articulates_with",
+      "from": "first_metatarsal_bone_right",
+      "to": "sesamoid_bones_of_foot_right",
+      "note": "First metatarsal-sesamoid joint where the tibial and fibular hallux sesamoids glide along two plantar grooved facets on the first metatarsal head",
+      "sources": [
+        {
+          "sourceId": "pmc_hallux_sesamoid_2025",
+          "locator": "Section 4 — Discussion, paragraph 3"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The First Metatarsal Bone"
+        },
+        {
+          "sourceId": "statpearls_sesamoid_bones",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -2337,6 +3209,162 @@
       }
     },
     {
+      "id": "articulates_with_fourth_metatarsal_bone_left_to_lateral_cuneiform_bone_left",
+      "type": "articulates_with",
+      "from": "fourth_metatarsal_bone_left",
+      "to": "lateral_cuneiform_bone_left",
+      "note": "Fourth tarsometatarsal articulation between the lateral aspect of the lateral cuneiform and medial base of the fourth metatarsal",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Third Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Fourth Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fourth_metatarsal_bone_left_to_phalanges_of_fourth_toe_left",
+      "type": "articulates_with",
+      "from": "fourth_metatarsal_bone_left",
+      "to": "phalanges_of_fourth_toe_left",
+      "note": "Fourth metatarsophalangeal joint between the fourth metatarsal head and proximal phalanx base of the fourth toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fourth_metatarsal_bone_left_to_third_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "fourth_metatarsal_bone_left",
+      "to": "third_metatarsal_bone_left",
+      "note": "Intermetatarsal joint between the adjacent bases of the third and fourth metatarsals",
+      "sources": [
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Third Metatarsal Bone & The Fourth Metatarsal Bone"
+        },
+        {
+          "sourceId": "gray_1918_intermetatarsal",
+          "locator": "Synovial Membranes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fourth_metatarsal_bone_right_to_lateral_cuneiform_bone_right",
+      "type": "articulates_with",
+      "from": "fourth_metatarsal_bone_right",
+      "to": "lateral_cuneiform_bone_right",
+      "note": "Fourth tarsometatarsal articulation between the lateral aspect of the lateral cuneiform and medial base of the fourth metatarsal",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Third Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Fourth Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fourth_metatarsal_bone_right_to_phalanges_of_fourth_toe_right",
+      "type": "articulates_with",
+      "from": "fourth_metatarsal_bone_right",
+      "to": "phalanges_of_fourth_toe_right",
+      "note": "Fourth metatarsophalangeal joint between the fourth metatarsal head and proximal phalanx base of the fourth toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_fourth_metatarsal_bone_right_to_third_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "fourth_metatarsal_bone_right",
+      "to": "third_metatarsal_bone_right",
+      "note": "Intermetatarsal joint between the adjacent bases of the third and fourth metatarsals",
+      "sources": [
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Third Metatarsal Bone & The Fourth Metatarsal Bone"
+        },
+        {
+          "sourceId": "gray_1918_intermetatarsal",
+          "locator": "Synovial Membranes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "articulates_with_hamate_bone_left_to_lunate_bone_left",
       "type": "articulates_with",
       "from": "hamate_bone_left",
@@ -2422,6 +3450,58 @@
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "articulates_with_hip_bone_left_to_sacrum_midline",
+      "type": "articulates_with",
+      "from": "hip_bone_left",
+      "to": "sacrum_midline",
+      "note": "Sacroiliac joint between the auricular surfaces of the sacrum and ilium",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_3",
+          "locator": "Hip Bone & Ilium"
+        },
+        {
+          "sourceId": "statpearls_sacroiliac_joint",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_pelvic_bones",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_hip_bone_right_to_sacrum_midline",
+      "type": "articulates_with",
+      "from": "hip_bone_right",
+      "to": "sacrum_midline",
+      "note": "Sacroiliac joint between the auricular surfaces of the sacrum and ilium",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_3",
+          "locator": "Hip Bone & Ilium"
+        },
+        {
+          "sourceId": "statpearls_sacroiliac_joint",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_pelvic_bones",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -2557,6 +3637,370 @@
       }
     },
     {
+      "id": "articulates_with_intermediate_cuneiform_bone_left_to_lateral_cuneiform_bone_left",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_left",
+      "to": "lateral_cuneiform_bone_left",
+      "note": "Intercuneiform joint between the intermediate and lateral cuneiforms",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Intercuneiform Ligaments"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Second Cuneiform Bone & The Third Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_left_to_medial_cuneiform_bone_left",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_left",
+      "to": "medial_cuneiform_bone_left",
+      "note": "Intercuneiform joint between the medial and intermediate cuneiforms",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements & Intercuneiform Ligaments"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The First Cuneiform Bone & The Second Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_intertarsal",
+          "locator": "Intercuneiform and Cuneocuboid Articulations"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_left_to_navicular_bone_left",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_left",
+      "to": "navicular_bone_left",
+      "note": "Cuneonavicular joint between the intermediate anterior facet of the navicular and the intermediate cuneiform",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Anterior Aspect"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Navicular Bone & The Second Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_left_to_second_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_left",
+      "to": "second_metatarsal_bone_left",
+      "note": "Second tarsometatarsal joint between the recessed intermediate cuneiform and posterior second metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Second Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_right_to_lateral_cuneiform_bone_right",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_right",
+      "to": "lateral_cuneiform_bone_right",
+      "note": "Intercuneiform joint between the intermediate and lateral cuneiforms",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Intercuneiform Ligaments"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Second Cuneiform Bone & The Third Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_right_to_medial_cuneiform_bone_right",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_right",
+      "to": "medial_cuneiform_bone_right",
+      "note": "Intercuneiform joint between the medial and intermediate cuneiforms",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements & Intercuneiform Ligaments"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The First Cuneiform Bone & The Second Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_intertarsal",
+          "locator": "Intercuneiform and Cuneocuboid Articulations"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_right_to_navicular_bone_right",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_right",
+      "to": "navicular_bone_right",
+      "note": "Cuneonavicular joint between the intermediate anterior facet of the navicular and the intermediate cuneiform",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Anterior Aspect"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Navicular Bone & The Second Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_intermediate_cuneiform_bone_right_to_second_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "intermediate_cuneiform_bone_right",
+      "to": "second_metatarsal_bone_right",
+      "note": "Second tarsometatarsal joint between the recessed intermediate cuneiform and posterior second metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Second Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_lateral_cuneiform_bone_left_to_navicular_bone_left",
+      "type": "articulates_with",
+      "from": "lateral_cuneiform_bone_left",
+      "to": "navicular_bone_left",
+      "note": "Cuneonavicular joint between the lateral anterior facet of the navicular and the lateral cuneiform",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Anterior Aspect"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Navicular Bone & The Third Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_lateral_cuneiform_bone_left_to_second_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "lateral_cuneiform_bone_left",
+      "to": "second_metatarsal_bone_left",
+      "note": "Second tarsometatarsal articulation between the medial side of the lateral cuneiform and the lateral side of the second metatarsal base",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements & Figure 2"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Third Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Second Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_lateral_cuneiform_bone_left_to_third_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "lateral_cuneiform_bone_left",
+      "to": "third_metatarsal_bone_left",
+      "note": "Third tarsometatarsal joint between the front of the lateral cuneiform and the third metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Third Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_lateral_cuneiform_bone_right_to_navicular_bone_right",
+      "type": "articulates_with",
+      "from": "lateral_cuneiform_bone_right",
+      "to": "navicular_bone_right",
+      "note": "Cuneonavicular joint between the lateral anterior facet of the navicular and the lateral cuneiform",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Anterior Aspect"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Navicular Bone & The Third Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_lateral_cuneiform_bone_right_to_second_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "lateral_cuneiform_bone_right",
+      "to": "second_metatarsal_bone_right",
+      "note": "Second tarsometatarsal articulation between the medial side of the lateral cuneiform and the lateral side of the second metatarsal base",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements & Figure 2"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Third Cuneiform Bone"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Second Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_lateral_cuneiform_bone_right_to_third_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "lateral_cuneiform_bone_right",
+      "to": "third_metatarsal_bone_right",
+      "note": "Third tarsometatarsal joint between the front of the lateral cuneiform and the third metatarsal base",
+      "sources": [
+        {
+          "sourceId": "statpearls_metatarsal_bones",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Third Metatarsal Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "articulates_with_lunate_bone_left_to_radius_left",
       "type": "articulates_with",
       "from": "lunate_bone_left",
@@ -2689,6 +4133,162 @@
       }
     },
     {
+      "id": "articulates_with_medial_cuneiform_bone_left_to_navicular_bone_left",
+      "type": "articulates_with",
+      "from": "medial_cuneiform_bone_left",
+      "to": "navicular_bone_left",
+      "note": "Cuneonavicular joint between the medial anterior facet of the navicular and the medial cuneiform",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Anterior Aspect"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Navicular Bone & The First Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_medial_cuneiform_bone_left_to_second_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "medial_cuneiform_bone_left",
+      "to": "second_metatarsal_bone_left",
+      "note": "Second tarsometatarsal (Lisfranc) articulation between the lateral side of the medial cuneiform and the medial side of the second metatarsal base",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Introduction & Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "statpearls_lisfranc",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The First Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_medial_cuneiform_bone_right_to_navicular_bone_right",
+      "type": "articulates_with",
+      "from": "medial_cuneiform_bone_right",
+      "to": "navicular_bone_right",
+      "note": "Cuneonavicular joint between the medial anterior facet of the navicular and the medial cuneiform",
+      "sources": [
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Anterior Aspect"
+        },
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Tarsal Bones"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The Navicular Bone & The First Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_medial_cuneiform_bone_right_to_second_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "medial_cuneiform_bone_right",
+      "to": "second_metatarsal_bone_right",
+      "note": "Second tarsometatarsal (Lisfranc) articulation between the lateral side of the medial cuneiform and the medial side of the second metatarsal base",
+      "sources": [
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Introduction & Anatomy — Skeletal elements"
+        },
+        {
+          "sourceId": "statpearls_lisfranc",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "gray_1918_tarsus",
+          "locator": "The First Cuneiform Bone"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_navicular_bone_left_to_talus_left",
+      "type": "articulates_with",
+      "from": "navicular_bone_left",
+      "to": "talus_left",
+      "note": "Talonavicular joint (medial part of transverse tarsal joint and talocalcaneonavicular complex)",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_foot_talus",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Posterior Aspect"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_navicular_bone_right_to_talus_right",
+      "type": "articulates_with",
+      "from": "navicular_bone_right",
+      "to": "talus_right",
+      "note": "Talonavicular joint (medial part of transverse tarsal joint and talocalcaneonavicular complex)",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_foot_talus",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_navicular_bone",
+          "locator": "Structure and Function — Posterior Aspect"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "articulates_with_phalanges_of_index_finger_left_to_second_metacarpal_bone_left",
       "type": "articulates_with",
       "from": "phalanges_of_index_finger_left",
@@ -2774,6 +4374,126 @@
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "articulates_with_phalanges_of_second_toe_left_to_second_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "phalanges_of_second_toe_left",
+      "to": "second_metatarsal_bone_left",
+      "note": "Second metatarsophalangeal joint between the second metatarsal head and proximal phalanx base of the second toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_phalanges_of_second_toe_right_to_second_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "phalanges_of_second_toe_right",
+      "to": "second_metatarsal_bone_right",
+      "note": "Second metatarsophalangeal joint between the second metatarsal head and proximal phalanx base of the second toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_phalanges_of_third_toe_left_to_third_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "phalanges_of_third_toe_left",
+      "to": "third_metatarsal_bone_left",
+      "note": "Third metatarsophalangeal joint between the third metatarsal head and proximal phalanx base of the third toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_phalanges_of_third_toe_right_to_third_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "phalanges_of_third_toe_right",
+      "to": "third_metatarsal_bone_right",
+      "note": "Third metatarsophalangeal joint between the third metatarsal head and proximal phalanx base of the third toe",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch8_4",
+          "locator": "Metatarsal Bones & Phalanges"
+        },
+        {
+          "sourceId": "statpearls_foot_joints",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "gray_1918_foot_phalanges",
+          "locator": "Articulations"
+        },
+        {
+          "sourceId": "gray_1918_metatarsophalangeal",
+          "locator": "Articulationes Metatarsophalangeae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3134,6 +4854,110 @@
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "articulates_with_second_metatarsal_bone_left_to_third_metatarsal_bone_left",
+      "type": "articulates_with",
+      "from": "second_metatarsal_bone_left",
+      "to": "third_metatarsal_bone_left",
+      "note": "Intermetatarsal joint between the adjacent bases of the second and third metatarsals",
+      "sources": [
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Second Metatarsal Bone & The Third Metatarsal Bone"
+        },
+        {
+          "sourceId": "gray_1918_intermetatarsal",
+          "locator": "Synovial Membranes"
+        },
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements & Figure 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_second_metatarsal_bone_right_to_third_metatarsal_bone_right",
+      "type": "articulates_with",
+      "from": "second_metatarsal_bone_right",
+      "to": "third_metatarsal_bone_right",
+      "note": "Intermetatarsal joint between the adjacent bases of the second and third metatarsals",
+      "sources": [
+        {
+          "sourceId": "gray_1918_metatarsus",
+          "locator": "The Second Metatarsal Bone & The Third Metatarsal Bone"
+        },
+        {
+          "sourceId": "gray_1918_intermetatarsal",
+          "locator": "Synovial Membranes"
+        },
+        {
+          "sourceId": "pmc_lisfranc_anatomy_2026",
+          "locator": "Anatomy — Skeletal elements & Figure 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_talus_left_to_tibia_left",
+      "type": "articulates_with",
+      "from": "talus_left",
+      "to": "tibia_left",
+      "note": "Talocrural (ankle) joint between the tibial plafond and medial malleolus and the talar trochlea and medial facet",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_ankle_joint",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "articulates_with_talus_right_to_tibia_right",
+      "type": "articulates_with",
+      "from": "talus_right",
+      "to": "tibia_right",
+      "note": "Talocrural (ankle) joint between the tibial plafond and medial malleolus and the talar trochlea and medial facet",
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e_ch9_6",
+          "locator": "Ankle and Foot Joints"
+        },
+        {
+          "sourceId": "statpearls_ankle_joint",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_foot_and_ankle",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {

@@ -85,6 +85,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "gray_1918_foot_phalanges",
+      "title": "Anatomy of the Human Body — 6d.3 The Phalanges of the Foot",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6d-3-the-phalanges-of-the-foot/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_forearm",
       "title": "Anatomy of the Human Body — 7e The Muscles and Fasciæ of the Forearm",
       "author": "Henry Gray, revised by W. H. Lewis",
@@ -106,6 +114,22 @@
       "author": "Henry Gray, revised by W. H. Lewis",
       "version": "20th edition (1918)",
       "url": "https://anatomie.cosminpopa.ro/en/8-the-muscles-and-fasci-of-the-lower-extremity-a-the-muscles-and-fasci-of-the-iliac-region/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_intermetatarsal",
+      "title": "Anatomy of the Human Body — 7g Intermetatarsal Articulations",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/7g-intermetatarsal-articulations/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_intertarsal",
+      "title": "Anatomy of the Human Body — 7e Intertarsal Articulations",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/7e-intertarsal-articulations/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -133,6 +157,22 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "gray_1918_metatarsophalangeal",
+      "title": "Anatomy of the Human Body — 7h Metatarsophalangeal Articulations",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/7h-metatarsophalangeal-articulations/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_metatarsus",
+      "title": "Anatomy of the Human Body — 6d.2 The Metatarsus",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6d-2-the-metatarsus/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_popliteal_artery",
       "title": "Anatomy of the Human Body — 6c The Popliteal Artery",
       "author": "Henry Gray, revised by W. H. Lewis",
@@ -146,6 +186,22 @@
       "author": "Henry Gray, revised by W. H. Lewis",
       "version": "20th edition (1918)",
       "url": "https://anatomie.cosminpopa.ro/en/1f-the-posterior-tibial-artery/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_sesamoids",
+      "title": "Anatomy of the Human Body — 6d.5 The Sesamoid Bones",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6d-5-the-sesamoid-bones/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_tarsus",
+      "title": "Anatomy of the Human Body — 6d The Foot. 1. The Tarsus",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/6d-the-foot-1-the-tarsus/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -216,6 +272,33 @@
       "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
       "version": "2e",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch8_3",
+      "title": "Anatomy and Physiology 2e — Section 8.3 The Pelvic Girdle and Pelvis",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch8_4",
+      "title": "Anatomy and Physiology 2e — Section 8.4 Bones of the Lower Limb",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch9_6",
+      "title": "Anatomy and Physiology 2e — Section 9.6 Anatomy of Selected Synovial Joints",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
       "isbn": "978-1-711494-06-7",
       "accessedOn": "2026-12-18"
     },
@@ -751,6 +834,15 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "pmc_hallux_sesamoid_2025",
+      "title": "Hallux Sesamoid Nonunion: A Comprehensive Systematic Review of Current Evidence",
+      "author": "Emanuele Artioli, Antonio Mazzotti, Gianmarco Di Paola, Federico Sgubbi, Giovanni Gemini, Simone Ottavio Zielli, Cesare Faldini",
+      "version": "Journal of Personalized Medicine 15 (2025, PMC12387510)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387510/",
+      "doi": "10.3390/jpm15080342",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_internal_iliac_vessels_2023",
       "title": "Anatomical Validation of Internal Iliac Vessels Assessed by Three-dimensional Angiographic Analysis",
       "author": "Yuya Takenaka; Naohito Beppu; Masaki Otani; Kazuma Ito; Ayako Imada; Takaaki Matsubara; Jihyung Song; Kei Kimura; Kozo Kataoka; Motoi Uchino; Hiroki Ikeuchi; Masataka Ikeda",
@@ -785,6 +877,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5023748/",
       "doi": "10.1007/s10029-016-1493-7",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc_lisfranc_anatomy_2026",
+      "title": "Anatomy of the Lisfranc joint complex: An illustrated review with surgical approach",
+      "author": "Xiuqi Liu, Choon Chiet Hong, Josep Torrent, Javier Del Vecchio, Enric Alcolea-Madera, Miki Dalmau-Pastor",
+      "version": "Knee Surgery, Sports Traumatology, Arthroscopy 34 (2026, PMC13502444)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13502444/",
+      "doi": "10.1002/ksa.70260",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_lower_limb_entrapment_2023",
@@ -1253,6 +1354,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_ankle_joint",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Ankle Joint",
+      "author": "Daniel Manganaro; Khalid Alsayouri",
+      "version": "Updated 2023-05-23",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545158/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_anterior_thigh_muscles",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles",
       "author": "Ayesha Khan; Abdul Arain",
@@ -1277,12 +1386,28 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_calcaneus",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Calcaneus",
+      "author": "Marco Gupton; Meltem Özdemir; Robert R. Terreberry",
+      "version": "Updated 2023-05-23",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519544/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_common_fibular_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve)",
       "author": "Jonathan M. Hardin; Shruti Devendra",
       "version": "Updated 2022-10-17",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532968/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_cuboid_stress_fractures",
+      "title": "Cuboid Stress Fractures",
+      "author": "Henry Lau; Mark A. Dreyer",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542250/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_deep_fibular_nerve",
@@ -1299,6 +1424,14 @@
       "version": "Updated 2024-01-30",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537056/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_distal_tibiofibular_joint",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Distal Tibiofibular Joint (Tibiofibular Syndesmosis)",
+      "author": "Bradley Lezak; Matthew A. Varacallo",
+      "version": "Updated 2026-05-13",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547655/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_elbow_joint",
@@ -1341,6 +1474,22 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_femur",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Femur",
+      "author": "Amy Chang; Grant Breeland; Asa C. Black; John B. Hubbard",
+      "version": "Updated 2023-11-17",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532982/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_fibula",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Fibula",
+      "author": "Marco Gupton; Akul Munjal; Michael Kang",
+      "version": "Updated 2023-05-23",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK470591/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_flexor_hallucis_longus",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Flexor Hallucis Longus Muscle",
       "author": "Christopher J. Murdock; Akul Munjal; Kofi Agyeman",
@@ -1349,11 +1498,27 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_foot_and_ankle",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Foot and Ankle",
+      "author": "Jennifer Ficke; Adegbenro O. Fakoya; Doug W. Byerly",
+      "version": "Updated 2026-05-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546698/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_foot_arteries",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Foot Arteries",
       "author": "Carolina Guillot; Travis Smith",
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560912/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_foot_joints",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Joints",
+      "author": "Daniel Manganaro; Beth Dollinger; Trevor A. Nezwek; Nazia M. Sadiq",
+      "version": "Updated 2023-08-21",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536941/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1371,6 +1536,14 @@
       "version": "Updated 2023-08-08",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537292/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_foot_talus",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Talus",
+      "author": "Irfan A. Khan; Matthew A. Varacallo",
+      "version": "Updated 2026-12-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541086/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_foot_veins",
@@ -1581,6 +1754,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_knee",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Knee",
+      "author": "Marco Gupton; Onyebuchi Imonugo; Asa C. Black; Marjorie V. Launico; Robert R. Terreberry",
+      "version": "Updated 2023-11-05",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500017/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_lateral_circumflex_femoral_artery",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Lateral Circumflex Femoral Artery",
       "author": "Haley Prough; Marjorie V. Launico; Khalid Alsayouri",
@@ -1621,6 +1802,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_lisfranc",
+      "title": "Lisfranc Dislocation",
+      "author": "Jonathan M. Stern; Rachel Bergman; Swapnil Singh",
+      "version": "Updated 2026-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK448147/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_lower_limb_arteries",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Arteries",
       "author": "Daniel G. Arias; Raghavendra Marappa-Ganeshan",
@@ -1634,6 +1823,22 @@
       "author": "Jordan L. Ramage; Matthew A. Varacallo",
       "version": "Updated 2023-08-21",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534775/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_metatarsal_bones",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Metatarsal Bones",
+      "author": "Bradley Lezak; James La Rose; Dustin H. Massel",
+      "version": "Updated 2026-06-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549872/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_navicular_bone",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Navicular Bone",
+      "author": "Devindra Prapto; Mark A. Dreyer",
+      "version": "Updated 2023-08-21",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547675/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1651,6 +1856,22 @@
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK551640/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_patella",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Knee Patella",
+      "author": "Chandler F. Cox; Margaret A. Sinkler; Asa C. Black; Marjorie V. Launico; John B. Hubbard",
+      "version": "Updated 2023-10-27",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519534/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_pelvic_bones",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvic Bones",
+      "author": "Matthew D. Burgess; Forshing Lui",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK551580/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_pelvis_veins",
@@ -1765,6 +1986,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_sacroiliac_joint",
+      "title": "Anatomy, Abdomen and Pelvis, Sacroiliac Joint",
+      "author": "Michael Wong; Margaret A. Sinkler; John Kiel",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507801/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_saphenous_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Saphenous Nerve, Artery, and Vein",
       "author": "Kevin Mathew; Matthew A. Varacallo",
@@ -1803,6 +2032,14 @@
       "version": "Updated 2023-11-16",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482431/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_sesamoid_bones",
+      "title": "Anatomy, Sesamoid Bones",
+      "author": "Anthony Y. Yeung; Tafline C. Arbor; Dr. Rohin Garg",
+      "version": "Updated 2023-04-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK578171/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_superficial_fibular_nerve",
@@ -1845,6 +2082,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_tibia",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Tibia",
+      "author": "Matthew Bourne; Margaret A. Sinkler; Patrick B. Murphy",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526053/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_tibial_artery",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Tibial Artery",
       "author": "Mohammad Azam; Chase J. Wehrle; Palma M. Shaw",
@@ -1874,6 +2119,14 @@
       "author": "Nicholas M. Corcoran; Matthew A. Varacallo",
       "version": "Updated 2023-08-28",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539913/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_turf_toe",
+      "title": "Turf Toe",
+      "author": "Fernando Aran; Subitchan Ponnarasu; Aaron Scott",
+      "version": "Updated 2022-10-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507810/",
       "accessedOn": "2026-12-18"
     },
     {

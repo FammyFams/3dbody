@@ -3847,13 +3847,82 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Largest of the seven tarsal bones, forming the posterior heel and transferring body weight from the hindfoot to the ground. Prominent landmarks include the posterior calcaneal tuberosity with medial and lateral plantar processes, the lateral peroneal tubercle (fibular trochlea), the medial sustentaculum tali grooved underneath, and the superior calcaneal sulcus that pairs with the talar sulcus to create the sinus tarsi.",
+            "sources": [
+              {
+                "sourceId": "statpearls_calcaneus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Tarsal Bones"
+              },
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Calcaneus — Surfaces"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Calcaneal fractures represent 60% of tarsal fractures and usually stem from falls from height or motor vehicle crashes. Children can develop growth-plate inflammation (Sever disease), whereas a posterosuperior bony prominence at the heel produces Haglund deformity.",
+            "sources": [
+              {
+                "sourceId": "statpearls_calcaneus",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Fractures and Dislocations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Congenital tarsal coalitions most often bridge the calcaneus with the navicular or talus, restricting hindfoot motion. Rare accessory ossicles include os sustentaculi behind the sustentaculum tali and os calcaneus secundarius near the anterior process.",
+            "sources": [
+              {
+                "sourceId": "statpearls_calcaneus",
+                "locator": "Physiologic Variants & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Physiologic Variants — Osseous Variants and Bipartite Bones"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Heel bone",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e_ch8_4",
+              "locator": "Tarsal Bones"
+            }
+          ]
+        },
+        {
+          "value": "Os calcis",
+          "sources": [
+            {
+              "sourceId": "gray_1918_tarsus",
+              "locator": "The Calcaneus"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "callosomarginal_artery",
@@ -5387,12 +5456,57 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Pyramidal lateral midfoot tarsal positioned anterior to the calcaneus and posterior to the fourth and fifth metatarsals as part of the lateral column and lateral longitudinal arch. Its plantar aspect carries an oblique peroneal groove bounded posteriorly by a prominent ridge and lateral tuberosity, while its posteromedial inferior corner projects beneath the anterior calcaneus.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Tarsal Bones"
+              },
+              {
+                "sourceId": "statpearls_cuboid_stress_fractures",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Cuboid Bone — Surfaces"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Isolated cuboid stress fractures account for under 1% of stress fractures and typically heal well owing to a generous blood supply, with pain provoked by forefoot abduction during the nutcracker maneuver. Plantarflexion-inversion ankle trauma may also cause cuboid subluxation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cuboid_stress_fractures",
+                "locator": "Introduction, History and Physical, Differential Diagnosis & Prognosis"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The medial surface occasionally bears a small facet for the navicular bone behind the lateral cuneiform facet. A variable sesamoid ossicle (os peroneum) inside the fibularis longus tendon can glide across its lateral plantar tuberosity.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Cuboid Bone — Surfaces & Articulations"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Physiologic Variants — Accessory Ossicles"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9222,13 +9336,73 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Longest, heaviest, and strongest bone in the human body, forming the lone osseous element of the thigh with a gentle anterior shaft bow. Proximally it presents a spherical head indented by the fovea capitis, a neck angled around 128 degrees to the shaft, greater and lesser trochanters joined by the anterior intertrochanteric line and posterior intertrochanteric crest, and a posterior gluteal tuberosity leading into the linea aspera; distally it flares into medial and lateral condyles, epicondyles, an adductor tubercle, a posterior intercondylar fossa, and an anterior patellar surface.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Femur"
+              },
+              {
+                "sourceId": "statpearls_femur",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Intracapsular femoral neck fractures in osteoporotic older adults can disrupt medial femoral circumflex vessels and trigger femoral head avascular necrosis. Pediatric proximal femoral disorders include slipped capital femoral epiphysis in adolescents and Legg-Calve-Perthes avascular necrosis in young children.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femur",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch9_6",
+                "locator": "Hip Joint"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The neck-shaft inclination angle diminishes with age, and the lateral femoral Q-angle—normally 10 to 15 degrees—tends to be greater in adult females because of a wider pelvis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femur",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Homeostatic Imbalances — Runner's Knee & Figure 8.17"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Thigh bone",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e_ch8_4",
+              "locator": "Femur"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fibula",
@@ -9255,12 +9429,57 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Slender lateral leg bone that does not bear body weight but contributes lateral stability to the ankle mortise. Its palpable ends comprise a knob-like proximal head narrowing into the neck and a distal lateral malleolus, linked by a shaft carrying a medial interosseous border.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Fibula"
+              },
+              {
+                "sourceId": "statpearls_fibula",
+                "locator": "Introduction & Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because the common fibular nerve curves tightly past the posterolateral fibular neck, compression or trauma there produces the most common lower-limb entrapment neuropathy. Distal lateral malleolar fractures follow ankle external rotation or eversion, and the vascularized fibular shaft serves widely for mandibular bone grafting.",
+            "sources": [
+              {
+                "sourceId": "statpearls_fibula",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch9_6",
+                "locator": "Ankle and Foot Joints — Disorders of the Joints"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Partial or complete congenital absence (fibular hemimelia) is the most common long-bone deficiency. Across childhood skeletal maturation, the distal fibula shifts slightly laterally with less external rotation at the tibial incisura.",
+            "sources": [
+              {
+                "sourceId": "statpearls_fibula",
+                "locator": "Clinical Significance — Congenitally"
+              },
+              {
+                "sourceId": "statpearls_distal_tibiofibular_joint",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9810,12 +10029,50 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Most lateral metatarsal, divided proximally to distally into tuberosity, base, shaft, neck, and head, contributing to the mobile lateral column and lateral longitudinal arch. A rough, easily palpated tuberosity projects laterally from its base near the midpoint of the foot's lateral border.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Metatarsal Bones"
+              },
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Structure and Function & Clinical Significance"
+              },
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The Fifth Metatarsal Bone"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Most commonly fractured metatarsal in adults, with proximal fractures categorized into tuberosity avulsions (zone 1), metadiaphyseal Jones fractures (zone 2) carrying a 15% to 30% nonunion rate in a vascular watershed, and proximal diaphyseal stress fractures (zone 3). Tenderness at its proximal base prompts radiographic evaluation under the Ottawa Ankle Rules.",
+            "sources": [
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+                "locator": "Body, paragraph 1"
+              },
+              {
+                "sourceId": "statpearls_ankle_joint",
+                "locator": "Clinical Significance — Ottawa Ankle Rules"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9915,12 +10172,61 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Shortest and stoutest of the five metatarsals, forming the forefoot's medial column and carrying roughly 30% to 50% of load across the gait cycle. Its broad, kidney-shaped base normally lacks side articular facets, while its large head features two plantar grooved facets separated by a smooth ridge for the hallux sesamoid bones.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Metatarsal Bones"
+              },
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The First Metatarsal Bone"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Most commonly fractured metatarsal in children younger than 5 years. In hallux valgus (bunion) deformity, medial (varus) shift of the first metatarsal displaces its head medially and uncovers the plantar sesamoids.",
+            "sources": [
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Hallux Valgus"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Although the first and second metatarsal bases usually do not articulate, an oval lateral facet contacting the second metatarsal occasionally appears on the first metatarsal base.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The First Metatarsal Bone"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -10952,12 +11258,46 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Elongated forefoot bone of the lateral column lying between the third and fifth metatarsals and contributing to the lateral longitudinal and transverse arches. Its wedge-shaped base bears an oblique quadrilateral posterior facet for the cuboid, a ridged medial facet contacting both the third metatarsal and lateral cuneiform, and a single lateral facet for the fifth metatarsal.",
+            "sources": [
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The Fourth Metatarsal Bone"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Metatarsal Bones & Arches of the Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Misalignment of the medial margins of the cuboid and fourth metatarsal on oblique radiographs helps identify Lisfranc disruption, and the fourth metatarsal neck is a recognized location for forefoot stress fractures.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lisfranc",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Clinical Significance — Stress Injury"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -12144,13 +12484,90 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Large curved pelvic girdle bone (os coxae) created by developmental fusion of the fan-shaped superior ilium, posteroinferior ischium, and anteromedial pubis, which meet laterally at the deep acetabulum and ring the obturator foramen inferiorly. Key landmarks include the iliac crest, anterior and posterior superior and inferior iliac spines, iliac fossa, arcuate line, auricular surface, greater and lesser sciatic notches separated by the ischial spine, weight-bearing ischial tuberosity, pubic body with pubic tubercle, pectineal line, and superior and inferior pubic rami joining the ischial ramus; anteriorly the paired pubic bodies unite at the pubic symphysis.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_3",
+                "locator": "Hip Bone, Ilium, Ischium, Pubis & Pelvis"
+              },
+              {
+                "sourceId": "statpearls_pelvic_bones",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Degenerative arthritis of the acetabular hip socket and sacroiliac joint dysfunction are major sources of lower-body pain and disability, while a narrower male-type (android) pelvic shape in females can impede vaginal childbirth.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_sacroiliac_joint",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_pelvic_bones",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Adult hip bones show marked sexual dimorphism: female bones are thinner and wider with a broader greater sciatic notch, more widely spaced ischial tuberosities, and a subpubic angle over 80 degrees versus under 70 degrees in males. Accessory sacroiliac articular facets also occur in 8% to 40% of dissected specimens.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_3",
+                "locator": "Comparison of the Female and Male Pelvis & Table 8.1"
+              },
+              {
+                "sourceId": "statpearls_pelvic_bones",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_sacroiliac_joint",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Coxal bone",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e_ch8_3",
+              "locator": "8.3 The Pelvic Girdle and Pelvis & Hip Bone"
+            }
+          ]
+        },
+        {
+          "value": "Os coxae",
+          "sources": [
+            {
+              "sourceId": "statpearls_pelvic_bones",
+              "locator": "Structure and Function"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "humerus",
@@ -14162,13 +14579,71 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Smallest of the three wedge-shaped cuneiform tarsals, wedged between the medial and lateral cuneiforms with its broad quadrilateral base dorsal and sharp edge plantar. Because it is shorter anteroposteriorly than its neighbors, it recesses the second tarsometatarsal joint to form a keystone mortise for the second metatarsal base.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Second Cuneiform Bone"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Loss of alignment along the medial edges of the intermediate cuneiform and second metatarsal on anteroposterior radiographs serves as a reliable marker of Lisfranc tarsometatarsal injury.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lisfranc",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Fractures and Dislocations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Middle cuneiform bone",
+          "sources": [
+            {
+              "sourceId": "statpearls_foot_joints",
+              "locator": "Structure and Function"
+            },
+            {
+              "sourceId": "gray_1918_tarsus",
+              "locator": "The Second Cuneiform Bone"
+            }
+          ]
+        },
+        {
+          "value": "Second cuneiform bone",
+          "sources": [
+            {
+              "sourceId": "gray_1918_tarsus",
+              "locator": "The Second Cuneiform Bone"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "intermediate_dorsal_cutaneous_nerve_of_foot",
@@ -15063,13 +15538,58 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Wedge-shaped central midfoot tarsal intermediate in size among the cuneiforms, positioned between the intermediate cuneiform medially and the cuboid laterally with its oblong base facing dorsally. It extends at least 2 mm anterior to the cuboid to create a shallow mortise between the second and fourth metatarsal bases and helps build the transverse arch.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Third Cuneiform Bone"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Tarsal Bones & Arches of the Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Fractures involving the cuneiforms near the tarsometatarsal joint line signal possible wider Lisfranc complex disruption and warrant evaluation for midfoot ligamentous instability.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lisfranc",
+                "locator": "Differential Diagnosis"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Third cuneiform bone",
+          "sources": [
+            {
+              "sourceId": "gray_1918_tarsus",
+              "locator": "The Third Cuneiform Bone"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lateral_femoral_cutaneous_nerve",
@@ -17807,13 +18327,69 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Largest of the three cuneiforms, positioned along the medial midfoot column between the navicular and first metatarsal with its broad base facing plantarly and narrow ridge dorsally. Its medial face is broad and subcutaneous, its anterior face is kidney-shaped, and its lateral face bears a posterior inverted L-shaped facet for the intermediate cuneiform plus an anterior oval facet for the second metatarsal base.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The First Cuneiform Bone"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements"
+              },
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Tearing of the Lisfranc ligament complex spanning from the lateral side of the medial cuneiform to the second metatarsal base destabilizes the medial and middle columns, manifesting as diastasis of 2 mm or more between these bones on radiographs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lisfranc",
+                "locator": "Introduction & Evaluation"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements & Lisfranc Ligaments"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Failure of developmental ossification centers to merge can produce a bipartite medial cuneiform, most often discovered as an incidental, asymptomatic radiographic variant.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Physiologic Variants — Osseous Variants and Bipartite Bones"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "First cuneiform bone",
+          "sources": [
+            {
+              "sourceId": "gray_1918_tarsus",
+              "locator": "The First Cuneiform Bone"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "medial_dorsal_cutaneous_nerve_of_foot",
@@ -19608,12 +20184,61 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Wedge-shaped medial midfoot tarsal sitting between the talar head posteriorly and the three cuneiforms anteriorly, helping form the medial longitudinal arch and the acetabulum pedis socket. Its concave posterior face receives the talar head, two slight crests divide its convex kidney-shaped anterior face into three cuneiform facets, and its medial end projects as the palpable navicular tuberosity, often accompanied by a downward plantar navicular beak.",
+            "sources": [
+              {
+                "sourceId": "statpearls_navicular_bone",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Tarsal Bones"
+              },
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Navicular Bone"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Sparse vascular penetration into the middle third predisposes the navicular to stress fractures with an elevated risk of nonunion and osteonecrosis, as well as to childhood Kohler disease and adult Mueller-Weiss syndrome. Focal navicular tenderness is an Ottawa Ankle Rules criterion for foot radiography.",
+            "sources": [
+              {
+                "sourceId": "statpearls_navicular_bone",
+                "locator": "Introduction, Blood Supply and Lymphatics & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_ankle_joint",
+                "locator": "Clinical Significance — Ottawa Ankle Rules"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An accessory navicular ossicle adjacent to the medial tuberosity occurs in 4% to 21% of people—bilaterally in 50% to 90% of cases and grouped into types I through III—while the lateral end variably presents an articular facet for the cuboid.",
+            "sources": [
+              {
+                "sourceId": "statpearls_navicular_bone",
+                "locator": "Physiologic Variants — Accessory Navicular Bone"
+              },
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Navicular Bone — Surfaces & Articulations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21070,13 +21695,69 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Largest sesamoid bone in the body, embedded anterior to the knee within the quadriceps femoris tendon and connected inferiorly to the tibia via the patellar ligament without contacting the tibia. Acting as an anterior bony shield and fulcrum that increases knee-extensor leverage, its posterior articular face carries medial and lateral facets plus a medial odd facet that contacts the medial femoral condyle in full flexion.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Patella"
+              },
+              {
+                "sourceId": "statpearls_patella",
+                "locator": "Introduction, Structure and Function & Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_knee",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Imbalanced lateral patellar tracking drives patellofemoral pain syndrome (runner's knee), instability or dislocation, chondromalacia patellae, and patellofemoral osteoarthritis. Abnormal vertical height on lateral radiographs defines patella alta (Insall-Salvati index above 1.2) and patella baja (index 0.8 or below).",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Homeostatic Imbalances — Runner's Knee"
+              },
+              {
+                "sourceId": "statpearls_patella",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Posterior facet asymmetry follows the Wiberg classification—type I nearly symmetrical (about 10%), type II smaller flat or slightly convex medial facet (nearly 65%), and type III smaller convex medial facet (25%)—while size variants include hypoplastic patella parva and hyperplastic patella magna.",
+            "sources": [
+              {
+                "sourceId": "statpearls_patella",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Kneecap",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e_ch8_4",
+              "locator": "Patella"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "patellar_anastomosis",
@@ -21468,12 +22149,46 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "The fourth toe contains three phalanges—proximal, middle, and distal—connected by proximal and distal interphalangeal hinge joints. Its proximal shaft is compressed side to side with a concave base and trochlear head, its middle phalanx is short and relatively broad, and its flattened distal phalanx widens to support the nail.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Phalanges"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_foot_phalanges",
+                "locator": "Phalanges Digitorum Pedis — First Row, Second Row & Articulations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Alongside other lesser toes, the fourth toe can develop hammertoe, claw toe, or mallet toe deformities across its interphalangeal and metatarsophalangeal joints, as well as repetitive-loading stress fractures.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Lesser Toes Deformities"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.3 — Stress Fracture"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21488,12 +22203,54 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Unlike the four lesser toes, the great toe (hallux) contains only two phalanges—a proximal phalanx and a distal phalanx—joined by a single interphalangeal hinge joint. Its proximal phalanx carries a shallow concave base meeting the first metatarsal head and is stabilized plantarly by the fibrocartilaginous plantar plate.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Phalanges"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_turf_toe",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "gray_1918_foot_phalanges",
+                "locator": "Phalanges Digitorum Pedis"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Disorders affecting the hallux phalanges and first metatarsophalangeal joint include hallux valgus (lateral deviation of the proximal phalanx), degenerative hallux rigidus, acute gouty arthritis, and turf toe caused by forceful hyperextension of the plantar plate.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Gout, Hallux Rigidus & Hallux Valgus"
+              },
+              {
+                "sourceId": "statpearls_turf_toe",
+                "locator": "Introduction & Etiology"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.5 — Ligaments and Joint Capsule"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21578,12 +22335,61 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "The fifth (little) toe typically contains three phalanges—proximal, middle, and distal—linked by proximal and distal interphalangeal hinge joints when developmental fusion is absent. Its elements share the reduced, laterally compressed proximal shaft, very short middle phalanx, and flattened nail-supporting distal phalanx seen in the lateral four toes.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Phalanges"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_foot_phalanges",
+                "locator": "Phalanges Digitorum Pedis — First Row, Second Row & Articulations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The fifth toe is subject to lesser-toe deformities including hammertoe, claw toe, and mallet toe, as well as overuse phalangeal stress fractures.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Lesser Toes Deformities"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.3 — Stress Fracture"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Developmental fusion anomalies can alter the typical three-phalanx arrangement of lesser toes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21679,12 +22485,46 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "The second toe contains three phalanges—proximal, middle, and distal—articulating at proximal and distal interphalangeal hinge joints. Its proximal phalanx has a laterally compressed body, concave base, and trochlear head; its middle phalanx is notably short and broader; and its flattened distal phalanx widens toward the nail tip.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Phalanges"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_foot_phalanges",
+                "locator": "Phalanges Digitorum Pedis — First Row, Second Row & Articulations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Like the other lesser toes, the second toe develops hammertoe, claw toe, and mallet toe deformities, and its metatarsophalangeal joint is the site most often affected by plantar plate tears.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Lesser Toes Deformities"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.1 — Plantar Plate Tear"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21699,12 +22539,46 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "The third toe contains three phalanges—proximal, middle, and distal—forming proximal and distal interphalangeal hinge joints. Its proximal phalanx is compressed from side to side with a concave base and trochlear head, its middle phalanx is remarkably short, and its flattened distal phalanx supports the nail bed.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Phalanges"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_foot_phalanges",
+                "locator": "Phalanges Digitorum Pedis — First Row, Second Row & Articulations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The third toe can develop hammertoe, claw toe, or mallet toe deformities across its joints and can sustain phalangeal stress fractures under repetitive submaximal loading.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Lesser Toes Deformities"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.3 — Stress Fracture"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -26949,12 +27823,73 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Longest of the five metatarsals, occupying the medial side of the middle column and contributing to both the medial longitudinal and transverse arches. Its wedge-shaped base sits recessed inside a mortise formed by all three cuneiforms—serving as the transverse arch keystone—with a triangular posterior facet, a dorsal medial facet, and paired divided lateral facets.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Metatarsal Bones"
+              },
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements"
+              },
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The Second Metatarsal Bone"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Tearing the Lisfranc ligament where it attaches medially on the second metatarsal base destabilizes the midfoot and can avulse a small fleck fragment. This bone is also a frequent site for stress fractures and the typical target of Freiberg disease (osteonecrosis with subchondral collapse of its head).",
+            "sources": [
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_lisfranc",
+                "locator": "Introduction & Evaluation"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.3 — Stress Fracture"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An oval fifth facet for the first metatarsal occasionally appears on the medial side near its base, and a shorter second metatarsal relative to total foot length is associated with increased Lisfranc injury susceptibility.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The Second Metatarsal Bone"
+              },
+              {
+                "sourceId": "pmc_lisfranc_anatomy_2026",
+                "locator": "Anatomy — Skeletal elements"
+              },
+              {
+                "sourceId": "statpearls_lisfranc",
+                "locator": "Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27481,12 +28416,81 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Two hallux sesamoids—medial (tibial) and lateral (fibular)—lie beneath the first metatarsal head inside flexor hallucis brevis tendons within the first metatarsophalangeal capsule, linked by the intersesamoid ligament. The tibial sesamoid is generally larger than the fibular one; together they lessen friction, alter pressure, and enhance leverage at push-off, carrying forces over 300% of body weight.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.4 & Section 3.5"
+              },
+              {
+                "sourceId": "statpearls_sesamoid_bones",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_hallux_sesamoid_2025",
+                "locator": "Section 1 — Introduction"
+              },
+              {
+                "sourceId": "gray_1918_sesamoids",
+                "locator": "Ossa Sesamoidea"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Repetitive forefoot loading can produce sesamoiditis, stress fractures (more frequent in the tibial sesamoid), avascular necrosis, and fracture nonunion managed with bone grafting or sesamoidectomy. Hallux valgus uncovers and rotates the sesamoids, while severe turf toe can retract or fracture them.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.2 — Sesamoiditis"
+              },
+              {
+                "sourceId": "pmc_hallux_sesamoid_2025",
+                "locator": "Section 1 & Section 3.2"
+              },
+              {
+                "sourceId": "statpearls_sesamoid_bones",
+                "locator": "Blood Supply and Lymphatics & Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_foot_joints",
+                "locator": "Clinical Significance — Hallux Valgus"
+              },
+              {
+                "sourceId": "statpearls_turf_toe",
+                "locator": "Treatment / Management — Anderson Classification & Surgical Technique"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Hallux sesamoids can be bipartite—occurring in 7% to 30% of people—or multipartite, variants that can resemble acute fractures on imaging. Additional variable foot sesamoids occur at lesser metatarsophalangeal joints, the hallux interphalangeal joint, or within the fibularis longus tendon as the os peroneum.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.4 — Sesamoids and Osseous Components"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Physiologic Variants — Sesamoid Bones & Accessory Ossicles"
+              },
+              {
+                "sourceId": "gray_1918_sesamoids",
+                "locator": "Ossa Sesamoidea"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -30972,13 +31976,77 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Second-largest hindfoot tarsal bone, saddle-shaped and divided into head, neck, and body, acting as the weight-transmitting link between the lower leg and foot without any direct muscular attachments. Its body bears the superior talar trochlea (dome, wider in front than behind), medial and lateral malleolar facets, medial, lateral, and posterior processes (the posterior process divided into medial and lateral tubercles bordering a tendon groove), and inferior posterior and middle calcaneal facets separated from the anterior facet by the sulcus tali.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_talus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_ankle_joint",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "gray_1918_tarsus",
+                "locator": "The Talus"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Tarsal Bones"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Lacking muscular attachments and depending on a tenuous arterial network, the talus faces substantial avascular necrosis risk after displaced neck fractures—classified under the Hawkins system and reaching 70% to 100% in type IV injuries. Up to 70% of ankle traumas also involve chondral or osteochondral talar lesions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_talus",
+                "locator": "Introduction, Muscles, Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_ankle_joint",
+                "locator": "Clinical Significance — Talus Fracture"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Inferior subtalar facet layout varies among three separate facets (type A), two facets (type B), or one fused surface (type C) under the Modified Boyan Classification. Unfused posterior process ossification leaves an os trigonum in 1% to 25% of individuals—which can cause posterior ankle impingement—and talocalcaneal or talonavicular tarsal coalitions also occur.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_talus",
+                "locator": "Structure and Function & Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Physiologic Variants — Accessory Ossicles & Clinical Significance — Os Trigonum Syndrome"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Astragalus",
+          "sources": [
+            {
+              "sourceId": "gray_1918_tarsus",
+              "locator": "The Talus"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "temporal_bone",
@@ -31426,12 +32494,46 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Elongated middle-column forefoot bone placed between the second and fourth metatarsals and contributing to the medial longitudinal and transverse arches. Its wedge-shaped base presents a smooth triangular proximal facet for the lateral cuneiform, two medial facets for the second metatarsal, and one dorsal lateral facet for the fourth metatarsal.",
+            "sources": [
+              {
+                "sourceId": "statpearls_metatarsal_bones",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_metatarsus",
+                "locator": "The Third Metatarsal Bone"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Metatarsal Bones & Arches of the Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Together with the second metatarsal, the third metatarsal is among the most frequent lower-limb locations for repetitive-loading stress fractures, occurring at its base or neck.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 4.1.3 — Stress Fracture"
+              },
+              {
+                "sourceId": "statpearls_foot_and_ankle",
+                "locator": "Clinical Significance — Stress Injury"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -31644,13 +32746,69 @@
         ]
       },
       "description": {
-        "kind": "bone"
+        "kind": "bone",
+        "summary": [
+          {
+            "value": "Second-longest bone in the body and the medial, weight-bearing bone of the lower leg. Proximally it widens into medial and lateral condyles with flattened tibial plateaus separated by the intercondylar eminence and anterior and posterior intercondylar areas above the anterior tibial tuberosity; its prism-shaped triangular shaft bears a palpable subcutaneous medial face and anterior border, a lateral interosseous border, and a posterior oblique soleal line; distally its box-like end forms the tibial plafond, medial malleolus (grooved posteriorly), and lateral fibular notch.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch8_4",
+                "locator": "Tibia"
+              },
+              {
+                "sourceId": "statpearls_tibia",
+                "locator": "Introduction & Structure and Function — Tibial Osteology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because its medial shaft lies right beneath the skin, tibial shaft breaks are especially prone to being open fractures and can trigger compartment syndrome. Other notable conditions include tibial plateau (Schatzker) and distal ankle/pilon fractures, medial tibial stress syndrome (shin splints), adolescent Osgood-Schlatter tibial tubercle apophysitis, and emergency intraosseous access.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibia",
+                "locator": "Surgical Considerations, Clinical Significance & Other Issues"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch9_6",
+                "locator": "Ankle and Foot Joints — Disorders of the Joints"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A rare anatomic variant creates a ball-and-socket ankle where a concave distal tibia meets a rounded superior talus. Computed tomography defines five distinct distal fibular incisura shapes: flat, chevron, crescentic, trapezoid, and widow's peak.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibia",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_distal_tibiofibular_joint",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      },
+      "aliases": [
+        {
+          "value": "Shin bone",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e_ch8_4",
+              "locator": "Tibia"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "tibial_nerve",
