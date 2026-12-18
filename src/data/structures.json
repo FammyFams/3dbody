@@ -6255,6 +6255,54 @@
       }
     },
     {
+      "id": "inferior_gluteal_nerve_left",
+      "conceptId": "inferior_gluteal_nerve",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_gluteal_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_gluteal_nerve_right",
+      "conceptId": "inferior_gluteal_nerve",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "text_only",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_gluteal_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "inferior_gluteal_veins_left",
       "conceptId": "inferior_gluteal_veins",
       "side": "left",

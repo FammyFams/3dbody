@@ -1713,6 +1713,100 @@
       }
     },
     {
+      "id": "branches_from_anterior_branch_of_obturator_nerve_left_to_obturator_nerve_left",
+      "type": "branches_from",
+      "from": "anterior_branch_of_obturator_nerve_left",
+      "to": "obturator_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_anterior_branch_of_obturator_nerve_right_to_obturator_nerve_right",
+      "type": "branches_from",
+      "from": "anterior_branch_of_obturator_nerve_right",
+      "to": "obturator_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_anterior_cutaneous_branches_of_femoral_nerve_left_to_femoral_nerve_left",
+      "type": "branches_from",
+      "from": "anterior_cutaneous_branches_of_femoral_nerve_left",
+      "to": "femoral_nerve_left",
+      "note": "arise from anterior division of femoral nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_thigh_nerves",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_anterior_cutaneous_branches_of_femoral_nerve_right_to_femoral_nerve_right",
+      "type": "branches_from",
+      "from": "anterior_cutaneous_branches_of_femoral_nerve_right",
+      "to": "femoral_nerve_right",
+      "note": "arise from anterior division of femoral nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_thigh_nerves",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "branches_from_anterior_interosseous_artery_left_to_common_interosseous_artery_left",
       "type": "branches_from",
       "from": "anterior_interosseous_artery_left",
@@ -1855,6 +1949,58 @@
       }
     },
     {
+      "id": "branches_from_common_fibular_nerve_left_to_sciatic_nerve_left",
+      "type": "branches_from",
+      "from": "common_fibular_nerve_left",
+      "to": "sciatic_nerve_left",
+      "note": "lateral terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_common_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_sciatic_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Common peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_common_fibular_nerve_right_to_sciatic_nerve_right",
+      "type": "branches_from",
+      "from": "common_fibular_nerve_right",
+      "to": "sciatic_nerve_right",
+      "note": "lateral terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_common_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_sciatic_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Common peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "branches_from_common_interosseous_artery_left_to_ulnar_artery_left",
       "type": "branches_from",
       "from": "common_interosseous_artery_left",
@@ -1890,6 +2036,108 @@
         {
           "sourceId": "pmc13311418_posterior_interosseous",
           "locator": "Review (Anatomy), paragraph 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_common_plantar_digital_branches_of_lateral_plantar_nerve_left_to_lateral_plantar_nerve_left",
+      "type": "branches_from",
+      "from": "common_plantar_digital_branches_of_lateral_plantar_nerve_left",
+      "to": "lateral_plantar_nerve_left",
+      "note": "via superficial branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Lateral plantar nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_common_plantar_digital_branches_of_lateral_plantar_nerve_right_to_lateral_plantar_nerve_right",
+      "type": "branches_from",
+      "from": "common_plantar_digital_branches_of_lateral_plantar_nerve_right",
+      "to": "lateral_plantar_nerve_right",
+      "note": "via superficial branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Lateral plantar nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_common_plantar_digital_branches_of_medial_plantar_nerve_left_to_medial_plantar_nerve_left",
+      "type": "branches_from",
+      "from": "common_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "to": "medial_plantar_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Medial plantar nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_common_plantar_digital_branches_of_medial_plantar_nerve_right_to_medial_plantar_nerve_right",
+      "type": "branches_from",
+      "from": "common_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "to": "medial_plantar_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Medial plantar nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
         }
       ],
       "verification": {
@@ -2001,6 +2249,334 @@
       }
     },
     {
+      "id": "branches_from_deep_fibular_nerve_left_to_common_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "deep_fibular_nerve_left",
+      "to": "common_fibular_nerve_left",
+      "note": "terminal branch at the fibular neck",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_common_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_deep_fibular_nerve_right_to_common_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "deep_fibular_nerve_right",
+      "to": "common_fibular_nerve_right",
+      "note": "terminal branch at the fibular neck",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_common_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_digital_branches_of_deep_fibular_nerve_left_to_deep_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "dorsal_digital_branches_of_deep_fibular_nerve_left",
+      "to": "deep_fibular_nerve_left",
+      "note": "via medial terminal branch to the first dorsal web space",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Deep peroneal nerve/anterior tibial nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_digital_branches_of_deep_fibular_nerve_right_to_deep_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "dorsal_digital_branches_of_deep_fibular_nerve_right",
+      "to": "deep_fibular_nerve_right",
+      "note": "via medial terminal branch to the first dorsal web space",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Deep peroneal nerve/anterior tibial nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_digital_branches_of_superficial_fibular_nerve_left_to_intermediate_dorsal_cutaneous_nerve_of_foot_left",
+      "type": "branches_from",
+      "from": "dorsal_digital_branches_of_superficial_fibular_nerve_left",
+      "to": "intermediate_dorsal_cutaneous_nerve_of_foot_left",
+      "note": "branches to dorsal 3rd, 4th, and 5th toes",
+      "sources": [
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_digital_branches_of_superficial_fibular_nerve_left_to_medial_dorsal_cutaneous_nerve_of_foot_left",
+      "type": "branches_from",
+      "from": "dorsal_digital_branches_of_superficial_fibular_nerve_left",
+      "to": "medial_dorsal_cutaneous_nerve_of_foot_left",
+      "note": "branches to medial foot border, hallux, and dorsal 2nd and 3rd toes",
+      "sources": [
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_digital_branches_of_superficial_fibular_nerve_right_to_intermediate_dorsal_cutaneous_nerve_of_foot_right",
+      "type": "branches_from",
+      "from": "dorsal_digital_branches_of_superficial_fibular_nerve_right",
+      "to": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
+      "note": "branches to dorsal 3rd, 4th, and 5th toes",
+      "sources": [
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_digital_branches_of_superficial_fibular_nerve_right_to_medial_dorsal_cutaneous_nerve_of_foot_right",
+      "type": "branches_from",
+      "from": "dorsal_digital_branches_of_superficial_fibular_nerve_right",
+      "to": "medial_dorsal_cutaneous_nerve_of_foot_right",
+      "note": "branches to medial foot border, hallux, and dorsal 2nd and 3rd toes",
+      "sources": [
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_infrapatellar_branch_of_saphenous_nerve_left_to_saphenous_nerve_left",
+      "type": "branches_from",
+      "from": "infrapatellar_branch_of_saphenous_nerve_left",
+      "to": "saphenous_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_saphenous_nerve",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_saphenous_infrapatellar_2022",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_infrapatellar_branch_of_saphenous_nerve_right_to_saphenous_nerve_right",
+      "type": "branches_from",
+      "from": "infrapatellar_branch_of_saphenous_nerve_right",
+      "to": "saphenous_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_saphenous_nerve",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_saphenous_infrapatellar_2022",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_intermediate_dorsal_cutaneous_nerve_of_foot_left_to_superficial_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "intermediate_dorsal_cutaneous_nerve_of_foot_left",
+      "to": "superficial_fibular_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "2.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_intermediate_dorsal_cutaneous_nerve_of_foot_right_to_superficial_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
+      "to": "superficial_fibular_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "2.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_lateral_plantar_nerve_left_to_tibial_nerve_left",
+      "type": "branches_from",
+      "from": "lateral_plantar_nerve_left",
+      "to": "tibial_nerve_left",
+      "note": "smaller terminal branch at the tarsal tunnel",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "statpearls_foot_nerves",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_lateral_plantar_nerve_right_to_tibial_nerve_right",
+      "type": "branches_from",
+      "from": "lateral_plantar_nerve_right",
+      "to": "tibial_nerve_right",
+      "note": "smaller terminal branch at the tarsal tunnel",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "statpearls_foot_nerves",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "branches_from_medial_antebrachial_cutaneous_nerve_left_to_medial_cord_of_brachial_plexus_left",
       "type": "branches_from",
       "from": "medial_antebrachial_cutaneous_nerve_left",
@@ -2092,6 +2668,158 @@
         {
           "sourceId": "pmc_brachial_plexus_variations_2023",
           "locator": "2.2. Data Collection and Analysis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_dorsal_cutaneous_nerve_of_foot_left_to_superficial_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "medial_dorsal_cutaneous_nerve_of_foot_left",
+      "to": "superficial_fibular_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "2.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_dorsal_cutaneous_nerve_of_foot_right_to_superficial_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "medial_dorsal_cutaneous_nerve_of_foot_right",
+      "to": "superficial_fibular_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Superficial peroneal nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "2.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_plantar_nerve_left_to_tibial_nerve_left",
+      "type": "branches_from",
+      "from": "medial_plantar_nerve_left",
+      "to": "tibial_nerve_left",
+      "note": "larger terminal branch at the tarsal tunnel",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "statpearls_foot_nerves",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_plantar_nerve_right_to_tibial_nerve_right",
+      "type": "branches_from",
+      "from": "medial_plantar_nerve_right",
+      "to": "tibial_nerve_right",
+      "note": "larger terminal branch at the tarsal tunnel",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "statpearls_foot_nerves",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_sural_cutaneous_nerve_left_to_tibial_nerve_left",
+      "type": "branches_from",
+      "from": "medial_sural_cutaneous_nerve_left",
+      "to": "tibial_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_sural_cutaneous_nerve_right_to_tibial_nerve_right",
+      "type": "branches_from",
+      "from": "medial_sural_cutaneous_nerve_right",
+      "to": "tibial_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
         }
       ],
       "verification": {
@@ -2205,6 +2933,48 @@
       }
     },
     {
+      "id": "branches_from_muscular_branches_of_deep_fibular_nerve_left_to_deep_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "muscular_branches_of_deep_fibular_nerve_left",
+      "to": "deep_fibular_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_common_fibular_anatomy_2026",
+          "locator": "Results — Group 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_muscular_branches_of_deep_fibular_nerve_right_to_deep_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "muscular_branches_of_deep_fibular_nerve_right",
+      "to": "deep_fibular_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_common_fibular_anatomy_2026",
+          "locator": "Results — Group 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "branches_from_musculocutaneous_nerve_left_to_lateral_cord_of_brachial_plexus_left",
       "type": "branches_from",
       "from": "musculocutaneous_nerve_left",
@@ -2305,6 +3075,56 @@
       }
     },
     {
+      "id": "branches_from_posterior_branch_of_obturator_nerve_left_to_obturator_nerve_left",
+      "type": "branches_from",
+      "from": "posterior_branch_of_obturator_nerve_left",
+      "to": "obturator_nerve_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_posterior_branch_of_obturator_nerve_right_to_obturator_nerve_right",
+      "type": "branches_from",
+      "from": "posterior_branch_of_obturator_nerve_right",
+      "to": "obturator_nerve_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "branches_from_posterior_interosseous_artery_left_to_common_interosseous_artery_left",
       "type": "branches_from",
       "from": "posterior_interosseous_artery_left",
@@ -2346,6 +3166,138 @@
         {
           "sourceId": "pmc9275144_pia_anatomical_basis",
           "locator": "Introduction, paragraph 2"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_lateral_plantar_nerve_left_to_lateral_plantar_nerve_left",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
+      "to": "lateral_plantar_nerve_left",
+      "note": "via superficial branch, including proper digital nerve to fifth toe",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_lateral_plantar_nerve_right_to_lateral_plantar_nerve_right",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_lateral_plantar_nerve_right",
+      "to": "lateral_plantar_nerve_right",
+      "note": "via superficial branch, including proper digital nerve to fifth toe",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_medial_plantar_nerve_left_to_common_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "to": "common_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "note": "common digital nerves split at the metatarsal heads into proper plantar digital nerves",
+      "sources": [
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Medial plantar nerve"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_medial_plantar_nerve_left_to_medial_plantar_nerve_left",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_medial_plantar_nerve_left",
+      "to": "medial_plantar_nerve_left",
+      "note": "proper plantar digital branch to the medial hallux",
+      "sources": [
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Digital nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_medial_plantar_nerve_right_to_common_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "to": "common_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "note": "common digital nerves split at the metatarsal heads into proper plantar digital nerves",
+      "sources": [
+        {
+          "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+          "locator": "Medial plantar nerve"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_proper_plantar_digital_branches_of_medial_plantar_nerve_right_to_medial_plantar_nerve_right",
+      "type": "branches_from",
+      "from": "proper_plantar_digital_branches_of_medial_plantar_nerve_right",
+      "to": "medial_plantar_nerve_right",
+      "note": "proper plantar digital branch to the medial hallux",
+      "sources": [
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "3.2 Anatomy, etiology, and pathophysiology"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Digital nerves"
         }
       ],
       "verification": {
@@ -2495,6 +3447,58 @@
       }
     },
     {
+      "id": "branches_from_saphenous_nerve_left_to_femoral_nerve_left",
+      "type": "branches_from",
+      "from": "saphenous_nerve_left",
+      "to": "femoral_nerve_left",
+      "note": "largest cutaneous branch, arising from posterior division",
+      "sources": [
+        {
+          "sourceId": "statpearls_saphenous_nerve",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_saphenous_nerve_right_to_femoral_nerve_right",
+      "type": "branches_from",
+      "from": "saphenous_nerve_right",
+      "to": "femoral_nerve_right",
+      "note": "largest cutaneous branch, arising from posterior division",
+      "sources": [
+        {
+          "sourceId": "statpearls_saphenous_nerve",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "branches_from_superficial_branch_of_radial_nerve_left_to_radial_nerve_left",
       "type": "branches_from",
       "from": "superficial_branch_of_radial_nerve_left",
@@ -2536,6 +3540,266 @@
         {
           "sourceId": "pmc_radial_entrapment_2021",
           "locator": "1.4. Anatomy"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_superficial_fibular_nerve_left_to_common_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "superficial_fibular_nerve_left",
+      "to": "common_fibular_nerve_left",
+      "note": "terminal branch at the fibular neck",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_common_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Superficial peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_superficial_fibular_nerve_right_to_common_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "superficial_fibular_nerve_right",
+      "to": "common_fibular_nerve_right",
+      "note": "terminal branch at the fibular neck",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_common_fibular_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Superficial peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_sural_communicating_branch_of_common_fibular_nerve_left_to_common_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "sural_communicating_branch_of_common_fibular_nerve_left",
+      "to": "common_fibular_nerve_left",
+      "note": "arises directly from common fibular nerve or via lateral sural cutaneous nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_sural_communicating_branch_of_common_fibular_nerve_right_to_common_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "sural_communicating_branch_of_common_fibular_nerve_right",
+      "to": "common_fibular_nerve_right",
+      "note": "arises directly from common fibular nerve or via lateral sural cutaneous nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_sural_nerve_left_to_medial_sural_cutaneous_nerve_left",
+      "type": "branches_from",
+      "from": "sural_nerve_left",
+      "to": "medial_sural_cutaneous_nerve_left",
+      "note": "medial root uniting in the calf with the sural communicating branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_sural_nerve_left_to_sural_communicating_branch_of_common_fibular_nerve_left",
+      "type": "branches_from",
+      "from": "sural_nerve_left",
+      "to": "sural_communicating_branch_of_common_fibular_nerve_left",
+      "note": "lateral contribution joining medial sural cutaneous nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_sural_nerve_right_to_medial_sural_cutaneous_nerve_right",
+      "type": "branches_from",
+      "from": "sural_nerve_right",
+      "to": "medial_sural_cutaneous_nerve_right",
+      "note": "medial root uniting in the calf with the sural communicating branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_sural_nerve_right_to_sural_communicating_branch_of_common_fibular_nerve_right",
+      "type": "branches_from",
+      "from": "sural_nerve_right",
+      "to": "sural_communicating_branch_of_common_fibular_nerve_right",
+      "note": "lateral contribution joining medial sural cutaneous nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Structure and Function — Gross Anatomy and Course"
+        },
+        {
+          "sourceId": "pmc_sural_nerve_imaging_2023",
+          "locator": "Anatomy"
+        },
+        {
+          "sourceId": "pmc_lower_limb_neuropathies_2023",
+          "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_tibial_nerve_left_to_sciatic_nerve_left",
+      "type": "branches_from",
+      "from": "tibial_nerve_left",
+      "to": "sciatic_nerve_left",
+      "note": "larger medial terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_sciatic_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Tibial nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_tibial_nerve_right_to_sciatic_nerve_right",
+      "type": "branches_from",
+      "from": "tibial_nerve_right",
+      "to": "sciatic_nerve_right",
+      "note": "larger medial terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_sciatic_nerve",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Tibial nerve"
         }
       ],
       "verification": {
@@ -3333,6 +4597,210 @@
       }
     },
     {
+      "id": "innervates_anterior_branch_of_obturator_nerve_left_to_adductor_brevis_left",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_left",
+      "to": "adductor_brevis_left",
+      "note": "often co-innervated with the posterior branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_left_to_adductor_longus_left",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_left",
+      "to": "adductor_longus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_left_to_gracilis_left",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_left",
+      "to": "gracilis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_left_to_pectineus_left",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_left",
+      "to": "pectineus_left",
+      "note": "occasional dual supply alongside the femoral nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "5.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_right_to_adductor_brevis_right",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_right",
+      "to": "adductor_brevis_right",
+      "note": "often co-innervated with the posterior branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_right_to_adductor_longus_right",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_right",
+      "to": "adductor_longus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_right_to_gracilis_right",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_right",
+      "to": "gracilis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_anterior_branch_of_obturator_nerve_right_to_pectineus_right",
+      "type": "innervates",
+      "from": "anterior_branch_of_obturator_nerve_right",
+      "to": "pectineus_right",
+      "note": "occasional dual supply alongside the femoral nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "5.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "innervates_anterior_interosseous_nerve_left_to_flexor_digitorum_profundus_left",
       "type": "innervates",
       "from": "anterior_interosseous_nerve_left",
@@ -3519,6 +4987,66 @@
       }
     },
     {
+      "id": "innervates_common_fibular_nerve_left_to_biceps_femoris_left",
+      "type": "innervates",
+      "from": "common_fibular_nerve_left",
+      "to": "biceps_femoris_left",
+      "note": "short head, via common fibular division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Biceps Femoris Short Head"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Common peroneal nerve"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_common_fibular_nerve_right_to_biceps_femoris_right",
+      "type": "innervates",
+      "from": "common_fibular_nerve_right",
+      "to": "biceps_femoris_right",
+      "note": "short head, via common fibular division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Biceps Femoris Short Head"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Common peroneal nerve"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "innervates_deep_branch_of_radial_nerve_left_to_extensor_carpi_radialis_brevis_left",
       "type": "innervates",
       "from": "deep_branch_of_radial_nerve_left",
@@ -3606,6 +5134,1270 @@
         {
           "sourceId": "pmc_radial_tunnel_2020",
           "locator": "Abstract & Fig. 3"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_left_to_extensor_digitorum_brevis_left",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_left",
+      "to": "extensor_digitorum_brevis_left",
+      "note": "via lateral terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Dorsal Intrinsic Muscles of the Foot — Extensor digitorum brevis"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_left_to_extensor_digitorum_longus_left",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_left",
+      "to": "extensor_digitorum_longus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_left_to_extensor_hallucis_brevis_left",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_left",
+      "to": "extensor_hallucis_brevis_left",
+      "note": "via lateral terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Dorsal Intrinsic Muscles of the Foot — Extensor hallucis brevis"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_left_to_extensor_hallucis_longus_left",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_left",
+      "to": "extensor_hallucis_longus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_left_to_fibularis_tertius_left",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_left",
+      "to": "fibularis_tertius_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_left_to_tibialis_anterior_left",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_left",
+      "to": "tibialis_anterior_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_right_to_extensor_digitorum_brevis_right",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_right",
+      "to": "extensor_digitorum_brevis_right",
+      "note": "via lateral terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Dorsal Intrinsic Muscles of the Foot — Extensor digitorum brevis"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_right_to_extensor_digitorum_longus_right",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_right",
+      "to": "extensor_digitorum_longus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_right_to_extensor_hallucis_brevis_right",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_right",
+      "to": "extensor_hallucis_brevis_right",
+      "note": "via lateral terminal branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Dorsal Intrinsic Muscles of the Foot — Extensor hallucis brevis"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_right_to_extensor_hallucis_longus_right",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_right",
+      "to": "extensor_hallucis_longus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_right_to_fibularis_tertius_right",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_right",
+      "to": "fibularis_tertius_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_deep_fibular_nerve_right_to_tibialis_anterior_right",
+      "type": "innervates",
+      "from": "deep_fibular_nerve_right",
+      "to": "tibialis_anterior_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_deep_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_anterior_compartment",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Deep peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_iliacus_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "iliacus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — In the Abdomen"
+        },
+        {
+          "sourceId": "statpearls_iliopsoas_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_pectineus_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "pectineus_left",
+      "note": "primary innervation, via anterior division of femoral nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Structure and Function — Pectineus & Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "5.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_rectus_femoris_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "rectus_femoris_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_sartorius_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "sartorius_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Anterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Structure and Function — Sartorius"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_vastus_intermedius_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "vastus_intermedius_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_vastus_lateralis_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "vastus_lateralis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_left_to_vastus_medialis_left",
+      "type": "innervates",
+      "from": "femoral_nerve_left",
+      "to": "vastus_medialis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_iliacus_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "iliacus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — In the Abdomen"
+        },
+        {
+          "sourceId": "statpearls_iliopsoas_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_pectineus_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "pectineus_right",
+      "note": "primary innervation, via anterior division of femoral nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Structure and Function — Pectineus & Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "5.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_rectus_femoris_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "rectus_femoris_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_sartorius_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "sartorius_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Anterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Structure and Function — Sartorius"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_vastus_intermedius_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "vastus_intermedius_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_vastus_lateralis_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "vastus_lateralis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_femoral_nerve_right_to_vastus_medialis_right",
+      "type": "innervates",
+      "from": "femoral_nerve_right",
+      "to": "vastus_medialis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_femoral_nerve",
+          "locator": "Structure and Function — Posterior Division"
+        },
+        {
+          "sourceId": "statpearls_anterior_thigh_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Femoral nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_inferior_gluteal_nerve_left_to_gluteus_maximus_left",
+      "type": "innervates",
+      "from": "inferior_gluteal_nerve_left",
+      "to": "gluteus_maximus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_gluteus_maximus",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_inferior_gluteal_nerve_right_to_gluteus_maximus_right",
+      "type": "innervates",
+      "from": "inferior_gluteal_nerve_right",
+      "to": "gluteus_maximus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_gluteus_maximus",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_abductor_digiti_minimi_of_foot_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "abductor_digiti_minimi_of_foot_left",
+      "note": "via its first branch (inferior calcaneal or Baxter nerve)",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — First layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_adductor_hallucis_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "adductor_hallucis_left",
+      "note": "via deep branch of lateral plantar nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Third layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_dorsal_interossei_muscles_of_foot_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "dorsal_interossei_muscles_of_foot_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Dorsal Intrinsic Muscles of the Foot — Dorsal interossei"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_flexor_digiti_minimi_of_foot_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "flexor_digiti_minimi_of_foot_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Third layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_lumbrical_muscles_of_foot_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "lumbrical_muscles_of_foot_left",
+      "note": "second through fourth lumbrical muscles",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Second layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_plantar_interossei_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "plantar_interossei_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Fourth layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_left_to_quadratus_plantae_left",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_left",
+      "to": "quadratus_plantae_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Second layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_abductor_digiti_minimi_of_foot_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "abductor_digiti_minimi_of_foot_right",
+      "note": "via its first branch (inferior calcaneal or Baxter nerve)",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — First layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_adductor_hallucis_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "adductor_hallucis_right",
+      "note": "via deep branch of lateral plantar nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Third layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_dorsal_interossei_muscles_of_foot_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "dorsal_interossei_muscles_of_foot_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Dorsal Intrinsic Muscles of the Foot — Dorsal interossei"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_flexor_digiti_minimi_of_foot_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "flexor_digiti_minimi_of_foot_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Third layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_lumbrical_muscles_of_foot_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "lumbrical_muscles_of_foot_right",
+      "note": "second through fourth lumbrical muscles",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Second layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_plantar_interossei_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "plantar_interossei_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Fourth layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_lateral_plantar_nerve_right_to_quadratus_plantae_right",
+      "type": "innervates",
+      "from": "lateral_plantar_nerve_right",
+      "to": "quadratus_plantae_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Second layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Lateral plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_left_to_abductor_hallucis_left",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_left",
+      "to": "abductor_hallucis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — First layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_left_to_flexor_digitorum_brevis_left",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_left",
+      "to": "flexor_digitorum_brevis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — First layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_left_to_flexor_hallucis_brevis_left",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_left",
+      "to": "flexor_hallucis_brevis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Third layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_left_to_lumbrical_muscles_of_foot_left",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_left",
+      "to": "lumbrical_muscles_of_foot_left",
+      "note": "first lumbrical muscle",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Second layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_right_to_abductor_hallucis_right",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_right",
+      "to": "abductor_hallucis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — First layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_right_to_flexor_digitorum_brevis_right",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_right",
+      "to": "flexor_digitorum_brevis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — First layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_right_to_flexor_hallucis_brevis_right",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_right",
+      "to": "flexor_hallucis_brevis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Third layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_medial_plantar_nerve_right_to_lumbrical_muscles_of_foot_right",
+      "type": "innervates",
+      "from": "medial_plantar_nerve_right",
+      "to": "lumbrical_muscles_of_foot_right",
+      "note": "first lumbrical muscle",
+      "sources": [
+        {
+          "sourceId": "statpearls_foot_muscles",
+          "locator": "Plantar Intrinsic Muscles of the Foot — Second layer"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Medial plantar nerve"
         }
       ],
       "verification": {
@@ -3926,6 +6718,384 @@
         {
           "sourceId": "pmc_musculocutaneous_coracobrachialis_2024",
           "locator": "Introduction & Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_piriformis_muscle_left_to_piriformis_left",
+      "type": "innervates",
+      "from": "nerve_to_piriformis_muscle_left",
+      "to": "piriformis_left",
+      "note": "direct sacral plexus branches (predominantly S1–S2)",
+      "sources": [
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.8 Nerve(s) to Piriformis"
+        },
+        {
+          "sourceId": "statpearls_piriformis_muscle",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_piriformis_muscle_right_to_piriformis_right",
+      "type": "innervates",
+      "from": "nerve_to_piriformis_muscle_right",
+      "to": "piriformis_right",
+      "note": "direct sacral plexus branches (predominantly S1–S2)",
+      "sources": [
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.8 Nerve(s) to Piriformis"
+        },
+        {
+          "sourceId": "statpearls_piriformis_muscle",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_quadratus_femoris_muscle_left_to_inferior_gemellus_left",
+      "type": "innervates",
+      "from": "nerve_to_quadratus_femoris_muscle_left",
+      "to": "inferior_gemellus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_gemelli_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.7 Nerve to Quadratus Femoris"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_quadratus_femoris_muscle_left_to_quadratus_femoris_left",
+      "type": "innervates",
+      "from": "nerve_to_quadratus_femoris_muscle_left",
+      "to": "quadratus_femoris_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_gemelli_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.7 Nerve to Quadratus Femoris"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_quadratus_femoris_muscle_left_to_superior_gemellus_left",
+      "type": "innervates",
+      "from": "nerve_to_quadratus_femoris_muscle_left",
+      "to": "superior_gemellus_left",
+      "note": "dual supply in 60.4% of pelvic halves, alongside the nerve to obturator internus",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "5.6 Nerve to Obturator Internus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_quadratus_femoris_muscle_right_to_inferior_gemellus_right",
+      "type": "innervates",
+      "from": "nerve_to_quadratus_femoris_muscle_right",
+      "to": "inferior_gemellus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_gemelli_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.7 Nerve to Quadratus Femoris"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_quadratus_femoris_muscle_right_to_quadratus_femoris_right",
+      "type": "innervates",
+      "from": "nerve_to_quadratus_femoris_muscle_right",
+      "to": "quadratus_femoris_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_gemelli_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.7 Nerve to Quadratus Femoris"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_nerve_to_quadratus_femoris_muscle_right_to_superior_gemellus_right",
+      "type": "innervates",
+      "from": "nerve_to_quadratus_femoris_muscle_right",
+      "to": "superior_gemellus_right",
+      "note": "dual supply in 60.4% of pelvic halves, alongside the nerve to obturator internus",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "5.6 Nerve to Obturator Internus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_left_to_adductor_brevis_left",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_left",
+      "to": "adductor_brevis_left",
+      "note": "frequently supplies or shares innervation with the anterior branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_left_to_adductor_magnus_left",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_left",
+      "to": "adductor_magnus_left",
+      "note": "adductor (pubofemoral) portion",
+      "sources": [
+        {
+          "sourceId": "statpearls_adductor_magnus",
+          "locator": "Structure and Function & Nerves"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve & 4. Evaluation of ONB"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_left_to_adductor_minimus_left",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_left",
+      "to": "adductor_minimus_left",
+      "note": "superior part of the adductor portion of adductor magnus when distinct",
+      "sources": [
+        {
+          "sourceId": "statpearls_adductor_magnus",
+          "locator": "Structure and Function & Physiologic Variants"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_left_to_obturator_externus_left",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_left",
+      "to": "obturator_externus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "5.2 Anatomy, etiology, and pathophysiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_right_to_adductor_brevis_right",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_right",
+      "to": "adductor_brevis_right",
+      "note": "frequently supplies or shares innervation with the anterior branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_right_to_adductor_magnus_right",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_right",
+      "to": "adductor_magnus_right",
+      "note": "adductor (pubofemoral) portion",
+      "sources": [
+        {
+          "sourceId": "statpearls_adductor_magnus",
+          "locator": "Structure and Function & Nerves"
+        },
+        {
+          "sourceId": "pmc_obturator_block_anatomy_2017",
+          "locator": "2. Anatomy of the Obturator Nerve & 4. Evaluation of ONB"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_right_to_adductor_minimus_right",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_right",
+      "to": "adductor_minimus_right",
+      "note": "superior part of the adductor portion of adductor magnus when distinct",
+      "sources": [
+        {
+          "sourceId": "statpearls_adductor_magnus",
+          "locator": "Structure and Function & Physiologic Variants"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Variations Related to Muscle Innervation by the Obturator Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_posterior_branch_of_obturator_nerve_right_to_obturator_externus_right",
+      "type": "innervates",
+      "from": "posterior_branch_of_obturator_nerve_right",
+      "to": "obturator_externus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_obturator_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_obturator_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_obturator_variations_2024",
+          "locator": "Results"
+        },
+        {
+          "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+          "locator": "5.2 Anatomy, etiology, and pathophysiology"
         }
       ],
       "verification": {
@@ -4458,6 +7628,882 @@
         {
           "sourceId": "pmc_triceps_innervation_2025",
           "locator": "Introduction and background"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superficial_fibular_nerve_left_to_fibularis_brevis_left",
+      "type": "innervates",
+      "from": "superficial_fibular_nerve_left",
+      "to": "fibularis_brevis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_lateral_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Superficial peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superficial_fibular_nerve_left_to_fibularis_longus_left",
+      "type": "innervates",
+      "from": "superficial_fibular_nerve_left",
+      "to": "fibularis_longus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_lateral_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Superficial peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superficial_fibular_nerve_right_to_fibularis_brevis_right",
+      "type": "innervates",
+      "from": "superficial_fibular_nerve_right",
+      "to": "fibularis_brevis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_lateral_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Superficial peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superficial_fibular_nerve_right_to_fibularis_longus_right",
+      "type": "innervates",
+      "from": "superficial_fibular_nerve_right",
+      "to": "fibularis_longus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superficial_fibular_nerve",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_leg_lateral_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_lower_limb_entrapment_2023",
+          "locator": "Superficial peroneal nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_left_to_gluteus_medius_left",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_left",
+      "to": "gluteus_medius_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_gluteus_medius",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_superior_gluteal_anatomy_2023",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_left_to_gluteus_minimus_left",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_left",
+      "to": "gluteus_minimus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_gluteus_minimus",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_superior_gluteal_anatomy_2023",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_left_to_piriformis_left",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_left",
+      "to": "piriformis_left",
+      "note": "additional or variant supply documented in 14 of 20 cadaveric sides",
+      "sources": [
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.8 Nerve(s) to Piriformis"
+        },
+        {
+          "sourceId": "statpearls_piriformis_muscle",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_left_to_tensor_fasciae_latae_left",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_left",
+      "to": "tensor_fasciae_latae_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_tensor_fasciae_latae",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_superior_gluteal_anatomy_2023",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_right_to_gluteus_medius_right",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_right",
+      "to": "gluteus_medius_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_gluteus_medius",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_superior_gluteal_anatomy_2023",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_right_to_gluteus_minimus_right",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_right",
+      "to": "gluteus_minimus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_gluteus_minimus",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_superior_gluteal_anatomy_2023",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_right_to_piriformis_right",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_right",
+      "to": "piriformis_right",
+      "note": "additional or variant supply documented in 14 of 20 cadaveric sides",
+      "sources": [
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1 & 5.8 Nerve(s) to Piriformis"
+        },
+        {
+          "sourceId": "statpearls_piriformis_muscle",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_gluteal_nerve_right_to_tensor_fasciae_latae_right",
+      "type": "innervates",
+      "from": "superior_gluteal_nerve_right",
+      "to": "tensor_fasciae_latae_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_gluteal_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_tensor_fasciae_latae",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_superior_gluteal_anatomy_2023",
+          "locator": "1. Introduction"
+        },
+        {
+          "sourceId": "pmc_sacral_plexus_variations_2026",
+          "locator": "Table 1"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_adductor_magnus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "adductor_magnus_left",
+      "note": "hamstring (ischiocondylar) portion, via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_adductor_magnus",
+          "locator": "Introduction, Structure and Function & Nerves"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Posterior Thigh Muscles Innervated by the Tibial Division of the Sciatic Nerve"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_biceps_femoris_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "biceps_femoris_left",
+      "note": "long head, via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Biceps Femoris Long Head"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_flexor_digitorum_longus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "flexor_digitorum_longus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_flexor_hallucis_longus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "flexor_hallucis_longus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_gastrocnemius_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "gastrocnemius_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_plantaris_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "plantaris_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_popliteus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "popliteus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_semimembranosus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "semimembranosus_left",
+      "note": "via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Semimembranosus"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_semitendinosus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "semitendinosus_left",
+      "note": "via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Semitendinosus"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_soleus_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "soleus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_left_to_tibialis_posterior_left",
+      "type": "innervates",
+      "from": "tibial_nerve_left",
+      "to": "tibialis_posterior_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_adductor_magnus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "adductor_magnus_right",
+      "note": "hamstring (ischiocondylar) portion, via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_adductor_magnus",
+          "locator": "Introduction, Structure and Function & Nerves"
+        },
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Posterior Thigh Muscles Innervated by the Tibial Division of the Sciatic Nerve"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_biceps_femoris_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "biceps_femoris_right",
+      "note": "long head, via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Biceps Femoris Long Head"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_flexor_digitorum_longus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "flexor_digitorum_longus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_flexor_hallucis_longus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "flexor_hallucis_longus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_gastrocnemius_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "gastrocnemius_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_plantaris_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "plantaris_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_popliteus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "popliteus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_semimembranosus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "semimembranosus_right",
+      "note": "via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Semimembranosus"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_semitendinosus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "semitendinosus_right",
+      "note": "via tibial division of sciatic nerve",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_thigh_muscles",
+          "locator": "Muscles — Semitendinosus"
+        },
+        {
+          "sourceId": "statpearls_hamstring_muscle",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_sciatic_block_anatomy_2026",
+          "locator": "INNERVATION"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_soleus_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "soleus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_tibial_nerve_right_to_tibialis_posterior_right",
+      "type": "innervates",
+      "from": "tibial_nerve_right",
+      "to": "tibialis_posterior_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_tibial_nerve",
+          "locator": "Muscles — Leg Muscles Supplied by the Tibial Nerve"
+        },
+        {
+          "sourceId": "statpearls_leg_posterior_compartment",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_foot_ankle_entrapment_2025",
+          "locator": "Tibial nerve (TN) entrapment and tarsal tunnel syndrome (TTS)"
         }
       ],
       "verification": {

@@ -3228,6 +3228,15 @@
           ]
         },
         {
+          "value": "inferior_gluteal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "statpearls_inferior_gluteal_nerve",
+              "locator": "Introduction"
+            }
+          ]
+        },
+        {
           "value": "inferior_gluteal_veins_left",
           "sources": [
             {
@@ -3652,6 +3661,15 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Inferior gluteal artery.r (position in the model, height 0.81–0.93 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gluteal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "statpearls_inferior_gluteal_nerve",
+              "locator": "Introduction"
             }
           ]
         },

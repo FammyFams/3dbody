@@ -1978,13 +1978,163 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Smaller lateral terminal branch of the sciatic nerve carrying posterior divisions of L4–S2 ventral rami, supplying the short head of biceps femoris and, via its superficial and deep fibular branches, the lateral and anterior leg compartments plus dorsal foot muscles.",
+            "sources": [
+              {
+                "sourceId": "statpearls_common_fibular_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Common peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "3.1 Formation and Divisional Organization"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Diverges laterally near the superior popliteal fossa, tracks posteromedial to the biceps femoris tendon across the lateral gastrocnemius head, and winds superficially around the fibular neck.",
+            "sources": [
+              {
+                "sourceId": "statpearls_common_fibular_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Common peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Common peroneal nerve"
+              }
+            ]
+          },
+          {
+            "value": "Enters the fibular tunnel deep to the proximal fibularis longus and divides into the superficial fibular and deep fibular nerves.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Common peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Provides cutaneous sensation to the upper lateral leg (via the lateral sural cutaneous nerve), contributes to the sural nerve, and supplies the distal anterolateral leg and foot dorsum through its superficial and deep fibular branches.",
+            "sources": [
+              {
+                "sourceId": "statpearls_common_fibular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Common peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Most frequently entrapped mononeuropathy of the lower limb due to its superficial passage across the fibular neck, vulnerable to fibular head fractures, knee dislocation, tight casts, prolonged squatting, leg crossing, weight loss, and surgical positioning.",
+            "sources": [
+              {
+                "sourceId": "statpearls_common_fibular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Common peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "2.1 Introduction & 2.2 Anatomy, Etiology, and Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "Injury impairs ankle dorsiflexion, great toe extension, and foot eversion, causing foot drop with a steppage or slapping gait and sensory loss over the anterolateral distal leg and dorsum of the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_common_fibular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "2.3 Clinical Presentation and Physical Examination"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Division into superficial and deep fibular nerves may occur proximally inside the popliteal fossa rather than at the fibular neck; fibrous bands around the heads of fibularis longus or a conjoint soleus-fibularis longus fibular head origin can narrow the tunnel.",
+            "sources": [
+              {
+                "sourceId": "statpearls_common_fibular_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Physiologic Variants — Neural Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Common peroneal nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_common_fibular_nerve",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "pmc_lower_limb_entrapment_2023",
+              "locator": "Common peroneal nerve"
+            }
+          ]
+        },
+        {
+          "value": "CPN",
+          "sources": [
+            {
+              "sourceId": "pmc_sciatic_block_anatomy_2026",
+              "locator": "Intrapelvic course"
+            },
+            {
+              "sourceId": "pmc_sural_nerve_imaging_2023",
+              "locator": "Anatomy"
+            }
+          ]
+        },
+        {
+          "value": "External sciatic nerve",
+          "sources": [
+            {
+              "sourceId": "pmc_lower_limb_neuropathies_2023",
+              "locator": "2.2 Anatomy, Etiology, and Pathophysiology"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "common_interosseous_artery",
@@ -2628,13 +2778,159 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Mixed terminal branch of the common fibular nerve (L4–S2) that innervates the anterior leg compartment muscles and dorsal intrinsic foot muscles while supplying cutaneous sensation to the first dorsal web space.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Deep peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arises at the fibular neck between proximal fibularis longus and the fibula, pierces the anterior intermuscular septum beneath extensor digitorum longus, and descends along the interosseous membrane beside the anterior tibial artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Deep peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Deep peroneal nerve/anterior tibial nerve"
+              }
+            ]
+          },
+          {
+            "value": "Crosses the ankle through the anterior tarsal tunnel beneath the inferior extensor retinaculum and splits into a lateral terminal branch (deep to extensor digitorum brevis) and a medial terminal branch running beside the dorsalis pedis artery to the first intermetatarsal space.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Deep peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Supplies cutaneous sensation solely to the first dorsal web space between the hallux and second toe, plus articular twigs to the ankle, sinus tarsi, tarsal joints, and first through fourth metatarsophalangeal joints.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Deep peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Proximal injury or acute anterior compartment syndrome produces anterior foot drop from lost ankle dorsiflexion and numbness in the first dorsal web space; tibial external fixator pins pose heightened risk along the middle tibial zones.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Clinical Significance — Foot Drop"
+              }
+            ]
+          },
+          {
+            "value": "Entrapment beneath the inferior extensor retinaculum causes anterior tarsal tunnel syndrome (from tight footwear, dorsal osteophytes, ganglion cysts, or ankle sprains), yielding dorsal foot pain, first web space paresthesia, and possible extensor digitorum brevis atrophy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Deep peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Deep peroneal nerve (DPN) entrapment and anterior tarsal tunnel syndrome"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An accessory deep fibular nerve arising from the superficial fibular nerve occurs in roughly 14.5%–28% of individuals and can partially or completely supply extensor digitorum brevis alongside lateral ankle sensation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_fibular_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "2.2 Anatomy, Etiology, and Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Deep peroneal nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_deep_fibular_nerve",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "pmc_lower_limb_entrapment_2023",
+              "locator": "Deep peroneal nerve"
+            }
+          ]
+        },
+        {
+          "value": "DPN",
+          "sources": [
+            {
+              "sourceId": "pmc_foot_ankle_entrapment_2025",
+              "locator": "Deep peroneal nerve (DPN) entrapment and anterior tarsal tunnel syndrome"
+            }
+          ]
+        },
+        {
+          "value": "Anterior tibial nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_deep_fibular_nerve",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+              "locator": "Deep peroneal nerve/anterior tibial nerve"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "deep_palmar_arch",
@@ -3992,11 +4288,133 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Mixed motor and sensory trunk—the largest lumbar plexus branch—arising from L2–L4 ventral rami via their dorsal divisions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1.1 Anatomy and physiology of the femoral nerve"
+              }
+            ]
+          },
+          {
+            "value": "Supplies hip flexor and knee extensor muscles (iliacus, pectineus, sartorius, and quadriceps femoris) plus anteromedial thigh, medial leg, and medial foot cutaneous sensation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Descends through psoas major, emerges along its lateral margin, and runs between psoas major and iliacus before passing deep to the inguinal ligament into the femoral triangle lateral to the femoral artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function — In the Abdomen & In the Pelvis"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1.1 Anatomy and physiology of the femoral nerve"
+              }
+            ]
+          },
+          {
+            "value": "Splits roughly 4 cm distal to the inguinal ligament into anterior and posterior divisions separated by the lateral circumflex femoral artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function — In the Pelvis"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1.1 Anatomy and physiology of the femoral nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Anterior cutaneous branches supply anteromedial thigh skin, while the posterior division's saphenous nerve supplies medial knee, medial leg, and medial foot skin; articular twigs also supply the hip and knee joints.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function — Anterior Division & Posterior Division"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1.1 Anatomy and physiology of the femoral nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Femoral neuropathy produces quadriceps atrophy and weak knee extension, reduced hip flexion, diminished or absent patellar tendon reflex, and numbness over the anterior thigh and medial leg.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Clinical Significance — Femoral Nerve Damage & Testing the Patellar Tendon Reflex"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1.2 Femoral nerve injury: clinical and diagnostic aspects"
+              }
+            ]
+          },
+          {
+            "value": "Frequent causes include iatrogenic compression or traction during hip arthroplasty, abdominal or pelvic surgery, femoral catheterization, retroperitoneal psoas or iliacus hematoma, and prolonged lithotomy positioning.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Clinical Significance — Psoas Abscess/Hematoma, Femoral Nerve Damage & Femoral Neuropathy in Obstetric Patients"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1 Background"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Documented variants include abdominal splitting and rejoining proximal to the inguinal ligament, traversal through iliacus or split by an accessory psoas slip, entry into the thigh between the femoral artery and vein, and 1 to 4 motor branches to rectus femoris.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Physiologic Variants & Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_femoral_iatrogenic_2021",
+                "locator": "1.1 Anatomy and physiology of the femoral nerve"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
       }
     },
@@ -5572,6 +5990,141 @@
       }
     },
     {
+      "id": "inferior_gluteal_nerve",
+      "name": {
+        "value": "Inferior gluteal nerve",
+        "sources": [
+          {
+            "sourceId": "statpearls_inferior_gluteal_nerve",
+            "locator": "Introduction"
+          },
+          {
+            "sourceId": "pmc_sacral_plexus_variations_2026",
+            "locator": "Table 1"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Motor nerve of the sacral plexus arising from posterior divisions of L5, S1, and S2 ventral rami whose sole classical muscular target is gluteus maximus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Leaves the pelvis through the greater sciatic foramen inferior to piriformis alongside the inferior gluteal vessels, then immediately divides into muscular branches that enter the deep surface of gluteus maximus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve_injury",
+                "locator": "Course"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Traditionally described as purely motor without cutaneous distribution, though cadaveric dissections have traced one or two cutaneous branches piercing gluteus maximus to skin over the posterior greater trochanter in 9 of 12 sides.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve_injury",
+                "locator": "Introduction & Etiology"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "5.2 Inferior Gluteal Nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Injury denervates gluteus maximus, causing buttock wasting, difficulty rising from a seated position or climbing stairs, and a backward trunk lean at heel strike (gluteus maximus lurch).",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve_injury",
+                "locator": "History and Physical & Complications"
+              }
+            ]
+          },
+          {
+            "value": "Most commonly damaged iatrogenically during posterior or posterolateral hip arthroplasty and posterior acetabular exposures, or by posterior hip dislocation, piriformis entrapment, and misplaced gluteal injections.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve_injury",
+                "locator": "Etiology"
+              },
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_iatrogenic_2026",
+                "locator": "5.2 Acetabular Surgery"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A systematic review across 1235 hemipelves estimated an infrapiriform exit in 90.6%, while variants include traversing through or superior to piriformis (0.2%–4.4% suprapiriform), communicating with the posterior femoral cutaneous nerve, or rarely arising from the common fibular nerve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_gluteal_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "5.2 Inferior Gluteal Nerve"
+              }
+            ]
+          }
+        ]
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      },
+      "aliases": [
+        {
+          "value": "IGN",
+          "sources": [
+            {
+              "sourceId": "pmc_sciatic_block_anatomy_2026",
+              "locator": "Figure 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "inferior_gluteal_veins",
       "name": {
         "value": "Inferior gluteal veins",
@@ -6134,13 +6687,151 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely sensory lumbar plexus nerve usually derived from L2–L3 dorsal divisions, conveying anterolateral and lateral thigh cutaneous sensation without motor or reflex activity.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lfcn_meta_analysis_2016",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Leaves psoas major along its lateral edge, crosses iliacus obliquely within fascia iliaca toward the anterior superior iliac spine (ASIS), and typically exits deep to the inguinal ligament medial to the ASIS.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Lateral femoral cutaneous nerve"
+              }
+            ]
+          },
+          {
+            "value": "Most commonly exits medial to sartorius (86.8% pooled prevalence) at a pooled mean of 1.90 cm medial to the ASIS before dividing in the thigh into anterior and posterior branches.",
+            "sources": [
+              {
+                "sourceId": "pmc_lfcn_meta_analysis_2016",
+                "locator": "Results — Exits of the lateral femoral cutaneous nerve from the pelvis & Distance from the point of exit"
+              },
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Its anterior branch serves anterolateral thigh skin down toward the knee (joining the peripatellar plexus), while its posterior branch serves lateral thigh skin between greater trochanter and midthigh.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Lateral femoral cutaneous nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Entrapment near the inguinal ligament produces meralgia paresthetica (Bernhardt-Roth syndrome), presenting with burning pain, tingling, or hypoesthesia over the anterolateral thigh while sparing strength and the patellar reflex.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Clinical Significance — Meralgia Paresthetica"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "6.1 Introduction & 6.3 Clinical Presentation and Physical Examination"
+              }
+            ]
+          },
+          {
+            "value": "Predisposing factors include diabetes mellitus, obesity, pregnancy, tight waistbands or belts, prone operative positioning, hernia repair, iliac crest bone harvesting, and anterior-approach hip replacement.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lfcn_meta_analysis_2016",
+                "locator": "Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Although exiting medial to sartorius as a single trunk in most limbs (86.8% exit; 79.1% unbranched at the inguinal ligament), the nerve can traverse through or over the inguinal ligament, over, lateral to, or through the ASIS, or through sartorius, and may bifurcate within the pelvis (11.8%), trifurcate (4.8%), or quadrifurcate (1.0%).",
+            "sources": [
+              {
+                "sourceId": "pmc_lfcn_meta_analysis_2016",
+                "locator": "Results — Table 3 & Table 4"
+              },
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          },
+          {
+            "value": "Occasionally derives from L1–L2, L3–L4, or directly off the femoral nerve; rarely it is absent, with adjacent lumbar cutaneous nerves covering anterolateral thigh sensation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+                "locator": "Physiologic Variants — Variations in Origin"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "LFCN",
+          "sources": [
+            {
+              "sourceId": "statpearls_lateral_femoral_cutaneous_nerve",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "pmc_lfcn_meta_analysis_2016",
+              "locator": "Abstract"
+            }
+          ]
+        },
+        {
+          "value": "Lateral cutaneous nerve of the thigh",
+          "sources": [
+            {
+              "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+              "locator": "Lateral femoral cutaneous nerve"
+            },
+            {
+              "sourceId": "pmc_lfcn_meta_analysis_2016",
+              "locator": "Table 1"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lateral_plantar_artery",
@@ -6200,13 +6891,134 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Smaller tibial terminal branch conveying lateral sole sensation and innervating the remaining plantar intrinsic muscles (abductor digiti minimi, quadratus plantae, interossei, adductor hallucis, flexor digiti minimi brevis, and lateral three lumbricals).",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Muscles — Muscles Innervated by the Lateral Plantar Nerve"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Nerves & Muscles"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Lateral plantar nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arises from the tibial nerve at the tarsal tunnel, gives off its first branch (inferior calcaneal or Baxter nerve), and courses obliquely anterolaterally beside the lateral plantar artery between flexor digitorum brevis and quadratus plantae.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Gross Anatomy and Course"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Lateral plantar nerve"
+              }
+            ]
+          },
+          {
+            "value": "Near the base of the fifth metatarsal it splits into a deep muscular branch serving deep plantar muscles and a superficial branch forming common and proper plantar digital nerves for the fourth and fifth digits.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Gross Anatomy and Course"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Lateral plantar nerve"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "3.2 Anatomy, etiology, and pathophysiology"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Supplies cutaneous sensation to the lateral sole and the plantar surfaces of the lateral one and a half digits (lateral half of the fourth toe and the fifth toe), while its inferior calcaneal branch supplies the anterior calcaneal periosteum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Lateral plantar nerve"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Inferior calcaneal nerve (ICN) entrapment"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Entrapment of its first branch (inferior calcaneal or Baxter neuropathy) beneath abductor hallucis fascia, near quadratus plantae, or at the medial calcaneal tuberosity causes chronic medial plantar heel pain often mimicking plantar fasciitis and can lead to abductor digiti minimi fatty atrophy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Clinical Significance — Baxter neuropathy"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Lateral plantar nerve"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "4.5 Baxter neuropathy"
+              }
+            ]
+          },
+          {
+            "value": "Main trunk entrapment in or distal to the tarsal tunnel produces lateral plantar numbness and intrinsic foot denervation; the nerve is also vulnerable during lateral-approach calcaneal osteotomy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Lateral plantar nerve"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "LPN",
+          "sources": [
+            {
+              "sourceId": "statpearls_posterior_tarsal_tunnel",
+              "locator": "Anatomy of the Tarsal Tunnel"
+            },
+            {
+              "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+              "locator": "3.2 Anatomy, etiology, and pathophysiology"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lateral_plantar_veins",
@@ -6908,13 +7720,153 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Larger tibial terminal branch supplying medial sole sensation plus motor innervation to four intrinsic plantar muscles: first lumbrical, flexor hallucis brevis, abductor hallucis, and flexor digitorum brevis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function & Nerves"
+              },
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Muscles — Muscles Innervated by the Medial Plantar Nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Medial plantar nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arises from the tibial nerve beneath the flexor retinaculum, passes deep to abductor hallucis beside the medial plantar artery near the master knot of Henry, and runs between abductor hallucis and flexor digitorum brevis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Medial plantar nerve"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Medial plantar nerve (MPN) entrapment"
+              }
+            ]
+          },
+          {
+            "value": "Gives off a proper digital nerve to the medial hallux and divides into three common plantar digital nerves (first to third spaces) that split into proper plantar digital nerves for the first through fourth toes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Gross Anatomy and Course"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Medial plantar nerve"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "3.2 Anatomy, etiology, and pathophysiology"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Conveys sensation from the medial plantar foot skin and the plantar skin of digits 1–3 plus the medial half of digit 4, together with articular tarsal and metatarsal twigs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Medial plantar nerve"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Medial plantar nerve (MPN) entrapment"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Compression near the navicular tuberosity, knot of Henry, or abductor hallucis fascia produces Jogger's foot, characterized by exercise-related medial arch pain radiating to the first three toes with a positive Tinel sign behind the navicular tuberosity.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Clinical Significance — Jogger's Foot"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Medial plantar nerve"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Medial plantar nerve (MPN) entrapment"
+              }
+            ]
+          },
+          {
+            "value": "Compression of its common digital branches between metatarsal heads causes Morton neuroma (most often in the third web space), while trauma to the proper medial hallux branch causes Joplin neuroma.",
+            "sources": [
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Medial plantar nerve & Digital nerves"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "3.2 Anatomy, etiology, and pathophysiology"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Origin level varies with the tibial nerve bifurcation (usually within the tarsal tunnel, proximal in 12% of limbs); communicating branches between the third common digital nerve and the lateral plantar nerve occur in over 50% of cases but may be absent.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "3.2 Anatomy, etiology, and pathophysiology"
+              },
+              {
+                "sourceId": "pmc_tibial_distal_branches_2012",
+                "locator": "Abstract"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "MPN",
+          "sources": [
+            {
+              "sourceId": "statpearls_posterior_tarsal_tunnel",
+              "locator": "Anatomy of the Tarsal Tunnel"
+            },
+            {
+              "sourceId": "pmc_foot_ankle_entrapment_2025",
+              "locator": "Medial plantar nerve (MPN) entrapment"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "medial_plantar_veins",
@@ -7770,11 +8722,129 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Mixed nerve of the lumbar plexus formed from anterior divisions of the L2–L4 ventral rami that supplies medial thigh adductor muscles, hip and knee joint capsules, and variably medial thigh skin.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "5.2 Anatomy, etiology, and pathophysiology"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Descends through psoas major to emerge at its medial border near the pelvic brim, runs along the lateral pelvic wall posterior to the common iliac vessels, and enters the medial thigh via the obturator canal.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "2. Anatomy of the Obturator Nerve"
+              }
+            ]
+          },
+          {
+            "value": "Divides into anterior and posterior branches near the obturator canal: the anterior branch descends between adductor longus and adductor brevis, whereas the posterior branch descends between adductor brevis and adductor magnus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "2. Anatomy of the Obturator Nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Classically supplies skin over the medial thigh and just superior to the medial knee through the anterior branch, plus articular branches to the anteromedial hip capsule and knee joint; however, cutaneous supply is absent in more than 50% of individuals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Structure and Function & Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "2. Anatomy of the Obturator Nerve & 3.3 ONB for Hip Surgery"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Entrapment at the obturator canal or distal adductor fascia, pelvic trauma, obturator hernia, or pelvic and hip surgery produces groin or medial thigh pain and hip adduction weakness.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Obturator nerve"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "5.2 & 5.3 Clinical presentation and physical examination"
+              }
+            ]
+          },
+          {
+            "value": "Because the nerve passes near the inferolateral bladder wall, electrocautery during transurethral bladder tumor resection can trigger sudden thigh adduction (adductor jerk) risking bladder perforation unless blocked.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "3.1 ONB for TURBT"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Bifurcation level varies widely across studies, occurring within the obturator canal (23%–93%), distally in the medial thigh (5%–64%), or intrapelvically (2%–23.22%).",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_obturator_variations_2024",
+                "locator": "Results & Variations Related to the Division Point of the Obturator Nerve"
+              }
+            ]
+          },
+          {
+            "value": "Root origins may occasionally arise from L3–L4, L3–L5, or L1–L3; muscular branching counts vary in both anterior and posterior divisions, and an accessory obturator nerve is present in 10%–30% of individuals.",
+            "sources": [
+              {
+                "sourceId": "pmc_obturator_variations_2024",
+                "locator": "Results & Variations Related to Muscle Innervation by the Obturator Nerve"
+              },
+              {
+                "sourceId": "pmc_obturator_block_anatomy_2017",
+                "locator": "4. Evaluation of ONB"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
       }
     },
@@ -9107,13 +10177,155 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely sensory sacral plexus trunk derived from S1–S2 posterior divisions plus S2–S3 anterior divisions, serving posterior thigh, popliteal, lower gluteal, and perineal skin.",
+            "sources": [
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "ANATOMICAL CONSIDERATIONS — Posterior thigh course"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Passes out via the greater sciatic foramen inferior to piriformis near the inferior gluteal vessels and sciatic nerve, descends beneath gluteus maximus lateral to the ischial tuberosity, and courses superficial to biceps femoris long head beneath fascia lata.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_pfcn_hamstring_2022",
+                "locator": "Introduction & Results"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "ANATOMICAL CONSIDERATIONS — Posterior thigh course"
+              }
+            ]
+          },
+          {
+            "value": "Gives off inferior cluneal and perineal branches near the lower border of gluteus maximus and descends beneath the deep fascia into the popliteal region and often into the proximal or distal posterior leg beside the small saphenous vein.",
+            "sources": [
+              {
+                "sourceId": "pmc_pfcn_anatomy_2023",
+                "locator": "Introduction & Discussion"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "ANATOMICAL CONSIDERATIONS — Posterior thigh course"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Innervates skin over the posterior thigh, popliteal fossa, proximal posterior leg, inferior half of the buttock (via inferior cluneal branches), and upper medial thigh and lateral perineum including scrotal or labial skin (via perineal branches).",
+            "sources": [
+              {
+                "sourceId": "pmc_pfcn_anatomy_2023",
+                "locator": "Introduction & Perineal branch of the PFC"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              },
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "7.3.2 Inferior cluneal nerve entrapment"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Isolated injury or entrapment produces burning pain, paresthesia, or numbness across the inferior buttock, posterior thigh, or perineum (aggravated by sitting) without motor weakness.",
+            "sources": [
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "7.2.2 & 7.3.2 Inferior cluneal nerve entrapment"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_iatrogenic_2026",
+                "locator": "6.1 Timing and Clinical Distribution"
+              }
+            ]
+          },
+          {
+            "value": "Its main trunk and transverse perineal branch lie close to the ischial tuberosity and are vulnerable to traction or transection during proximal hamstring avulsion repair.",
+            "sources": [
+              {
+                "sourceId": "pmc_pfcn_hamstring_2022",
+                "locator": "Results & Discussion"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_iatrogenic_2026",
+                "locator": "5.4 Deep Gluteal and Proximal Hamstring Procedures"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Distal reach varies widely, extending into the proximal (45.7%) or distal (44.6%) leg and occasionally communicating with the sural nerve; connections with the inferior gluteal nerve appear in about 60% of cases.",
+            "sources": [
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "ANATOMICAL CONSIDERATIONS — Posterior thigh course"
+              }
+            ]
+          },
+          {
+            "value": "The perineal branch may arise directly from the main trunk (55%) or an inferior cluneal branch (30%), may be duplicated (27% in one series), or may be absent (15%); high division above the ischial tuberosity is also documented.",
+            "sources": [
+              {
+                "sourceId": "pmc_pfcn_hamstring_2022",
+                "locator": "Results & Discussion"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "5.4 Posterior Femoral Cutaneous Nerve"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "PFCN",
+          "sources": [
+            {
+              "sourceId": "pmc_pfcn_hamstring_2022",
+              "locator": "Abstract"
+            },
+            {
+              "sourceId": "pmc_sciatic_block_anatomy_2026",
+              "locator": "INTRODUCTION"
+            }
+          ]
+        },
+        {
+          "value": "Posterior cutaneous nerve of the thigh",
+          "sources": [
+            {
+              "sourceId": "pmc_sciatic_block_anatomy_2026",
+              "locator": "INTRODUCTION & Figure 1"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "posterior_interosseous_artery",
@@ -10303,11 +11515,128 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely sensory L3–L4 nerve lacking motor fibers; forms the femoral nerve's largest cutaneous branch out of its posterior division.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Introduction & Nerves"
+              },
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Enters the adductor canal deep to sartorius alongside the femoral artery, then exits between the sartorius and gracilis tendons near the medial femoral condyle to divide into infrapatellar and descending sartorial branches.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              }
+            ]
+          },
+          {
+            "value": "Descends subcutaneously along the medial leg closely associated with the great saphenous vein, crosses anterior to the medial malleolus, and continues onto the medial border of the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_femoral_nerve",
+                "locator": "Structure and Function — Posterior Division"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Supplies cutaneous sensation to the anteroinferior and medial knee (via the infrapatellar branch), the anteromedial and posteromedial leg, the medial malleolus, and the medial foot border as far as the first metatarsophalangeal joint or hallux.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Vulnerable to iatrogenic injury during medial knee arthroscopy, meniscal repair, hamstring graft harvest for ACL reconstruction, anteromedial ankle arthroscopy, and great saphenous vein harvesting in the distal third of the leg where vein and nerve adhere.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Surgical Considerations & Iatrogenic saphenous nerve injury"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              }
+            ]
+          },
+          {
+            "value": "Entrapment inside the adductor canal or injury to the infrapatellar branch causes burning pain, paresthesias, or numbness across the medial knee, leg, and medial foot without motor weakness; targeted blocks provide sensory analgesia for knee and medial ankle procedures.",
+            "sources": [
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Femoral nerve"
+              },
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Origin of its infrapatellar branch varies markedly (0 to >20 cm above the knee line), crossing across anterior, middle, or posterior thirds and sometimes occurring as two or three distinct branches.",
+            "sources": [
+              {
+                "sourceId": "pmc_saphenous_infrapatellar_2022",
+                "locator": "Results & Discussion"
+              },
+              {
+                "sourceId": "statpearls_saphenous_nerve",
+                "locator": "Iatrogenic saphenous nerve injury"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
       }
     },
@@ -10491,13 +11820,180 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Longest and thickest peripheral nerve in the human body, arising from L4–S3 ventral rami of the sacral plexus and comprising bundled tibial (anterior divisions, L4–S3) and common fibular (posterior divisions, L4–S2) components within a shared paraneural sheath.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "ANATOMICAL CONSIDERATIONS & Intrapelvic course"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "3.1 Formation and Divisional Organization & Table 1"
+              }
+            ]
+          },
+          {
+            "value": "Provides motor innervation to the posterior thigh hamstrings and hamstring part of adductor magnus, and via its terminal tibial and common fibular nerves supplies all leg and foot muscles plus most skin below the knee.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Typically exits the pelvis undivided through the greater sciatic foramen below piriformis, descends deep to gluteus maximus across the gemelli, obturator internus, and quadratus femoris between the ischial tuberosity and greater trochanter.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "Gluteal region course"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Sciatic nerve"
+              }
+            ]
+          },
+          {
+            "value": "Travels vertically through posterior thigh tissues anterior to biceps femoris long head and posterior to adductor magnus, bifurcating into tibial and common fibular nerves near the upper popliteal fossa.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "Posterior thigh course"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Through its tibial, common fibular, sural, and plantar branches, supplies cutaneous sensation across the entire foot and leg except the anteromedial strip innervated by the saphenous nerve, along with articular twigs to the hip, knee, and ankle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "INNERVATION"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Irritation or compression produces radiating buttock and leg pain (sciatica), most often from lumbar disc herniation or spinal stenosis, or from extraspinal entrapment in deep gluteal syndrome (including piriformis, gemelli-obturator, ischiofemoral, and hamstring syndromes).",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "5.1 Introduction"
+              }
+            ]
+          },
+          {
+            "value": "At risk during posterior hip dislocation, acetabular surgery, total hip arthroplasty, proximal hamstring repair, and misplaced gluteal intramuscular injections; proximal lesions frequently affect the fibular division more severely than the tibial division.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Other Issues"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_iatrogenic_2026",
+                "locator": "5.1 Hip Arthroplasty, 5.2 Acetabular Surgery & 5.5 Gluteal Injection and Augmentation"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "5.4 Electrodiagnostic and Imaging Techniques"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Beaton and Anson classified six gluteal exit patterns relative to piriformis (plus a seventh separate infrapiriform exit type): undivided exit below piriformis occurs in approximately 85.2%–90% of limbs, while the most common variant has the common fibular division piercing piriformis and the tibial division passing below it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Gross Anatomy and Course"
+              },
+              {
+                "sourceId": "statpearls_sciatic_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "5.3 Sciatic Nerve"
+              },
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "Anatomical variations & Table 1"
+              }
+            ]
+          },
+          {
+            "value": "Bifurcation level varies from intrapelvic or gluteal separation to 0–11.5 cm proximal to the popliteal crease.",
+            "sources": [
+              {
+                "sourceId": "pmc_sciatic_block_anatomy_2026",
+                "locator": "Posterior thigh course & Anatomical variations"
+              },
+              {
+                "sourceId": "pmc_sciatic_variations_2024",
+                "locator": "Case presentation"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Ischiadic nerve",
+          "sources": [
+            {
+              "sourceId": "pmc_sciatic_block_anatomy_2026",
+              "locator": "INTRODUCTION"
+            }
+          ]
+        },
+        {
+          "value": "Ischial nerve",
+          "sources": [
+            {
+              "sourceId": "pmc_sciatic_variations_2024",
+              "locator": "Abstract"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "second_metacarpal_bone",
@@ -11070,13 +12566,150 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Smaller terminal branch of the common fibular nerve that innervates the lateral leg compartment evertor muscles (fibularis longus and fibularis brevis) and provides cutaneous sensation over the lower anterolateral leg and most of the dorsal foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Descends inside the lateral leg compartment between fibularis longus, fibularis brevis, and extensor digitorum longus before piercing the crural fascia roughly 12 cm proximal to the ankle joint.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          },
+          {
+            "value": "Divides into its two terminal cutaneous branches, the medial dorsal cutaneous nerve and the intermediate dorsal cutaneous nerve, which continue across the anterior ankle to give dorsal digital branches.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Superficial peroneal nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Supplies skin over the distal anterolateral leg and nearly the entire dorsum of the foot and toes, sparing the first dorsal web space (deep fibular nerve) and the lateral margin of the fifth toe (sural nerve).",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Introduction & Muscles"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Superficial peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "2.3 Clinical Presentation and Physical Examination"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Entrapment where it pierces the crural fascia—or stretching during inversion and plantarflexion ankle sprains—causes exercise-aggravated anterolateral leg pain and dorsal foot paresthesia; injury weakens foot eversion while preserving dorsiflexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Clinical Significance — Superficial Peroneal Nerve Entrapment"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Superficial peroneal nerve"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "2.3 Clinical Presentation and Physical Examination"
+              }
+            ]
+          },
+          {
+            "value": "Frequently at risk for iatrogenic injury during anterior ankle arthroscopy, total ankle arthroplasty, and lateral malleolus fracture fixation; ankle plantarflexion and inversion can make its subcutaneous course visible preoperatively.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Fascial exit variants include piercing the crural fascia prior to dividing (82.7%), bifurcating before separate fascial exits (15.6%), or exiting solely as the medial dorsal cutaneous nerve when the intermediate branch is absent (1.8%); in some cohorts up to 28.3% traverse the anterior compartment.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superficial_fibular_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Physiologic Variants — Neural Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Superficial peroneal nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_superficial_fibular_nerve",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "pmc_lower_limb_entrapment_2023",
+              "locator": "Superficial peroneal nerve"
+            }
+          ]
+        },
+        {
+          "value": "SPN",
+          "sources": [
+            {
+              "sourceId": "pmc_sciatic_block_anatomy_2026",
+              "locator": "Figure 3"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "superficial_palmar_arch",
@@ -11280,13 +12913,124 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Sacral plexus motor trunk derived from L4–S1 posterior divisions supplying hip abductors tensor fasciae latae, gluteus minimus, and gluteus medius.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_gluteal_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "pmc_superior_gluteal_anatomy_2023",
+                "locator": "1. Introduction"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "Table 1"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Uniquely exits the pelvis above piriformis through the greater sciatic foramen beside the superior gluteal vessels, running laterally between gluteus minimus and gluteus medius.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_gluteal_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_superior_gluteal_anatomy_2023",
+                "locator": "1. Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Splits into a superior branch (supplying gluteus medius and occasionally gluteus minimus) and an inferior branch that traverses gluteus minimus, supplies both gluteus medius and minimus, and terminates inside tensor fasciae latae.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_gluteal_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_superior_gluteal_anatomy_2023",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Classically regarded as purely motor, though cadaveric and clinical reports document articular hip capsule contributions and variable cutaneous or trochanteric sensory branches traversing tensor fasciae latae.",
+            "sources": [
+              {
+                "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+                "locator": "6.2 Anatomy, etiology, and pathophysiology"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "5.1 Superior Gluteal Nerve & 5.7 Nerve to Quadratus Femoris"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Paresis weakens hip abduction and pelvic stabilization during single-leg stance, causing the pelvis to drop toward the contralateral swing side (positive Trendelenburg sign and Trendelenburg gait, or waddling gait when bilateral).",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_gluteal_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_superior_gluteal_anatomy_2023",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Leaves the greater sciatic foramen as an undivided trunk in 75% of hemipelvises or already split into superior and inferior divisions in 25%; cadaveric series report bifurcation in 86.20% and trifurcation in 13.8%, occasional piriformis piercing, and variable branches to piriformis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_gluteal_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_superior_gluteal_anatomy_2023",
+                "locator": "Abstract & 3. Results"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "5.1 Superior Gluteal Nerve & 5.8 Nerve(s) to Piriformis"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "SGN",
+          "sources": [
+            {
+              "sourceId": "pmc_superior_gluteal_anatomy_2023",
+              "locator": "Abstract"
+            },
+            {
+              "sourceId": "pmc_rare_lower_limb_entrapment_2024",
+              "locator": "6.2 Anatomy, etiology, and pathophysiology"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "superior_gluteal_veins",
@@ -11488,7 +13232,18 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Peroneal communicating nerve",
+          "sources": [
+            {
+              "sourceId": "pmc_sural_nerve_imaging_2023",
+              "locator": "Anatomy"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sural_nerve",
@@ -11515,13 +13270,137 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely sensory S1–S2 cutaneous trunk typically assembled in the calf where the tibial nerve's medial sural cutaneous branch joins the common fibular nerve's sural communicating branch.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Introduction & Nerves"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Forms subfascially between the gastrocnemius heads, pierces the crural fascia around mid-calf, and descends subcutaneously along the posterolateral calf lateral to the Achilles tendon alongside the small saphenous vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              }
+            ]
+          },
+          {
+            "value": "Passes posterior to the lateral malleolus and fibular tendons, gives off lateral calcaneal branches, and extends along the lateral foot border toward the fifth toe.",
+            "sources": [
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "4.2 Anatomy, Etiology, and Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Innervates skin over the posterolateral distal third of the leg, lateral ankle, lateral heel, and lateral border of the foot extending to the fifth digit.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Introduction & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Pathology"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Sural nerve entrapment"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because it is purely sensory, accessible, and causes limited functional deficit when harvested, it is widely used for peripheral nerve biopsy and autologous nerve grafting.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Introduction & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Entrapment at the crural fascia opening, lateral ankle sprains, distal fibular or fifth metatarsal fractures, and surgery on the Achilles tendon, fibular tendons, or small saphenous vein cause burning lateral ankle and foot pain worsened by inversion and plantarflexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Pathology"
+              },
+              {
+                "sourceId": "pmc_foot_ankle_entrapment_2025",
+                "locator": "Sural nerve entrapment"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Six formation patterns are described: aside from typical tibial-fibular union at varying calf levels, it may arise solely from the medial sural cutaneous nerve, directly from the common fibular or lateral sural cutaneous nerve, or rarely from the sciatic nerve, with left-right asymmetry common.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sural_nerve",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_sural_nerve_imaging_2023",
+                "locator": "Anatomy"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Short saphenous nerve",
+          "sources": [
+            {
+              "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+              "locator": "Sural nerve"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "talus",
@@ -11757,13 +13636,137 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Larger medial terminal branch of the sciatic nerve derived from anterior divisions of L4–S3 ventral rami, supplying posterior compartment muscles of the leg and (through its proximal division and plantar branches) most hamstrings and plantar intrinsic foot muscles.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Introduction & Muscles"
+              },
+              {
+                "sourceId": "pmc_sacral_plexus_variations_2026",
+                "locator": "3.1 Formation and Divisional Organization"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Tibial nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Separates from the sciatic nerve superior to the popliteal fossa, traverses the fossa midline superficially over popliteus, and dives beneath the gastrocnemius, plantaris, and tendinous arch of soleus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Gross Anatomy and Course"
+              },
+              {
+                "sourceId": "pmc_lower_limb_nerves_ultrasound_2012",
+                "locator": "Tibial nerve"
+              }
+            ]
+          },
+          {
+            "value": "Descends within the deep posterior compartment along tibialis posterior beside the posterior tibial vessels, enters the tarsal tunnel posterior to the medial malleolus deep to the flexor retinaculum, and divides into the medial and lateral plantar nerves.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Gross Anatomy and Course"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Tibial nerve"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Supplies posterolateral leg and lateral foot sensation via its medial sural cutaneous contribution to the sural nerve, medial heel sensation via the medial calcaneal nerve, and plantar foot and toe sensation via the medial and lateral plantar nerves.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Structure and Function — Function"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Tibial nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Distal compression behind the medial malleolus causes tarsal tunnel syndrome, with medial ankle and plantar burning pain, tingling, numbness, positive Tinel or dorsiflexion-eversion tests, and late intrinsic foot muscle atrophy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Clinical Significance — Tarsal Tunnel Syndrome"
+              },
+              {
+                "sourceId": "statpearls_posterior_tarsal_tunnel",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "pmc_lower_limb_entrapment_2023",
+                "locator": "Tibial nerve"
+              }
+            ]
+          },
+          {
+            "value": "Proximal compression beneath the tendinous arch of soleus (soleal sling syndrome) or by popliteal masses causes calf and plantar pain with toe flexion weakness; deep posterior compartment syndrome can produce acute tibial nerve ischemia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibial_nerve",
+                "locator": "Clinical Significance — Compartment Syndrome"
+              },
+              {
+                "sourceId": "pmc_lower_limb_neuropathies_2023",
+                "locator": "3.1 Introduction, 3.2 Anatomy & 3.3 Clinical Presentation"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Plantar bifurcation typically occurs beneath the tarsal tunnel retinaculum (88% in fresh cadavers) and proximally above it in 12%; medial calcaneal twigs number one to three and sometimes branch off the lateral plantar nerve.",
+            "sources": [
+              {
+                "sourceId": "pmc_tibial_distal_branches_2012",
+                "locator": "Abstract & RESULTS"
+              },
+              {
+                "sourceId": "statpearls_foot_nerves",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Posterior tibial nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_tibial_nerve",
+              "locator": "Structure and Function — Gross Anatomy and Course & Clinical Significance"
+            },
+            {
+              "sourceId": "statpearls_posterior_tarsal_tunnel",
+              "locator": "Anatomy of the Tarsal Tunnel"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "tibialis_anterior",
