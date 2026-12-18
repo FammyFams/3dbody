@@ -195,7 +195,7 @@
 }
 
 .viewport-label-tag {
-  color: var(--color-selection);
+  color: var(--accent-primary);
   font-weight: 600;
   flex-shrink: 0;
 }

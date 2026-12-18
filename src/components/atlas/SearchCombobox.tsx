@@ -194,7 +194,7 @@ export function SearchCombobox({
         spellCheck={false}
         aria-autocomplete="list"
         aria-expanded={showPopup}
-        aria-controls={listboxId}
+        aria-controls={showPopup ? listboxId : undefined}
         aria-activedescendant={activeDescendantId}
         onChange={(e) => {
           setQuery(e.target.value);

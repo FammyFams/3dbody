@@ -194,6 +194,8 @@ input:disabled {
 }
 
 .doc-main {
+  /* References contain long version codes and links */
+  overflow-wrap: break-word;
   max-width: 52rem;
   margin: 0 auto;
   padding: var(--space-8) var(--space-5) var(--space-10);
@@ -278,6 +280,7 @@ input:disabled {
   padding: var(--space-2) var(--space-3);
   border-bottom: 1px solid var(--border-default);
   vertical-align: top;
+  overflow-wrap: anywhere;
 }
 
 .doc-table th {
@@ -316,6 +319,7 @@ input:disabled {
 .browse-region-section,
 .browse-structure,
 .browse-ref-item {
+  overflow-wrap: anywhere;
   scroll-margin-top: calc(var(--toolbar-height) + var(--space-4));
 }
 
