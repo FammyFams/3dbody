@@ -1,6 +1,39 @@
 {
   "concepts": [
     {
+      "id": "abdominal_aorta",
+      "name": {
+        "value": "Abdominal aorta",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Abdominal aorta"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 12 (FMA3789: \"abdominal aorta\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Aorta abdominalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4289 (TA2ID 4205)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "abductor_digiti_minimi_of_foot",
       "name": {
         "value": "Abductor digiti minimi of foot",
@@ -148,6 +181,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "accessory_hemi_azygos_vein",
+      "name": {
+        "value": "Accessory hemi-azygos vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Accessory hemi-azygos vein"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4844 (TA2ID 4758: \"Accessory hemi-azygos vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena hemiazyga accessoria",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4844 (TA2ID 4758)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -415,6 +481,39 @@
       }
     },
     {
+      "id": "anterior_branch_of_renal_artery",
+      "name": {
+        "value": "Anterior branch of renal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Anterior branch of renal artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4356 (TA2ID 4272: \"Anterior branch of renal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus anterior arteriae renalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4356 (TA2ID 4272)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "anterior_cutaneous_branches_of_femoral_nerve",
       "name": {
         "value": "Anterior cutaneous branches of femoral nerve",
@@ -440,6 +539,72 @@
       },
       "description": {
         "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_division_of_internal_iliac_artery",
+      "name": {
+        "value": "Anterior division of internal iliac artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Anterior division of internal iliac artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4399 (TA2ID 4315: \"Anterior division of internal iliac artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Divisio anterior arteriae iliacae internae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4399 (TA2ID 4315)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_inferior_pancreaticoduodenal_artery",
+      "name": {
+        "value": "Anterior inferior pancreaticoduodenal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Anterior inferior pancreaticoduodenal artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2556 (FMA70479: \"anterior inferior pancreaticoduodenal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria pancreaticoduodenalis inferior anterior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4338 (TA2ID 4254)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -690,6 +855,39 @@
       }
     },
     {
+      "id": "anterior_root_of_spinal_nerve",
+      "name": {
+        "value": "Anterior root of spinal nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Anterior root of spinal nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6228 (TA2ID 6145: \"Anterior root of spinal nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Radix anterior nervi spinalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6228 (TA2ID 6145)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "anterior_tibial_artery",
       "name": {
         "value": "Anterior tibial artery",
@@ -756,6 +954,72 @@
       }
     },
     {
+      "id": "aortic_arch",
+      "name": {
+        "value": "Aortic arch",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Aortic arch"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4261 (TA2ID 4177: \"Aortic arch\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arcus aortae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4261 (TA2ID 4177)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "appendicular_artery",
+      "name": {
+        "value": "Appendicular artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Appendicular artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 573 (FMA14818: \"appendicular artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria appendicularis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4345 (TA2ID 4261)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "arcuate_artery",
       "name": {
         "value": "Arcuate artery",
@@ -776,6 +1040,39 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 4803 (TA2ID 4717)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ascending_aorta",
+      "name": {
+        "value": "Ascending aorta",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Ascending aorta"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 9 (FMA3736: \"ascending aorta\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Aorta ascendens",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4260 (TA2ID 4176)"
           }
         ]
       },
@@ -1097,6 +1394,39 @@
       }
     },
     {
+      "id": "azygos_vein",
+      "name": {
+        "value": "Azygos vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Azygos vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 93 (FMA4838: \"azygos vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena azyga",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4833 (TA2ID 4747)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "basilic_vein",
       "name": {
         "value": "Basilic vein",
@@ -1282,6 +1612,39 @@
       },
       "description": {
         "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "body_of_sternum",
+      "name": {
+        "value": "Body of sternum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Body of sternum"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 163 (FMA7487: \"body of sternum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Corpus sterni",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1182 (TA2ID 1134)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -1540,6 +1903,72 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachiocephalic_trunk",
+      "name": {
+        "value": "Brachiocephalic trunk",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Brachiocephalic trunk"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4263 (TA2ID 4179: \"Brachiocephalic trunk\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Truncus brachiocephalicus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4263 (TA2ID 4179)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brachiocephalic_vein",
+      "name": {
+        "value": "Brachiocephalic vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right brachiocephalic vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 75 (FMA4723: \"brachiocephalic vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena brachiocephalica",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4858 (TA2ID 4772)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -1809,6 +2238,39 @@
       }
     },
     {
+      "id": "cauda_equina",
+      "name": {
+        "value": "Cauda equina",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Cauda equina"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6246 (TA2ID 6163: \"Cauda equina\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Cauda equina",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6246 (TA2ID 6163)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "cephalic_vein",
       "name": {
         "value": "Cephalic vein",
@@ -1950,6 +2412,96 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "coccygeus",
+      "name": {
+        "value": "Coccygeus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Coccygeus muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 704 (FMA19088: \"coccygeus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus coccygeus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2510 (TA2ID 2412)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "coccyx",
+      "name": {
+        "value": "Coccyx",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Coccyx"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1130 (TA2ID 1092: \"Coccyx\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Os coccygis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1130 (TA2ID 1092)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "coeliac_trunk",
+      "name": {
+        "value": "Coeliac trunk",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Coeliac trunk"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4295 (TA2ID 4211: \"Coeliac trunk\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -2135,6 +2687,105 @@
           ]
         }
       ]
+    },
+    {
+      "id": "common_hepatic_artery",
+      "name": {
+        "value": "Common hepatic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Common hepatic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 553 (FMA14771: \"common hepatic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria hepatica communis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4298 (TA2ID 4214)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "common_iliac_artery",
+      "name": {
+        "value": "Common iliac artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Common iliac artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 547 (FMA14764: \"common iliac artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria iliaca communis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4385 (TA2ID 4301)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "common_iliac_vein",
+      "name": {
+        "value": "Common iliac vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Common iliac vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 503 (FMA14333: \"common iliac vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena iliaca communis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5109 (TA2ID 5021)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "common_interosseous_artery",
@@ -2384,6 +3035,246 @@
       }
     },
     {
+      "id": "costal_cartilage_of_eighth_rib",
+      "name": {
+        "value": "Costal cartilage of eighth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of eighth rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1195 (TA2ID 1140*8: \"Costal cartilage of eighth rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_fifth_rib",
+      "name": {
+        "value": "Costal cartilage of fifth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of fifth rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1192 (TA2ID 1140*5: \"Costal cartilage of fifth rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_first_rib",
+      "name": {
+        "value": "Costal cartilage of first rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of first rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1188 (TA2ID 1140*1: \"Costal cartilage of first rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_fourth_rib",
+      "name": {
+        "value": "Costal cartilage of fourth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of fourth rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1191 (TA2ID 1140*4: \"Costal cartilage of fourth rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_ninth_rib",
+      "name": {
+        "value": "Costal cartilage of ninth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of ninth rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1196 (TA2ID 1140*9: \"Costal cartilage of ninth rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_second_rib",
+      "name": {
+        "value": "Costal cartilage of second rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of second rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1189 (TA2ID 1140*2: \"Costal cartilage of second rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_seventh_rib",
+      "name": {
+        "value": "Costal cartilage of seventh rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of seventh rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1194 (TA2ID 1140*7: \"Costal cartilage of seventh rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_sixth_rib",
+      "name": {
+        "value": "Costal cartilage of sixth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of sixth rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1193 (TA2ID 1140*6: \"Costal cartilage of sixth rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_tenth_rib",
+      "name": {
+        "value": "Costal cartilage of tenth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of tenth rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1197 (TA2ID 1140*10: \"Costal cartilage of tenth rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "costal_cartilage_of_third_rib",
+      "name": {
+        "value": "Costal cartilage of third rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Costal cartilage of third rib.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1190 (TA2ID 1140*3: \"Costal cartilage of third rib\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "other"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "cuboid_bone",
       "name": {
         "value": "Cuboid bone",
@@ -2409,6 +3300,39 @@
       },
       "description": {
         "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_artery_of_penis",
+      "name": {
+        "value": "Deep artery of penis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Deep artery of penis.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4434 (TA2ID 4350: \"Deep artery of penis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria profunda penis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4434 (TA2ID 4350)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -2686,6 +3610,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "deep_dorsal_vein_of_penis",
+      "name": {
+        "value": "Deep dorsal vein of penis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Deep dorsal vein of penis"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 752 (FMA21354: \"deep dorsal vein of penis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena dorsalis profunda penis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5132 (TA2ID 5044)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "deep_external_pudendal_artery",
+      "name": {
+        "value": "Deep external pudendal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Deep external pudendal artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4764 (TA2ID 4678: \"Deep external pudendal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria pudendalis externa profunda",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4764 (TA2ID 4678)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "deep_femoral_artery",
@@ -3151,6 +4141,72 @@
       }
     },
     {
+      "id": "diaphragm",
+      "name": {
+        "value": "Diaphragm",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Diaphragm"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 395 (FMA13295: \"diaphragm\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Diaphragma",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2425 (TA2ID 2327)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "dorsal_artery_of_penis",
+      "name": {
+        "value": "Dorsal artery of penis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Dorsal artery of penis.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 721 (FMA19795: \"dorsal artery of penis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria dorsalis penis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4438 (TA2ID 4354)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "dorsal_digital_arteries_of_foot",
       "name": {
         "value": "Dorsal digital arteries of foot",
@@ -3440,6 +4496,72 @@
       },
       "description": {
         "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "eighth_rib",
+      "name": {
+        "value": "Eighth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Eighth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 205 (FMA8120: \"eighth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Octava costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1156 (TA2ID 1113*8)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "eleventh_rib",
+      "name": {
+        "value": "Eleventh rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Eleventh rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 225 (FMA8499: \"eleventh rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Undecima costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1159 (TA2ID 1114*11)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -4231,6 +5353,195 @@
       }
     },
     {
+      "id": "external_abdominal_oblique",
+      "name": {
+        "value": "External abdominal oblique",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: External abdominal oblique muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2462 (TA2ID 2364: \"External abdominal oblique muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus obliquus externus abdominis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2462 (TA2ID 2364)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "external_anal_sphincter",
+      "name": {
+        "value": "External anal sphincter",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: External anal sphincter.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 768 (FMA21930: \"external anal sphincter\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Sphincter externus ani",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2524 (TA2ID 2426)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "external_iliac_artery",
+      "name": {
+        "value": "External iliac artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: External iliac artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 670 (FMA18805: \"external iliac artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria iliaca externa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4441 (TA2ID 4357)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "external_iliac_vein",
+      "name": {
+        "value": "External iliac vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: External iliac vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 676 (FMA18883: \"external iliac vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena iliaca externa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5138 (TA2ID 5050)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "external_intercostal",
+      "name": {
+        "value": "External intercostal",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: External intercostal muscles.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 315 (FMA9756: \"external intercostal muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi intercostales externi",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2409 (TA2ID 2311)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "external_pudendal_veins",
+      "name": {
+        "value": "External pudendal veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: External pudendal veins.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5147 (TA2ID 5059: \"External pudendal veins\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "femoral_artery",
       "name": {
         "value": "Femoral artery",
@@ -4256,6 +5567,39 @@
       },
       "description": {
         "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "femoral_branch_of_genitofemoral_nerve",
+      "name": {
+        "value": "Femoral branch of genitofemoral nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Femoral branch of genitofemoral nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6614 (TA2ID 6531: \"Femoral branch of genitofemoral nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus femoralis nervi genitofemoralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6614 (TA2ID 6531)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -4775,6 +6119,39 @@
       }
     },
     {
+      "id": "fifth_rib",
+      "name": {
+        "value": "Fifth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Fifth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 182 (FMA7776: \"fifth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Quinta costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1153 (TA2ID 1106*5)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "first_metacarpal_bone",
       "name": {
         "value": "First metacarpal bone",
@@ -4834,6 +6211,72 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 1575 (TA2ID 1500)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "first_posterior_intercostal_artery",
+      "name": {
+        "value": "First posterior intercostal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: First posterior intercostal artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2366 (FMA66241: \"first posterior intercostal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria intercostalis posterior prima",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4696 (TA2ID 4610)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "first_rib",
+      "name": {
+        "value": "First rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: First rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 173 (FMA7597: \"first rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Costa prima",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1145 (TA2ID 1107)"
           }
         ]
       },
@@ -5509,6 +6952,39 @@
       }
     },
     {
+      "id": "fourth_rib",
+      "name": {
+        "value": "Fourth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Fourth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 180 (FMA7749: \"fourth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Quarta costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1152 (TA2ID 1106*4)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "gastrocnemius",
       "name": {
         "value": "Gastrocnemius",
@@ -5542,6 +7018,39 @@
       }
     },
     {
+      "id": "gastroduodenal_artery",
+      "name": {
+        "value": "Gastroduodenal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Gastroduodenal artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4299 (TA2ID 4215: \"Gastroduodenal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria gastroduodenalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4299 (TA2ID 4215)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "genicular_veins",
       "name": {
         "value": "Genicular veins",
@@ -5567,6 +7076,72 @@
       },
       "description": {
         "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "genital_branch_of_genitofemoral_nerve",
+      "name": {
+        "value": "Genital branch of genitofemoral nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Genital branch of genitofemoral nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6613 (TA2ID 6530: \"Genital branch of genitofemoral nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus genitalis nervi genitofemoralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6613 (TA2ID 6530)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "genitofemoral_nerve",
+      "name": {
+        "value": "Genitofemoral nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Genitofemoral nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6612 (TA2ID 6529: \"Genitofemoral nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nervus genitofemoralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6612 (TA2ID 6529)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -5799,6 +7374,138 @@
       }
     },
     {
+      "id": "hemi_azygos_vein",
+      "name": {
+        "value": "Hemi-azygos vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Hemi-azygos vein"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4850 (TA2ID 4764: \"Hemi-azygos vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena hemiazyga",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4850 (TA2ID 4764)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hepatic_portal_vein",
+      "name": {
+        "value": "Hepatic portal vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Hepatic portal vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1978 (FMA50735: \"hepatic portal vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena portae hepatis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5180 (TA2ID 5092)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hepatic_veins",
+      "name": {
+        "value": "Hepatic veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Hepatic veins"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5082 (TA2ID 4994: \"Hepatic veins\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae hepaticae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5082 (TA2ID 4994)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hip_bone",
+      "name": {
+        "value": "Hip bone",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Hip bone.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 657 (FMA16585: \"hip bone\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Os coxae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1382 (TA2ID 1307)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "humerus",
       "name": {
         "value": "Humerus",
@@ -5858,6 +7565,39 @@
       }
     },
     {
+      "id": "ileocolic_artery",
+      "name": {
+        "value": "Ileocolic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Ileocolic artery, Colic branch of ileocolic artery, Ileal branch of ileocolic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 570 (FMA14815: \"ileocolic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria ileocolica",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4342 (TA2ID 4258)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "iliacus",
       "name": {
         "value": "Iliacus",
@@ -5891,6 +7631,237 @@
       }
     },
     {
+      "id": "iliacus_branch_of_iliolumbar_artery",
+      "name": {
+        "value": "Iliacus branch of iliolumbar artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Iliacus branch of iliolumbar artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4391 (TA2ID 4307: \"Iliacus branch of iliolumbar artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus iliacus arteriae iliolumbalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4391 (TA2ID 4307)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ilio_inguinal_nerve",
+      "name": {
+        "value": "Ilio-inguinal nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Ilio-inguinal nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6582 (TA2ID 6499: \"Ilio-inguinal nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nervus ilioinguinalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6582 (TA2ID 6499)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "iliococcygeus",
+      "name": {
+        "value": "Iliococcygeus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Iliococcygeus muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 708 (FMA19092: \"iliococcygeus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus iliococcygeus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2502 (TA2ID 2404)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "iliocostalis",
+      "name": {
+        "value": "Iliocostalis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Iliocostalis colli muscle.r, Iliocostalis thoracis muscle.r, Iliocostalis lumborum muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2743 (FMA77177: \"iliocostalis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi iliocostales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2356 (TA2ID 2257)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "iliohypogastric_nerve",
+      "name": {
+        "value": "Iliohypogastric nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Iliohypogastric nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6579 (TA2ID 6496: \"Iliohypogastric nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nervus iliohypogastricus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6579 (TA2ID 6496)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "iliolumbar_artery",
+      "name": {
+        "value": "Iliolumbar artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Iliolumbar artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4388 (TA2ID 4304: \"Iliolumbar artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria iliolumbalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4388 (TA2ID 4304)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "iliolumbar_vein",
+      "name": {
+        "value": "Iliolumbar vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Iliolumbar vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 683 (FMA18902: \"iliolumbar vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena iliolumbalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5111 (TA2ID 5023)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "iliotibial_tract",
       "name": {
         "value": "Iliotibial tract",
@@ -5916,6 +7887,72 @@
       },
       "description": {
         "kind": "tendon"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_epigastric_artery",
+      "name": {
+        "value": "Inferior epigastric artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior epigastric artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 732 (FMA20686: \"inferior epigastric artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria epigastrica inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4442 (TA2ID 4358)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_epigastric_vein",
+      "name": {
+        "value": "Inferior epigastric vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior epigastric vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 745 (FMA21162: \"inferior epigastric vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena epigastrica inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5139 (TA2ID 5051)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -6224,6 +8261,219 @@
       }
     },
     {
+      "id": "inferior_mesenteric_artery",
+      "name": {
+        "value": "Inferior mesenteric artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior mesenteric artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 537 (FMA14750: \"inferior mesenteric artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria mesenterica inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4375 (TA2ID 4291)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_mesenteric_vein",
+      "name": {
+        "value": "Inferior mesenteric vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior mesenteric vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 597 (FMA15391: \"inferior mesenteric vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena mesenterica inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5215 (TA2ID 5127)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_pancreaticoduodenal_artery",
+      "name": {
+        "value": "Inferior pancreaticoduodenal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior pancreaticoduodenal artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 565 (FMA14805: \"inferior pancreaticoduodenal artery\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_phrenic_artery",
+      "name": {
+        "value": "Inferior phrenic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior phrenic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 532 (FMA14734: \"inferior phrenic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria phrenica inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4290 (TA2ID 4206)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_pulmonary_vein",
+      "name": {
+        "value": "Inferior pulmonary vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right inferior pulmonary vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1807 (FMA49910: \"inferior pulmonary vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_suprarenal_artery",
+      "name": {
+        "value": "Inferior suprarenal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior suprarenal artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2503 (FMA69264: \"inferior suprarenal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria suprarenalis inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4355 (TA2ID 4271)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_vena_cava",
+      "name": {
+        "value": "Inferior vena cava",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Inferior vena cava (abdominal part), Inferior vena cava (thoracic part)"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 358 (FMA10951: \"inferior vena cava\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena cava inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5077 (TA2ID 4991)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "infrapatellar_branch_of_saphenous_nerve",
       "name": {
         "value": "Infrapatellar branch of saphenous nerve",
@@ -6257,6 +8507,72 @@
       }
     },
     {
+      "id": "inguinal_ligament",
+      "name": {
+        "value": "Inguinal ligament",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Inguinal ligament.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2463 (TA2ID 2365: \"Inguinal ligament\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ligamentum inguinale",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2463 (TA2ID 2365)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "ligament"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innermost_intercostal",
+      "name": {
+        "value": "Innermost intercostal",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Innermost intercostal muscles.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 317 (FMA9758: \"innermost intercostal muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi intercostales intimi",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2411 (TA2ID 2313)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "intercapitular_veins_of_foot",
       "name": {
         "value": "Intercapitular veins of foot",
@@ -6282,6 +8598,39 @@
       },
       "description": {
         "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "intercostal_nerves",
+      "name": {
+        "value": "Intercostal nerves",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Intercostal nerves.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6554 (TA2ID 6471: \"Intercostal nerves\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nervi intercostales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6554 (TA2ID 6471)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -6348,6 +8697,303 @@
       },
       "description": {
         "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_abdominal_oblique",
+      "name": {
+        "value": "Internal abdominal oblique",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Internal abdominal oblique muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2471 (TA2ID 2373: \"Internal abdominal oblique muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus obliquus internus abdominis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2471 (TA2ID 2373)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_iliac_artery",
+      "name": {
+        "value": "Internal iliac artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Internal iliac artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 673 (FMA18808: \"internal iliac artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria iliaca interna",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4386 (TA2ID 4302)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_iliac_vein",
+      "name": {
+        "value": "Internal iliac vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Internal iliac vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 677 (FMA18884: \"internal iliac vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena iliaca interna",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5112 (TA2ID 5024)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_intercostal",
+      "name": {
+        "value": "Internal intercostal",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Internal intercostal muscles.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 316 (FMA9757: \"internal intercostal muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi intercostales interni",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2410 (TA2ID 2312)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_pudendal_artery",
+      "name": {
+        "value": "Internal pudendal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Internal pudendal artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4425 (TA2ID 4341: \"Internal pudendal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria pudendalis interna",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4425 (TA2ID 4341)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_pudendal_vein",
+      "name": {
+        "value": "Internal pudendal vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Internal pudendal vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 698 (FMA18917: \"internal pudendal vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena pudendalis interna",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5120 (TA2ID 5032)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_thoracic_artery",
+      "name": {
+        "value": "Internal thoracic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Internal thoracic artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 42 (FMA3960: \"internal thoracic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria thoracica interna",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4662 (TA2ID 4576)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_thoracic_veins",
+      "name": {
+        "value": "Internal thoracic veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Internal thoracic veins.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4872 (TA2ID 4786: \"Internal thoracic veins\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae thoracicae internae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4872 (TA2ID 4786)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "interspinales",
+      "name": {
+        "value": "Interspinales",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Interspinales colli muscles.r, Interspinales thoracis muscles.r, Interspinales lumborum muscles.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2388 (TA2ID 2290: \"Interspinales muscles\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi interspinales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2388 (TA2ID 2290)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -6834,6 +9480,39 @@
       ]
     },
     {
+      "id": "lateral_intertransversarii_lumborum",
+      "name": {
+        "value": "Lateral intertransversarii lumborum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Dorsal parts of lateral intertransversarii lumborum muscles.r, Ventral parts of lateral intertransversarii lumborum muscles.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2338 (TA2ID 2239: \"Lateral intertransversarii lumborum muscles\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi intertransversarii laterales lumborum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2338 (TA2ID 2239)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "lateral_plantar_artery",
       "name": {
         "value": "Lateral plantar artery",
@@ -7045,6 +9724,30 @@
       }
     },
     {
+      "id": "lateral_sacral_veins",
+      "name": {
+        "value": "Lateral sacral veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Lateral sacral veins.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5116 (TA2ID 5028: \"Lateral sacral veins\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "lateral_tarsal_artery",
       "name": {
         "value": "Lateral tarsal artery",
@@ -7070,6 +9773,468 @@
       },
       "description": {
         "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lateral_thoracic_artery",
+      "name": {
+        "value": "Lateral thoracic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Lateral thoracic artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 885 (FMA22674: \"lateral thoracic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria thoracica lateralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4711 (TA2ID 4625)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lateral_thoracic_vein",
+      "name": {
+        "value": "Lateral thoracic vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Lateral thoracic vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2598 (FMA71210: \"lateral thoracic vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena thoracica lateralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5057 (TA2ID 4971)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "latissimus_dorsi",
+      "name": {
+        "value": "Latissimus dorsi",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Latissimus dorsi muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2330 (TA2ID 2231: \"Latissimus dorsi muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus latissimus dorsi",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2330 (TA2ID 2231)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "left_colic_artery",
+      "name": {
+        "value": "Left colic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left colic artery, Ascending branch of left colic artery, Descending branch of left colic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 579 (FMA14826: \"left colic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria colica sinistra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4376 (TA2ID 4292)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "left_gastric_artery",
+      "name": {
+        "value": "Left gastric artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left gastric artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 551 (FMA14768: \"left gastric artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria gastrica sinistra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4296 (TA2ID 4212)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "left_gastro_omental_vein",
+      "name": {
+        "value": "Left gastro-omental vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left gastro-omental vein"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5214 (TA2ID 5126: \"Left gastro-omental vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena gastroomentalis sinistra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5214 (TA2ID 5126)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "levator_scapulae",
+      "name": {
+        "value": "Levator scapulae",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Levator scapulae.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1235 (FMA32519: \"levator scapulae\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Levator scapulae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2333 (TA2ID 2234)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "levatores_breves_costarum",
+      "name": {
+        "value": "Levatores breves costarum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Levatores breves costarum.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2408 (TA2ID 2310: \"Levatores breves costarum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Levatores breves costarum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2408 (TA2ID 2310)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "levatores_longi_costarum",
+      "name": {
+        "value": "Levatores longi costarum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Levatores longi costarum.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2407 (TA2ID 2309: \"Levatores longi costarum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Levatores longi costarum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2407 (TA2ID 2309)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "linea_alba",
+      "name": {
+        "value": "Linea alba",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Linea alba"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 360 (FMA11336: \"linea alba\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Linea alba",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2475 (TA2ID 2377)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "tendon"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "longissimus",
+      "name": {
+        "value": "Longissimus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Longissimus capitis muscle.r, Longissimus colli muscle.r, Longissimus thoracis muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2744 (FMA77178: \"longissimus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi longissimi",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2360 (TA2ID 2262)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lumbar_arteries",
+      "name": {
+        "value": "Lumbar arteries",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Lumbar arteries.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4292 (TA2ID 4208: \"Lumbar arteries\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteriae lumbales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4292 (TA2ID 4208)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lumbar_branch_of_iliolumbar_artery",
+      "name": {
+        "value": "Lumbar branch of iliolumbar artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Lumbar branch of iliolumbar artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4389 (TA2ID 4305: \"Lumbar branch of iliolumbar artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus lumbalis arteriae iliolumbalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4389 (TA2ID 4305)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lumbar_veins",
+      "name": {
+        "value": "Lumbar veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Lumbar veins.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5081 (TA2ID 4993: \"Lumbar veins\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae lumbales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5081 (TA2ID 4993)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -7173,6 +10338,72 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "manubrium_of_sternum",
+      "name": {
+        "value": "Manubrium of sternum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Manubrium of sternum"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1178 (TA2ID 1130: \"Manubrium of sternum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Manubrium sterni",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1178 (TA2ID 1130)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "marginal_artery",
+      "name": {
+        "value": "Marginal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Marginal artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4350 (TA2ID 4266: \"Marginal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria marginalis coli",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4350 (TA2ID 4266)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -8301,6 +11532,105 @@
       }
     },
     {
+      "id": "median_sacral_artery",
+      "name": {
+        "value": "Median sacral artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Median sacral artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4382 (TA2ID 4298: \"Median sacral artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria sacralis mediana",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4382 (TA2ID 4298)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "middle_colic_artery",
+      "name": {
+        "value": "Middle colic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Middle colic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 567 (FMA14810: \"middle colic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria colica media",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4349 (TA2ID 4265)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "middle_colic_vein",
+      "name": {
+        "value": "Middle colic vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Middle colic vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 608 (FMA15406: \"middle colic vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena colica media",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5210 (TA2ID 5122)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "middle_genicular_artery",
       "name": {
         "value": "Middle genicular artery",
@@ -8317,6 +11647,39 @@
       },
       "description": {
         "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "multifidus",
+      "name": {
+        "value": "Multifidus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Multifidus colli muscle.r, Multifidus thoracis muscle.r, Multifidus lumborum muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2374 (TA2ID 2276: \"Multifidus muscles\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi multifidi",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2374 (TA2ID 2276)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -8500,6 +11863,63 @@
       }
     },
     {
+      "id": "musculophrenic_artery",
+      "name": {
+        "value": "Musculophrenic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Musculophrenic artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 340 (FMA10645: \"musculophrenic artery\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "musculophrenic_veins",
+      "name": {
+        "value": "Musculophrenic veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Musculophrenic veins.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4875 (TA2ID 4789: \"Musculophrenic veins\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae musculophrenicae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4875 (TA2ID 4789)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "navicular_bone",
       "name": {
         "value": "Navicular bone",
@@ -8591,6 +12011,105 @@
       },
       "description": {
         "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ninth_rib",
+      "name": {
+        "value": "Ninth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Ninth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 219 (FMA8337: \"ninth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nona costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1157 (TA2ID 1113*9)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "obliquus_inferior_capitis",
+      "name": {
+        "value": "Obliquus inferior capitis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Obliquus inferior capitis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2351 (TA2ID 2252: \"Obliquus inferior capitis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus obliquus inferior capitis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2351 (TA2ID 2252)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "obliquus_superior_capitis",
+      "name": {
+        "value": "Obliquus superior capitis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Obliquus superior capitis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2350 (TA2ID 2251: \"Obliquus superior capitis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus obliquus superior capitis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2350 (TA2ID 2251)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -9036,6 +12555,72 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 2725 (TA2ID 2627)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pectoralis_major",
+      "name": {
+        "value": "Pectoralis major",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Clavicular head of pectoralis major muscle.r, Sternocostal head of pectoralis major muscle.r, (Abdominal part of pectoralis major muscle).r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2399 (TA2ID 2301: \"Pectoralis major muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus pectoralis major",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2399 (TA2ID 2301)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pectoralis_minor",
+      "name": {
+        "value": "Pectoralis minor",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Pectoralis minor muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 384 (FMA13109: \"pectoralis minor\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus pectoralis minor",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2403 (TA2ID 2305)"
           }
         ]
       },
@@ -10034,6 +13619,39 @@
       }
     },
     {
+      "id": "posterior_branch_of_renal_artery",
+      "name": {
+        "value": "Posterior branch of renal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Posterior branch of renal artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4361 (TA2ID 4277: \"Posterior branch of renal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus posterior arteriae renalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4361 (TA2ID 4277)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "posterior_cord_of_brachial_plexus",
       "name": {
         "value": "Posterior cord of brachial plexus",
@@ -10149,6 +13767,30 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "posterior_division_of_internal_iliac_artery",
+      "name": {
+        "value": "Posterior division of internal iliac artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Posterior division of internal iliac artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4387 (TA2ID 4303: \"Posterior division of internal iliac artery\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -10326,6 +13968,39 @@
           ]
         }
       ]
+    },
+    {
+      "id": "posterior_intercostal_arteries",
+      "name": {
+        "value": "Posterior intercostal arteries",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Posterior intercostal arteries.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2338 (FMA63822: \"posterior intercostal arteries\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteriae intercostales posteriores",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4275 (TA2ID 4191)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "posterior_interosseous_artery",
@@ -10592,6 +14267,39 @@
       }
     },
     {
+      "id": "posterior_root_of_spinal_nerve",
+      "name": {
+        "value": "Posterior root of spinal nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Posterior root of spinal nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6229 (TA2ID 6146: \"Posterior root of spinal nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Radix posterior nervi spinalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6229 (TA2ID 6146)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "posterior_tibial_artery",
       "name": {
         "value": "Posterior tibial artery",
@@ -10817,6 +14525,39 @@
       }
     },
     {
+      "id": "proper_hepatic_artery",
+      "name": {
+        "value": "Proper hepatic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Proper hepatic artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4311 (TA2ID 4227: \"Proper hepatic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria hepatica propria",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4311 (TA2ID 4227)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "proper_plantar_digital_arteries",
       "name": {
         "value": "Proper plantar digital arteries",
@@ -10949,6 +14690,195 @@
       }
     },
     {
+      "id": "pubo_analis",
+      "name": {
+        "value": "Pubo-analis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Pubo-analis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2504 (TA2ID 2406: \"Pubo-analis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus puboanalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2504 (TA2ID 2406)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pubococcygeus",
+      "name": {
+        "value": "Pubococcygeus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Pubococcygeus muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 706 (FMA19090: \"pubococcygeus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus pubococcygeus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2503 (TA2ID 2405)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pudendal_nerve",
+      "name": {
+        "value": "Pudendal nerve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Pudendal nerve.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6637 (TA2ID 6554: \"Pudendal nerve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nervus pudendalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6637 (TA2ID 6554)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pulmonary_artery",
+      "name": {
+        "value": "Pulmonary artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right pulmonary artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2373 (FMA66326: \"pulmonary artery\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pulmonary_trunk",
+      "name": {
+        "value": "Pulmonary trunk",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Pulmonary trunk, Bifurcation of pulmonary trunk"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 231 (FMA8612: \"pulmonary trunk\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Truncus pulmonalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4158 (TA2ID 4075)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pyramidalis",
+      "name": {
+        "value": "Pyramidalis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Pyramidalis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2461 (TA2ID 2363: \"Pyramidalis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus pyramidalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2461 (TA2ID 2363)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "quadratus_femoris",
       "name": {
         "value": "Quadratus femoris",
@@ -10969,6 +14899,39 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 2706 (TA2ID 2608)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "quadratus_lumborum",
+      "name": {
+        "value": "Quadratus lumborum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Quadratus lumborum muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2480 (TA2ID 2382: \"Quadratus lumborum muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus quadratus lumborum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2480 (TA2ID 2382)"
           }
         ]
       },
@@ -11458,6 +15421,39 @@
       }
     },
     {
+      "id": "rectus_abdominis",
+      "name": {
+        "value": "Rectus abdominis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Rectus abdominis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2455 (TA2ID 2357: \"Rectus abdominis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus rectus abdominis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2455 (TA2ID 2357)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "rectus_femoris",
       "name": {
         "value": "Rectus femoris",
@@ -11483,6 +15479,360 @@
       },
       "description": {
         "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rectus_posterior_major_capitis",
+      "name": {
+        "value": "Rectus posterior major capitis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Rectus posterior major capitis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2348 (TA2ID 2249: \"Rectus posterior major capitis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus rectus posterior major capitis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2348 (TA2ID 2249)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rectus_posterior_minor_capitis",
+      "name": {
+        "value": "Rectus posterior minor capitis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Rectus posterior minor capitis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2349 (TA2ID 2250: \"Rectus posterior minor capitis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus rectus posterior minor capitis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2349 (TA2ID 2250)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "renal_artery",
+      "name": {
+        "value": "Renal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right renal artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 538 (FMA14751: \"renal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria renalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4353 (TA2ID 4269)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "renal_vein",
+      "name": {
+        "value": "Renal vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right renal vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 504 (FMA14334: \"renal vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rhomboid_major",
+      "name": {
+        "value": "Rhomboid major",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Rhomboid major muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 426 (FMA13379: \"rhomboid major\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus rhomboideus major",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2331 (TA2ID 2232)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rhomboid_minor",
+      "name": {
+        "value": "Rhomboid minor",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Rhomboid minor muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 427 (FMA13380: \"rhomboid minor\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus rhomboideus minor",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2332 (TA2ID 2233)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "right_colic_artery",
+      "name": {
+        "value": "Right colic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right colic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 568 (FMA14811: \"right colic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria colica dextra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4348 (TA2ID 4264)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "right_colic_vein",
+      "name": {
+        "value": "Right colic vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right colic vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 609 (FMA15407: \"right colic vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena colica dextra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5209 (TA2ID 5121)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "right_gastro_omental_vein",
+      "name": {
+        "value": "Right gastro-omental vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right gastro-omental vein"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5204 (TA2ID 5116: \"Right gastro-omental vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena gastroomentalis dextra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5204 (TA2ID 5116)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "rotatores",
+      "name": {
+        "value": "Rotatores",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Rotatores.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2382 (TA2ID 2284: \"Rotatores\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Rotatores",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2382 (TA2ID 2284)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "sacrum",
+      "name": {
+        "value": "Sacrum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Sacrum"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 655 (FMA16202: \"sacrum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Os sacrum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1109 (TA2ID 1071)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -12088,6 +16438,72 @@
       }
     },
     {
+      "id": "second_posterior_intercostal_artery",
+      "name": {
+        "value": "Second posterior intercostal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Second posterior intercostal artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 47 (FMA3994: \"second posterior intercostal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria intercostalis posterior secunda",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4699 (TA2ID 4613)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "second_rib",
+      "name": {
+        "value": "Second rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Second rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 175 (FMA7620: \"second rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Costa secunda",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1149 (TA2ID 1111)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "semimembranosus",
       "name": {
         "value": "Semimembranosus",
@@ -12108,6 +16524,72 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 2740 (TA2ID 2642)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "semispinalis_colli",
+      "name": {
+        "value": "Semispinalis colli",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Semispinalis colli muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2380 (TA2ID 2282: \"Semispinalis colli muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus semispinalis colli",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2380 (TA2ID 2282)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "semispinalis_thoracis",
+      "name": {
+        "value": "Semispinalis thoracis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Semispinalis thoracis muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 971 (FMA22828: \"semispinalis thoracis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus semispinalis thoracis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2379 (TA2ID 2281)"
           }
         ]
       },
@@ -12154,6 +16636,105 @@
       }
     },
     {
+      "id": "serratus_anterior",
+      "name": {
+        "value": "Serratus anterior",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Serratus anterior muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 444 (FMA13397: \"serratus anterior\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus serratus anterior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2405 (TA2ID 2307)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "serratus_posterior_inferior",
+      "name": {
+        "value": "Serratus posterior inferior",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Serratus posterior inferior muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 449 (FMA13402: \"serratus posterior inferior\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus serratus posterior inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2334 (TA2ID 2235)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "serratus_posterior_superior",
+      "name": {
+        "value": "Serratus posterior superior",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Serratus posterior superior muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 448 (FMA13401: \"serratus posterior superior\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus serratus posterior superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2335 (TA2ID 2236)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "sesamoid_bones_of_foot",
       "name": {
         "value": "Sesamoid bones of foot",
@@ -12174,6 +16755,138 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 1606 (TA2ID 1514)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "seventh_rib",
+      "name": {
+        "value": "Seventh rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Seventh rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 185 (FMA7830: \"seventh rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Septima costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1155 (TA2ID 1106*7)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "sigmoid_arteries",
+      "name": {
+        "value": "Sigmoid arteries",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Sigmoid arteries"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4379 (TA2ID 4295: \"Sigmoid arteries\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteriae sigmoideae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4379 (TA2ID 4295)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "sigmoid_veins",
+      "name": {
+        "value": "Sigmoid veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Sigmoid veins"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5217 (TA2ID 5129: \"Sigmoid veins\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae sigmoideae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5217 (TA2ID 5129)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "sixth_rib",
+      "name": {
+        "value": "Sixth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Sixth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 206 (FMA8147: \"sixth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Sexta costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1154 (TA2ID 1106*6)"
           }
         ]
       },
@@ -12240,6 +16953,237 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 2758 (TA2ID 2660)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "spinal_branch_of_iliolumbar_artery",
+      "name": {
+        "value": "Spinal branch of iliolumbar artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Spinal branch of iliolumbar artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4390 (TA2ID 4306: \"Spinal branch of iliolumbar artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ramus spinalis arteriae iliolumbalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4390 (TA2ID 4306)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "spinal_ganglion",
+      "name": {
+        "value": "Spinal ganglion",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Spinal ganglion.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6250 (TA2ID 6167: \"Spinal ganglion\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ganglion spinale",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6250 (TA2ID 6167)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "spinalis",
+      "name": {
+        "value": "Spinalis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Spinalis capitis muscle.r, Spinalis colli muscle.r, Spinalis thoracis muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2745 (FMA77179: \"spinalis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculi spinales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2365 (TA2ID 2267)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "splenic_artery",
+      "name": {
+        "value": "Splenic artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Splenic artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 555 (FMA14773: \"splenic artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria splenica",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4323 (TA2ID 4239)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "splenic_vein",
+      "name": {
+        "value": "Splenic vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Splenic vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 501 (FMA14331: \"splenic vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena splenica",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5211 (TA2ID 5123)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "splenius_capitis",
+      "name": {
+        "value": "Splenius capitis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Splenius capitis muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 881 (FMA22653: \"splenius capitis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus splenius capitis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2371 (TA2ID 2273)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "splenius_colli",
+      "name": {
+        "value": "Splenius colli",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Splenius colli muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2372 (TA2ID 2274: \"Splenius colli muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus splenius colli",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2372 (TA2ID 2274)"
           }
         ]
       },
@@ -12349,6 +17293,96 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "subclavius",
+      "name": {
+        "value": "Subclavius",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Subclavius muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 457 (FMA13410: \"subclavius\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus subclavius",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2404 (TA2ID 2306)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "subcostal_artery",
+      "name": {
+        "value": "Subcostal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Subcostal artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 62 (FMA4613: \"subcostal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria subcostalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4286 (TA2ID 4202)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "subcostal_vein",
+      "name": {
+        "value": "Subcostal vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right subcostal vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 375 (FMA12845: \"subcostal vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -12540,6 +17574,138 @@
           ]
         }
       ]
+    },
+    {
+      "id": "superficial_dorsal_veins_of_penis",
+      "name": {
+        "value": "Superficial dorsal veins of penis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superficial dorsal veins of penis"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5151 (TA2ID 5063: \"Superficial dorsal veins of penis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae dorsales superficiales penis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5151 (TA2ID 5063)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_epigastric_artery",
+      "name": {
+        "value": "Superficial epigastric artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superficial epigastric artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 735 (FMA20734: \"superficial epigastric artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria epigastrica superficialis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4761 (TA2ID 4675)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_epigastric_vein",
+      "name": {
+        "value": "Superficial epigastric vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superficial epigastric vein.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1574 (FMA44318: \"superficial epigastric vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena epigastrica superficialis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5155 (TA2ID 5067)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superficial_external_pudendal_artery",
+      "name": {
+        "value": "Superficial external pudendal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superficial external pudendal artery.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4763 (TA2ID 4677: \"Superficial external pudendal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria pudendalis externa superficialis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4763 (TA2ID 4677)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "superficial_fibular_nerve",
@@ -12823,6 +17989,105 @@
       }
     },
     {
+      "id": "superior_anorectal_artery",
+      "name": {
+        "value": "Superior anorectal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior anorectal artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4380 (TA2ID 4296: \"Superior anorectal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria anorectalis superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4380 (TA2ID 4296)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_epigastric_artery",
+      "name": {
+        "value": "Superior epigastric artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior epigastric artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 341 (FMA10646: \"superior epigastric artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria epigastrica superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4674 (TA2ID 4588)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_epigastric_veins",
+      "name": {
+        "value": "Superior epigastric veins",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior epigastric veins.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4873 (TA2ID 4787: \"Superior epigastric veins\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Venae epigastricae superiores",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4873 (TA2ID 4787)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "superior_gemellus",
       "name": {
         "value": "Superior gemellus",
@@ -13066,6 +18331,26 @@
       }
     },
     {
+      "id": "superior_intercostal_vein",
+      "name": {
+        "value": "Superior intercostal vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right superior intercostal vein"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "superior_lateral_genicular_artery",
       "name": {
         "value": "Superior lateral genicular artery",
@@ -13124,6 +18409,177 @@
       },
       "description": {
         "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_mesenteric_artery",
+      "name": {
+        "value": "Superior mesenteric artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior mesenteric artery"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 536 (FMA14749: \"superior mesenteric artery\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_mesenteric_vein",
+      "name": {
+        "value": "Superior mesenteric vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior mesenteric vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 502 (FMA14332: \"superior mesenteric vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena mesenterica superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5201 (TA2ID 5113)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_phrenic_arteries",
+      "name": {
+        "value": "Superior phrenic arteries",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior phrenic arteries"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4285 (TA2ID 4201: \"Superior phrenic arteries\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteriae phrenicae superiores",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4285 (TA2ID 4201)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_phrenic_vein",
+      "name": {
+        "value": "Superior phrenic vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right superior phrenic vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2761 (FMA78121: \"superior phrenic vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_pulmonary_vein",
+      "name": {
+        "value": "Superior pulmonary vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right superior pulmonary vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1806 (FMA49908: \"superior pulmonary vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_vena_cava",
+      "name": {
+        "value": "Superior vena cava",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Superior vena cava"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 74 (FMA4720: \"superior vena cava\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena cava superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4831 (TA2ID 4745)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -13198,6 +18654,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supreme_intercostal_artery",
+      "name": {
+        "value": "Supreme intercostal artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Supreme intercostal artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2738 (FMA76998: \"supreme intercostal artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria intercostalis suprema",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4695 (TA2ID 4609)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -13403,6 +18892,39 @@
       ]
     },
     {
+      "id": "sympathetic_trunk",
+      "name": {
+        "value": "Sympathetic trunk",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "NervousSystem100.fbx: Sympathetic trunk.r, Ganglia of sympathetic trunk.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6685 (TA2ID 6602: \"Sympathetic trunk\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Truncus sympathicus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6685 (TA2ID 6602)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "nerve"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "talus",
       "name": {
         "value": "Talus",
@@ -13428,6 +18950,39 @@
       },
       "description": {
         "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "tendinous_arch_of_levator_ani",
+      "name": {
+        "value": "Tendinous arch of levator ani",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Tendinous arch of levator ani.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 1697 (FMA46442: \"tendinous arch of levator ani\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arcus tendineus levatoris ani",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2532 (TA2ID 2434)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "tendon"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -13494,6 +19049,96 @@
       },
       "description": {
         "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "tenth_rib",
+      "name": {
+        "value": "Tenth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Tenth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 222 (FMA8418: \"tenth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Decima costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1158 (TA2ID 1113*10)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "testicular_artery",
+      "name": {
+        "value": "Testicular artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right testicular artery.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 544 (FMA14758: \"testicular artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria testicularis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4372 (TA2ID 4288)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "testicular_vein",
+      "name": {
+        "value": "Testicular vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right testicular vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 513 (FMA14344: \"testicular vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -13571,6 +19216,72 @@
       },
       "description": {
         "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "third_rib",
+      "name": {
+        "value": "Third rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Third rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 176 (FMA7638: \"third rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Tertia costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1151 (TA2ID 1106*3)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thoracic_aorta",
+      "name": {
+        "value": "Thoracic aorta",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Thoracic aorta"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4270 (TA2ID 4186: \"Thoracic aorta\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Aorta thoracica",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4270 (TA2ID 4186)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "artery"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -13835,6 +19546,72 @@
       }
     },
     {
+      "id": "transversus_abdominis",
+      "name": {
+        "value": "Transversus abdominis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Transversus abdominis muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2473 (TA2ID 2375: \"Transversus abdominis muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus transversus abdominis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2473 (TA2ID 2375)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "transversus_thoracis",
+      "name": {
+        "value": "Transversus thoracis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Transversus thoracis muscle.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 318 (FMA9760: \"transversus thoracis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus transversus thoracis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2413 (TA2ID 2315)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "trapezium_bone",
       "name": {
         "value": "Trapezium bone",
@@ -13883,6 +19660,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "trapezius",
+      "name": {
+        "value": "Trapezius",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "MuscularSystem100.fbx: Descending part of trapezius muscle.r, Transverse part of trapezius muscle.r, Ascending part of trapezius muscle.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2325 (TA2ID 2226: \"Trapezius muscle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Musculus trapezius",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2325 (TA2ID 2226)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -14086,6 +19896,39 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "twelfth_rib",
+      "name": {
+        "value": "Twelfth rib",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Twelfth rib.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 226 (FMA8515: \"twelfth rib\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Duodecima costa",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1160 (TA2ID 1114*12)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },
@@ -14615,6 +20458,600 @@
       },
       "description": {
         "kind": "muscle"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_l1",
+      "name": {
+        "value": "Vertebra L1",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra L1"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1089 (TA2ID 1068*1: \"Vertebra L1\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra lumborum I",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1089 (TA2ID 1068*1)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_l2",
+      "name": {
+        "value": "Vertebra L2",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra L2"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1090 (TA2ID 1068*2: \"Vertebra L2\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra lumborum II",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1090 (TA2ID 1068*2)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_l3",
+      "name": {
+        "value": "Vertebra L3",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra L3"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1091 (TA2ID 1068*3: \"Vertebra L3\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra lumborum III",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1091 (TA2ID 1068*3)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_l4",
+      "name": {
+        "value": "Vertebra L4",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra L4"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1092 (TA2ID 1068*4: \"Vertebra L4\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra lumborum IV",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1092 (TA2ID 1068*4)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_l5",
+      "name": {
+        "value": "Vertebra L5",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra L5"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1093 (TA2ID 1068*5: \"Vertebra L5\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra lumborum V",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1093 (TA2ID 1068*5)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t1",
+      "name": {
+        "value": "Vertebra T1",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T1"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1077 (TA2ID 1063*1: \"Vertebra T1\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis I",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1077 (TA2ID 1063*1)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t10",
+      "name": {
+        "value": "Vertebra T10",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T10"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1086 (TA2ID 1065*10: \"Vertebra T10\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis X",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1086 (TA2ID 1065*10)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t11",
+      "name": {
+        "value": "Vertebra T11",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T11"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1087 (TA2ID 1065*11: \"Vertebra T11\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis XI",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1087 (TA2ID 1065*11)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t12",
+      "name": {
+        "value": "Vertebra T12",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T12"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1088 (TA2ID 1065*12: \"Vertebra T12\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis XII",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1088 (TA2ID 1065*12)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t2",
+      "name": {
+        "value": "Vertebra T2",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T2"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1078 (TA2ID 1059*2: \"Vertebra T2\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis II",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1078 (TA2ID 1059*2)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t3",
+      "name": {
+        "value": "Vertebra T3",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T3"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1079 (TA2ID 1059*3: \"Vertebra T3\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis III",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1079 (TA2ID 1059*3)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t4",
+      "name": {
+        "value": "Vertebra T4",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T4"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1080 (TA2ID 1059*4: \"Vertebra T4\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis IV",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1080 (TA2ID 1059*4)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t5",
+      "name": {
+        "value": "Vertebra T5",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T5"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1081 (TA2ID 1059*5: \"Vertebra T5\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis V",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1081 (TA2ID 1059*5)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t6",
+      "name": {
+        "value": "Vertebra T6",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T6"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1082 (TA2ID 1059*6: \"Vertebra T6\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis VI",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1082 (TA2ID 1059*6)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t7",
+      "name": {
+        "value": "Vertebra T7",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T7"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1083 (TA2ID 1065*7: \"Vertebra T7\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis VII",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1083 (TA2ID 1065*7)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t8",
+      "name": {
+        "value": "Vertebra T8",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T8"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1084 (TA2ID 1065*8: \"Vertebra T8\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis VIII",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1084 (TA2ID 1065*8)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "vertebra_t9",
+      "name": {
+        "value": "Vertebra T9",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Vertebra T9"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1085 (TA2ID 1065*9: \"Vertebra T9\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vertebra thoracis IX",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1085 (TA2ID 1065*9)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "xiphoid_process",
+      "name": {
+        "value": "Xiphoid process",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "SkeletalSystem100.fbx: Xiphoid process"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 164 (FMA7488: \"xiphoid process\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Processus xiphoideus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 1183 (TA2ID 1135)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "bone"
       },
       "verification": {
         "status": "ai_source_checked",

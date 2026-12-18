@@ -163,11 +163,20 @@ describe('3D model assets and mesh bindings verification', () => {
     expect(radiusR!.min[0]).toBeLessThan(ulnaR!.min[0]);
     expect(radiusL!.max[0]).toBeGreaterThan(ulnaL!.max[0]);
 
-    // Every right-side upper-limb mesh sits on -X and every left-side mesh sits on +X
+    // Every right-side mesh sits on -X and every left-side mesh on +X. Only trunk vessels may cross
+    // the midline (the left renal vein and left brachiocephalic vein do), and even their centre must
+    // be on their own side.
+    const systemsOf = new Map(data.structures.map((s) => [s.id, s.systems]));
     for (const binding of data.bindings) {
       const b = boundsByNodeName.get(binding.nodeName);
       expect(b, `Missing bounds for ${binding.nodeName}`).toBeDefined();
-      if (binding.side === 'right') {
+      const isTrunkVessel =
+        /^(?:thorax|abdomen|pelvis)_/.test(binding.assetId) &&
+        (systemsOf.get(binding.structureId) ?? []).some((s) => s === 'arterial' || s === 'venous');
+      if (isTrunkVessel && (binding.side === 'left' || binding.side === 'right')) {
+        const centre = (b!.min[0] + b!.max[0]) / 2;
+        expect(centre * (binding.side === 'left' ? 1 : -1), `${binding.nodeName} centre`).toBeGreaterThan(0);
+      } else if (binding.side === 'right') {
         expect(b!.max[0], `${binding.nodeName} should sit at X <= 0`).toBeLessThanOrEqual(0.005);
       } else if (binding.side === 'left') {
         expect(b!.min[0], `${binding.nodeName} should sit at X >= 0`).toBeGreaterThanOrEqual(-0.005);
@@ -254,39 +263,33 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
     };
   }
 
-  it('discovers and validates scripts/assets/*.config.json and plans one bundle per limb, side and system', () => {
+  it('discovers and validates scripts/assets/*.config.json and plans one bundle per body area, side and system', () => {
     const plan = loadAndValidateAssetConfigs(
       resolve(process.cwd(), 'scripts/assets'),
       resolve(process.cwd(), 'src/data/systems.json'),
     );
 
-    expect(ALLOWED_SIDES).toEqual(['left', 'right', 'midline']);
+    expect(ALLOWED_SIDES).toEqual(['left', 'right', 'midline', 'unpaired']);
     expect(plan.configs.map((c) => [c.regionGroup, c.filePrefix, c.proxies])).toEqual([
+      ['abdomen', 'abdomen', 'none'],
+      ['back', 'back', 'none'],
       ['lower_limb', 'lower-limb', 'lower_limb'],
+      ['pelvis', 'pelvis', 'none'],
+      ['thorax', 'thorax', 'none'],
       ['upper_limb', 'upper-limb', 'upper_limb'],
     ]);
-    expect(plan.bundles.map((b) => b.assetId)).toEqual([
-      'lower_limb_left_arterial',
-      'lower_limb_left_muscular',
-      'lower_limb_left_nervous',
-      'lower_limb_left_skeletal',
-      'lower_limb_left_venous',
-      'lower_limb_right_arterial',
-      'lower_limb_right_muscular',
-      'lower_limb_right_nervous',
-      'lower_limb_right_skeletal',
-      'lower_limb_right_venous',
-      'upper_limb_left_arterial',
-      'upper_limb_left_muscular',
-      'upper_limb_left_nervous',
-      'upper_limb_left_skeletal',
-      'upper_limb_left_venous',
-      'upper_limb_right_arterial',
-      'upper_limb_right_muscular',
-      'upper_limb_right_nervous',
-      'upper_limb_right_skeletal',
-      'upper_limb_right_venous',
-    ]);
+    const systems = ['arterial', 'muscular', 'nervous', 'skeletal', 'venous'];
+    const ids = plan.bundles.map((b) => b.assetId);
+    for (const limb of ['lower_limb', 'upper_limb']) {
+      expect(ids.filter((id) => id.startsWith(limb))).toEqual(
+        ['left', 'right'].flatMap((side) => systems.map((system) => `${limb}_${side}_${system}`)),
+      );
+    }
+    expect(ids).toContain('thorax_unpaired_arterial');
+    expect(ids).toContain('back_midline_skeletal');
+    // One bundle holds one area, side and system, and every structure is in exactly one bundle.
+    const planned = plan.bundles.flatMap((b) => b.entries.map((e: { structureId: string }) => e.structureId));
+    expect(new Set(planned).size).toBe(plan.allStructures.length);
   });
 
   it('plans multi-region configs including midline structures and proxy opt-out deterministically', () => {
@@ -387,7 +390,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
             config: {
               regionGroup: 'bad_side',
               filePrefix: 'bad-side',
-              sides: ['left', 'unpaired'],
+              sides: ['left', 'sideways'],
               sourceRelease: baseRelease,
               structures: [makeStructure()],
             },
@@ -395,7 +398,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
         ],
         validSystemIds,
       ),
-    ).toThrow(/invalid side "unpaired"/);
+    ).toThrow(/invalid side "sideways"/);
 
     expect(() =>
       validateAndPlanConfigs(

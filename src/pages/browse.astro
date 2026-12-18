@@ -209,14 +209,14 @@ function groupBySystem(structures: readonly AnatomicalStructure[]): readonly Sys
     if (!list || list.length === 0) continue;
     const models = list
       .map(buildStructureModel)
-      .sort((a, b) => a.name.localeCompare(b.name));
+      .sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
     groups.push({ system: sys, label: sys.label, structures: models });
     bySys.delete(sys.id);
   }
   for (const [sysId, list] of bySys.entries()) {
     const models = list
       .map(buildStructureModel)
-      .sort((a, b) => a.name.localeCompare(b.name));
+      .sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
     groups.push({ system: null, label: sysId, structures: models });
   }
   return groups;

@@ -510,7 +510,7 @@ export function DetailsPanel({
       .filter((sys) => groupedBySystem.has(sys.id))
       .map((sys) => ({
         system: sys,
-        items: (groupedBySystem.get(sys.id) ?? []).sort((a, b) => a.label.localeCompare(b.label)),
+        items: (groupedBySystem.get(sys.id) ?? []).sort((a, b) => a.label.localeCompare(b.label, 'en', { numeric: true })),
       }));
 
     return (
@@ -518,7 +518,9 @@ export function DetailsPanel({
         <div className="details-identity">
           <div className="details-title-row">
             <h3 className="details-structure-name">{activeRegion.label}</h3>
-            <span className="details-side-tag">{formatSideText(activeRegion.side)}</span>
+            {activeRegion.side === 'left' || activeRegion.side === 'right' ? (
+              <span className="details-side-tag">{formatSideText(activeRegion.side)}</span>
+            ) : null}
           </div>
           <dl className="details-facts-meta">
             <div className="details-fact-pair">

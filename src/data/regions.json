@@ -1,6 +1,826 @@
 {
   "regions": [
     {
+      "id": "abdomen",
+      "label": "Abdomen",
+      "side": "midline",
+      "parentId": "trunk",
+      "members": [
+        {
+          "value": "abdominal_aorta_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_branch_of_renal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior branch of renal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_branch_of_renal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior branch of renal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_inferior_pancreaticoduodenal_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior inferior pancreaticoduodenal artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "appendicular_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Appendicular artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "coeliac_trunk_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Coeliac trunk (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "common_hepatic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "diaphragm_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Diaphragm, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "external_abdominal_oblique_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "external_abdominal_oblique_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "gastroduodenal_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Gastroduodenal artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "hepatic_portal_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Hepatic portal vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "hepatic_veins_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "ileocolic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Ileocolic artery, Colic branch of ileocolic artery, Ileal branch of ileocolic artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "ilio_inguinal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Ilio-inguinal nerve.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ilio_inguinal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Ilio-inguinal nerve.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliohypogastric_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Iliohypogastric nerve.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliohypogastric_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Iliohypogastric nerve.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_epigastric_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior epigastric artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_epigastric_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior epigastric artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_epigastric_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior epigastric vein.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_epigastric_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior epigastric vein.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_mesenteric_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior mesenteric artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_mesenteric_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior mesenteric vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_pancreaticoduodenal_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior pancreaticoduodenal artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_phrenic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_suprarenal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior suprarenal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_suprarenal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior suprarenal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_vena_cava_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior vena cava (abdominal part), Inferior vena cava (thoracic part) (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inguinal_ligament_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Inguinal ligament.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inguinal_ligament_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Inguinal ligament.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_abdominal_oblique_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "internal_abdominal_oblique_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "left_colic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left colic artery, Ascending branch of left colic artery, Descending branch of left colic artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "left_gastric_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left gastric artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "left_gastro_omental_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left gastro-omental vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "linea_alba_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_arteries_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_arteries_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "marginal_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Marginal artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_colic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle colic artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_colic_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle colic vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_branch_of_renal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior branch of renal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_branch_of_renal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior branch of renal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "proper_hepatic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Proper hepatic artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "psoas_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "psoas_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "pyramidalis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Pyramidalis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "pyramidalis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Pyramidalis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "quadratus_lumborum_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "quadratus_lumborum_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_abdominis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_abdominis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "renal_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "renal_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "renal_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "renal_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "right_colic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right colic artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "right_colic_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right colic vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "right_gastro_omental_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right gastro-omental vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "sigmoid_arteries_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Sigmoid arteries (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "sigmoid_veins_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Sigmoid veins (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "splenic_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Splenic artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "splenic_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Hepatic Portal System)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_epigastric_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial epigastric artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_epigastric_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial epigastric artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_epigastric_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial epigastric vein.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_epigastric_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial epigastric vein.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_epigastric_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior epigastric artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_epigastric_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior epigastric artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_epigastric_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior epigastric veins.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_epigastric_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior epigastric veins.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_mesenteric_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "superior_mesenteric_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Hepatic Portal System)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "transversus_abdominis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "transversus_abdominis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l1_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l2_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l3_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l4_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l5_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.3, 11.4, 11.6, 13.4, 15.1, 20.5 (Abdomen / Abdominal Wall and Cavity)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "ankle_left",
       "label": "Left Ankle",
       "side": "left",
@@ -530,6 +1350,655 @@
         {
           "sourceId": "openstax_ap_2e",
           "locator": "Sections 1.6, 6.2, 8.4, 9.6, 11.6, 20.5 (Ankle / Tarsal and Talocrural Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "side": "midline",
+      "parentId": "trunk",
+      "members": [
+        {
+          "value": "anterior_root_of_spinal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_root_of_spinal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "cauda_equina_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.2 (The Central Nervous System — The Spinal Cord)"
+            }
+          ]
+        },
+        {
+          "value": "coccyx_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Sacrum and Coccyx)"
+            }
+          ]
+        },
+        {
+          "value": "iliocostalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "iliocostalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "interspinales_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "interspinales_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_intertransversarii_lumborum_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_intertransversarii_lumborum_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "latissimus_dorsi_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "latissimus_dorsi_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "levator_scapulae_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levator scapulae.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "levator_scapulae_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levator scapulae.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "longissimus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "longissimus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "multifidus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "multifidus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "obliquus_inferior_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Obliquus inferior capitis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "obliquus_inferior_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Obliquus inferior capitis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "obliquus_superior_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Obliquus superior capitis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "obliquus_superior_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Obliquus superior capitis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_root_of_spinal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_root_of_spinal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_posterior_major_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus posterior major capitis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_posterior_major_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus posterior major capitis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_posterior_minor_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus posterior minor capitis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_posterior_minor_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus posterior minor capitis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_minor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_minor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rotatores_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rotatores.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "rotatores_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rotatores.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "sacrum_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Sacrum and Coccyx)"
+            }
+          ]
+        },
+        {
+          "value": "semispinalis_colli_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "semispinalis_colli_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "semispinalis_thoracis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "semispinalis_thoracis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "serratus_posterior_inferior_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Serratus posterior inferior muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "serratus_posterior_inferior_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Serratus posterior inferior muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "serratus_posterior_superior_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Serratus posterior superior muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "serratus_posterior_superior_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Serratus posterior superior muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "spinal_ganglion_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Ganglia)"
+            }
+          ]
+        },
+        {
+          "value": "spinal_ganglion_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Ganglia)"
+            }
+          ]
+        },
+        {
+          "value": "spinalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "spinalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_capitis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_capitis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_colli_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_colli_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "trapezius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "trapezius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l1_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Lumbar Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l2_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Lumbar Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l3_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Lumbar Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l4_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Lumbar Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_l5_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Lumbar Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t10_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t11_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t12_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t1_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t2_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t3_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t4_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t5_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t6_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t7_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t8_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t9_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Thoracic Vertebrae)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.3, 11.3, 11.5, 13.2, 13.4 (Back / Dorsal Trunk and Vertebral Column)"
         }
       ],
       "verification": {
@@ -3686,6 +5155,19 @@
           ]
         },
         {
+          "value": "hip_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Hip Bone)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Hip Joint)"
+            }
+          ]
+        },
+        {
           "value": "iliacus_left",
           "sources": [
             {
@@ -4119,6 +5601,19 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "hip_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Hip Bone)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Hip Joint)"
             }
           ]
         },
@@ -5735,6 +7230,753 @@
       }
     },
     {
+      "id": "pelvis",
+      "label": "Pelvis",
+      "side": "midline",
+      "parentId": "trunk",
+      "members": [
+        {
+          "value": "anterior_division_of_internal_iliac_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior division of internal iliac artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_internal_iliac_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior division of internal iliac artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "coccygeus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "coccygeus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "coccyx_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Pelvis)"
+            }
+          ]
+        },
+        {
+          "value": "common_iliac_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "common_iliac_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "common_iliac_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "common_iliac_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "deep_artery_of_penis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep artery of penis.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "deep_artery_of_penis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep artery of penis.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "deep_dorsal_vein_of_penis_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep dorsal vein of penis (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "deep_external_pudendal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep external pudendal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "deep_external_pudendal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep external pudendal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_artery_of_penis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal artery of penis.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_artery_of_penis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal artery of penis.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "external_anal_sphincter_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.5 (The Small and Large Intestines — Anal Canal)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "external_anal_sphincter_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.5 (The Small and Large Intestines — Anal Canal)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "external_iliac_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "external_iliac_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "external_iliac_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "external_iliac_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "external_pudendal_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: External pudendal veins.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "external_pudendal_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: External pudendal veins.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_branch_of_genitofemoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Femoral branch of genitofemoral nerve.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_branch_of_genitofemoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Femoral branch of genitofemoral nerve.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "genital_branch_of_genitofemoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Genital branch of genitofemoral nerve.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "genital_branch_of_genitofemoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Genital branch of genitofemoral nerve.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "genitofemoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Genitofemoral nerve.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "genitofemoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Genitofemoral nerve.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "hip_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Hip Bone)"
+            }
+          ]
+        },
+        {
+          "value": "hip_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Hip Bone)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_branch_of_iliolumbar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Iliacus branch of iliolumbar artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_branch_of_iliolumbar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Iliacus branch of iliolumbar artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "iliococcygeus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "iliococcygeus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "iliolumbar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Iliolumbar artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliolumbar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Iliolumbar artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliolumbar_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Iliolumbar vein.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "iliolumbar_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Iliolumbar vein.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_iliac_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "internal_iliac_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "internal_iliac_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "internal_iliac_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "internal_pudendal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Internal pudendal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_pudendal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Internal pudendal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_pudendal_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Internal pudendal vein.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_pudendal_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Internal pudendal vein.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_sacral_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral sacral veins.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_sacral_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral sacral veins.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_branch_of_iliolumbar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lumbar branch of iliolumbar artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_branch_of_iliolumbar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lumbar branch of iliolumbar artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "median_sacral_artery_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_internus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_internus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "piriformis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "piriformis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_internal_iliac_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior division of internal iliac artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_internal_iliac_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior division of internal iliac artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "pubo_analis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Pubo-analis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "pubo_analis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Pubo-analis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "pubococcygeus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "pubococcygeus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Pelvic Floor and Perineum)"
+            }
+          ]
+        },
+        {
+          "value": "pudendal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 25.2 (Gross Anatomy of Urine Transport — Female Urethra and Micturition Reflex)"
+            }
+          ]
+        },
+        {
+          "value": "pudendal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 25.2 (Gross Anatomy of Urine Transport — Female Urethra and Micturition Reflex)"
+            }
+          ]
+        },
+        {
+          "value": "sacrum_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Pelvis)"
+            }
+          ]
+        },
+        {
+          "value": "spinal_branch_of_iliolumbar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Spinal branch of iliolumbar artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "spinal_branch_of_iliolumbar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Spinal branch of iliolumbar artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_dorsal_veins_of_penis_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial dorsal veins of penis (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_external_pudendal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial external pudendal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_external_pudendal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial external pudendal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_anorectal_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior anorectal artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "tendinous_arch_of_levator_ani_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Tendinous arch of levator ani.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "tendinous_arch_of_levator_ani_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Tendinous arch of levator ani.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "testicular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.3, 8.3, 11.4, 11.6, 20.5, 23.5, 25.2 (Pelvis / Pelvic Girdle, Floor, and Perineum)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "shoulder_left",
       "label": "Left Shoulder",
       "side": "left",
@@ -5826,6 +8068,51 @@
           ]
         },
         {
+          "value": "latissimus_dorsi_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_minor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_minor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
           "value": "scapula_left",
           "sources": [
             {
@@ -5839,11 +8126,38 @@
           ]
         },
         {
+          "value": "serratus_anterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
           "value": "subclavian_artery_left",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "subclavius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "trapezius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
             }
           ]
         },
@@ -5961,6 +8275,51 @@
           ]
         },
         {
+          "value": "latissimus_dorsi_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_minor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "rhomboid_minor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
           "value": "scapula_right",
           "sources": [
             {
@@ -5974,11 +8333,38 @@
           ]
         },
         {
+          "value": "serratus_anterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
           "value": "subclavian_artery_right",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "subclavius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "trapezius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
             }
           ]
         },
@@ -6736,6 +9122,1221 @@
         {
           "sourceId": "openstax_ap_2e",
           "locator": "Sections 1.6, 8.4, 11.6, 13.4, 20.5 (Thigh / Femoral Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax",
+      "label": "Thorax",
+      "side": "midline",
+      "parentId": "trunk",
+      "members": [
+        {
+          "value": "accessory_hemi_azygos_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Accessory hemi-azygos vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "aortic_arch_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Aorta, Table 20.5)"
+            }
+          ]
+        },
+        {
+          "value": "ascending_aorta_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Aorta, Table 20.5)"
+            }
+          ]
+        },
+        {
+          "value": "azygos_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Azygos vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "body_of_sternum_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Sternum)"
+            }
+          ]
+        },
+        {
+          "value": "brachiocephalic_trunk_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "brachiocephalic_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "brachiocephalic_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_eighth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_eighth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_fifth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_fifth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_first_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_first_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_fourth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_fourth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_ninth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_ninth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_second_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_second_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_seventh_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_seventh_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_sixth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_sixth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_tenth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_tenth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_third_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "costal_cartilage_of_third_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "diaphragm_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Diaphragm, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "eighth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "eighth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "eleventh_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "eleventh_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "external_intercostal_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Intercostal Muscles, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "external_intercostal_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Intercostal Muscles, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "fifth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "fifth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "first_posterior_intercostal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: First posterior intercostal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "first_posterior_intercostal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: First posterior intercostal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "first_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "first_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "fourth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "fourth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "hemi_azygos_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_pulmonary_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Pulmonary Circulation, Table 20.4)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_pulmonary_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Pulmonary Circulation, Table 20.4)"
+            }
+          ]
+        },
+        {
+          "value": "innermost_intercostal_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Intercostal Muscles, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "innermost_intercostal_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Intercostal Muscles, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "intercostal_nerves_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "intercostal_nerves_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "internal_intercostal_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Intercostal Muscles, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "internal_intercostal_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Intercostal Muscles, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "internal_thoracic_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "internal_thoracic_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "internal_thoracic_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "internal_thoracic_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_thoracic_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral thoracic artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_thoracic_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral thoracic artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_thoracic_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral thoracic vein.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_thoracic_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral thoracic vein.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "levatores_breves_costarum_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levatores breves costarum.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "levatores_breves_costarum_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levatores breves costarum.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "levatores_longi_costarum_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levatores longi costarum.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "levatores_longi_costarum_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levatores longi costarum.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "manubrium_of_sternum_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Sternum)"
+            }
+          ]
+        },
+        {
+          "value": "musculophrenic_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Musculophrenic artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "musculophrenic_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Musculophrenic artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "musculophrenic_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Musculophrenic veins.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "musculophrenic_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Musculophrenic veins.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ninth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "ninth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_minor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "pectoralis_minor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_intercostal_arteries_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Thoracic Aorta and Major Branches, Table 20.7)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_intercostal_arteries_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Thoracic Aorta and Major Branches, Table 20.7)"
+            }
+          ]
+        },
+        {
+          "value": "pulmonary_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Pulmonary Circulation, Table 20.4)"
+            }
+          ]
+        },
+        {
+          "value": "pulmonary_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Pulmonary Circulation, Table 20.4)"
+            }
+          ]
+        },
+        {
+          "value": "pulmonary_trunk_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Pulmonary trunk, Bifurcation of pulmonary trunk (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "second_posterior_intercostal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Second posterior intercostal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "second_posterior_intercostal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Second posterior intercostal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "second_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "second_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "serratus_anterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "serratus_anterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "seventh_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "seventh_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "sixth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "sixth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "subclavian_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "subclavian_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "subclavius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "subclavius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "subcostal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Subcostal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "subcostal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Subcostal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "subcostal_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left subcostal vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "subcostal_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right subcostal vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_intercostal_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "superior_intercostal_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "superior_phrenic_arteries_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior phrenic arteries (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_phrenic_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right superior phrenic vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_pulmonary_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Pulmonary Circulation, Table 20.4)"
+            }
+          ]
+        },
+        {
+          "value": "superior_pulmonary_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Pulmonary Circulation, Table 20.4)"
+            }
+          ]
+        },
+        {
+          "value": "superior_vena_cava_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior vena cava (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "supreme_intercostal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Supreme intercostal artery.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "supreme_intercostal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Supreme intercostal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "sympathetic_trunk_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sympathetic trunk.l, Ganglia of sympathetic trunk.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "sympathetic_trunk_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sympathetic trunk.r, Ganglia of sympathetic trunk.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "tenth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "tenth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "third_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "third_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "thoracic_aorta_unpaired",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Aorta, Table 20.5)"
+            }
+          ]
+        },
+        {
+          "value": "transversus_thoracis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Transversus thoracis muscle.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "transversus_thoracis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Transversus thoracis muscle.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "twelfth_rib_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "twelfth_rib_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t10_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t11_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t12_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t1_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t2_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t3_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t4_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t5_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t6_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t7_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t8_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_t9_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Figure 7.32)"
+            }
+          ]
+        },
+        {
+          "value": "xiphoid_process_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.4 (The Thoracic Cage — Sternum)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.3–7.4, 11.4–11.5, 13.4, 15.1, 19.1, 20.5 (Thorax / Thoracic Cage and Cavity)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "trunk",
+      "label": "Trunk",
+      "side": "midline",
+      "members": [],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.3–7.4, 8.3, 11.3–11.5, 13.2, 13.4, 20.5 (Trunk)"
         }
       ],
       "verification": {

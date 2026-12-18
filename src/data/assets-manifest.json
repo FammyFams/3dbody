@@ -1,6 +1,664 @@
 {
   "assets": [
     {
+      "id": "abdomen_left_arterial",
+      "path": "models/abdomen-left-arterial.5a14c0ef.glb",
+      "sha256": "5a14c0efde479bd3d30787fa0b3312c5b82cb8613915470caca5a93cb3170586",
+      "bytes": 90920,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_branch_of_renal_artery_left",
+        "inferior_epigastric_artery_left",
+        "inferior_suprarenal_artery_left",
+        "lumbar_arteries_left",
+        "posterior_branch_of_renal_artery_left",
+        "renal_artery_left",
+        "superficial_epigastric_artery_left",
+        "superior_epigastric_artery_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_left_muscular",
+      "path": "models/abdomen-left-muscular.41dcb301.glb",
+      "sha256": "41dcb301129c602d01975a118949d235b7680a91ea59e85c69a59779ce1bc436",
+      "bytes": 1012932,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 3 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "external_abdominal_oblique_left",
+        "inguinal_ligament_left",
+        "internal_abdominal_oblique_left",
+        "pyramidalis_left",
+        "quadratus_lumborum_left",
+        "rectus_abdominis_left",
+        "transversus_abdominis_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_left_nervous",
+      "path": "models/abdomen-left-nervous.f9e5b963.glb",
+      "sha256": "f9e5b9631a652a827837fc977836aac5b2dfcadd2642d6ade2236dfe6756f5d0",
+      "bytes": 38712,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "ilio_inguinal_nerve_left",
+        "iliohypogastric_nerve_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_left_venous",
+      "path": "models/abdomen-left-venous.2faaf85c.glb",
+      "sha256": "2faaf85c4bf284151964fde0cf1418095494e46534a9a4973fdde3b02ae2923f",
+      "bytes": 62856,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "inferior_epigastric_vein_left",
+        "lumbar_veins_left",
+        "renal_vein_left",
+        "superficial_epigastric_vein_left",
+        "superior_epigastric_veins_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_midline_muscular",
+      "path": "models/abdomen-midline-muscular.dae9ad15.glb",
+      "sha256": "dae9ad156f843b88f09319d0c2e14088f47651c8300288a89823834698c0316f",
+      "bytes": 4348,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "linea_alba_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_right_arterial",
+      "path": "models/abdomen-right-arterial.b6b65feb.glb",
+      "sha256": "b6b65feb4cefb3759183134e3901387d3ae740b0c75a05cced160d5988230f01",
+      "bytes": 96728,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_branch_of_renal_artery_right",
+        "inferior_epigastric_artery_right",
+        "inferior_suprarenal_artery_right",
+        "lumbar_arteries_right",
+        "posterior_branch_of_renal_artery_right",
+        "renal_artery_right",
+        "superficial_epigastric_artery_right",
+        "superior_epigastric_artery_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_right_muscular",
+      "path": "models/abdomen-right-muscular.2de712ff.glb",
+      "sha256": "2de712ffa977252a6c69183d34c3b8d09da6a038e36a0ae2aac1e3eed980d5bf",
+      "bytes": 1121644,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 2 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "external_abdominal_oblique_right",
+        "inguinal_ligament_right",
+        "internal_abdominal_oblique_right",
+        "pyramidalis_right",
+        "quadratus_lumborum_right",
+        "rectus_abdominis_right",
+        "transversus_abdominis_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_right_nervous",
+      "path": "models/abdomen-right-nervous.8265b238.glb",
+      "sha256": "8265b238c220ac1e0c58b16a7c48ec7f9448d78fe80dc7439c2ee4cddcce0c4b",
+      "bytes": 38236,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "ilio_inguinal_nerve_right",
+        "iliohypogastric_nerve_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_right_venous",
+      "path": "models/abdomen-right-venous.26ba2479.glb",
+      "sha256": "26ba24796af526149250312cd0a35da0ce5613cc0d240e92f07f8aa444d94e94",
+      "bytes": 84308,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "inferior_epigastric_vein_right",
+        "lumbar_veins_right",
+        "renal_vein_right",
+        "superficial_epigastric_vein_right",
+        "superior_epigastric_veins_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_unpaired_arterial",
+      "path": "models/abdomen-unpaired-arterial.fd8b4241.glb",
+      "sha256": "fd8b4241ff351ea41ca948e9eb6d8ca707301bd3d5584f2889e7761b1429b074",
+      "bytes": 280680,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "abdominal_aorta_unpaired",
+        "anterior_inferior_pancreaticoduodenal_artery_unpaired",
+        "appendicular_artery_unpaired",
+        "coeliac_trunk_unpaired",
+        "common_hepatic_artery_unpaired",
+        "gastroduodenal_artery_unpaired",
+        "ileocolic_artery_unpaired",
+        "inferior_mesenteric_artery_unpaired",
+        "inferior_pancreaticoduodenal_artery_unpaired",
+        "inferior_phrenic_artery_unpaired",
+        "left_colic_artery_unpaired",
+        "left_gastric_artery_unpaired",
+        "marginal_artery_unpaired",
+        "middle_colic_artery_unpaired",
+        "proper_hepatic_artery_unpaired",
+        "right_colic_artery_unpaired",
+        "sigmoid_arteries_unpaired",
+        "splenic_artery_unpaired",
+        "superior_mesenteric_artery_unpaired"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "abdomen_unpaired_venous",
+      "path": "models/abdomen-unpaired-venous.7d40f24d.glb",
+      "sha256": "7d40f24d85539c0c6ddedd209a6803f084ed3f631bc618b29c3ef5eaa2781037",
+      "bytes": 160976,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "hepatic_portal_vein_unpaired",
+        "hepatic_veins_unpaired",
+        "inferior_mesenteric_vein_unpaired",
+        "inferior_vena_cava_unpaired",
+        "left_gastro_omental_vein_unpaired",
+        "middle_colic_vein_unpaired",
+        "right_colic_vein_unpaired",
+        "right_gastro_omental_vein_unpaired",
+        "sigmoid_veins_unpaired",
+        "splenic_vein_unpaired",
+        "superior_mesenteric_vein_unpaired"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back_left_muscular",
+      "path": "models/back-left-muscular.2fc498c8.glb",
+      "sha256": "2fc498c8c7829c9bf85c8b263207176d02296f355e44376f0a278380357adb13",
+      "bytes": 802120,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 13 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "iliocostalis_left",
+        "interspinales_left",
+        "lateral_intertransversarii_lumborum_left",
+        "latissimus_dorsi_left",
+        "levator_scapulae_left",
+        "longissimus_left",
+        "multifidus_left",
+        "obliquus_inferior_capitis_left",
+        "obliquus_superior_capitis_left",
+        "rectus_posterior_major_capitis_left",
+        "rectus_posterior_minor_capitis_left",
+        "rhomboid_major_left",
+        "rhomboid_minor_left",
+        "rotatores_left",
+        "semispinalis_colli_left",
+        "semispinalis_thoracis_left",
+        "serratus_posterior_inferior_left",
+        "serratus_posterior_superior_left",
+        "spinalis_left",
+        "splenius_capitis_left",
+        "splenius_colli_left",
+        "trapezius_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back_left_nervous",
+      "path": "models/back-left-nervous.5521373f.glb",
+      "sha256": "5521373f23c79f31405929c010e9faaf349852efa344faecf6a013856e6dcd33",
+      "bytes": 106952,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_root_of_spinal_nerve_left",
+        "posterior_root_of_spinal_nerve_left",
+        "spinal_ganglion_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back_midline_nervous",
+      "path": "models/back-midline-nervous.66dbd2ce.glb",
+      "sha256": "66dbd2ce909a5353312e6917266bb41e266dfc7abc2e802ff8d09f1ee5aa7205",
+      "bytes": 88748,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "cauda_equina_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back_midline_skeletal",
+      "path": "models/back-midline-skeletal.47b382f0.glb",
+      "sha256": "47b382f037d7b1e441274238a1592e144a9054c65c7a4b601cbdf929ca20d4d2",
+      "bytes": 340592,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 5 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "vertebra_l1_midline",
+        "vertebra_l2_midline",
+        "vertebra_l3_midline",
+        "vertebra_l4_midline",
+        "vertebra_l5_midline",
+        "vertebra_t1_midline",
+        "vertebra_t10_midline",
+        "vertebra_t11_midline",
+        "vertebra_t12_midline",
+        "vertebra_t2_midline",
+        "vertebra_t3_midline",
+        "vertebra_t4_midline",
+        "vertebra_t5_midline",
+        "vertebra_t6_midline",
+        "vertebra_t7_midline",
+        "vertebra_t8_midline",
+        "vertebra_t9_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back_right_muscular",
+      "path": "models/back-right-muscular.465d0a42.glb",
+      "sha256": "465d0a427c7f8b4e6480e5ba6f80954abe075a6266a64b3f24f8996673837030",
+      "bytes": 803044,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 13 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "iliocostalis_right",
+        "interspinales_right",
+        "lateral_intertransversarii_lumborum_right",
+        "latissimus_dorsi_right",
+        "levator_scapulae_right",
+        "longissimus_right",
+        "multifidus_right",
+        "obliquus_inferior_capitis_right",
+        "obliquus_superior_capitis_right",
+        "rectus_posterior_major_capitis_right",
+        "rectus_posterior_minor_capitis_right",
+        "rhomboid_major_right",
+        "rhomboid_minor_right",
+        "rotatores_right",
+        "semispinalis_colli_right",
+        "semispinalis_thoracis_right",
+        "serratus_posterior_inferior_right",
+        "serratus_posterior_superior_right",
+        "spinalis_right",
+        "splenius_capitis_right",
+        "splenius_colli_right",
+        "trapezius_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "back_right_nervous",
+      "path": "models/back-right-nervous.73cad12f.glb",
+      "sha256": "73cad12f7445f04f4f4f07ebb19f5c45dc66f9872310383e4892c018302eb01a",
+      "bytes": 107484,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_root_of_spinal_nerve_right",
+        "posterior_root_of_spinal_nerve_right",
+        "spinal_ganglion_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "lower_limb_left_arterial",
       "path": "models/lower-limb-left-arterial.36326a4f.glb",
       "sha256": "36326a4f1f6109b4c7c7073523e600d6badc71c76fe0feff5398d87517732252",
@@ -665,6 +1323,1046 @@
         "Quantized attributes (14-bit position, 8-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_left_arterial",
+      "path": "models/pelvis-left-arterial.85c517da.glb",
+      "sha256": "85c517da6a3530b36a36b17b820f3fe5a801541467687cfd402278203147ec4e",
+      "bytes": 156492,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_division_of_internal_iliac_artery_left",
+        "common_iliac_artery_left",
+        "deep_artery_of_penis_left",
+        "deep_external_pudendal_artery_left",
+        "dorsal_artery_of_penis_left",
+        "external_iliac_artery_left",
+        "iliacus_branch_of_iliolumbar_artery_left",
+        "iliolumbar_artery_left",
+        "internal_iliac_artery_left",
+        "internal_pudendal_artery_left",
+        "lumbar_branch_of_iliolumbar_artery_left",
+        "posterior_division_of_internal_iliac_artery_left",
+        "spinal_branch_of_iliolumbar_artery_left",
+        "superficial_external_pudendal_artery_left",
+        "testicular_artery_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_left_muscular",
+      "path": "models/pelvis-left-muscular.a62119f2.glb",
+      "sha256": "a62119f2b01ebf1e7a0260efb318f6b7d0001e2a2a71e5ee7b5950736b42592c",
+      "bytes": 62868,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "coccygeus_left",
+        "external_anal_sphincter_left",
+        "iliococcygeus_left",
+        "pubo_analis_left",
+        "pubococcygeus_left",
+        "tendinous_arch_of_levator_ani_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_left_nervous",
+      "path": "models/pelvis-left-nervous.e2a35d7e.glb",
+      "sha256": "e2a35d7e29650b950f31a9bc014d24320dc50f0f2d97f06df84c769e9cb3ffaf",
+      "bytes": 63560,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "femoral_branch_of_genitofemoral_nerve_left",
+        "genital_branch_of_genitofemoral_nerve_left",
+        "genitofemoral_nerve_left",
+        "pudendal_nerve_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_left_skeletal",
+      "path": "models/pelvis-left-skeletal.8d41d121.glb",
+      "sha256": "8d41d121869307eba79afda886732ec02cc2900fa2de3c88ba081193577c2ebb",
+      "bytes": 17748,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 1 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "hip_bone_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_left_venous",
+      "path": "models/pelvis-left-venous.836a4286.glb",
+      "sha256": "836a428671225423452e6c1ae35bf33557b6e1570c4a772540817773bc6d3612",
+      "bytes": 77728,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "common_iliac_vein_left",
+        "external_iliac_vein_left",
+        "external_pudendal_veins_left",
+        "iliolumbar_vein_left",
+        "internal_iliac_vein_left",
+        "internal_pudendal_vein_left",
+        "lateral_sacral_veins_left",
+        "testicular_vein_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_midline_arterial",
+      "path": "models/pelvis-midline-arterial.41603660.glb",
+      "sha256": "41603660579b4e7e952f61b1556b34f0a8e62bea0efeed83e3eb84d4140eb516",
+      "bytes": 9928,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "median_sacral_artery_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_midline_skeletal",
+      "path": "models/pelvis-midline-skeletal.6b2ae136.glb",
+      "sha256": "6b2ae136143b6f26a8b949de2d32a77f8d6602a31577038665ffd0a7cd4605c4",
+      "bytes": 94460,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 1 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "coccyx_midline",
+        "sacrum_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_midline_venous",
+      "path": "models/pelvis-midline-venous.afdca237.glb",
+      "sha256": "afdca2376cdc63b5fa35df32ffb5b1a493237f2b837f0716db7616d0d9633a0f",
+      "bytes": 22024,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "deep_dorsal_vein_of_penis_midline",
+        "superficial_dorsal_veins_of_penis_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_right_arterial",
+      "path": "models/pelvis-right-arterial.d87c2878.glb",
+      "sha256": "d87c2878b0bed5f63e5a89576edafaeb614484bb93638173bf15be2c818c8a13",
+      "bytes": 160824,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "anterior_division_of_internal_iliac_artery_right",
+        "common_iliac_artery_right",
+        "deep_artery_of_penis_right",
+        "deep_external_pudendal_artery_right",
+        "dorsal_artery_of_penis_right",
+        "external_iliac_artery_right",
+        "iliacus_branch_of_iliolumbar_artery_right",
+        "iliolumbar_artery_right",
+        "internal_iliac_artery_right",
+        "internal_pudendal_artery_right",
+        "lumbar_branch_of_iliolumbar_artery_right",
+        "posterior_division_of_internal_iliac_artery_right",
+        "spinal_branch_of_iliolumbar_artery_right",
+        "superficial_external_pudendal_artery_right",
+        "testicular_artery_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_right_muscular",
+      "path": "models/pelvis-right-muscular.df988c67.glb",
+      "sha256": "df988c6723da81f7f7149012bdb7809c237e50d031ba2f8621084563a9c5878d",
+      "bytes": 62848,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "coccygeus_right",
+        "external_anal_sphincter_right",
+        "iliococcygeus_right",
+        "pubo_analis_right",
+        "pubococcygeus_right",
+        "tendinous_arch_of_levator_ani_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_right_nervous",
+      "path": "models/pelvis-right-nervous.f756f748.glb",
+      "sha256": "f756f748941ef8c4d5645c77eb1b5705d4d010871ddddad01d7f431612f236ab",
+      "bytes": 63832,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "femoral_branch_of_genitofemoral_nerve_right",
+        "genital_branch_of_genitofemoral_nerve_right",
+        "genitofemoral_nerve_right",
+        "pudendal_nerve_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_right_skeletal",
+      "path": "models/pelvis-right-skeletal.89940e5d.glb",
+      "sha256": "89940e5db1213b0c5d5213ff95a36b8436584b6ac5c38a2657fa4b09f7a263ee",
+      "bytes": 17748,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 1 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "hip_bone_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_right_venous",
+      "path": "models/pelvis-right-venous.01efa0bf.glb",
+      "sha256": "01efa0bf219a0ce55abc04e4460b062b273d678c148e9c365f488092ae678d1e",
+      "bytes": 76964,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "common_iliac_vein_right",
+        "external_iliac_vein_right",
+        "external_pudendal_veins_right",
+        "iliolumbar_vein_right",
+        "internal_iliac_vein_right",
+        "internal_pudendal_vein_right",
+        "lateral_sacral_veins_right",
+        "testicular_vein_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pelvis_unpaired_arterial",
+      "path": "models/pelvis-unpaired-arterial.115592b3.glb",
+      "sha256": "115592b317ee4d769b5848e56bb51416d397479befd3637be4e1be112acf92a0",
+      "bytes": 8864,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "superior_anorectal_artery_unpaired"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_left_arterial",
+      "path": "models/thorax-left-arterial.1d20e9f7.glb",
+      "sha256": "1d20e9f7ac8524e0cc0b69f1f9d26077bbe5d6609bca29bb8b4e45d2b3992d1f",
+      "bytes": 203288,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "first_posterior_intercostal_artery_left",
+        "internal_thoracic_artery_left",
+        "lateral_thoracic_artery_left",
+        "musculophrenic_artery_left",
+        "posterior_intercostal_arteries_left",
+        "pulmonary_artery_left",
+        "second_posterior_intercostal_artery_left",
+        "subcostal_artery_left",
+        "supreme_intercostal_artery_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_left_muscular",
+      "path": "models/thorax-left-muscular.c970701e.glb",
+      "sha256": "c970701e7ce59afd1d8e95c05f062d8c0b2f811ef279d3fffc6f7aa2e67e50ac",
+      "bytes": 544544,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 7 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "external_intercostal_left",
+        "innermost_intercostal_left",
+        "internal_intercostal_left",
+        "levatores_breves_costarum_left",
+        "levatores_longi_costarum_left",
+        "pectoralis_major_left",
+        "pectoralis_minor_left",
+        "serratus_anterior_left",
+        "subclavius_left",
+        "transversus_thoracis_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_left_nervous",
+      "path": "models/thorax-left-nervous.16e232b4.glb",
+      "sha256": "16e232b45dc9dff616381e67553470d1878bab4510ff40ca04efde1a9c93e860",
+      "bytes": 634820,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "intercostal_nerves_left",
+        "sympathetic_trunk_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_left_skeletal",
+      "path": "models/thorax-left-skeletal.06e1b418.glb",
+      "sha256": "06e1b41829ae0ca596a6ff02850bf6bda5195313856970c8d55add53b2f36ad7",
+      "bytes": 647020,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 12 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "costal_cartilage_of_eighth_rib_left",
+        "costal_cartilage_of_fifth_rib_left",
+        "costal_cartilage_of_first_rib_left",
+        "costal_cartilage_of_fourth_rib_left",
+        "costal_cartilage_of_ninth_rib_left",
+        "costal_cartilage_of_second_rib_left",
+        "costal_cartilage_of_seventh_rib_left",
+        "costal_cartilage_of_sixth_rib_left",
+        "costal_cartilage_of_tenth_rib_left",
+        "costal_cartilage_of_third_rib_left",
+        "eighth_rib_left",
+        "eleventh_rib_left",
+        "fifth_rib_left",
+        "first_rib_left",
+        "fourth_rib_left",
+        "ninth_rib_left",
+        "second_rib_left",
+        "seventh_rib_left",
+        "sixth_rib_left",
+        "tenth_rib_left",
+        "third_rib_left",
+        "twelfth_rib_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_left_venous",
+      "path": "models/thorax-left-venous.7518422f.glb",
+      "sha256": "7518422f5b0baa46fedc6ada90499e6a0ae1211fde5a05f255a3ba63acd916c6",
+      "bytes": 215724,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "brachiocephalic_vein_left",
+        "inferior_pulmonary_vein_left",
+        "internal_thoracic_veins_left",
+        "lateral_thoracic_vein_left",
+        "musculophrenic_veins_left",
+        "subcostal_vein_left",
+        "superior_intercostal_vein_left",
+        "superior_pulmonary_vein_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_midline_muscular",
+      "path": "models/thorax-midline-muscular.ea36056a.glb",
+      "sha256": "ea36056a2a2ee02b5dc194299286f49dd9f0f56bf0d95fc89c50103362aa68eb",
+      "bytes": 102680,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 1 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "diaphragm_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_midline_skeletal",
+      "path": "models/thorax-midline-skeletal.fbb69015.glb",
+      "sha256": "fbb690151aa4be38fae6e90d6026137e608061182ad6fd1369c01f16fab3669b",
+      "bytes": 59164,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 1 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "body_of_sternum_midline",
+        "manubrium_of_sternum_midline",
+        "xiphoid_process_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_right_arterial",
+      "path": "models/thorax-right-arterial.359f3c96.glb",
+      "sha256": "359f3c9668f8362f68a0da03c720c928ae2e1f523c11adffc471072fd16f6b52",
+      "bytes": 216388,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "first_posterior_intercostal_artery_right",
+        "internal_thoracic_artery_right",
+        "lateral_thoracic_artery_right",
+        "musculophrenic_artery_right",
+        "posterior_intercostal_arteries_right",
+        "pulmonary_artery_right",
+        "second_posterior_intercostal_artery_right",
+        "subcostal_artery_right",
+        "supreme_intercostal_artery_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_right_muscular",
+      "path": "models/thorax-right-muscular.4e62c2cc.glb",
+      "sha256": "4e62c2cc94f333e2da8c652ab49323ee0c853836e90538e3fa0df79c2cf21100",
+      "bytes": 544420,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense muscular meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 7 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "external_intercostal_right",
+        "innermost_intercostal_right",
+        "internal_intercostal_right",
+        "levatores_breves_costarum_right",
+        "levatores_longi_costarum_right",
+        "pectoralis_major_right",
+        "pectoralis_minor_right",
+        "serratus_anterior_right",
+        "subclavius_right",
+        "transversus_thoracis_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_right_nervous",
+      "path": "models/thorax-right-nervous.301abc20.glb",
+      "sha256": "301abc203cd218a4210ca5f6d41b088854dc3a320b92118f47fd26c9cc1e85dd",
+      "bytes": 634024,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "intercostal_nerves_right",
+        "sympathetic_trunk_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_right_skeletal",
+      "path": "models/thorax-right-skeletal.4bc7a5eb.glb",
+      "sha256": "4bc7a5eba9aee3a6d0c3dd9a3604e587d95dcf2227fea2d577bc908aaf5f7f5b",
+      "bytes": 646900,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on dense skeletal meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; 12 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "costal_cartilage_of_eighth_rib_right",
+        "costal_cartilage_of_fifth_rib_right",
+        "costal_cartilage_of_first_rib_right",
+        "costal_cartilage_of_fourth_rib_right",
+        "costal_cartilage_of_ninth_rib_right",
+        "costal_cartilage_of_second_rib_right",
+        "costal_cartilage_of_seventh_rib_right",
+        "costal_cartilage_of_sixth_rib_right",
+        "costal_cartilage_of_tenth_rib_right",
+        "costal_cartilage_of_third_rib_right",
+        "eighth_rib_right",
+        "eleventh_rib_right",
+        "fifth_rib_right",
+        "first_rib_right",
+        "fourth_rib_right",
+        "ninth_rib_right",
+        "second_rib_right",
+        "seventh_rib_right",
+        "sixth_rib_right",
+        "tenth_rib_right",
+        "third_rib_right",
+        "twelfth_rib_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_right_venous",
+      "path": "models/thorax-right-venous.7335a076.glb",
+      "sha256": "7335a076520f2b4d730f62d9205964ade40c736929a94e0ecd90d73931940bac",
+      "bytes": 281776,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "brachiocephalic_vein_right",
+        "inferior_pulmonary_vein_right",
+        "internal_thoracic_veins_right",
+        "lateral_thoracic_vein_right",
+        "musculophrenic_veins_right",
+        "subcostal_vein_right",
+        "superior_intercostal_vein_right",
+        "superior_phrenic_vein_right",
+        "superior_pulmonary_vein_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_unpaired_arterial",
+      "path": "models/thorax-unpaired-arterial.14d39608.glb",
+      "sha256": "14d3960824fcd4fa7ea5d472cb9085be9e9e44d339455e638a585228e1d8b35d",
+      "bytes": 63476,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "aortic_arch_unpaired",
+        "ascending_aorta_unpaired",
+        "brachiocephalic_trunk_unpaired",
+        "pulmonary_trunk_unpaired",
+        "superior_phrenic_arteries_unpaired",
+        "thoracic_aorta_unpaired"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thorax_unpaired_venous",
+      "path": "models/thorax-unpaired-venous.4c40bbdf.glb",
+      "sha256": "4c40bbdf49f17feb4314644bee88c56e159984c4c7d0beab14543a2cda0cc60e",
+      "bytes": 47676,
+      "source": "Z-Anatomy (derived from BodyParts3D)",
+      "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
+      "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
+      "version": "24cd3fb4873e546f5c569e80361fcd47de8a2936",
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "Z-Anatomy (CC BY-SA 4.0, commit 24cd3fb), derived from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "accessory_hemi_azygos_vein_unpaired",
+        "azygos_vein_unpaired",
+        "hemi_azygos_vein_unpaired",
+        "superior_vena_cava_unpaired"
+      ],
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",

@@ -2704,9 +2704,24 @@
         "fractionInside": 0.1803
       },
       {
+        "structureId": "anterior_division_of_internal_iliac_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
         "structureId": "anterior_root_of_posterior_femoral_cutaneous_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.8571
+      },
+      {
+        "structureId": "coccygeus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3935
+      },
+      {
+        "structureId": "deep_external_pudendal_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
       },
       {
         "structureId": "deep_femoral_artery_left",
@@ -2724,9 +2739,29 @@
         "fractionInside": 0.443
       },
       {
+        "structureId": "dorsal_artery_of_penis_left",
+        "kind": "artery",
+        "fractionInside": 0.1766
+      },
+      {
+        "structureId": "external_iliac_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8846
+      },
+      {
+        "structureId": "external_iliac_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.8214
+      },
+      {
         "structureId": "femoral_artery_left",
         "kind": "artery",
         "fractionInside": 0.5799
+      },
+      {
+        "structureId": "femoral_branch_of_genitofemoral_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.8727
       },
       {
         "structureId": "femoral_nerve_left",
@@ -2742,6 +2777,11 @@
         "structureId": "femur_left",
         "kind": "bone",
         "fractionInside": 0.4673
+      },
+      {
+        "structureId": "genital_branch_of_genitofemoral_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.314
       },
       {
         "structureId": "gluteus_maximus_left",
@@ -2764,14 +2804,49 @@
         "fractionInside": 0.1533
       },
       {
+        "structureId": "hip_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.835
+      },
+      {
+        "structureId": "iliacus_branch_of_iliolumbar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
         "structureId": "iliacus_left",
         "kind": "muscle",
         "fractionInside": 1
       },
       {
+        "structureId": "ilio_inguinal_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7246
+      },
+      {
+        "structureId": "iliococcygeus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7831
+      },
+      {
+        "structureId": "iliolumbar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "iliolumbar_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.8694
+      },
+      {
         "structureId": "iliotibial_tract_left",
         "kind": "tendon",
         "fractionInside": 0.6542
+      },
+      {
+        "structureId": "inferior_epigastric_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.3016
       },
       {
         "structureId": "inferior_gemellus_left",
@@ -2789,6 +2864,31 @@
         "fractionInside": 1
       },
       {
+        "structureId": "inguinal_ligament_left",
+        "kind": "ligament",
+        "fractionInside": 0.8321
+      },
+      {
+        "structureId": "internal_iliac_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.7554
+      },
+      {
+        "structureId": "internal_iliac_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.6056
+      },
+      {
+        "structureId": "internal_pudendal_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "internal_pudendal_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.7671
+      },
+      {
         "structureId": "lateral_circumflex_femoral_artery_left",
         "kind": "artery",
         "fractionInside": 1
@@ -2802,6 +2902,16 @@
         "structureId": "lateral_femoral_cutaneous_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.4379
+      },
+      {
+        "structureId": "lateral_sacral_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.284
+      },
+      {
+        "structureId": "lumbar_branch_of_iliolumbar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
       },
       {
         "structureId": "medial_circumflex_femoral_artery_left",
@@ -2864,6 +2974,11 @@
         "fractionInside": 0.7959
       },
       {
+        "structureId": "posterior_division_of_internal_iliac_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
         "structureId": "posterior_femoral_cutaneous_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.8198
@@ -2877,6 +2992,21 @@
         "structureId": "psoas_major_left",
         "kind": "muscle",
         "fractionInside": 0.4416
+      },
+      {
+        "structureId": "pubo_analis_left",
+        "kind": "muscle",
+        "fractionInside": 0.7039
+      },
+      {
+        "structureId": "pubococcygeus_left",
+        "kind": "muscle",
+        "fractionInside": 0.6494
+      },
+      {
+        "structureId": "pudendal_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.387
       },
       {
         "structureId": "quadratus_femoris_left",
@@ -2904,6 +3034,21 @@
         "fractionInside": 0.2646
       },
       {
+        "structureId": "spinal_branch_of_iliolumbar_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.6944
+      },
+      {
+        "structureId": "superficial_epigastric_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.21
+      },
+      {
+        "structureId": "superficial_external_pudendal_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.2773
+      },
+      {
         "structureId": "superior_gemellus_left",
         "kind": "muscle",
         "fractionInside": 1
@@ -2924,9 +3069,24 @@
         "fractionInside": 1
       },
       {
+        "structureId": "tendinous_arch_of_levator_ani_left",
+        "kind": "tendon",
+        "fractionInside": 1
+      },
+      {
         "structureId": "tensor_fasciae_latae_left",
         "kind": "muscle",
         "fractionInside": 1
+      },
+      {
+        "structureId": "testicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.5294
+      },
+      {
+        "structureId": "testicular_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.5214
       }
     ],
     "hip_right": [
@@ -2961,9 +3121,24 @@
         "fractionInside": 0.1803
       },
       {
+        "structureId": "anterior_division_of_internal_iliac_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
         "structureId": "anterior_root_of_posterior_femoral_cutaneous_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.8571
+      },
+      {
+        "structureId": "coccygeus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3935
+      },
+      {
+        "structureId": "deep_external_pudendal_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
       },
       {
         "structureId": "deep_femoral_artery_right",
@@ -2981,9 +3156,29 @@
         "fractionInside": 0.443
       },
       {
+        "structureId": "dorsal_artery_of_penis_right",
+        "kind": "artery",
+        "fractionInside": 0.1766
+      },
+      {
+        "structureId": "external_iliac_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8846
+      },
+      {
+        "structureId": "external_iliac_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.8214
+      },
+      {
         "structureId": "femoral_artery_right",
         "kind": "artery",
         "fractionInside": 0.5799
+      },
+      {
+        "structureId": "femoral_branch_of_genitofemoral_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.8727
       },
       {
         "structureId": "femoral_nerve_right",
@@ -2999,6 +3194,11 @@
         "structureId": "femur_right",
         "kind": "bone",
         "fractionInside": 0.4673
+      },
+      {
+        "structureId": "genital_branch_of_genitofemoral_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.314
       },
       {
         "structureId": "gluteus_maximus_right",
@@ -3021,14 +3221,49 @@
         "fractionInside": 0.1533
       },
       {
+        "structureId": "hip_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.835
+      },
+      {
+        "structureId": "iliacus_branch_of_iliolumbar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
         "structureId": "iliacus_right",
         "kind": "muscle",
         "fractionInside": 1
       },
       {
+        "structureId": "ilio_inguinal_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7246
+      },
+      {
+        "structureId": "iliococcygeus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7831
+      },
+      {
+        "structureId": "iliolumbar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "iliolumbar_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.8694
+      },
+      {
         "structureId": "iliotibial_tract_right",
         "kind": "tendon",
         "fractionInside": 0.6542
+      },
+      {
+        "structureId": "inferior_epigastric_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.3016
       },
       {
         "structureId": "inferior_gemellus_right",
@@ -3046,6 +3281,31 @@
         "fractionInside": 1
       },
       {
+        "structureId": "inguinal_ligament_right",
+        "kind": "ligament",
+        "fractionInside": 0.8321
+      },
+      {
+        "structureId": "internal_iliac_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.7554
+      },
+      {
+        "structureId": "internal_iliac_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.6056
+      },
+      {
+        "structureId": "internal_pudendal_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "internal_pudendal_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.7671
+      },
+      {
         "structureId": "lateral_circumflex_femoral_artery_right",
         "kind": "artery",
         "fractionInside": 1
@@ -3059,6 +3319,16 @@
         "structureId": "lateral_femoral_cutaneous_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.4379
+      },
+      {
+        "structureId": "lateral_sacral_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.284
+      },
+      {
+        "structureId": "lumbar_branch_of_iliolumbar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
       },
       {
         "structureId": "medial_circumflex_femoral_artery_right",
@@ -3121,6 +3391,11 @@
         "fractionInside": 0.7959
       },
       {
+        "structureId": "posterior_division_of_internal_iliac_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
         "structureId": "posterior_femoral_cutaneous_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.8198
@@ -3134,6 +3409,21 @@
         "structureId": "psoas_major_right",
         "kind": "muscle",
         "fractionInside": 0.4416
+      },
+      {
+        "structureId": "pubo_analis_right",
+        "kind": "muscle",
+        "fractionInside": 0.7039
+      },
+      {
+        "structureId": "pubococcygeus_right",
+        "kind": "muscle",
+        "fractionInside": 0.6494
+      },
+      {
+        "structureId": "pudendal_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.387
       },
       {
         "structureId": "quadratus_femoris_right",
@@ -3161,6 +3451,21 @@
         "fractionInside": 0.2646
       },
       {
+        "structureId": "spinal_branch_of_iliolumbar_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.6944
+      },
+      {
+        "structureId": "superficial_epigastric_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.21
+      },
+      {
+        "structureId": "superficial_external_pudendal_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.2773
+      },
+      {
         "structureId": "superior_gemellus_right",
         "kind": "muscle",
         "fractionInside": 1
@@ -3181,9 +3486,24 @@
         "fractionInside": 1
       },
       {
+        "structureId": "tendinous_arch_of_levator_ani_right",
+        "kind": "tendon",
+        "fractionInside": 1
+      },
+      {
         "structureId": "tensor_fasciae_latae_right",
         "kind": "muscle",
         "fractionInside": 1
+      },
+      {
+        "structureId": "testicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.4825
+      },
+      {
+        "structureId": "testicular_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.506
       }
     ],
     "knee_left": [
@@ -4036,14 +4356,39 @@
         "fractionInside": 0.8196
       },
       {
+        "structureId": "fifth_rib_left",
+        "kind": "bone",
+        "fractionInside": 0.151
+      },
+      {
+        "structureId": "fourth_rib_left",
+        "kind": "bone",
+        "fractionInside": 0.2288
+      },
+      {
         "structureId": "humerus_left",
         "kind": "bone",
         "fractionInside": 0.4659
       },
       {
+        "structureId": "lateral_thoracic_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.3126
+      },
+      {
         "structureId": "medial_brachial_cutaneous_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.6354
+      },
+      {
+        "structureId": "pectoralis_major_left",
+        "kind": "muscle",
+        "fractionInside": 0.2632
+      },
+      {
+        "structureId": "pectoralis_minor_left",
+        "kind": "muscle",
+        "fractionInside": 0.3557
       },
       {
         "structureId": "posterior_cord_of_brachial_plexus_left",
@@ -4059,6 +4404,16 @@
         "structureId": "scapula_left",
         "kind": "bone",
         "fractionInside": 0.6283
+      },
+      {
+        "structureId": "serratus_anterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.2937
+      },
+      {
+        "structureId": "third_rib_left",
+        "kind": "bone",
+        "fractionInside": 0.1914
       },
       {
         "structureId": "triceps_brachii_left",
@@ -4123,14 +4478,39 @@
         "fractionInside": 0.8196
       },
       {
+        "structureId": "fifth_rib_right",
+        "kind": "bone",
+        "fractionInside": 0.151
+      },
+      {
+        "structureId": "fourth_rib_right",
+        "kind": "bone",
+        "fractionInside": 0.2288
+      },
+      {
         "structureId": "humerus_right",
         "kind": "bone",
         "fractionInside": 0.4659
       },
       {
+        "structureId": "lateral_thoracic_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.3126
+      },
+      {
         "structureId": "medial_brachial_cutaneous_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.6354
+      },
+      {
+        "structureId": "pectoralis_major_right",
+        "kind": "muscle",
+        "fractionInside": 0.2632
+      },
+      {
+        "structureId": "pectoralis_minor_right",
+        "kind": "muscle",
+        "fractionInside": 0.3557
       },
       {
         "structureId": "posterior_cord_of_brachial_plexus_right",
@@ -4146,6 +4526,16 @@
         "structureId": "scapula_right",
         "kind": "bone",
         "fractionInside": 0.6283
+      },
+      {
+        "structureId": "serratus_anterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.2937
+      },
+      {
+        "structureId": "third_rib_right",
+        "kind": "bone",
+        "fractionInside": 0.1914
       },
       {
         "structureId": "triceps_brachii_right",
@@ -4273,6 +4663,16 @@
         "structureId": "inferior_lateral_genicular_artery_left",
         "kind": "artery",
         "fractionInside": 0.8324
+      },
+      {
+        "structureId": "internal_pudendal_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.1919
+      },
+      {
+        "structureId": "internal_pudendal_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.2728
       },
       {
         "structureId": "lateral_circumflex_femoral_artery_left",
@@ -4557,6 +4957,16 @@
         "fractionInside": 0.8324
       },
       {
+        "structureId": "internal_pudendal_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.1919
+      },
+      {
+        "structureId": "internal_pudendal_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.2728
+      },
+      {
         "structureId": "lateral_circumflex_femoral_artery_right",
         "kind": "artery",
         "fractionInside": 0.809
@@ -4794,6 +5204,11 @@
         "fractionInside": 0.352
       },
       {
+        "structureId": "latissimus_dorsi_left",
+        "kind": "muscle",
+        "fractionInside": 0.2273
+      },
+      {
         "structureId": "medial_antebrachial_cutaneous_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.4745
@@ -4814,9 +5229,24 @@
         "fractionInside": 0.8689
       },
       {
+        "structureId": "pectoralis_major_left",
+        "kind": "muscle",
+        "fractionInside": 0.1921
+      },
+      {
         "structureId": "radial_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.7256
+      },
+      {
+        "structureId": "serratus_anterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.2998
+      },
+      {
+        "structureId": "sixth_rib_left",
+        "kind": "bone",
+        "fractionInside": 0.1894
       },
       {
         "structureId": "triceps_brachii_left",
@@ -4901,6 +5331,11 @@
         "fractionInside": 0.352
       },
       {
+        "structureId": "latissimus_dorsi_right",
+        "kind": "muscle",
+        "fractionInside": 0.2273
+      },
+      {
         "structureId": "medial_antebrachial_cutaneous_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.4745
@@ -4921,9 +5356,24 @@
         "fractionInside": 0.8689
       },
       {
+        "structureId": "pectoralis_major_right",
+        "kind": "muscle",
+        "fractionInside": 0.1921
+      },
+      {
         "structureId": "radial_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.7256
+      },
+      {
+        "structureId": "serratus_anterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.2998
+      },
+      {
+        "structureId": "sixth_rib_right",
+        "kind": "bone",
+        "fractionInside": 0.1894
       },
       {
         "structureId": "triceps_brachii_right",

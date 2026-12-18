@@ -10,12 +10,28 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 250,
-    "foundStructureCount": 500,
+    "foundConceptCount": 452,
+    "foundStructureCount": 834,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
   "found": [
+    {
+      "conceptId": "abdominal_aorta",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "abdominal_aorta_unpaired",
+          "nodes": [
+            "Abdominal aorta"
+          ]
+        }
+      }
+    },
     {
       "conceptId": "abductor_digiti_minimi_of_foot",
       "kind": "muscle",
@@ -78,6 +94,22 @@
           "structureId": "abductor_pollicis_longus_left",
           "nodes": [
             "Abductor pollicis longus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "accessory_hemi_azygos_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "accessory_hemi_azygos_vein_unpaired",
+          "nodes": [
+            "Accessory hemi-azygos vein"
           ]
         }
       }
@@ -239,6 +271,28 @@
       }
     },
     {
+      "conceptId": "anterior_branch_of_renal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_branch_of_renal_artery_left",
+          "nodes": [
+            "Anterior branch of renal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_branch_of_renal_artery_right",
+          "nodes": [
+            "Anterior branch of renal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_cutaneous_branches_of_femoral_nerve",
       "kind": "nerve",
       "systems": [
@@ -256,6 +310,44 @@
           "structureId": "anterior_cutaneous_branches_of_femoral_nerve_right",
           "nodes": [
             "Anterior cutaneous branches of femoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_division_of_internal_iliac_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_division_of_internal_iliac_artery_left",
+          "nodes": [
+            "Anterior division of internal iliac artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_division_of_internal_iliac_artery_right",
+          "nodes": [
+            "Anterior division of internal iliac artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_inferior_pancreaticoduodenal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "anterior_inferior_pancreaticoduodenal_artery_unpaired",
+          "nodes": [
+            "Anterior inferior pancreaticoduodenal artery"
           ]
         }
       }
@@ -305,6 +397,28 @@
       }
     },
     {
+      "conceptId": "anterior_root_of_spinal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_root_of_spinal_nerve_left",
+          "nodes": [
+            "Anterior root of spinal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_root_of_spinal_nerve_right",
+          "nodes": [
+            "Anterior root of spinal nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_tibial_artery",
       "kind": "artery",
       "systems": [
@@ -349,6 +463,38 @@
       }
     },
     {
+      "conceptId": "aortic_arch",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "aortic_arch_unpaired",
+          "nodes": [
+            "Aortic arch"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "appendicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "appendicular_artery_unpaired",
+          "nodes": [
+            "Appendicular artery"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "arcuate_artery",
       "kind": "artery",
       "systems": [
@@ -366,6 +512,22 @@
           "structureId": "arcuate_artery_right",
           "nodes": [
             "Arcuate artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ascending_aorta",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "ascending_aorta_unpaired",
+          "nodes": [
+            "Ascending aorta"
           ]
         }
       }
@@ -432,6 +594,22 @@
           "structureId": "axillary_vein_left",
           "nodes": [
             "Axillary vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "azygos_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "azygos_vein_unpaired",
+          "nodes": [
+            "Azygos vein"
           ]
         }
       }
@@ -507,6 +685,22 @@
       }
     },
     {
+      "conceptId": "body_of_sternum",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "body_of_sternum_midline",
+          "nodes": [
+            "Body of sternum"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "brachial_artery",
       "kind": "artery",
       "systems": [
@@ -568,6 +762,44 @@
           "structureId": "brachialis_left",
           "nodes": [
             "Brachialis muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "brachiocephalic_trunk",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "brachiocephalic_trunk_unpaired",
+          "nodes": [
+            "Brachiocephalic trunk"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "brachiocephalic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "brachiocephalic_vein_left",
+          "nodes": [
+            "Left brachiocephalic vein"
+          ]
+        },
+        "right": {
+          "structureId": "brachiocephalic_vein_right",
+          "nodes": [
+            "Right brachiocephalic vein"
           ]
         }
       }
@@ -705,6 +937,22 @@
       }
     },
     {
+      "conceptId": "cauda_equina",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "cauda_equina_midline",
+          "nodes": [
+            "Cauda equina"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "cephalic_vein",
       "kind": "vein",
       "systems": [
@@ -749,6 +997,60 @@
       }
     },
     {
+      "conceptId": "coccygeus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "coccygeus_left",
+          "nodes": [
+            "Coccygeus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "coccygeus_right",
+          "nodes": [
+            "Coccygeus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "coccyx",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "coccyx_midline",
+          "nodes": [
+            "Coccyx"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "coeliac_trunk",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "coeliac_trunk_unpaired",
+          "nodes": [
+            "Coeliac trunk"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "common_fibular_nerve",
       "kind": "nerve",
       "systems": [
@@ -766,6 +1068,66 @@
           "structureId": "common_fibular_nerve_right",
           "nodes": [
             "Common fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_hepatic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "common_hepatic_artery_unpaired",
+          "nodes": [
+            "Common hepatic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_iliac_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_iliac_artery_left",
+          "nodes": [
+            "Common iliac artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_iliac_artery_right",
+          "nodes": [
+            "Common iliac artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_iliac_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_iliac_vein_left",
+          "nodes": [
+            "Common iliac vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_iliac_vein_right",
+          "nodes": [
+            "Common iliac vein.r"
           ]
         }
       }
@@ -881,6 +1243,226 @@
       }
     },
     {
+      "conceptId": "costal_cartilage_of_eighth_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_eighth_rib_left",
+          "nodes": [
+            "Costal cartilage of eighth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_eighth_rib_right",
+          "nodes": [
+            "Costal cartilage of eighth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_fifth_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_fifth_rib_left",
+          "nodes": [
+            "Costal cartilage of fifth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_fifth_rib_right",
+          "nodes": [
+            "Costal cartilage of fifth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_first_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_first_rib_left",
+          "nodes": [
+            "Costal cartilage of first rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_first_rib_right",
+          "nodes": [
+            "Costal cartilage of first rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_fourth_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_fourth_rib_left",
+          "nodes": [
+            "Costal cartilage of fourth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_fourth_rib_right",
+          "nodes": [
+            "Costal cartilage of fourth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_ninth_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_ninth_rib_left",
+          "nodes": [
+            "Costal cartilage of ninth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_ninth_rib_right",
+          "nodes": [
+            "Costal cartilage of ninth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_second_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_second_rib_left",
+          "nodes": [
+            "Costal cartilage of second rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_second_rib_right",
+          "nodes": [
+            "Costal cartilage of second rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_seventh_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_seventh_rib_left",
+          "nodes": [
+            "Costal cartilage of seventh rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_seventh_rib_right",
+          "nodes": [
+            "Costal cartilage of seventh rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_sixth_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_sixth_rib_left",
+          "nodes": [
+            "Costal cartilage of sixth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_sixth_rib_right",
+          "nodes": [
+            "Costal cartilage of sixth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_tenth_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_tenth_rib_left",
+          "nodes": [
+            "Costal cartilage of tenth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_tenth_rib_right",
+          "nodes": [
+            "Costal cartilage of tenth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "costal_cartilage_of_third_rib",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costal_cartilage_of_third_rib_left",
+          "nodes": [
+            "Costal cartilage of third rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "costal_cartilage_of_third_rib_right",
+          "nodes": [
+            "Costal cartilage of third rib.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "cuboid_bone",
       "kind": "bone",
       "systems": [
@@ -898,6 +1480,28 @@
           "structureId": "cuboid_bone_right",
           "nodes": [
             "Cuboid bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_artery_of_penis",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_artery_of_penis_left",
+          "nodes": [
+            "Deep artery of penis.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_artery_of_penis_right",
+          "nodes": [
+            "Deep artery of penis.r"
           ]
         }
       }
@@ -942,6 +1546,44 @@
           "structureId": "deep_branch_of_radial_nerve_left",
           "nodes": [
             "Deep branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_dorsal_vein_of_penis",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "deep_dorsal_vein_of_penis_midline",
+          "nodes": [
+            "Deep dorsal vein of penis"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_external_pudendal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_external_pudendal_artery_left",
+          "nodes": [
+            "Deep external pudendal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_external_pudendal_artery_right",
+          "nodes": [
+            "Deep external pudendal artery.r"
           ]
         }
       }
@@ -1100,6 +1742,44 @@
           "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_right",
           "nodes": [
             "Descending branch of lateral circumflex femoral artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "diaphragm",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "diaphragm_midline",
+          "nodes": [
+            "Diaphragm"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_artery_of_penis",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_artery_of_penis_left",
+          "nodes": [
+            "Dorsal artery of penis.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_artery_of_penis_right",
+          "nodes": [
+            "Dorsal artery of penis.r"
           ]
         }
       }
@@ -1298,6 +1978,50 @@
           "structureId": "dorsalis_pedis_artery_right",
           "nodes": [
             "Dorsalis pedis artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "eighth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "eighth_rib_left",
+          "nodes": [
+            "Eighth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "eighth_rib_right",
+          "nodes": [
+            "Eighth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "eleventh_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "eleventh_rib_left",
+          "nodes": [
+            "Eleventh rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "eleventh_rib_right",
+          "nodes": [
+            "Eleventh rib.r"
           ]
         }
       }
@@ -1569,6 +2293,138 @@
       }
     },
     {
+      "conceptId": "external_abdominal_oblique",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_abdominal_oblique_left",
+          "nodes": [
+            "External abdominal oblique muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_abdominal_oblique_right",
+          "nodes": [
+            "External abdominal oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "external_anal_sphincter",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_anal_sphincter_left",
+          "nodes": [
+            "External anal sphincter.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_anal_sphincter_right",
+          "nodes": [
+            "External anal sphincter.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "external_iliac_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_iliac_artery_left",
+          "nodes": [
+            "External iliac artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_iliac_artery_right",
+          "nodes": [
+            "External iliac artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "external_iliac_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_iliac_vein_left",
+          "nodes": [
+            "External iliac vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_iliac_vein_right",
+          "nodes": [
+            "External iliac vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "external_intercostal",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_intercostal_left",
+          "nodes": [
+            "External intercostal muscles.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_intercostal_right",
+          "nodes": [
+            "External intercostal muscles.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "external_pudendal_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_pudendal_veins_left",
+          "nodes": [
+            "External pudendal veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_pudendal_veins_right",
+          "nodes": [
+            "External pudendal veins.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "femoral_artery",
       "kind": "artery",
       "systems": [
@@ -1586,6 +2442,28 @@
           "structureId": "femoral_artery_right",
           "nodes": [
             "Femoral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "femoral_branch_of_genitofemoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "femoral_branch_of_genitofemoral_nerve_left",
+          "nodes": [
+            "Femoral branch of genitofemoral nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "femoral_branch_of_genitofemoral_nerve_right",
+          "nodes": [
+            "Femoral branch of genitofemoral nerve.r"
           ]
         }
       }
@@ -1833,6 +2711,28 @@
       }
     },
     {
+      "conceptId": "fifth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fifth_rib_left",
+          "nodes": [
+            "Fifth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "fifth_rib_right",
+          "nodes": [
+            "Fifth rib.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "first_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -1872,6 +2772,50 @@
           "structureId": "first_metatarsal_bone_right",
           "nodes": [
             "First metatarsal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "first_posterior_intercostal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "first_posterior_intercostal_artery_left",
+          "nodes": [
+            "First posterior intercostal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "first_posterior_intercostal_artery_right",
+          "nodes": [
+            "First posterior intercostal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "first_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "first_rib_left",
+          "nodes": [
+            "First rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "first_rib_right",
+          "nodes": [
+            "First rib.r"
           ]
         }
       }
@@ -2147,6 +3091,28 @@
       }
     },
     {
+      "conceptId": "fourth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fourth_rib_left",
+          "nodes": [
+            "Fourth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "fourth_rib_right",
+          "nodes": [
+            "Fourth rib.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "gastrocnemius",
       "kind": "muscle",
       "systems": [
@@ -2171,6 +3137,22 @@
       }
     },
     {
+      "conceptId": "gastroduodenal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "gastroduodenal_artery_unpaired",
+          "nodes": [
+            "Gastroduodenal artery"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "genicular_veins",
       "kind": "vein",
       "systems": [
@@ -2188,6 +3170,50 @@
           "structureId": "genicular_veins_right",
           "nodes": [
             "Genicular veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "genital_branch_of_genitofemoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "genital_branch_of_genitofemoral_nerve_left",
+          "nodes": [
+            "Genital branch of genitofemoral nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "genital_branch_of_genitofemoral_nerve_right",
+          "nodes": [
+            "Genital branch of genitofemoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "genitofemoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "genitofemoral_nerve_left",
+          "nodes": [
+            "Genitofemoral nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "genitofemoral_nerve_right",
+          "nodes": [
+            "Genitofemoral nerve.r"
           ]
         }
       }
@@ -2325,6 +3351,76 @@
       }
     },
     {
+      "conceptId": "hemi_azygos_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "hemi_azygos_vein_unpaired",
+          "nodes": [
+            "Hemi-azygos vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hepatic_portal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "hepatic_portal_vein_unpaired",
+          "nodes": [
+            "Hepatic portal vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hepatic_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "hepatic_veins_unpaired",
+          "nodes": [
+            "Hepatic veins"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hip_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "hip_bone_left",
+          "nodes": [
+            "Hip bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "hip_bone_right",
+          "nodes": [
+            "Hip bone.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "humerus",
       "kind": "bone",
       "systems": [
@@ -2342,6 +3438,24 @@
           "structureId": "humerus_left",
           "nodes": [
             "Humerus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ileocolic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "ileocolic_artery_unpaired",
+          "nodes": [
+            "Ileocolic artery",
+            "Colic branch of ileocolic artery",
+            "Ileal branch of ileocolic artery"
           ]
         }
       }
@@ -2369,6 +3483,164 @@
       }
     },
     {
+      "conceptId": "iliacus_branch_of_iliolumbar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliacus_branch_of_iliolumbar_artery_left",
+          "nodes": [
+            "Iliacus branch of iliolumbar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliacus_branch_of_iliolumbar_artery_right",
+          "nodes": [
+            "Iliacus branch of iliolumbar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ilio_inguinal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ilio_inguinal_nerve_left",
+          "nodes": [
+            "Ilio-inguinal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "ilio_inguinal_nerve_right",
+          "nodes": [
+            "Ilio-inguinal nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "iliococcygeus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliococcygeus_left",
+          "nodes": [
+            "Iliococcygeus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliococcygeus_right",
+          "nodes": [
+            "Iliococcygeus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "iliocostalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliocostalis_left",
+          "nodes": [
+            "Iliocostalis colli muscle",
+            "Iliocostalis thoracis muscle.l",
+            "Iliocostalis lumborum muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliocostalis_right",
+          "nodes": [
+            "Iliocostalis colli muscle.r",
+            "Iliocostalis thoracis muscle.r",
+            "Iliocostalis lumborum muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "iliohypogastric_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliohypogastric_nerve_left",
+          "nodes": [
+            "Iliohypogastric nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliohypogastric_nerve_right",
+          "nodes": [
+            "Iliohypogastric nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "iliolumbar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliolumbar_artery_left",
+          "nodes": [
+            "Iliolumbar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliolumbar_artery_right",
+          "nodes": [
+            "Iliolumbar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "iliolumbar_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliolumbar_vein_left",
+          "nodes": [
+            "Iliolumbar vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliolumbar_vein_right",
+          "nodes": [
+            "Iliolumbar vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "iliotibial_tract",
       "kind": "tendon",
       "systems": [
@@ -2386,6 +3658,50 @@
           "structureId": "iliotibial_tract_right",
           "nodes": [
             "Iliotibial tract.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_epigastric_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_epigastric_artery_left",
+          "nodes": [
+            "Inferior epigastric artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_epigastric_artery_right",
+          "nodes": [
+            "Inferior epigastric artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_epigastric_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_epigastric_vein_left",
+          "nodes": [
+            "Inferior epigastric vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_epigastric_vein_right",
+          "nodes": [
+            "Inferior epigastric vein.r"
           ]
         }
       }
@@ -2501,6 +3817,131 @@
       }
     },
     {
+      "conceptId": "inferior_mesenteric_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "inferior_mesenteric_artery_unpaired",
+          "nodes": [
+            "Inferior mesenteric artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_mesenteric_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "inferior_mesenteric_vein_unpaired",
+          "nodes": [
+            "Inferior mesenteric vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_pancreaticoduodenal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "inferior_pancreaticoduodenal_artery_unpaired",
+          "nodes": [
+            "Inferior pancreaticoduodenal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_phrenic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "inferior_phrenic_artery_unpaired",
+          "nodes": [
+            "Inferior phrenic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_pulmonary_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_pulmonary_vein_left",
+          "nodes": [
+            "Left inferior pulmonary vein"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_pulmonary_vein_right",
+          "nodes": [
+            "Right inferior pulmonary vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_suprarenal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_suprarenal_artery_left",
+          "nodes": [
+            "Inferior suprarenal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_suprarenal_artery_right",
+          "nodes": [
+            "Inferior suprarenal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_vena_cava",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "inferior_vena_cava_unpaired",
+          "nodes": [
+            "Inferior vena cava (abdominal part)",
+            "Inferior vena cava (thoracic part)"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "infrapatellar_branch_of_saphenous_nerve",
       "kind": "nerve",
       "systems": [
@@ -2523,6 +3964,50 @@
       }
     },
     {
+      "conceptId": "inguinal_ligament",
+      "kind": "ligament",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inguinal_ligament_left",
+          "nodes": [
+            "Inguinal ligament.l"
+          ]
+        },
+        "right": {
+          "structureId": "inguinal_ligament_right",
+          "nodes": [
+            "Inguinal ligament.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "innermost_intercostal",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "innermost_intercostal_left",
+          "nodes": [
+            "Innermost intercostal muscles.l"
+          ]
+        },
+        "right": {
+          "structureId": "innermost_intercostal_right",
+          "nodes": [
+            "Innermost intercostal muscles.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "intercapitular_veins_of_foot",
       "kind": "vein",
       "systems": [
@@ -2540,6 +4025,28 @@
           "structureId": "intercapitular_veins_of_foot_right",
           "nodes": [
             "Intercapitular veins of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "intercostal_nerves",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "intercostal_nerves_left",
+          "nodes": [
+            "Intercostal nerves.l"
+          ]
+        },
+        "right": {
+          "structureId": "intercostal_nerves_right",
+          "nodes": [
+            "Intercostal nerves.r"
           ]
         }
       }
@@ -2584,6 +4091,208 @@
           "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
           "nodes": [
             "Intermediate dorsal cutaneous nerve of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_abdominal_oblique",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_abdominal_oblique_left",
+          "nodes": [
+            "Internal abdominal oblique muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_abdominal_oblique_right",
+          "nodes": [
+            "Internal abdominal oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_iliac_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_iliac_artery_left",
+          "nodes": [
+            "Internal iliac artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_iliac_artery_right",
+          "nodes": [
+            "Internal iliac artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_iliac_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_iliac_vein_left",
+          "nodes": [
+            "Internal iliac vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_iliac_vein_right",
+          "nodes": [
+            "Internal iliac vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_intercostal",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_intercostal_left",
+          "nodes": [
+            "Internal intercostal muscles.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_intercostal_right",
+          "nodes": [
+            "Internal intercostal muscles.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_pudendal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_pudendal_artery_left",
+          "nodes": [
+            "Internal pudendal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_pudendal_artery_right",
+          "nodes": [
+            "Internal pudendal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_pudendal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_pudendal_vein_left",
+          "nodes": [
+            "Internal pudendal vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_pudendal_vein_right",
+          "nodes": [
+            "Internal pudendal vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_thoracic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_thoracic_artery_left",
+          "nodes": [
+            "Internal thoracic artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_thoracic_artery_right",
+          "nodes": [
+            "Internal thoracic artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_thoracic_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_thoracic_veins_left",
+          "nodes": [
+            "Internal thoracic veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_thoracic_veins_right",
+          "nodes": [
+            "Internal thoracic veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "interspinales",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "interspinales_left",
+          "nodes": [
+            "Interspinales colli muscles.l",
+            "Interspinales thoracis muscles.l",
+            "Interspinales lumborum muscles.l"
+          ]
+        },
+        "right": {
+          "structureId": "interspinales_right",
+          "nodes": [
+            "Interspinales colli muscles.r",
+            "Interspinales thoracis muscles.r",
+            "Interspinales lumborum muscles.r"
           ]
         }
       }
@@ -2699,6 +4408,30 @@
       }
     },
     {
+      "conceptId": "lateral_intertransversarii_lumborum",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_intertransversarii_lumborum_left",
+          "nodes": [
+            "Dorsal parts of lateral intertransversarii lumborum muscles.l",
+            "Ventral parts of lateral intertransversarii lumborum muscles.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_intertransversarii_lumborum_right",
+          "nodes": [
+            "Dorsal parts of lateral intertransversarii lumborum muscles.r",
+            "Ventral parts of lateral intertransversarii lumborum muscles.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_plantar_artery",
       "kind": "artery",
       "systems": [
@@ -2765,6 +4498,28 @@
       }
     },
     {
+      "conceptId": "lateral_sacral_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_sacral_veins_left",
+          "nodes": [
+            "Lateral sacral veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_sacral_veins_right",
+          "nodes": [
+            "Lateral sacral veins.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_tarsal_artery",
       "kind": "artery",
       "systems": [
@@ -2782,6 +4537,296 @@
           "structureId": "lateral_tarsal_artery_right",
           "nodes": [
             "Lateral tarsal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_thoracic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_thoracic_artery_left",
+          "nodes": [
+            "Lateral thoracic artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_thoracic_artery_right",
+          "nodes": [
+            "Lateral thoracic artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_thoracic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_thoracic_vein_left",
+          "nodes": [
+            "Lateral thoracic vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_thoracic_vein_right",
+          "nodes": [
+            "Lateral thoracic vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "latissimus_dorsi",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "latissimus_dorsi_left",
+          "nodes": [
+            "Latissimus dorsi muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "latissimus_dorsi_right",
+          "nodes": [
+            "Latissimus dorsi muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "left_colic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "left_colic_artery_unpaired",
+          "nodes": [
+            "Left colic artery",
+            "Ascending branch of left colic artery",
+            "Descending branch of left colic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "left_gastric_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "left_gastric_artery_unpaired",
+          "nodes": [
+            "Left gastric artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "left_gastro_omental_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "left_gastro_omental_vein_unpaired",
+          "nodes": [
+            "Left gastro-omental vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "levator_scapulae",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levator_scapulae_left",
+          "nodes": [
+            "Levator scapulae.l"
+          ]
+        },
+        "right": {
+          "structureId": "levator_scapulae_right",
+          "nodes": [
+            "Levator scapulae.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "levatores_breves_costarum",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levatores_breves_costarum_left",
+          "nodes": [
+            "Levatores breves costarum.l"
+          ]
+        },
+        "right": {
+          "structureId": "levatores_breves_costarum_right",
+          "nodes": [
+            "Levatores breves costarum.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "levatores_longi_costarum",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levatores_longi_costarum_left",
+          "nodes": [
+            "Levatores longi costarum.l"
+          ]
+        },
+        "right": {
+          "structureId": "levatores_longi_costarum_right",
+          "nodes": [
+            "Levatores longi costarum.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "linea_alba",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "linea_alba_midline",
+          "nodes": [
+            "Linea alba"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "longissimus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "longissimus_left",
+          "nodes": [
+            "Longissimus capitis muscle.l",
+            "Longissimus colli muscle.l",
+            "Longissimus thoracis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "longissimus_right",
+          "nodes": [
+            "Longissimus capitis muscle.r",
+            "Longissimus colli muscle.r",
+            "Longissimus thoracis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lumbar_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lumbar_arteries_left",
+          "nodes": [
+            "Lumbar arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "lumbar_arteries_right",
+          "nodes": [
+            "Lumbar arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lumbar_branch_of_iliolumbar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lumbar_branch_of_iliolumbar_artery_left",
+          "nodes": [
+            "Lumbar branch of iliolumbar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lumbar_branch_of_iliolumbar_artery_right",
+          "nodes": [
+            "Lumbar branch of iliolumbar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lumbar_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lumbar_veins_left",
+          "nodes": [
+            "Lumbar veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "lumbar_veins_right",
+          "nodes": [
+            "Lumbar veins.r"
           ]
         }
       }
@@ -2826,6 +4871,38 @@
           "structureId": "lunate_bone_left",
           "nodes": [
             "Lunate bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "manubrium_of_sternum",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "manubrium_of_sternum_midline",
+          "nodes": [
+            "Manubrium of sternum"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "marginal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "marginal_artery_unpaired",
+          "nodes": [
+            "Marginal artery"
           ]
         }
       }
@@ -3121,6 +5198,54 @@
       }
     },
     {
+      "conceptId": "median_sacral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "median_sacral_artery_midline",
+          "nodes": [
+            "Median sacral artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_colic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "middle_colic_artery_unpaired",
+          "nodes": [
+            "Middle colic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_colic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "middle_colic_vein_unpaired",
+          "nodes": [
+            "Middle colic vein"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "middle_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -3138,6 +5263,32 @@
           "structureId": "middle_genicular_artery_right",
           "nodes": [
             "Middle genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "multifidus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "multifidus_left",
+          "nodes": [
+            "Multifidus colli muscle.l",
+            "Multifidus thoracis muscle.l",
+            "Multifidus lumborum muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "multifidus_right",
+          "nodes": [
+            "Multifidus colli muscle.r",
+            "Multifidus thoracis muscle.r",
+            "Multifidus lumborum muscle.r"
           ]
         }
       }
@@ -3182,6 +5333,50 @@
           "structureId": "musculocutaneous_nerve_left",
           "nodes": [
             "Musculocutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "musculophrenic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "musculophrenic_artery_left",
+          "nodes": [
+            "Musculophrenic artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "musculophrenic_artery_right",
+          "nodes": [
+            "Musculophrenic artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "musculophrenic_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "musculophrenic_veins_left",
+          "nodes": [
+            "Musculophrenic veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "musculophrenic_veins_right",
+          "nodes": [
+            "Musculophrenic veins.r"
           ]
         }
       }
@@ -3248,6 +5443,72 @@
           "structureId": "nerve_to_quadratus_femoris_muscle_right",
           "nodes": [
             "Nerve to quadratus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ninth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ninth_rib_left",
+          "nodes": [
+            "Ninth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "ninth_rib_right",
+          "nodes": [
+            "Ninth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "obliquus_inferior_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "obliquus_inferior_capitis_left",
+          "nodes": [
+            "Obliquus inferior capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "obliquus_inferior_capitis_right",
+          "nodes": [
+            "Obliquus inferior capitis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "obliquus_superior_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "obliquus_superior_capitis_left",
+          "nodes": [
+            "Obliquus superior capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "obliquus_superior_capitis_right",
+          "nodes": [
+            "Obliquus superior capitis muscle.r"
           ]
         }
       }
@@ -3446,6 +5707,54 @@
           "structureId": "pectineus_right",
           "nodes": [
             "Pectineus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pectoralis_major",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pectoralis_major_left",
+          "nodes": [
+            "Clavicular head of pectoralis major muscle.l",
+            "Sternocostal head of pectoralis major muscle.l",
+            "(Abdominal part of pectoralis major muscle).l"
+          ]
+        },
+        "right": {
+          "structureId": "pectoralis_major_right",
+          "nodes": [
+            "Clavicular head of pectoralis major muscle.r",
+            "Sternocostal head of pectoralis major muscle.r",
+            "(Abdominal part of pectoralis major muscle).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pectoralis_minor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pectoralis_minor_left",
+          "nodes": [
+            "Pectoralis minor muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "pectoralis_minor_right",
+          "nodes": [
+            "Pectoralis minor muscle.r"
           ]
         }
       }
@@ -4081,6 +6390,28 @@
       }
     },
     {
+      "conceptId": "posterior_branch_of_renal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_branch_of_renal_artery_left",
+          "nodes": [
+            "Posterior branch of renal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_branch_of_renal_artery_right",
+          "nodes": [
+            "Posterior branch of renal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_cord_of_brachial_plexus",
       "kind": "nerve",
       "systems": [
@@ -4103,6 +6434,28 @@
       }
     },
     {
+      "conceptId": "posterior_division_of_internal_iliac_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_division_of_internal_iliac_artery_left",
+          "nodes": [
+            "Posterior division of internal iliac artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_division_of_internal_iliac_artery_right",
+          "nodes": [
+            "Posterior division of internal iliac artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_femoral_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -4120,6 +6473,28 @@
           "structureId": "posterior_femoral_cutaneous_nerve_right",
           "nodes": [
             "Posterior femoral cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_intercostal_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_intercostal_arteries_left",
+          "nodes": [
+            "Posterior intercostal arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_intercostal_arteries_right",
+          "nodes": [
+            "Posterior intercostal arteries.r"
           ]
         }
       }
@@ -4186,6 +6561,28 @@
           "structureId": "posterior_root_of_posterior_femoral_cutaneous_nerve_right",
           "nodes": [
             "Posterior root of posterior femoral cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_root_of_spinal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_root_of_spinal_nerve_left",
+          "nodes": [
+            "Posterior root of spinal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_root_of_spinal_nerve_right",
+          "nodes": [
+            "Posterior root of spinal nerve.r"
           ]
         }
       }
@@ -4281,6 +6678,22 @@
       }
     },
     {
+      "conceptId": "proper_hepatic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "proper_hepatic_artery_unpaired",
+          "nodes": [
+            "Proper hepatic artery"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "proper_plantar_digital_arteries",
       "kind": "artery",
       "systems": [
@@ -4369,6 +6782,133 @@
       }
     },
     {
+      "conceptId": "pubo_analis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pubo_analis_left",
+          "nodes": [
+            "Pubo-analis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "pubo_analis_right",
+          "nodes": [
+            "Pubo-analis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pubococcygeus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pubococcygeus_left",
+          "nodes": [
+            "Pubococcygeus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "pubococcygeus_right",
+          "nodes": [
+            "Pubococcygeus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pudendal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pudendal_nerve_left",
+          "nodes": [
+            "Pudendal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "pudendal_nerve_right",
+          "nodes": [
+            "Pudendal nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pulmonary_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pulmonary_artery_left",
+          "nodes": [
+            "Left pulmonary artery"
+          ]
+        },
+        "right": {
+          "structureId": "pulmonary_artery_right",
+          "nodes": [
+            "Right pulmonary artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pulmonary_trunk",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "pulmonary_trunk_unpaired",
+          "nodes": [
+            "Pulmonary trunk",
+            "Bifurcation of pulmonary trunk"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pyramidalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pyramidalis_left",
+          "nodes": [
+            "Pyramidalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "pyramidalis_right",
+          "nodes": [
+            "Pyramidalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "quadratus_femoris",
       "kind": "muscle",
       "systems": [
@@ -4386,6 +6926,28 @@
           "structureId": "quadratus_femoris_right",
           "nodes": [
             "Quadratus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "quadratus_lumborum",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "quadratus_lumborum_left",
+          "nodes": [
+            "Quadratus lumborum muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "quadratus_lumborum_right",
+          "nodes": [
+            "Quadratus lumborum muscle.r"
           ]
         }
       }
@@ -4501,6 +7063,28 @@
       }
     },
     {
+      "conceptId": "rectus_abdominis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rectus_abdominis_left",
+          "nodes": [
+            "Rectus abdominis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rectus_abdominis_right",
+          "nodes": [
+            "Rectus abdominis muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "rectus_femoris",
       "kind": "muscle",
       "systems": [
@@ -4518,6 +7102,224 @@
           "structureId": "rectus_femoris_right",
           "nodes": [
             "Rectus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rectus_posterior_major_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rectus_posterior_major_capitis_left",
+          "nodes": [
+            "Rectus posterior major capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rectus_posterior_major_capitis_right",
+          "nodes": [
+            "Rectus posterior major capitis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rectus_posterior_minor_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rectus_posterior_minor_capitis_left",
+          "nodes": [
+            "Rectus posterior minor capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rectus_posterior_minor_capitis_right",
+          "nodes": [
+            "Rectus posterior minor capitis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "renal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "renal_artery_left",
+          "nodes": [
+            "Left renal artery"
+          ]
+        },
+        "right": {
+          "structureId": "renal_artery_right",
+          "nodes": [
+            "Right renal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "renal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "renal_vein_left",
+          "nodes": [
+            "Left renal vein"
+          ]
+        },
+        "right": {
+          "structureId": "renal_vein_right",
+          "nodes": [
+            "Right renal vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rhomboid_major",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rhomboid_major_left",
+          "nodes": [
+            "Rhomboid major muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rhomboid_major_right",
+          "nodes": [
+            "Rhomboid major muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rhomboid_minor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rhomboid_minor_left",
+          "nodes": [
+            "Rhomboid minor muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rhomboid_minor_right",
+          "nodes": [
+            "Rhomboid minor muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "right_colic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "right_colic_artery_unpaired",
+          "nodes": [
+            "Right colic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "right_colic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "right_colic_vein_unpaired",
+          "nodes": [
+            "Right colic vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "right_gastro_omental_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "right_gastro_omental_vein_unpaired",
+          "nodes": [
+            "Right gastro-omental vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rotatores",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rotatores_left",
+          "nodes": [
+            "Rotatores.l"
+          ]
+        },
+        "right": {
+          "structureId": "rotatores_right",
+          "nodes": [
+            "Rotatores.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sacrum",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "sacrum_midline",
+          "nodes": [
+            "Sacrum"
           ]
         }
       }
@@ -4677,6 +7479,50 @@
       }
     },
     {
+      "conceptId": "second_posterior_intercostal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "second_posterior_intercostal_artery_left",
+          "nodes": [
+            "Second posterior intercostal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "second_posterior_intercostal_artery_right",
+          "nodes": [
+            "Second posterior intercostal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "second_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "second_rib_left",
+          "nodes": [
+            "Second rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "second_rib_right",
+          "nodes": [
+            "Second rib.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "semimembranosus",
       "kind": "muscle",
       "systems": [
@@ -4694,6 +7540,50 @@
           "structureId": "semimembranosus_right",
           "nodes": [
             "Semimembranosus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "semispinalis_colli",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "semispinalis_colli_left",
+          "nodes": [
+            "Semispinalis colli muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "semispinalis_colli_right",
+          "nodes": [
+            "Semispinalis colli muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "semispinalis_thoracis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "semispinalis_thoracis_left",
+          "nodes": [
+            "Semispinalis thoracis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "semispinalis_thoracis_right",
+          "nodes": [
+            "Semispinalis thoracis muscle.r"
           ]
         }
       }
@@ -4721,6 +7611,72 @@
       }
     },
     {
+      "conceptId": "serratus_anterior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "serratus_anterior_left",
+          "nodes": [
+            "Serratus anterior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "serratus_anterior_right",
+          "nodes": [
+            "Serratus anterior muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "serratus_posterior_inferior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "serratus_posterior_inferior_left",
+          "nodes": [
+            "Serratus posterior inferior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "serratus_posterior_inferior_right",
+          "nodes": [
+            "Serratus posterior inferior muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "serratus_posterior_superior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "serratus_posterior_superior_left",
+          "nodes": [
+            "Serratus posterior superior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "serratus_posterior_superior_right",
+          "nodes": [
+            "Serratus posterior superior muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "sesamoid_bones_of_foot",
       "kind": "bone",
       "systems": [
@@ -4738,6 +7694,82 @@
           "structureId": "sesamoid_bones_of_foot_right",
           "nodes": [
             "Sesamoid bones of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "seventh_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "seventh_rib_left",
+          "nodes": [
+            "Seventh rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "seventh_rib_right",
+          "nodes": [
+            "Seventh rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sigmoid_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "sigmoid_arteries_unpaired",
+          "nodes": [
+            "Sigmoid arteries"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sigmoid_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "sigmoid_veins_unpaired",
+          "nodes": [
+            "Sigmoid veins"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sixth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sixth_rib_left",
+          "nodes": [
+            "Sixth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "sixth_rib_right",
+          "nodes": [
+            "Sixth rib.r"
           ]
         }
       }
@@ -4787,6 +7819,152 @@
       }
     },
     {
+      "conceptId": "spinal_branch_of_iliolumbar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "spinal_branch_of_iliolumbar_artery_left",
+          "nodes": [
+            "Spinal branch of iliolumbar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "spinal_branch_of_iliolumbar_artery_right",
+          "nodes": [
+            "Spinal branch of iliolumbar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "spinal_ganglion",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "spinal_ganglion_left",
+          "nodes": [
+            "Spinal ganglion.l"
+          ]
+        },
+        "right": {
+          "structureId": "spinal_ganglion_right",
+          "nodes": [
+            "Spinal ganglion.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "spinalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "spinalis_left",
+          "nodes": [
+            "Spinalis capitis muscle.l",
+            "Spinalis colli muscle.l",
+            "Spinalis thoracis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "spinalis_right",
+          "nodes": [
+            "Spinalis capitis muscle.r",
+            "Spinalis colli muscle.r",
+            "Spinalis thoracis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "splenic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "splenic_artery_unpaired",
+          "nodes": [
+            "Splenic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "splenic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "splenic_vein_unpaired",
+          "nodes": [
+            "Splenic vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "splenius_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "splenius_capitis_left",
+          "nodes": [
+            "Splenius capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "splenius_capitis_right",
+          "nodes": [
+            "Splenius capitis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "splenius_colli",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "splenius_colli_left",
+          "nodes": [
+            "Splenius colli muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "splenius_colli_right",
+          "nodes": [
+            "Splenius colli muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "subclavian_artery",
       "kind": "artery",
       "systems": [
@@ -4804,6 +7982,72 @@
           "structureId": "subclavian_artery_left",
           "nodes": [
             "Left subclavian artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subclavius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "subclavius_left",
+          "nodes": [
+            "Subclavius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "subclavius_right",
+          "nodes": [
+            "Subclavius muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subcostal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "subcostal_artery_left",
+          "nodes": [
+            "Subcostal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "subcostal_artery_right",
+          "nodes": [
+            "Subcostal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "subcostal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "subcostal_vein_left",
+          "nodes": [
+            "Left subcostal vein"
+          ]
+        },
+        "right": {
+          "structureId": "subcostal_vein_right",
+          "nodes": [
+            "Right subcostal vein"
           ]
         }
       }
@@ -4848,6 +8092,88 @@
           "structureId": "superficial_branch_of_radial_nerve_left",
           "nodes": [
             "Superficial branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_dorsal_veins_of_penis",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "superficial_dorsal_veins_of_penis_midline",
+          "nodes": [
+            "Superficial dorsal veins of penis"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_epigastric_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_epigastric_artery_left",
+          "nodes": [
+            "Superficial epigastric artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_epigastric_artery_right",
+          "nodes": [
+            "Superficial epigastric artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_epigastric_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_epigastric_vein_left",
+          "nodes": [
+            "Superficial epigastric vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_epigastric_vein_right",
+          "nodes": [
+            "Superficial epigastric vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_external_pudendal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_external_pudendal_artery_left",
+          "nodes": [
+            "Superficial external pudendal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_external_pudendal_artery_right",
+          "nodes": [
+            "Superficial external pudendal artery.r"
           ]
         }
       }
@@ -4914,6 +8240,66 @@
           "structureId": "superficial_transverse_metatarsal_ligament_right",
           "nodes": [
             "Superficial transverse metatarsal ligament.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_anorectal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "superior_anorectal_artery_unpaired",
+          "nodes": [
+            "Superior anorectal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_epigastric_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_epigastric_artery_left",
+          "nodes": [
+            "Superior epigastric artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_epigastric_artery_right",
+          "nodes": [
+            "Superior epigastric artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_epigastric_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_epigastric_veins_left",
+          "nodes": [
+            "Superior epigastric veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_epigastric_veins_right",
+          "nodes": [
+            "Superior epigastric veins.r"
           ]
         }
       }
@@ -5007,6 +8393,28 @@
       }
     },
     {
+      "conceptId": "superior_intercostal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_intercostal_vein_left",
+          "nodes": [
+            "Left superior intercostal vein"
+          ]
+        },
+        "right": {
+          "structureId": "superior_intercostal_vein_right",
+          "nodes": [
+            "Right superior intercostal vein"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_lateral_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -5051,6 +8459,108 @@
       }
     },
     {
+      "conceptId": "superior_mesenteric_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "superior_mesenteric_artery_unpaired",
+          "nodes": [
+            "Superior mesenteric artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_mesenteric_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "superior_mesenteric_vein_unpaired",
+          "nodes": [
+            "Superior mesenteric vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_phrenic_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "superior_phrenic_arteries_unpaired",
+          "nodes": [
+            "Superior phrenic arteries"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_phrenic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "right": {
+          "structureId": "superior_phrenic_vein_right",
+          "nodes": [
+            "Right superior phrenic vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_pulmonary_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_pulmonary_vein_left",
+          "nodes": [
+            "Left superior pulmonary vein"
+          ]
+        },
+        "right": {
+          "structureId": "superior_pulmonary_vein_right",
+          "nodes": [
+            "Right superior pulmonary vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_vena_cava",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "superior_vena_cava_unpaired",
+          "nodes": [
+            "Superior vena cava"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "supinator",
       "kind": "muscle",
       "systems": [
@@ -5068,6 +8578,28 @@
           "structureId": "supinator_left",
           "nodes": [
             "Supinator.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supreme_intercostal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "supreme_intercostal_artery_left",
+          "nodes": [
+            "Supreme intercostal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "supreme_intercostal_artery_right",
+          "nodes": [
+            "Supreme intercostal artery.r"
           ]
         }
       }
@@ -5117,6 +8649,30 @@
       }
     },
     {
+      "conceptId": "sympathetic_trunk",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sympathetic_trunk_left",
+          "nodes": [
+            "Sympathetic trunk.l",
+            "Ganglia of sympathetic trunk.l"
+          ]
+        },
+        "right": {
+          "structureId": "sympathetic_trunk_right",
+          "nodes": [
+            "Sympathetic trunk.r",
+            "Ganglia of sympathetic trunk.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "talus",
       "kind": "bone",
       "systems": [
@@ -5134,6 +8690,28 @@
           "structureId": "talus_right",
           "nodes": [
             "Talus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tendinous_arch_of_levator_ani",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tendinous_arch_of_levator_ani_left",
+          "nodes": [
+            "Tendinous arch of levator ani.l"
+          ]
+        },
+        "right": {
+          "structureId": "tendinous_arch_of_levator_ani_right",
+          "nodes": [
+            "Tendinous arch of levator ani.r"
           ]
         }
       }
@@ -5183,6 +8761,72 @@
       }
     },
     {
+      "conceptId": "tenth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tenth_rib_left",
+          "nodes": [
+            "Tenth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "tenth_rib_right",
+          "nodes": [
+            "Tenth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "testicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "testicular_artery_left",
+          "nodes": [
+            "Left testicular artery"
+          ]
+        },
+        "right": {
+          "structureId": "testicular_artery_right",
+          "nodes": [
+            "Right testicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "testicular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "testicular_vein_left",
+          "nodes": [
+            "Left testicular vein"
+          ]
+        },
+        "right": {
+          "structureId": "testicular_vein_right",
+          "nodes": [
+            "Right testicular vein"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "third_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -5222,6 +8866,44 @@
           "structureId": "third_metatarsal_bone_right",
           "nodes": [
             "Third metatarsal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "third_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "third_rib_left",
+          "nodes": [
+            "Third rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "third_rib_right",
+          "nodes": [
+            "Third rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thoracic_aorta",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "thoracic_aorta_unpaired",
+          "nodes": [
+            "Thoracic aorta"
           ]
         }
       }
@@ -5315,6 +8997,50 @@
       }
     },
     {
+      "conceptId": "transversus_abdominis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "transversus_abdominis_left",
+          "nodes": [
+            "Transversus abdominis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "transversus_abdominis_right",
+          "nodes": [
+            "Transversus abdominis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "transversus_thoracis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "transversus_thoracis_left",
+          "nodes": [
+            "Transversus thoracis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "transversus_thoracis_right",
+          "nodes": [
+            "Transversus thoracis muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "trapezium_bone",
       "kind": "bone",
       "systems": [
@@ -5332,6 +9058,32 @@
           "structureId": "trapezium_bone_left",
           "nodes": [
             "Trapezium bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "trapezius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "trapezius_left",
+          "nodes": [
+            "Descending part of trapezius muscle.l",
+            "Transverse part of trapezius muscle.l",
+            "Ascending part of trapezius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "trapezius_right",
+          "nodes": [
+            "Descending part of trapezius muscle.r",
+            "Transverse part of trapezius muscle.r",
+            "Ascending part of trapezius muscle.r"
           ]
         }
       }
@@ -5402,6 +9154,28 @@
           "structureId": "triquetrum_bone_left",
           "nodes": [
             "Triquetrum bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "twelfth_rib",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "twelfth_rib_left",
+          "nodes": [
+            "Twelfth rib.l"
+          ]
+        },
+        "right": {
+          "structureId": "twelfth_rib_right",
+          "nodes": [
+            "Twelfth rib.r"
           ]
         }
       }
@@ -5578,6 +9352,294 @@
           "structureId": "vastus_medialis_right",
           "nodes": [
             "Vastus medialis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_l1",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_l1_midline",
+          "nodes": [
+            "Vertebra L1"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_l2",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_l2_midline",
+          "nodes": [
+            "Vertebra L2"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_l3",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_l3_midline",
+          "nodes": [
+            "Vertebra L3"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_l4",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_l4_midline",
+          "nodes": [
+            "Vertebra L4"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_l5",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_l5_midline",
+          "nodes": [
+            "Vertebra L5"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t1",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t1_midline",
+          "nodes": [
+            "Vertebra T1"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t10",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t10_midline",
+          "nodes": [
+            "Vertebra T10"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t11",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t11_midline",
+          "nodes": [
+            "Vertebra T11"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t12",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t12_midline",
+          "nodes": [
+            "Vertebra T12"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t2",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t2_midline",
+          "nodes": [
+            "Vertebra T2"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t3",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t3_midline",
+          "nodes": [
+            "Vertebra T3"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t4",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t4_midline",
+          "nodes": [
+            "Vertebra T4"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t5",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t5_midline",
+          "nodes": [
+            "Vertebra T5"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t6",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t6_midline",
+          "nodes": [
+            "Vertebra T6"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t7",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t7_midline",
+          "nodes": [
+            "Vertebra T7"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t8",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t8_midline",
+          "nodes": [
+            "Vertebra T8"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_t9",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_t9_midline",
+          "nodes": [
+            "Vertebra T9"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "xiphoid_process",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "xiphoid_process_midline",
+          "nodes": [
+            "Xiphoid process"
           ]
         }
       }

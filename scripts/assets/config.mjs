@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-export const ALLOWED_SIDES = Object.freeze(['left', 'right', 'midline']);
+export const ALLOWED_SIDES = Object.freeze(['left', 'right', 'midline', 'unpaired']);
 export const ALLOWED_PROXY_MODES = Object.freeze(['upper_limb', 'lower_limb', 'none']);
 
 const ALLOWED_SIDES_SET = new Set(ALLOWED_SIDES);
@@ -63,7 +63,7 @@ export function loadValidSystemIds(systemsJsonPath) {
  * Checks:
  * - Required top-level region identity fields (`regionGroup`, `filePrefix`, `sides`, `sourceRelease`)
  * - Unique `regionGroup` and `filePrefix` across configs (never `overview`)
- * - `sides` and every structure's `side` are in `ALLOWED_SIDES` (`left`, `right`, `midline`)
+ * - `sides` and every structure's `side` are in `ALLOWED_SIDES` (`left`, `right`, `midline`, `unpaired`)
  * - Every structure's `side` is declared in its config's `sides`
  * - `proxies`, when set, is in `ALLOWED_PROXY_MODES` (`upper_limb`, `lower_limb`, `none`)
  * - Every system in `config.systems`, `structure.systems`, and `absent.systems` exists in `validSystemIds`
