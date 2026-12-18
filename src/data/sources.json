@@ -366,6 +366,15 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc10870804_axillary_lymphadenectomy",
+      "title": "Axillary Lymphadenectomy: Safe Dissection Through a Correct Technique",
+      "author": "Slavu IM, Tulin A, Filipoiu F, Dogaru A, Munteanu O, Anca Monica OM, Tulin R, Ursut B",
+      "version": "Cureus 16 (2024, PMC10870804)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870804/",
+      "accessedOn": "2026-12-18",
+      "doi": "10.7759/cureus.52434"
+    },
+    {
       "id": "pmc11663526_profunda_brachii",
       "title": "Anatomical and morphometric features of the profunda brachii artery",
       "author": "Yüsra Nur Şanlıtürk, Nurşen Zeybek, Özcan Gayretli, Adnan Öztürk",
@@ -456,6 +465,15 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc12469077_phrenic_subclavius_cadaver",
+      "title": "Variational anatomy of cervical part of phrenic nerve: An observational human cadaveric study",
+      "author": "Sharma A, Rani A, Pankaj AK, Chopra J, Manik P, Dewan RK",
+      "version": "National journal of maxillofacial surgery 16 (2025, PMC12469077)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12469077/",
+      "accessedOn": "2026-12-18",
+      "doi": "10.4103/njms.njms_172_23"
+    },
+    {
       "id": "pmc12509288_ulnar_recurrent",
       "title": "Posterior ulnar recurrent artery perforator flap for elbow reconstruction: a forearm-based propeller flap",
       "author": "Jenaleen Law, Isobel Yeap, Bishoy Soliman, Tim Wang",
@@ -465,6 +483,15 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc13111579_proximal_humerus_anesthesia",
+      "title": "Regional anesthesia strategies for proximal humerus fracture surgery: anatomical considerations, diaphragm-sparing techniques, and expert perspectives-a narrative review",
+      "author": "Spasari E, Cirillo D, Sepolvere G, Ranieri G, Santonastaso DP, Terracciano G, de Giovanni R, Malfi P, Cozzolino A, Coviello A",
+      "version": "Langenbeck's archives of surgery 411 (2026, PMC13111579)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13111579/",
+      "accessedOn": "2026-12-18",
+      "doi": "10.1007/s00423-026-03980-0"
+    },
+    {
       "id": "pmc13234908_extensor_indicis_2026",
       "title": "Anomalous Extensor Indicis With an Intermediate Tendon: Surgical and Functional Considerations",
       "author": "Nidhi Sunhare, Padamjeet Panchal",
@@ -472,6 +499,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13234908/",
       "doi": "10.7759/cureus.110229",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc13241291_shoulder_surgery_nerves",
+      "title": "Neurologic Complications in Shoulder Surgery: Anatomy, Mechanisms, and Surgical Recommendations",
+      "author": "Paul BR, Galal Y, Sheth M, Shah A",
+      "version": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews 10 (2026, PMC13241291)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13241291/",
+      "accessedOn": "2026-12-18",
+      "doi": "10.5435/jaaosglobal-d-23-00234"
     },
     {
       "id": "pmc13255971_apl_epb_2026",
@@ -553,6 +589,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328140/",
       "doi": "10.1371/journal.pone.0210464",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc6620204_subscapularis_innervation",
+      "title": "Innervation of the subscapularis: an anatomic study",
+      "author": "Sager B, Gates S, Collett G, Chhabra A, Khazzam M",
+      "version": "JSES open access 3 (2019, PMC6620204)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620204/",
+      "accessedOn": "2026-12-18",
+      "doi": "10.1016/j.jses.2019.02.001"
     },
     {
       "id": "pmc7808791_extensor_indicis_2020",
@@ -1416,6 +1461,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_ain_syndrome",
+      "title": "Anterior Interosseous Syndrome",
+      "author": "Hossein Akhondi; Forshing Lui; Matthew A. Varacallo",
+      "version": "Updated 2025-07-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK525956/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_ankle_joint",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Ankle Joint",
       "author": "Daniel Manganaro; Khalid Alsayouri",
@@ -1440,12 +1493,60 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_arm_structure_function",
+      "title": "Anatomy, Shoulder and Upper Limb, Arm Structure and Function",
+      "author": "Stephen D. Forro; Akul Munjal; Jason B. Lowe",
+      "version": "Updated 2023-07-25",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507841/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_axilla",
+      "title": "Anatomy, Shoulder and Upper Limb, Axilla",
+      "author": "Amber Gordon; Khalid Alsayouri",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547723/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_axillary_nerve",
+      "title": "Anatomy, Shoulder and Upper Limb, Axillary Nerve",
+      "author": "Ebubechi Okwumabua; Johnathan H. Thompson",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK493212/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_brachial_artery",
       "title": "Anatomy, Shoulder and Upper Limb, Brachial Artery",
       "author": "Thomas N. Epperson; Matthew A. Varacallo",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537145/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_brachial_plexus_head_neck",
+      "title": "Anatomy, Head and Neck: Brachial Plexus",
+      "author": "Lauren Polcaro; Matthew Charlick; Daniel T. Daly",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK531473/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_brachial_plexus_injuries",
+      "title": "Brachial Plexus Injuries",
+      "author": "Tameka Dean; Michael L. Levy; T David Luo; Zhongyu Li",
+      "version": "Updated 2026-03-19",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482305/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_brachial_plexus_upper_limb",
+      "title": "Anatomy, Shoulder and Upper Limb, Brachial Plexus",
+      "author": "Marlon L. Bayot; Ali Nassereddin; Matthew A. Varacallo",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500016/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_calcaneus",
@@ -1456,12 +1557,28 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_cervical_nerves",
+      "title": "Anatomy, Head and Neck: Cervical Nerves",
+      "author": "Joshua A. Waxenbaum; Vamsi Reddy; Bruno Bordoni",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538136/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_common_fibular_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve)",
       "author": "Jonathan M. Hardin; Shruti Devendra",
       "version": "Updated 2022-10-17",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532968/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_compressive_radial_neuropathy",
+      "title": "Compressive Radial Neuropathy",
+      "author": "Faisal H. Ansari; Andrew L. Juergens",
+      "version": "Updated 2023-04-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557520/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_cuboid_stress_fractures",
@@ -1496,12 +1613,28 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_dorsal_scapular_nerve",
+      "title": "Anatomy, Shoulder and Upper Limb, Dorsal Scapular Nerve",
+      "author": "Keith N. Bishop; Matthew A. Varacallo",
+      "version": "Updated 2023-07-30",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK459343/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_elbow_joint",
       "title": "Anatomy, Shoulder and Upper Limb, Elbow Joint",
       "author": "Ryan K. Card; Jason B. Lowe; Marjorie V. Launico",
       "version": "Updated 2025-12-09",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532948/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_erb_palsy",
+      "title": "Erb Palsy",
+      "author": "Supriya Bisht; Sharon F. Daley; Neal B. Madhani",
+      "version": "Updated 2026-06-22",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513260/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_external_iliac_arteries",
@@ -1728,6 +1861,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_hand_dorsal_interossei",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Dorsal Interossei Muscle",
+      "author": "Michael Valenzuela; Bruno Bordoni",
+      "version": "Updated 2025-04-27",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536922/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_hand_extensor_pollicis_longus_muscle",
       "title": "Anatomy, Shoulder and Upper Limb, Hand Extensor Pollicis Longus Muscle",
       "author": "Irfan A. Khan; Marjorie V. Launico",
@@ -1760,12 +1901,36 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_hand_interossei_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Interossei Muscles",
+      "author": "Michael Valenzuela; Matthew A. Varacallo",
+      "version": "Updated 2025-04-27",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534772/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_hand_intrinsic_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Intrinsic Muscles",
+      "author": "Marjorie V. Launico; Matthew A. Varacallo",
+      "version": "Updated 2025-07-26",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539810/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_hand_long_flexor_tendons",
       "title": "Anatomy, Shoulder and Upper Limb, Hand Long Flexor Tendons and Sheaths",
       "author": "John D. Nguyen; Hieu Duong",
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546607/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_hand_lumbrical_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Hand Lumbrical Muscles",
+      "author": "Michael Valenzuela; Marjorie V. Launico; Matthew A. Varacallo",
+      "version": "Updated 2023-11-17",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534876/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_hand_palmaris_tendon",
@@ -1789,6 +1954,22 @@
       "author": "James A. Jordan; Bracken Burns",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK542174/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_humerus",
+      "title": "Anatomy, Shoulder and Upper Limb, Humerus",
+      "author": "Evan Mostafa; Onyebuchi Imonugo; Matthew A. Varacallo",
+      "version": "Updated 2023-08-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534821/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_humerus_fractures_overview",
+      "title": "Humerus Fractures Overview",
+      "author": "Basem Attum; Johnathan H. Thompson",
+      "version": "Updated 2023-07-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482281/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1829,6 +2010,22 @@
       "author": "Nicolas Zaunbrecher; Tafline C. Arbor; Navdeep S. Samra",
       "version": "Updated 2023-01-17",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537311/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_intrinsic_hand_deformity",
+      "title": "Intrinsic Hand Deformity",
+      "author": "Bryan G. Beutel; Charles Worley; Shayan Hosseinzadeh",
+      "version": "Updated 2024-11-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK564355/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_klumpke_palsy",
+      "title": "Klumpke Palsy",
+      "author": "Justin Merryman; Matthew A. Varacallo",
+      "version": "Updated 2023-08-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK531500/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1888,11 +2085,27 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_long_thoracic_nerve",
+      "title": "Anatomy, Thorax, Long Thoracic Nerve",
+      "author": "Kirsten Lung; Forshing Lui",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535396/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_lower_limb_arteries",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Arteries",
       "author": "Daniel G. Arias; Raghavendra Marappa-Ganeshan",
       "version": "Updated 2023-12-09",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544319/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_medial_pectoral_nerves",
+      "title": "Anatomy, Thorax, Medial Pectoral Nerves",
+      "author": "Kenia A. Maldonado; Marjorie V. Launico",
+      "version": "Updated 2026-12-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556059/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1904,11 +2117,27 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_median_nerve_injury",
+      "title": "Median Nerve Injury",
+      "author": "Michael F. Stretanski; Alexander M. Dydyk; Marco Cascella",
+      "version": "Updated 2025-07-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK553109/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_metatarsal_bones",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Metatarsal Bones",
       "author": "Bradley Lezak; James La Rose; Dustin H. Massel",
       "version": "Updated 2026-06-04",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549872/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_musculocutaneous_nerve",
+      "title": "Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve",
+      "author": "Sohil S. Desai; Tafline C. Arbor; Matthew A. Varacallo",
+      "version": "Updated 2023-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534199/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -1944,6 +2173,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_pectoral_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Pectoral Muscles",
+      "author": "Mirza A. Baig; Bruno Bordoni",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK545241/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_pelvic_bones",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvic Bones",
       "author": "Matthew D. Burgess; Forshing Lui",
@@ -1965,6 +2202,14 @@
       "author": "Hajira Basit; Benjamin J. Eovaldi; Sandeep Sharma",
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538280/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_pin_syndrome",
+      "title": "Posterior Interosseous Nerve Syndrome",
+      "author": "Rachel Wheeler; Alexei DeCastro",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541046/",
       "accessedOn": "2026-12-18"
     },
     {
@@ -2064,6 +2309,30 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_radial_nerve",
+      "title": "Anatomy, Shoulder and Upper Limb, Radial Nerve",
+      "author": "Nicholas M. Glover; Asa C. Black; Patrick B. Murphy",
+      "version": "Updated 2023-11-05",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534840/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_rotator_cuff",
+      "title": "Anatomy, Rotator Cuff",
+      "author": "James La Rose; Antonio Madrazo-Ibarra; Matthew A. Varacallo",
+      "version": "Updated 2026-06-18",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441844/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_rotator_cuff_injury",
+      "title": "Rotator Cuff Injury",
+      "author": "Todd May; Gus M. Garmel",
+      "version": "Updated 2023-06-26",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK547664/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_sacroiliac_joint",
       "title": "Anatomy, Abdomen and Pelvis, Sacroiliac Joint",
       "author": "Michael Wong; Margaret A. Sinkler; John Kiel",
@@ -2120,6 +2389,22 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_shoulder",
+      "title": "Anatomy, Shoulder and Upper Limb, Shoulder",
+      "author": "Mohammed A. Miniato; Prashanth Anand; Matthew A. Varacallo",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536933/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_shoulder_evaluation",
+      "title": "Comprehensive Shoulder Evaluation Strategies",
+      "author": "Matthew A. Varacallo; Youssef El Bitar; Scott D. Mair",
+      "version": "Updated 2023-08-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538309/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_superficial_fibular_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Superficial Peroneal Nerve (Superficial Fibular Nerve)",
       "author": "Alexandrea Garrett; Asa C. Black; Marjorie V. Launico; Zachary Geiger",
@@ -2134,6 +2419,22 @@
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535408/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_supracondylar_humerus_fractures",
+      "title": "Supracondylar Humerus Fractures",
+      "author": "Natalie Hope; Matthew A. Varacallo",
+      "version": "Updated 2023-08-04",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK560933/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_suprascapular_nerve",
+      "title": "Anatomy, Shoulder and Upper Limb, Suprascapular Nerve",
+      "author": "Marina Basta; Tanisha Sanganeria; Matthew A. Varacallo",
+      "version": "Updated 2022-10-03",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557880/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_sural_nerve",
@@ -2152,12 +2453,52 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_teres_major",
+      "title": "Anatomy, Shoulder and Upper Limb, Teres Major Muscle",
+      "author": "Alina Syros; Michael G. Rizzo",
+      "version": "Updated 2023-04-17",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK580487/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_teres_minor",
+      "title": "Anatomy, Shoulder and Upper Limb, Teres Minor Muscle",
+      "author": "Pallavi Juneja; John B. Hubbard",
+      "version": "Updated 2023-05-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513324/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_thigh_nerves",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Nerves",
       "author": "Niklas L. Glenesk; Peter P. Lopez",
       "version": "Updated 2023-07-31",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482225/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_thoracic_outlet_syndrome",
+      "title": "Thoracic Outlet Syndrome",
+      "author": "Jason Kaplan; Arjun Kanwal",
+      "version": "Updated 2023-04-10",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557450/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_thoracodorsal_nerves",
+      "title": "Anatomy, Thorax, Thoracodorsal Nerves",
+      "author": "Brianna Chu; Bruno Bordoni",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539761/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_thorax_muscles",
+      "title": "Anatomy, Thorax, Muscles",
+      "author": "Alex Tang; Bruno Bordoni",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK538321/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_tibia",
@@ -2214,6 +2555,46 @@
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK546619/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_ulnar_nerve",
+      "title": "Anatomy, Shoulder and Upper Limb, Ulnar Nerve",
+      "author": "Rachel E. Becker; Biagio Manna",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK499892/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_ulnar_nerve_entrapment",
+      "title": "Ulnar Nerve Entrapment",
+      "author": "Donald D. Davis; Steven M. Kane",
+      "version": "Updated 2023-08-07",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK555929/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_upper_limb_muscles",
+      "title": "Anatomy, Shoulder and Upper Limb, Muscles",
+      "author": "Osama Javed; Kenia A. Maldonado; Roman Ashmyan",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482410/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_upper_limb_nerves",
+      "title": "Anatomy, Shoulder and Upper Limb, Nerves",
+      "author": "Ebubechi Okwumabua; Asa C. Black; Johnathan H. Thompson",
+      "version": "Updated 2023-07-30",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526056/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_winging_scapula",
+      "title": "Winging of the Scapula",
+      "author": "Sharon B. Park; Luke J. Weishuhn; Muhammad Taqi",
+      "version": "Updated 2025-06-02",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541005/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_wrist_extensor_muscles",

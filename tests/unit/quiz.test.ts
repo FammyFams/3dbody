@@ -7,6 +7,7 @@ import {
   OPTION_COUNT,
   UNSAFE_ATTACHMENTS,
   VARIABLE_DRAINAGE,
+  VARIABLE_INNERVATION,
   type QuizQuestion,
 } from '@/lib/study/quiz';
 import { createRng, shuffle } from '@/lib/study/random';
@@ -50,6 +51,23 @@ function continuityRelated(a: string, b: string): boolean {
   return false;
 }
 
+/** Is one nerve before or after the other on the way from the plexus roots? Sister branches are not. */
+function sameNervePath(a: string, b: string): boolean {
+  const above = (start: string) => {
+    const seen = new Set([start]);
+    for (const queue = [start]; queue.length > 0; ) {
+      const id = queue.pop()!;
+      for (const r of index.relationships) {
+        const parent = r.type === 'branches_from' && r.from === id ? r.to : r.type === 'continues_as' && r.to === id ? r.from : null;
+        if (parent && !seen.has(parent)) queue.push(parent);
+        if (parent) seen.add(parent);
+      }
+    }
+    return seen;
+  };
+  return above(a).has(b) || above(b).has(a);
+}
+
 function assertQuestionSafe(q: QuizQuestion): void {
   expect(q.options).toHaveLength(OPTION_COUNT);
   expect(new Set(q.options.map((o) => o.structureId)).size).toBe(OPTION_COUNT);
@@ -73,7 +91,8 @@ function assertQuestionSafe(q: QuizQuestion): void {
     if (o.structureId === q.answerId) continue;
     expect(directlyLinked(q.subjectId, o.structureId), `${q.key}: distractor ${o.structureId} linked to subject`).toBe(false);
     for (const c of q.correctIds) {
-      expect(continuityRelated(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
+      const isNerve = index.conceptsById.get(index.structuresById.get(c)!.conceptId)?.description.kind === 'nerve';
+      expect((isNerve ? sameNervePath : continuityRelated)(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
     }
   }
   // The answer edge carries no qualifying note.
@@ -188,6 +207,28 @@ describe('quiz generation on the real atlas', () => {
       }
     }
     expect(asked).toBeGreaterThan(0);
+  });
+
+  it('still asks about the arm nerves that the brachial plexus joins together', () => {
+    const asked = new Set(generateQuestionPool(index, { subjectIds: allIds, seed: 1, kinds: ['innervated_by'] }).map((q) => q.subjectId));
+    for (const muscle of ['extensor_digitorum_right', 'serratus_anterior_right', 'latissimus_dorsi_left', 'supraspinatus_right']) expect(asked, muscle).toContain(muscle);
+  });
+
+  it('never offers a nerve that supplies the muscle in some people as a wrong answer', () => {
+    const concept = (id: string) => index.structuresById.get(id)!.conceptId;
+    for (const [muscle, nerves] of Object.entries(VARIABLE_INNERVATION)) {
+      expect(index.conceptsById.get(muscle)?.description.kind, muscle).toBe('muscle');
+      for (const nerve of nerves) expect(index.conceptsById.get(nerve)?.description.kind, nerve).toBe('nerve');
+    }
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['innervated_by', 'innervates'] })) {
+        for (const { structureId } of q.options) {
+          if (q.correctIds.includes(structureId)) continue;
+          const [muscle, nerve] = q.kind === 'innervated_by' ? [q.subjectId, structureId] : [structureId, q.subjectId];
+          expect(VARIABLE_INNERVATION[concept(muscle)] ?? [], q.key).not.toContain(concept(nerve));
+        }
+      }
+    }
   });
 
   it('pronator teres is innervated by the median nerve', () => {

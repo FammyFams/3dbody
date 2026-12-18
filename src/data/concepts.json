@@ -1501,11 +1501,30 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Anterior (flexor-compartment) division stemming from the inferior trunk with C8 and T1 fibers; it persists directly to become the brachial plexus medial cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_arm_structure_function",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -1600,11 +1619,30 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Anterior (flexor-compartment) division stemming from the middle trunk with C7 fibers; it converges with the superior trunk anterior division to build the lateral cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_arm_structure_function",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -1657,11 +1695,30 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Anterior (flexor-compartment) division stemming from the superior trunk with C5 and C6 fibers; behind the clavicle it merges with the middle trunk anterior division to build the lateral cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -1974,6 +2031,19 @@
               {
                 "sourceId": "pmc_upper_limb_entrapment_2022",
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              }
+            ]
+          },
+          {
+            "value": "During the bedside pinch-grip (\"OK\") maneuver, patients cannot form a round circle and instead flatten the pads of an extended thumb and index finger together because flexor pollicis longus and radial flexor digitorum profundus are paralyzed, while skin sensation remains intact.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ain_syndrome",
+                "locator": "History and Physical, Clinical Features & Figure 1"
+              },
+              {
+                "sourceId": "statpearls_median_nerve_injury",
+                "locator": "History and Physical, Anterior Interosseous Neuropathy"
               }
             ]
           }
@@ -3559,6 +3629,19 @@
               {
                 "sourceId": "pmc10514101_brachial_artery_review",
                 "locator": "Clinical significance of the BA, paragraph 1"
+              }
+            ]
+          },
+          {
+            "value": "Displaced supracondylar humeral fractures can compress, entrap, or lacerate the brachial artery in up to 38% of Gartland type III cases; unaddressed ischemia and resulting forearm compartment syndrome can progress to Volkmann ischemic contracture, a permanent flexion contracture of the wrist and hand.",
+            "sources": [
+              {
+                "sourceId": "statpearls_supracondylar_humerus_fractures",
+                "locator": "History and Physical, Physical Examination & Complications"
+              },
+              {
+                "sourceId": "statpearls_brachial_artery",
+                "locator": "Clinical Significance, Volkmann's Ischaemic Contracture"
               }
             ]
           }
@@ -7848,11 +7931,83 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Four typically bipennate intrinsic muscles occupying the most dorsal intermetacarpal spaces between adjacent metacarpals 1 through 5 and inserting onto the proximal phalangeal bases and extensor expansions of digits 2, 3 (both sides), and 4.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_dorsal_interossei",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "openstax_ap_2e",
+                "locator": "11.5 Intrinsic Muscles of the Hand, Table 11.9"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Abduct digits 2, 3, and 4 away from the midline axis of the middle finger (\"DAB\") at the MCP joints, while assisting MCP flexion and PIP/DIP extension.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_dorsal_interossei",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_hand_intrinsic_muscles",
+                "locator": "Structure and Function, Interossei"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because all dorsal interossei receive motor supply from the ulnar nerve deep branch, ulnar lesions weaken resisted finger abduction, waste the first dorsal interosseous, reduce pinch strength, and combine with medial lumbrical palsy to produce ulnar claw hand.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_dorsal_interossei",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hand_intrinsic_muscles",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_intrinsic_hand_deformity",
+                "locator": "Pathophysiology, Ulnar nerve-mediated"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "About 25% of dorsal interossei have a single unipennate head rather than the classical bipennate arrangement, and distal insertions vary among bone, volar plate, and extensor expansion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_dorsal_interossei",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_hand_interossei_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -8014,11 +8169,63 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely motor branch arising from the C5 anterior ramus (root) of the brachial plexus that supplies rhomboid major, rhomboid minor, and levator scapulae.",
+            "sources": [
+              {
+                "sourceId": "statpearls_dorsal_scapular_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Pierces the middle scalene muscle posteroinferiorly, passes deep to levator scapulae, and descends along the medial border of the scapula alongside the dorsal scapular artery on the anterior surfaces of rhomboid minor and rhomboid major.",
+            "sources": [
+              {
+                "sourceId": "statpearls_dorsal_scapular_nerve",
+                "locator": "Introduction, Blood Supply and Lymphatics & Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Most commonly entrapped within a hypertrophied middle scalene muscle or injured by C5 traction, producing interscapular pain along the medial scapular border, rhomboid weakness, and subtle lateral scapular winging.",
+            "sources": [
+              {
+                "sourceId": "statpearls_dorsal_scapular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_winging_scapula",
+                "locator": "Etiology, Rhomboid Palsy & Pathophysiology, Lateral Scapular Winging"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May receive fibers from C4 or C6, share a communicating twig with the long thoracic nerve, or omit innervation to levator scapulae (which receives cervical C3–C4 supply).",
+            "sources": [
+              {
+                "sourceId": "statpearls_dorsal_scapular_nerve",
+                "locator": "Structure and Function & Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -13423,6 +13630,40 @@
                 "locator": "8.2, Fractures of Upper Limb Bones, humerus [85]"
               }
             ]
+          },
+          {
+            "value": "Fracture level predicts specific neurovascular injury: surgical neck fractures endanger the axillary nerve and posterior circumflex humeral artery, whereas midshaft fractures at the spiral groove endanger the radial nerve and profunda brachii (deep brachial) artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_humerus",
+                "locator": "Blood Supply and Lymphatics, Nerves & Clinical Significance, Radial Nerve Injury"
+              },
+              {
+                "sourceId": "statpearls_humerus_fractures_overview",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          },
+          {
+            "value": "Distally, supracondylar humeral fractures place the median nerve (especially its anterior interosseous branch in extension-type injuries) and brachial artery at risk, while medial epicondyle fractures jeopardize the ulnar nerve behind the epicondyle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_humerus",
+                "locator": "Clinical Significance, Supracondylar Fractures of the Distal Humerus"
+              },
+              {
+                "sourceId": "statpearls_supracondylar_humerus_fractures",
+                "locator": "History and Physical, Physical Examination & Complications"
+              },
+              {
+                "sourceId": "statpearls_ulnar_nerve",
+                "locator": "Clinical Significance"
+              }
+            ]
           }
         ]
       },
@@ -15142,13 +15383,109 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Motor branch arising from the posterior cord of the brachial plexus (spinal roots C5 and C6, with C7 reported in some sources) that innervates the inferior portion of subscapularis and teres major.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_cervical_nerves",
+                "locator": "Structure and Function, Brachial Plexus"
+              },
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Travels inferiorly from the posterior cord across anterior subscapularis, penetrating the lower belly distal to the upper subscapular nerve (averaging 31.9 mm medial to the myotendinous junction with neutral shoulder rotation) before continuing downward to teres major.",
+            "sources": [
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Results & Discussion"
+              },
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its longer trajectory through lower subscapularis toward teres major places it at particular risk of kinking, traction, or retractor compression during glenoid exposure in shoulder arthroplasty or subscapularis-split procedures, causing weakened internal rotation and adduction (positive lift-off test for lower subscapularis).",
+            "sources": [
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Discussion & Conclusion"
+              },
+              {
+                "sourceId": "pmc13241291_shoulder_surgery_nerves",
+                "locator": "Upper and Lower Subscapular Nerve"
+              },
+              {
+                "sourceId": "statpearls_shoulder_evaluation",
+                "locator": "Rotator Cuff Testing, Lift-off test"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May branch from the axillary nerve rather than directly from the posterior cord (observed in 3 of 20 cadaveric shoulders in one anatomic study).",
+            "sources": [
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Results"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Lower subscapular nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "statpearls_teres_major",
+              "locator": "Nerves"
+            }
+          ]
+        },
+        {
+          "value": "Lower subscapular nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "statpearls_cervical_nerves",
+              "locator": "Structure and Function, Brachial Plexus"
+            },
+            {
+              "sourceId": "statpearls_teres_major",
+              "locator": "Nerves"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "inferior_suprarenal_artery",
@@ -15232,13 +15569,88 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Lowest brachial plexus trunk formed by the union of the C8 and T1 ventral rami as it passes above the first rib; it gives off no direct branches before dividing into anterior and posterior divisions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function & Nerves"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Upward hyperabduction traction on the arm (such as grabbing a support during a fall or breech delivery traction) damages the inferior trunk (C8–T1), producing Klumpke palsy: intrinsic hand muscle paralysis and atrophy with total claw hand deformity, medial forearm and ulnar-hand sensory loss, and possible ipsilateral Horner syndrome (ptosis, miosis, anhidrosis) if T1 sympathetic fibers are injured.",
+            "sources": [
+              {
+                "sourceId": "statpearls_klumpke_palsy",
+                "locator": "Introduction, Etiology & History and Physical"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_ulnar_nerve",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Compression of the inferior trunk within the thoracic outlet—by a cervical rib, hypertrophied scalene muscles, clavicular fracture, or apical lung (Pancoast) tumor—causes neurogenic thoracic outlet syndrome with intrinsic hand muscle atrophy (including thenar and hypothenar wasting), ulnar-sided sensory loss, and potential concurrent subclavian vascular compromise.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_thoracic_outlet_syndrome",
+                "locator": "Pathophysiology & History and Physical"
+              },
+              {
+                "sourceId": "statpearls_klumpke_palsy",
+                "locator": "Etiology & Differential Diagnosis"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Lower trunk of brachial plexus",
+          "sources": [
+            {
+              "sourceId": "statpearls_upper_limb_nerves",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "statpearls_erb_palsy",
+              "locator": "Etiology"
+            }
+          ]
+        },
+        {
+          "value": "Lower trunk of brachial plexus",
+          "sources": [
+            {
+              "sourceId": "statpearls_upper_limb_nerves",
+              "locator": "Nerves"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "inferior_ulnar_collateral_artery",
@@ -15472,11 +15884,92 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "One of the four rotator cuff muscles (with supraspinatus, teres minor, and subscapularis), filling the infraspinous fossa below the scapular spine and attaching to the middle facet of the greater tubercle of the humerus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Introduction & Muscles"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Infraspinatus"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Powerfully externally (laterally) rotates the humerus and helps center the humeral head within the glenoid fossa during shoulder motion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Infraspinatus"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Evaluated by resisted external rotation with the arm adducted and elbow flexed, and by the external rotation lag sign, where the passively externally rotated arm drifts back into internal rotation when released.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Clinical Significance, Rotator Cuff Syndrome"
+              },
+              {
+                "sourceId": "statpearls_shoulder_evaluation",
+                "locator": "Rotator Cuff Testing, External rotation lag sign"
+              },
+              {
+                "sourceId": "statpearls_rotator_cuff_injury",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "Isolated infraspinatus atrophy and external rotation weakness without supraspinatus involvement localize suprascapular nerve compression to the spinoglenoid notch (such as from a paralabral cyst).",
+            "sources": [
+              {
+                "sourceId": "statpearls_suprascapular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_upper_limb_entrapment_2022",
+                "locator": "Overview of upper limb nerves and their entrapment syndromes, Fig. 4"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its tendon can blend with the supraspinatus insertion or fuse with the adjacent teres minor, and a continuous fascial layer may enclose both infraspinatus and teres minor.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -17054,11 +17547,90 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Single nonterminal branch from the brachial plexus lateral cord conveying C5–C7 fibers to pectoralis major, especially its clavicular head.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+              },
+              {
+                "sourceId": "statpearls_thorax_muscles",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Courses superficially alongside the pectoral branch of the thoracoacromial artery, crosses anterior to the axillary artery along the medial edge of pectoralis minor, and communicates with the medial pectoral nerve via the ansa pectoralis before entering the deep surface of pectoralis major.",
+            "sources": [
+              {
+                "sourceId": "pmc10870804_axillary_lymphadenectomy",
+                "locator": "Results, Anterior thoracic nerves (pectoral) & Discussion"
+              },
+              {
+                "sourceId": "statpearls_medial_pectoral_nerves",
+                "locator": "Structure and Function & Nerves"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Contributes articular and periosteal sensory fibers to the anterior shoulder joint capsule and proximal humerus.",
+            "sources": [
+              {
+                "sourceId": "pmc13111579_proximal_humerus_anesthesia",
+                "locator": "Shoulder joint and proximal humerus Innervation: regional distribution"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "At risk during axillary lymph node dissection, mastectomy, and pectoral-plane procedures; injury causes atrophy of the clavicular head of pectoralis major (and complete pectoralis major atrophy if both lateral and medial pectoral nerves are damaged), while testing clavicular pectoralis major contraction helps localize brachial plexus lesions relative to the lateral cord.",
+            "sources": [
+              {
+                "sourceId": "pmc10870804_axillary_lymphadenectomy",
+                "locator": "Results, Anterior thoracic nerves (pectoral) & Discussion"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_injuries",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Joins the medial pectoral nerve via a communicating loop (ansa pectoralis) in about 16% to 28% of individuals, enabling dual-cord pectoral supply; rarely it arises from the upper trunk posterior division or supplies an accessory sternalis muscle.",
+            "sources": [
+              {
+                "sourceId": "pmc_brachial_plexus_variations_2023",
+                "locator": "4. Discussion & 5. Conclusions"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_pectoral_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -18160,13 +18732,93 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely motor collateral nerve originating from brachial plexus roots C5, C6, and C7 that supplies the serratus anterior muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_long_thoracic_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Its C5 and C6 roots commonly pierce the middle scalene muscle before joining the C7 root in the axilla; the nerve descends behind the brachial plexus, passes deep to the clavicle over the first two ribs, and runs superficially along the lateral chest wall on the outer surface of serratus anterior near the midaxillary line.",
+            "sources": [
+              {
+                "sourceId": "statpearls_long_thoracic_nerve",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc_upper_limb_entrapment_2022",
+                "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Vulnerable along its long superficial thoracic course during axillary lymph node dissection, mastectomy, chest tube insertion, or stretch from heavy loads and overhead sports; injury paralyzes serratus anterior, causing medial scapular winging accentuated when pushing against a wall and impaired arm elevation above 90 to 120 degrees.",
+            "sources": [
+              {
+                "sourceId": "statpearls_long_thoracic_nerve",
+                "locator": "Surgical Considerations, Clinical Significance & Other Issues"
+              },
+              {
+                "sourceId": "statpearls_winging_scapula",
+                "locator": "Pathophysiology, Medial Scapular Winging & History and Physical"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Receives a C8 contribution in roughly 10% of individuals, may communicate with the dorsal scapular nerve, and can unite superiorly behind the clavicle or vary in its passage relative to the middle scalene muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_long_thoracic_nerve",
+                "locator": "Physiologic Variants & Surgical Considerations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "External respiratory nerve of Bell",
+          "sources": [
+            {
+              "sourceId": "statpearls_long_thoracic_nerve",
+              "locator": "Introduction"
+            }
+          ]
+        },
+        {
+          "value": "Posterior thoracic nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_long_thoracic_nerve",
+              "locator": "Introduction"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "longissimus",
@@ -18704,11 +19356,88 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Four slender, wormlike intrinsic palm muscles that arise from the flexor digitorum profundus tendons rather than bone (lateral two unipennate, medial two bipennate) and insert into the lateral sides of the extensor expansions of digits 2 through 5.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_lumbrical_muscles",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e",
+                "locator": "11.5 Intrinsic Muscles of the Hand, Table 11.9"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_muscles",
+                "locator": "Muscles, Short Muscles, Lumbricals"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flex the metacarpophalangeal (MCP) joints while concurrently extending the proximal and distal interphalangeal (PIP, DIP) joints across digits 2 to 5, enabling dexterous finger control and precision grip.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_lumbrical_muscles",
+                "locator": "Introduction, Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "statpearls_hand_intrinsic_muscles",
+                "locator": "Structure and Function, Lumbricals"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Ulnar neuropathy denervates the medial two lumbricals (digits 4 and 5) while sparing the median-innervated lateral two, disrupting intrinsic-extrinsic balance and contributing to MCP hyperextension with IP flexion (ulnar claw hand) of the ring and little fingers.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_lumbrical_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hand_interossei_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Clinical Significance, Ulnar Claw Hand"
+              }
+            ]
+          },
+          {
+            "value": "Anomalous proximal lumbrical origin or hypertrophy with excursion into the carpal tunnel during finger flexion can compress the median nerve and contribute to carpal tunnel syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_lumbrical_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hand_intrinsic_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The classic dual pattern (median nerve to lumbricals 1–2, ulnar nerve to lumbricals 3–4) occurs in roughly 50% to 60% of hands; in others the median nerve supplies only the 1st or the lateral three lumbricals, and distal insertions may attach directly to the proximal phalanx or volar plate.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_lumbrical_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -19837,13 +20566,84 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Motor branch from the brachial plexus medial cord conveying C8 and T1 fibers to pectoralis minor and the sternocostal (lower) part of pectoralis major.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_pectoral_nerves",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arises behind the axillary artery, curves forward between the axillary artery and vein while receiving a communicating twig from the lateral pectoral nerve (ansa pectoralis), enters and supplies pectoralis minor, and pierces pectoralis minor (or passes around its lower border) to reach pectoralis major.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_pectoral_nerves",
+                "locator": "Structure and Function & Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "pmc10870804_axillary_lymphadenectomy",
+                "locator": "Results, Anterior thoracic nerves (pectoral)"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Susceptible to injury during modified radical mastectomy, axillary lymph node dissection, or dissection between pectoralis major and minor, leading to weakness or atrophy of pectoralis minor and the lower pectoralis major with impaired shoulder adduction and internal rotation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_pectoral_nerves",
+                "locator": "Introduction & Surgical Considerations"
+              },
+              {
+                "sourceId": "pmc10870804_axillary_lymphadenectomy",
+                "locator": "Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May derive from both medial and lateral cords, from the lateral cord alone, or from the inferior trunk anterior division (dual or lateral-cord origin occurred in 30% of one North American cadaveric cohort).",
+            "sources": [
+              {
+                "sourceId": "pmc_brachial_plexus_variations_2023",
+                "locator": "Abstract & 4. Discussion"
+              },
+              {
+                "sourceId": "statpearls_medial_pectoral_nerves",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Medial anterior thoracic nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_medial_pectoral_nerves",
+              "locator": "Introduction"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "medial_plantar_artery",
@@ -20683,6 +21483,40 @@
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
               }
             ]
+          },
+          {
+            "value": "A proximal lesion such as a supracondylar humeral fracture paralyzes both forearm flexor-pronators and hand intrinsics, so attempting to make a fist leaves the thumb, index, and middle fingers extended (\"hand of benediction\") alongside lost pronation, weakened wrist flexion, thenar wasting, and loss of thenar skin sensation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_median_nerve_injury",
+                "locator": "Pathophysiology & History and Physical"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Clinical Significance, Median Nerve Lesions"
+              },
+              {
+                "sourceId": "statpearls_intrinsic_hand_deformity",
+                "locator": "Pathophysiology, Median nerve-mediated"
+              }
+            ]
+          },
+          {
+            "value": "A distal wrist lesion (such as carpal tunnel compression or wrist laceration) spares forearm flexors and typically the palmar cutaneous branch, causing thenar weakness and wasting with impaired thumb opposition (\"ape hand\") and weak index/middle MCP flexion rather than loss of finger DIP and PIP flexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_median_nerve_injury",
+                "locator": "Pathophysiology & History and Physical, Carpal Tunnel Syndrome"
+              },
+              {
+                "sourceId": "statpearls_intrinsic_hand_deformity",
+                "locator": "Pathophysiology, Median nerve-mediated"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Clinical Significance, Ape Hand"
+              }
+            ]
           }
         ],
         "variations": [
@@ -21184,11 +22018,26 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Middle trunk of the brachial plexus formed as the direct continuation of the C7 ventral ramus between the anterior and middle scalene muscles; it gives off no direct branches before dividing into anterior and posterior divisions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function & Nerves"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -21283,11 +22132,79 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Motor branches of the axillary nerve (spinal roots C5 and C6) arising from its anterior and posterior divisions to supply the deltoid and teres minor muscles.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_nerve",
+                "locator": "Structure and Function & Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "pmc_axillary_nerve_2026",
+                "locator": "Relevant Anatomy"
+              },
+              {
+                "sourceId": "pmc13241291_shoulder_surgery_nerves",
+                "locator": "Axillary Nerve"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "After the axillary nerve traverses the quadrangular space alongside the posterior circumflex humeral vessels, it splits into an anterior branch wrapping around the humeral surgical neck deep to deltoid (supplying the anterior and middle deltoid) and a posterior branch giving a muscular branch to teres minor and posterior deltoid.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_nerve",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "pmc_axillary_nerve_2026",
+                "locator": "Relevant Anatomy"
+              },
+              {
+                "sourceId": "pmc13241291_shoulder_surgery_nerves",
+                "locator": "Axillary Nerve"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Injury during anterior glenohumeral dislocation, humeral surgical neck fracture, quadrangular space compression, or shoulder arthroplasty causes deltoid weakness (impaired shoulder abduction from 15 to 90 degrees), deltoid flattening with atrophy, and weak external rotation from teres minor paralysis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_axillary_nerve_2026",
+                "locator": "Etiologies, Presentation, and Imaging & Quadrilateral Space Syndrome"
+              },
+              {
+                "sourceId": "pmc13241291_shoulder_surgery_nerves",
+                "locator": "Axillary Nerve"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The axillary nerve splits into anterior and posterior branches inside the quadrangular space in 88% of limbs and within the deltoid muscle in 12%, and only a single muscular branch typically supplies teres minor.",
+            "sources": [
+              {
+                "sourceId": "pmc_axillary_nerve_2026",
+                "locator": "Relevant Anatomy"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -21475,6 +22392,23 @@
               {
                 "sourceId": "pmc_upper_limb_entrapment_2022",
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              }
+            ]
+          },
+          {
+            "value": "Injury weakens elbow flexion (biceps brachii and brachialis) and markedly weakens forearm supination (with residual flexion from brachioradialis and residual supination from supinator), accompanied by sensory loss over the lateral forearm via the lateral antebrachial cutaneous nerve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves, Lateral Cord Branches"
+              },
+              {
+                "sourceId": "statpearls_arm_structure_function",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_musculocutaneous_nerve",
+                "locator": "Clinical Significance, Musculocutaneous Nerve Palsy"
               }
             ]
           }
@@ -23223,13 +24157,96 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Unipennate intrinsic muscles situated on the palmar surfaces of metacarpals 2, 4, and 5 (facing the 3rd metacarpal axis) and inserting onto the proximal phalangeal bases and extensor expansions of the corresponding digits.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "statpearls_hand_intrinsic_muscles",
+                "locator": "Structure and Function, Interossei"
+              },
+              {
+                "sourceId": "openstax_ap_2e",
+                "locator": "11.5 Intrinsic Muscles of the Hand, Table 11.9"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adduct the index, ring, and little fingers toward the middle finger axis (\"PAD\") at the MCP joints, and assist MCP flexion and PIP/DIP extension.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_intrinsic_muscles",
+                "locator": "Structure and Function, Interossei"
+              },
+              {
+                "sourceId": "statpearls_hand_interossei_muscles",
+                "locator": "Structure and Function, Palmar Interossei"
+              },
+              {
+                "sourceId": "openstax_ap_2e",
+                "locator": "11.5 Intrinsic Muscles of the Hand, Table 11.9"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Injury to the ulnar nerve deep branch weakens finger adduction—assessed by inability to grip a paper sheet between extended digits—and yields the Wartenberg sign, where unopposed extensor digiti minimi pulls the little finger into abduction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_interossei_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_ulnar_nerve_entrapment",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_intrinsic_hand_deformity",
+                "locator": "Pathophysiology, Ulnar nerve-mediated"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A distinct 1st (\"pollical\") palmar interosseous muscle of Henle arising from the 1st metacarpal is identified in over 80% of cadaveric hands in anatomical series, though many textbooks count only three palmar interossei; attachment geometry and pennation also vary.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_interossei_muscles",
+                "locator": "Structure and Function, Palmar Interossei & Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Volar interossei",
+          "sources": [
+            {
+              "sourceId": "statpearls_hand_bones",
+              "locator": "Muscles"
+            },
+            {
+              "sourceId": "statpearls_hand_interossei_muscles",
+              "locator": "Structure and Function, Palmar Interossei"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "palmaris_longus",
@@ -26143,11 +27160,30 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Posterior (extensor-compartment) division branching from the inferior trunk and carrying C8 and T1 fibers; it unites with the posterior divisions of the superior and middle trunks to form the posterior cord of the brachial plexus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_arm_structure_function",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_posterior_cord_2013",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -26233,11 +27269,30 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Posterior (extensor-compartment) division branching from the middle trunk and carrying C7 fibers; it converges with the posterior divisions of the superior and inferior trunks to form the posterior cord of the brachial plexus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_arm_structure_function",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc_posterior_cord_2013",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -26299,11 +27354,30 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Posterior (extensor-compartment) division branching from the superior trunk and carrying C5 and C6 fibers; it unites with the posterior divisions of the middle and inferior trunks to form the posterior cord of the brachial plexus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_posterior_cord_2013",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -26808,6 +27882,23 @@
               {
                 "sourceId": "pmc_upper_limb_entrapment_2022",
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              }
+            ]
+          },
+          {
+            "value": "Injury produces finger and thumb MCP extension weakness (\"finger drop\") without cutaneous sensory loss; unlike proximal radial nerve palsy, active wrist extension is partly preserved with radial deviation because the radial-innervated extensor carpi radialis longus remains intact while extensor carpi ulnaris is weakened.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pin_syndrome",
+                "locator": "Introduction, History and Physical & Evaluation"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Clinical Significance, Radial Nerve Lesions"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Clinical Significance, Wrist Drop Deformity"
               }
             ]
           }
@@ -28430,6 +29521,36 @@
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
               }
             ]
+          },
+          {
+            "value": "Axillary compression (crutch or \"Saturday night\" palsy) produces wrist drop, weak MCP finger extension, lost elbow extension and triceps reflex, and dorsal arm, forearm, and hand sensory loss; a midshaft humeral spiral-groove fracture causes wrist drop and dorsal forearm/hand numbness while generally sparing the proximal branches to the triceps.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_compressive_radial_neuropathy",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves, Radial nerve"
+              }
+            ]
+          },
+          {
+            "value": "In contrast, injury near the lateral elbow or lateral supracondylar humerus often spares proximal branches to brachioradialis and extensor carpi radialis longus, so wrist extension is weakly preserved with radial deviation rather than a complete wrist drop.",
+            "sources": [
+              {
+                "sourceId": "statpearls_radial_nerve",
+                "locator": "Other Issues"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Clinical Significance, Wrist Drop Deformity"
+              }
+            ]
           }
         ],
         "variations": [
@@ -29277,11 +30398,52 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Five anterior (ventral) primary rami of spinal nerves C5, C6, C7, C8, and T1 that emerge between the anterior and middle scalene muscles in the posterior triangle of the neck to form the proximal origin of the brachial plexus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Preganglionic root avulsions carry a poor prognosis for spontaneous recovery and can present with paraspinal, rhomboid, or serratus anterior denervation, ipsilateral hemidiaphragm elevation (C5 phrenic contribution), or Horner syndrome (C8–T1 sympathetic disruption).",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_injuries",
+                "locator": "Pathophysiology, Evaluation & Pearls and Other Issues"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Across pooled cadaveric series, the classic C5–T1 root pattern occurs in about 84% of limbs, with a prefixed plexus receiving C4 fibers in roughly 11% and a postfixed plexus receiving T2 fibers in about 1%.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cervical_nerves",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -29808,6 +30970,32 @@
               {
                 "sourceId": "statpearls_scapula",
                 "locator": "Clinical Significance, Snapping Scapula Syndrome [305–306]"
+              }
+            ]
+          },
+          {
+            "value": "Medial scapular winging—where the scapula shifts superiorly and its inferior angle rotates medially—most commonly results from serratus anterior paralysis after long thoracic nerve injury and becomes prominent when pushing against a wall.",
+            "sources": [
+              {
+                "sourceId": "statpearls_winging_scapula",
+                "locator": "Continuing Education Activity, Pathophysiology & History and Physical"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Clinical Significance, Scapular Winging"
+              }
+            ]
+          },
+          {
+            "value": "Lateral scapular winging—where the scapula translates inferiorly with lateral rotation of the inferior angle—arises less commonly from trapezius paralysis due to spinal accessory nerve injury (often iatrogenic in the posterior neck triangle) or from rhomboid paralysis due to dorsal scapular nerve injury.",
+            "sources": [
+              {
+                "sourceId": "statpearls_winging_scapula",
+                "locator": "Continuing Education Activity, Pathophysiology & History and Physical"
+              },
+              {
+                "sourceId": "pmc_upper_limb_entrapment_2022",
+                "locator": "Overview of upper limb nerves and their entrapment syndromes"
               }
             ]
           }
@@ -31826,13 +33014,117 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Small motor nerve stemming from the brachial plexus superior trunk (spinal roots C5 and C6) that supplies the subclavius muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_cervical_nerves",
+                "locator": "Structure and Function, Brachial Plexus"
+              },
+              {
+                "sourceId": "statpearls_thorax_muscles",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Branches from the superior trunk in the supraclavicular region and travels toward the subclavius beneath the clavicle between the first rib and the subclavian groove.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_pectoral_muscles",
+                "locator": "Structure and Function & Nerves"
+              },
+              {
+                "sourceId": "statpearls_arm_structure_function",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Injured alongside upper trunk lesions (Erb palsy) or subclavicular trauma; when an accessory phrenic nerve arises from the nerve to subclavius, injury or supraclavicular manipulation can disturb ipsilateral diaphragmatic innervation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thorax_muscles",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "pmc12469077_phrenic_subclavius_cadaver",
+                "locator": "Discussion"
+              },
+              {
+                "sourceId": "statpearls_erb_palsy",
+                "locator": "Etiology & History and Physical"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Can communicate with the phrenic nerve or give rise to an accessory phrenic nerve (reported as the most common origin of an accessory phrenic nerve in anatomical series), and an accessory phrenic nerve may reciprocally supply subclavius.",
+            "sources": [
+              {
+                "sourceId": "pmc12469077_phrenic_subclavius_cadaver",
+                "locator": "Discussion"
+              },
+              {
+                "sourceId": "statpearls_thorax_muscles",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Nerve to subclavius",
+          "sources": [
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "statpearls_shoulder",
+              "locator": "Muscles, Subclavius"
+            }
+          ]
+        },
+        {
+          "value": "Nerve to subclavius",
+          "sources": [
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "statpearls_cervical_nerves",
+              "locator": "Structure and Function, Brachial Plexus"
+            },
+            {
+              "sourceId": "statpearls_thorax_muscles",
+              "locator": "Nerves"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "subclavius",
@@ -32081,11 +33373,84 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The only one of the four rotator cuff muscles in front of the scapula, on the posterior wall of the axilla (with supraspinatus, infraspinatus, and teres minor), spanning the anterior subscapular fossa of the scapula to the lesser tubercle of the humerus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Introduction & Muscles"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Structure and Function & Muscles, Subscapularis"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Serves as the chief internal (medial) rotator of the humerus, contributes to humeral adduction, and stabilizes the anterior glenohumeral joint against anterior dislocation during abduction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Subscapularis"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Assessed with the Gerber lift-off maneuver (failing to lift the hand dorsum away from the lower back), the belly-press or Napoleon maneuver (posterior elbow drift or compensatory wrist flexion), the bear hug test, and the internal rotation lag sign.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Clinical Significance, Rotator Cuff Syndrome & Partial- and full-thickness rotator cuff tears"
+              },
+              {
+                "sourceId": "statpearls_shoulder_evaluation",
+                "locator": "Rotator Cuff Testing, Internal rotation lag sign, Lift-off test & Belly press"
+              }
+            ]
+          },
+          {
+            "value": "Subscapularis tendon rupture can accompany anterior glenohumeral dislocation, and postoperative subscapularis weakness or fatty atrophy may follow shoulder arthroplasty due to tendon failure or iatrogenic subscapular nerve traction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Discussion & Conclusion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Accessory subscapularis muscle bellies or tendinous slips and variable insertion footprints—including extension into the bicipital groove or across the greater tuberosity—have been documented.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -33958,13 +35323,94 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Short motor nerve stemming from the brachial plexus posterior cord (spinal roots C5 and C6) that supplies the upper subscapularis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_cervical_nerves",
+                "locator": "Structure and Function, Brachial Plexus"
+              },
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Full Text"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Arises from the posterior cord in the axilla and enters the upper anterior subscapularis belly proximal to the lower subscapular nerve, averaging 38.5 mm medial to the myotendinous junction when the arm is neutrally rotated and shifting closer with internal rotation.",
+            "sources": [
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Results & Discussion"
+              },
+              {
+                "sourceId": "pmc13241291_shoulder_surgery_nerves",
+                "locator": "Upper and Lower Subscapular Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Vulnerable to compression or traction from anterior glenoid neck retractors and medial subscapularis mobilization during total shoulder arthroplasty or Latarjet procedures, contributing to postoperative internal rotation weakness and upper subscapularis dysfunction (positive belly-press test).",
+            "sources": [
+              {
+                "sourceId": "pmc6620204_subscapularis_innervation",
+                "locator": "Conclusion & Discussion"
+              },
+              {
+                "sourceId": "pmc13241291_shoulder_surgery_nerves",
+                "locator": "Upper and Lower Subscapular Nerve"
+              },
+              {
+                "sourceId": "statpearls_shoulder_evaluation",
+                "locator": "Rotator Cuff Testing, Belly press"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Upper subscapular nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "pmc6620204_subscapularis_innervation",
+              "locator": "Full Text"
+            }
+          ]
+        },
+        {
+          "value": "Upper subscapular nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "pmc6620204_subscapularis_innervation",
+              "locator": "Full Text"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "superior_thyroid_vein",
@@ -34024,13 +35470,82 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Uppermost brachial plexus trunk formed in the posterior triangle of the neck by the union of the C5 and C6 ventral rami; it is the only trunk that gives off direct named branches (suprascapular nerve and nerve to subclavius) before dividing into anterior and posterior divisions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Structure and Function & Nerves"
+              },
+              {
+                "sourceId": "statpearls_cervical_nerves",
+                "locator": "Structure and Function, Brachial Plexus"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Traction widening the neck-shoulder angle (shoulder dystocia at birth or head-shoulder trauma in falls and motorcycle crashes) injures C5–C6 at the superior trunk, causing Erb–Duchenne palsy: the arm hangs adducted and medially rotated at the shoulder with extended elbow, pronated forearm, and flexed wrist (\"waiter’s tip\" posture) plus absent biceps and Moro reflexes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_erb_palsy",
+                "locator": "Introduction, Etiology & History and Physical, Physical Examination"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_upper_limb",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Clinical Significance, Proximal Lesions"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In 16.2% of limbs in one cadaveric cohort, C5 and C6 roots failed to merge into a superior trunk and instead split independently into anterior and posterior divisions.",
+            "sources": [
+              {
+                "sourceId": "pmc_posterior_cord_2013",
+                "locator": "3. Results & 4. Discussion"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Upper trunk of brachial plexus",
+          "sources": [
+            {
+              "sourceId": "statpearls_upper_limb_nerves",
+              "locator": "Nerves"
+            },
+            {
+              "sourceId": "statpearls_erb_palsy",
+              "locator": "Etiology"
+            }
+          ]
+        },
+        {
+          "value": "Upper trunk of brachial plexus",
+          "sources": [
+            {
+              "sourceId": "statpearls_cervical_nerves",
+              "locator": "Structure and Function, Brachial Plexus"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "superior_ulnar_collateral_artery",
@@ -34259,11 +35774,86 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Mixed motor and articular-sensory branch of the superior trunk of the brachial plexus carrying C5 and C6 fibers (occasionally C4) to supraspinatus and infraspinatus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_suprascapular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Crosses the posterior triangle of the neck parallel to the omohyoid, passes through the suprascapular notch beneath the superior transverse scapular ligament to supply supraspinatus, and curves around the lateral scapular spine through the spinoglenoid notch to supply infraspinatus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_suprascapular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_upper_limb_entrapment_2022",
+                "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "Supplies articular sensory branches to the glenohumeral and acromioclavicular joints without a standard cutaneous territory.",
+            "sources": [
+              {
+                "sourceId": "statpearls_suprascapular_nerve",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_upper_limb_entrapment_2022",
+                "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              },
+              {
+                "sourceId": "pmc13111579_proximal_humerus_anesthesia",
+                "locator": "Shoulder joint and proximal humerus Innervation: regional distribution"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Compression at the suprascapular notch weakens and atrophies both supraspinatus and infraspinatus (impaired abduction initiation and external rotation), whereas compression distally at the spinoglenoid notch (such as by a paralabral cyst) causes isolated infraspinatus atrophy and external rotation weakness.",
+            "sources": [
+              {
+                "sourceId": "statpearls_suprascapular_nerve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_upper_limb_entrapment_2022",
+                "locator": "Overview of upper limb nerves and their entrapment syndromes, Fig. 4"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Approximately 18% of individuals have a C4 contribution; while the suprascapular artery typically runs above the superior transverse scapular ligament and the nerve below, all three neurovascular structures may pass inferior to the ligament.",
+            "sources": [
+              {
+                "sourceId": "statpearls_suprascapular_nerve",
+                "locator": "Structure and Function & Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -34325,11 +35915,92 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "One of the four rotator cuff muscles (alongside infraspinatus, teres minor, and subscapularis), situated above the scapular spine in the supraspinous fossa and passing under the acromion to the superior facet of the greater tubercle of the humerus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Introduction & Muscles"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Supraspinatus"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Initiates glenohumeral abduction (especially the initial 0 to 15 degrees, before deltoid takes over) while compressing the humeral head into the glenoid cavity to stabilize the shoulder joint.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Supraspinatus"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because its tendon passes directly beneath the acromion, supraspinatus is the rotator cuff tendon most prone to subacromial impingement, tendinopathy, and tearing, causing lateral shoulder pain worse overhead and at night.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Clinical Significance, Rotator Cuff Syndrome & Shoulder impingement"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Clinical Significance, Impingement"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_muscles",
+                "locator": "Clinical Significance, Rotator Cuff Disease"
+              }
+            ]
+          },
+          {
+            "value": "Assessed with the Jobe (\"empty can\") test—pain or weakness against downward pressure with the arm abducted in the scapular plane and internally rotated with thumb pointing down—and the drop arm test for full-thickness tears.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Clinical Significance, Rotator Cuff Syndrome & Partial- and full-thickness rotator cuff tears"
+              },
+              {
+                "sourceId": "statpearls_shoulder_evaluation",
+                "locator": "Rotator Cuff Testing, Jobe test & Drop arm test"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "MRI series show an anterior aponeurotic expansion of the supraspinatus tendon paralleling the long head of biceps brachii to insert onto the pectoralis major tendon in roughly 50% of shoulders; fibers may also extend across the bicipital groove into subscapularis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -35206,11 +36877,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Thick, flattened scapulohumeral muscle below teres minor contributing to the posterior axillary wall and forming the quadrangular space inferior boundary; although it assists glenohumeral stability, it is excluded from the rotator cuff group (which comprises subscapularis, supraspinatus, infraspinatus, and teres minor).",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Introduction, Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "statpearls_axilla",
+                "locator": "Introduction & Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts, extends, and internally (medially) rotates the humerus at the glenohumeral joint, acting synergistically with latissimus dorsi.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Structure and Function, Function"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Structure and Function & Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Isolated or combined tears with latissimus dorsi occur rarely in overhead athletes such as baseball pitchers, causing acute posterior axillary pain, ecchymosis, and weak humeral adduction, extension, and internal rotation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Clinical Significance, Isolated Teres Major Tears & Combined Tears"
+              }
+            ]
+          },
+          {
+            "value": "Fibrous bands or hypertrophy involving teres major at the inferior border of the quadrangular space can compress the axillary nerve and posterior circumflex humeral artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Other Issues, Quadrangular Space Syndrome"
+              },
+              {
+                "sourceId": "pmc_axillary_nerve_2026",
+                "locator": "Quadrilateral Space Syndrome"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its tendon can merge with that of latissimus dorsi prior to attaching on the humeral intertubercular groove medial lip, and muscular slips may link the two muscles.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_major",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -35239,11 +36979,92 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Narrow, elongated shoulder muscle belonging to the four-muscle rotator cuff (supraspinatus, infraspinatus, teres minor, and subscapularis); situated beneath infraspinatus and deep to deltoid, it spans from the posterior scapular lateral border to the humeral greater tubercle inferior facet.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_minor",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Teres minor"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Externally (laterally) rotates the arm and stabilizes the glenohumeral joint by holding the humeral head against the glenoid cavity and opposing internal rotation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_minor",
+                "locator": "Structure and Function, Function"
+              },
+              {
+                "sourceId": "statpearls_scapula",
+                "locator": "Muscles, Teres minor"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Evaluated with the Hornblower sign—inability to externally rotate or hold external rotation when the arm is abducted to 90 degrees with the elbow flexed to 90 degrees—indicating teres minor tear or denervation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_minor",
+                "locator": "Clinical Significance, Assessment: Hornblower’s sign"
+              },
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Clinical Significance, Rotator Cuff Syndrome"
+              },
+              {
+                "sourceId": "statpearls_shoulder_evaluation",
+                "locator": "Rotator Cuff Testing, Hornblower sign"
+              }
+            ]
+          },
+          {
+            "value": "Forms the superior boundary of the quadrangular space, so compression of the axillary nerve in quadrangular space syndrome can produce selective teres minor atrophy and weak external rotation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_teres_minor",
+                "locator": "Blood Supply and Lymphatics & Clinical Significance, Quadrangular Space Syndrome"
+              },
+              {
+                "sourceId": "pmc_axillary_nerve_2026",
+                "locator": "Quadrilateral Space Syndrome"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May fuse with infraspinatus or be enclosed within an inflexible fascial compartment or a shared fascial sheath with infraspinatus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rotator_cuff",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_scapulohumeral_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
       }
     },
@@ -35572,13 +37393,105 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "Purely motor nerve from the brachial plexus posterior cord conveying C6–C8 fibers (mainly C7) to supply latissimus dorsi.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thoracodorsal_nerves",
+                "locator": "Introduction, Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Exits the posterior cord near the axillary apex, runs posterior to the axillary vein and anterior to subscapularis, and descends inferolaterally along the posterior axillary wall with the thoracodorsal vessels to enter the deep medial surface of latissimus dorsi.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thoracodorsal_nerves",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "pmc10870804_axillary_lymphadenectomy",
+                "locator": "Results, Thoracodorsal nerve & Discussion"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "At risk during axillary lymph node dissection, mastectomy, and latissimus dorsi flap harvest; injury weakens humeral extension, adduction, and internal rotation (such as difficulty pushing up from a chair), and intact latissimus dorsi contraction helps localize brachial plexus injury relative to the posterior cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thoracodorsal_nerves",
+                "locator": "Blood Supply and Lymphatics & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc10870804_axillary_lymphadenectomy",
+                "locator": "Results, Thoracodorsal nerve & Discussion"
+              },
+              {
+                "sourceId": "statpearls_brachial_plexus_injuries",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Arises from the axillary nerve rather than the posterior cord in 17% to 22.9% of limbs in cadaveric series, supplies teres major in roughly 13% of people, and commonly innervates an aberrant Langer axillary arch muscle when present (about 40% of cases).",
+            "sources": [
+              {
+                "sourceId": "pmc_posterior_cord_2013",
+                "locator": "3. Results & 4. Discussion"
+              },
+              {
+                "sourceId": "pmc_brachial_plexus_variations_2023",
+                "locator": "Abstract & 4. Discussion"
+              },
+              {
+                "sourceId": "statpearls_thoracodorsal_nerves",
+                "locator": "Muscles, Physiologic Variants & Other Issues"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
+        "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
-      }
+      },
+      "aliases": [
+        {
+          "value": "Middle subscapular nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_thoracodorsal_nerves",
+              "locator": "Introduction"
+            },
+            {
+              "sourceId": "statpearls_brachial_plexus_head_neck",
+              "locator": "Nerves"
+            }
+          ]
+        },
+        {
+          "value": "Long subscapular nerve",
+          "sources": [
+            {
+              "sourceId": "statpearls_thoracodorsal_nerves",
+              "locator": "Introduction"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "thoracodorsal_vein",
@@ -37008,6 +38921,36 @@
               {
                 "sourceId": "pmc_upper_limb_entrapment_2022",
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              }
+            ]
+          },
+          {
+            "value": "Distal ulnar nerve injury at the wrist causes an ulnar claw hand (hyperextension of the 4th and 5th MCP joints with flexion of their IP joints) from unopposed extrinsic pull; clawing is paradoxically less severe with a high elbow lesion because concomitant paralysis of the ulnar half of flexor digitorum profundus weakens ring and little finger DIP flexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_intrinsic_hand_deformity",
+                "locator": "Pathophysiology, Ulnar nerve-mediated"
+              },
+              {
+                "sourceId": "statpearls_hand_bones",
+                "locator": "Clinical Significance, Ulnar Claw Hand"
+              }
+            ]
+          },
+          {
+            "value": "Weakness of the ulnar-innervated adductor pollicis produces a positive Froment sign: when asked to pinch a sheet of paper tightly between the thumb and index finger, the patient compensates by flexing the thumb interphalangeal joint with the median-innervated flexor pollicis longus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ulnar_nerve_entrapment",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Clinical Significance, Testing for the Adductor Pollicis"
+              },
+              {
+                "sourceId": "statpearls_intrinsic_hand_deformity",
+                "locator": "Pathophysiology, Ulnar nerve-mediated"
               }
             ]
           }

@@ -5,8 +5,8 @@
  * - The correct set for a question is every structure the graph links to the subject for that
  *   question type; exactly one member of it is offered as an option.
  * - Distractors exclude: the subject, anything with any direct edge to the subject, every member of
- *   the correct set, and the continuity ancestors/descendants (branches_from / continues_as) of the
- *   correct set. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
+ *   the correct set, and everything before or after it on the same path (branches_from / continues_as).
+ *   For arteries, sister branches are excluded too, because their origins vary. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
  *   posterior interosseous nerve (a radial-nerve continuation) supplies.
  * - Edges whose note qualifies the fact (partial, variable, indirect…) are never used as the answer.
  * - A muscle with no innervation in the data is never a wrong answer to "which muscle does N
@@ -149,6 +149,46 @@ function sideOf(index: AtlasIndex, id: Id): string | undefined {
   return index.structuresById.get(id)?.side;
 }
 
+/**
+ * Muscles that a second nerve supplies in some people. That nerve and the muscle are never offered as
+ * wrong answers for each other.
+ */
+export const VARIABLE_INNERVATION: Readonly<Record<Id, readonly Id[]>> = {
+  brachialis: ['radial_nerve'],
+  extensor_digitorum_brevis: ['superficial_fibular_nerve'],
+  fibularis_longus: ['deep_fibular_nerve', 'muscular_branches_of_deep_fibular_nerve'],
+  flexor_hallucis_brevis: ['lateral_plantar_nerve'],
+  pectoralis_minor: ['lateral_pectoral_nerve'],
+  teres_major: ['thoracodorsal_nerve', 'axillary_nerve'],
+  triceps_brachii: ['axillary_nerve'],
+};
+
+/**
+ * The nerves `ids` come from, back to the plexus roots, and everything they give rise to. Sister branches
+ * are left out: the plexus joins every nerve of the arm, but the axillary nerve is a fair wrong answer
+ * for a muscle of the radial nerve.
+ */
+function nerveLineage(adj: Adjacency, ids: readonly Id[]): Set<Id> {
+  const out = new Set<Id>(ids);
+  for (const up of [true, false]) {
+    const seen = new Set<Id>(ids);
+    const queue = [...ids];
+    while (queue.length > 0) {
+      const id = queue.shift() as Id;
+      for (const rel of adj.byNode.get(id) ?? []) {
+        if (!CONTINUITY.includes(rel.type)) continue;
+        const [child, parent] = rel.type === 'branches_from' ? [rel.from, rel.to] : [rel.to, rel.from];
+        const next = up ? parent : child;
+        if ((up ? child : parent) !== id || seen.has(next)) continue;
+        seen.add(next);
+        out.add(next);
+        queue.push(next);
+      }
+    }
+  }
+  return out;
+}
+
 /** All structures reachable from `ids` through continuity edges in either direction. */
 function continuityClosure(adj: Adjacency, ids: readonly Id[]): Set<Id> {
   const seen = new Set<Id>(ids);
@@ -234,12 +274,12 @@ function buildFromTemplate(
   const answerEdge = shuffle(answerEdges, rng)[0] as Relationship;
   const answerId = answerOf(answerEdge);
 
-  const excluded = continuityClosure(adj, [...correct]);
+  const excluded = template.answerKind === 'nerve' ? nerveLineage(adj, [...correct]) : continuityClosure(adj, [...correct]);
   excluded.add(subjectId);
   for (const id of directNeighbors(adj, subjectId)) excluded.add(id);
   // For "which muscle does N innervate", muscles innervated by N's ancestors/descendants are also excluded.
   if (template.kind === 'innervates') {
-    for (const nerve of continuityClosure(adj, [subjectId])) {
+    for (const nerve of nerveLineage(adj, [subjectId])) {
       for (const rel of adj.byNode.get(nerve) ?? []) if (rel.type === 'innervates' && rel.from === nerve) excluded.add(rel.to);
     }
     const known = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.to));
@@ -248,6 +288,13 @@ function buildFromTemplate(
   if (template.kind === 'origin' || template.kind === 'insertion') {
     const unsafe = UNSAFE_ATTACHMENTS[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
     for (const s of index.structures) if (unsafe.includes(s.conceptId)) excluded.add(s.id);
+  }
+  if (template.kind === 'innervated_by' || template.kind === 'innervates') {
+    const subject = index.structuresById.get(subjectId)?.conceptId ?? '';
+    for (const s of index.structures) {
+      const [muscle, nerve] = template.kind === 'innervated_by' ? [subject, s.conceptId] : [s.conceptId, subject];
+      if (VARIABLE_INNERVATION[muscle]?.includes(nerve)) excluded.add(s.id);
+    }
   }
   if (template.kind === 'drains_into') {
     for (const id of downstreamVeins(adj, subjectId)) excluded.add(id);

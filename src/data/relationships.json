@@ -5099,6 +5099,132 @@
       }
     },
     {
+      "id": "branches_from_anterior_division_of_inferior_trunk_of_brachial_plexus_left_to_inferior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "to": "inferior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_anterior_division_of_inferior_trunk_of_brachial_plexus_right_to_inferior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "to": "inferior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_anterior_division_of_middle_trunk_of_brachial_plexus_left_to_middle_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "anterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "to": "middle_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_anterior_division_of_middle_trunk_of_brachial_plexus_right_to_middle_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "anterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "to": "middle_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_anterior_division_of_superior_trunk_of_brachial_plexus_left_to_superior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "anterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "to": "superior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_anterior_division_of_superior_trunk_of_brachial_plexus_right_to_superior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "anterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "to": "superior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_anterior_interosseous_artery_left_to_common_interosseous_artery_left",
       "type": "branches_from",
       "from": "anterior_interosseous_artery_left",
@@ -6181,6 +6307,50 @@
       }
     },
     {
+      "id": "branches_from_dorsal_scapular_nerve_left_to_roots_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "dorsal_scapular_nerve_left",
+      "to": "roots_of_brachial_plexus_left",
+      "note": "C5 root",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_dorsal_scapular_nerve_right_to_roots_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "dorsal_scapular_nerve_right",
+      "to": "roots_of_brachial_plexus_right",
+      "note": "C5 root",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_external_iliac_artery_left_to_common_iliac_artery_left",
       "type": "branches_from",
       "from": "external_iliac_artery_left",
@@ -6427,6 +6597,94 @@
       }
     },
     {
+      "id": "branches_from_inferior_subscapular_nerve_left_to_posterior_cord_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "inferior_subscapular_nerve_left",
+      "to": "posterior_cord_of_brachial_plexus_left",
+      "note": "C5–C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_inferior_subscapular_nerve_right_to_posterior_cord_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "inferior_subscapular_nerve_right",
+      "to": "posterior_cord_of_brachial_plexus_right",
+      "note": "C5–C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_inferior_trunk_of_brachial_plexus_left_to_roots_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "inferior_trunk_of_brachial_plexus_left",
+      "to": "roots_of_brachial_plexus_left",
+      "note": "Union of C8 and T1 ventral rami",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_upper_limb",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_inferior_trunk_of_brachial_plexus_right_to_roots_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "inferior_trunk_of_brachial_plexus_right",
+      "to": "roots_of_brachial_plexus_right",
+      "note": "Union of C8 and T1 ventral rami",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_upper_limb",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_infrapatellar_branch_of_saphenous_nerve_left_to_saphenous_nerve_left",
       "type": "branches_from",
       "from": "infrapatellar_branch_of_saphenous_nerve_left",
@@ -6613,6 +6871,134 @@
       }
     },
     {
+      "id": "branches_from_lateral_cord_of_brachial_plexus_left_to_anterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "lateral_cord_of_brachial_plexus_left",
+      "to": "anterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_lateral_cord_of_brachial_plexus_left_to_anterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "lateral_cord_of_brachial_plexus_left",
+      "to": "anterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_lateral_cord_of_brachial_plexus_right_to_anterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "lateral_cord_of_brachial_plexus_right",
+      "to": "anterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_lateral_cord_of_brachial_plexus_right_to_anterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "lateral_cord_of_brachial_plexus_right",
+      "to": "anterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_lateral_pectoral_nerve_left_to_lateral_cord_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "lateral_pectoral_nerve_left",
+      "to": "lateral_cord_of_brachial_plexus_left",
+      "note": "C5–C7 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_nerves",
+          "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_lateral_pectoral_nerve_right_to_lateral_cord_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "lateral_pectoral_nerve_right",
+      "to": "lateral_cord_of_brachial_plexus_right",
+      "note": "C5–C7 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_nerves",
+          "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_lateral_plantar_artery_left_to_posterior_tibial_artery_left",
       "type": "branches_from",
       "from": "lateral_plantar_artery_left",
@@ -6748,6 +7134,50 @@
         {
           "sourceId": "statpearls_foot_arteries",
           "locator": "Structure and Function — Vasculature of the Dorsal Foot"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_long_thoracic_nerve_left_to_roots_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "long_thoracic_nerve_left",
+      "to": "roots_of_brachial_plexus_left",
+      "note": "C5, C6, and C7 roots",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_long_thoracic_nerve",
+          "locator": "Physiologic Variants"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_long_thoracic_nerve_right_to_roots_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "long_thoracic_nerve_right",
+      "to": "roots_of_brachial_plexus_right",
+      "note": "C5, C6, and C7 roots",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_long_thoracic_nerve",
+          "locator": "Physiologic Variants"
         }
       ],
       "verification": {
@@ -6909,6 +7339,48 @@
       }
     },
     {
+      "id": "branches_from_medial_cord_of_brachial_plexus_left_to_anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "medial_cord_of_brachial_plexus_left",
+      "to": "anterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_medial_cord_of_brachial_plexus_right_to_anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "medial_cord_of_brachial_plexus_right",
+      "to": "anterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_medial_dorsal_cutaneous_nerve_of_foot_left_to_superficial_fibular_nerve_left",
       "type": "branches_from",
       "from": "medial_dorsal_cutaneous_nerve_of_foot_left",
@@ -6956,6 +7428,50 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_pectoral_nerve_left_to_medial_cord_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "medial_pectoral_nerve_left",
+      "to": "medial_cord_of_brachial_plexus_left",
+      "note": "C8–T1 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_medial_pectoral_nerves",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_medial_pectoral_nerve_right_to_medial_cord_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "medial_pectoral_nerve_right",
+      "to": "medial_cord_of_brachial_plexus_right",
+      "note": "C8–T1 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_medial_pectoral_nerves",
+          "locator": "Introduction"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -7256,6 +7772,94 @@
         {
           "sourceId": "statpearls_popliteal_region",
           "locator": "Blood Supply and Lymphatics — Popliteal Artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_middle_trunk_of_brachial_plexus_left_to_roots_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "middle_trunk_of_brachial_plexus_left",
+      "to": "roots_of_brachial_plexus_left",
+      "note": "Continuation of C7 ventral ramus",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_upper_limb",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_middle_trunk_of_brachial_plexus_right_to_roots_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "middle_trunk_of_brachial_plexus_right",
+      "to": "roots_of_brachial_plexus_right",
+      "note": "Continuation of C7 ventral ramus",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_upper_limb",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_muscular_branches_of_axillary_nerve_left_to_axillary_nerve_left",
+      "type": "branches_from",
+      "from": "muscular_branches_of_axillary_nerve_left",
+      "to": "axillary_nerve_left",
+      "note": "Anterior and posterior motor branches",
+      "sources": [
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function & Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc_axillary_nerve_2026",
+          "locator": "Relevant Anatomy"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_muscular_branches_of_axillary_nerve_right_to_axillary_nerve_right",
+      "type": "branches_from",
+      "from": "muscular_branches_of_axillary_nerve_right",
+      "to": "axillary_nerve_right",
+      "note": "Anterior and posterior motor branches",
+      "sources": [
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function & Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc_axillary_nerve_2026",
+          "locator": "Relevant Anatomy"
         }
       ],
       "verification": {
@@ -7650,6 +8254,258 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_posterior_cord_of_brachial_plexus_left_to_posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "posterior_cord_of_brachial_plexus_left",
+      "to": "posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_cord_of_brachial_plexus_left_to_posterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "posterior_cord_of_brachial_plexus_left",
+      "to": "posterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_cord_of_brachial_plexus_left_to_posterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "posterior_cord_of_brachial_plexus_left",
+      "to": "posterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_cord_of_brachial_plexus_right_to_posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "posterior_cord_of_brachial_plexus_right",
+      "to": "posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_cord_of_brachial_plexus_right_to_posterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "posterior_cord_of_brachial_plexus_right",
+      "to": "posterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_cord_of_brachial_plexus_right_to_posterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "posterior_cord_of_brachial_plexus_right",
+      "to": "posterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_division_of_inferior_trunk_of_brachial_plexus_left_to_inferior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "posterior_division_of_inferior_trunk_of_brachial_plexus_left",
+      "to": "inferior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_division_of_inferior_trunk_of_brachial_plexus_right_to_inferior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "posterior_division_of_inferior_trunk_of_brachial_plexus_right",
+      "to": "inferior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_division_of_middle_trunk_of_brachial_plexus_left_to_middle_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "posterior_division_of_middle_trunk_of_brachial_plexus_left",
+      "to": "middle_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_division_of_middle_trunk_of_brachial_plexus_right_to_middle_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "posterior_division_of_middle_trunk_of_brachial_plexus_right",
+      "to": "middle_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_division_of_superior_trunk_of_brachial_plexus_left_to_superior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "posterior_division_of_superior_trunk_of_brachial_plexus_left",
+      "to": "superior_trunk_of_brachial_plexus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_posterior_division_of_superior_trunk_of_brachial_plexus_right_to_superior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "posterior_division_of_superior_trunk_of_brachial_plexus_right",
+      "to": "superior_trunk_of_brachial_plexus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_arm_structure_function",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8165,6 +9021,50 @@
       }
     },
     {
+      "id": "branches_from_subclavian_nerve_left_to_superior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "subclavian_nerve_left",
+      "to": "superior_trunk_of_brachial_plexus_left",
+      "note": "C5 and C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_subclavian_nerve_right_to_superior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "subclavian_nerve_right",
+      "to": "superior_trunk_of_brachial_plexus_right",
+      "note": "C5 and C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_superficial_branch_of_medial_plantar_artery_left_to_medial_plantar_artery_left",
       "type": "branches_from",
       "from": "superficial_branch_of_medial_plantar_artery_left",
@@ -8461,6 +9361,138 @@
       }
     },
     {
+      "id": "branches_from_superior_subscapular_nerve_left_to_posterior_cord_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "superior_subscapular_nerve_left",
+      "to": "posterior_cord_of_brachial_plexus_left",
+      "note": "C5–C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_superior_subscapular_nerve_right_to_posterior_cord_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "superior_subscapular_nerve_right",
+      "to": "posterior_cord_of_brachial_plexus_right",
+      "note": "C5–C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_superior_trunk_of_brachial_plexus_left_to_roots_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "superior_trunk_of_brachial_plexus_left",
+      "to": "roots_of_brachial_plexus_left",
+      "note": "Union of C5 and C6 ventral rami",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_upper_limb",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_superior_trunk_of_brachial_plexus_right_to_roots_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "superior_trunk_of_brachial_plexus_right",
+      "to": "roots_of_brachial_plexus_right",
+      "note": "Union of C5 and C6 ventral rami",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_upper_limb",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_suprascapular_nerve_left_to_superior_trunk_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "suprascapular_nerve_left",
+      "to": "superior_trunk_of_brachial_plexus_left",
+      "note": "C5 and C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_suprascapular_nerve_right_to_superior_trunk_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "suprascapular_nerve_right",
+      "to": "superior_trunk_of_brachial_plexus_right",
+      "note": "C5 and C6 fibers",
+      "sources": [
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "branches_from_sural_communicating_branch_of_common_fibular_nerve_left_to_common_fibular_nerve_left",
       "type": "branches_from",
       "from": "sural_communicating_branch_of_common_fibular_nerve_left",
@@ -8614,6 +9646,50 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_thoracodorsal_nerve_left_to_posterior_cord_of_brachial_plexus_left",
+      "type": "branches_from",
+      "from": "thoracodorsal_nerve_left",
+      "to": "posterior_cord_of_brachial_plexus_left",
+      "note": "C6–C8 fibers (predominantly C7)",
+      "sources": [
+        {
+          "sourceId": "statpearls_thoracodorsal_nerves",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "branches_from_thoracodorsal_nerve_right_to_posterior_cord_of_brachial_plexus_right",
+      "type": "branches_from",
+      "from": "thoracodorsal_nerve_right",
+      "to": "posterior_cord_of_brachial_plexus_right",
+      "note": "C6–C8 fibers (predominantly C7)",
+      "sources": [
+        {
+          "sourceId": "statpearls_thoracodorsal_nerves",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "pmc_posterior_cord_2013",
+          "locator": "1. Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -11326,6 +12402,27 @@
       }
     },
     {
+      "id": "innervates_axillary_nerve_left_to_teres_minor_left",
+      "type": "innervates",
+      "from": "axillary_nerve_left",
+      "to": "teres_minor_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_axillary_nerve_right_to_deltoid_right",
       "type": "innervates",
       "from": "axillary_nerve_right",
@@ -11348,6 +12445,27 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_axillary_nerve_right_to_teres_minor_right",
+      "type": "innervates",
+      "from": "axillary_nerve_right",
+      "to": "teres_minor_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -11847,6 +12965,134 @@
       }
     },
     {
+      "id": "innervates_dorsal_scapular_nerve_left_to_levator_scapulae_left",
+      "type": "innervates",
+      "from": "dorsal_scapular_nerve_left",
+      "to": "levator_scapulae_left",
+      "note": "Shared with cervical spinal nerves C3–C4",
+      "sources": [
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Levator scapulae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_dorsal_scapular_nerve_left_to_rhomboid_major_left",
+      "type": "innervates",
+      "from": "dorsal_scapular_nerve_left",
+      "to": "rhomboid_major_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Rhomboid major"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_dorsal_scapular_nerve_left_to_rhomboid_minor_left",
+      "type": "innervates",
+      "from": "dorsal_scapular_nerve_left",
+      "to": "rhomboid_minor_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Rhomboid minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_dorsal_scapular_nerve_right_to_levator_scapulae_right",
+      "type": "innervates",
+      "from": "dorsal_scapular_nerve_right",
+      "to": "levator_scapulae_right",
+      "note": "Shared with cervical spinal nerves C3–C4",
+      "sources": [
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Levator scapulae"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_dorsal_scapular_nerve_right_to_rhomboid_major_right",
+      "type": "innervates",
+      "from": "dorsal_scapular_nerve_right",
+      "to": "rhomboid_major_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Rhomboid major"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_dorsal_scapular_nerve_right_to_rhomboid_minor_right",
+      "type": "innervates",
+      "from": "dorsal_scapular_nerve_right",
+      "to": "rhomboid_minor_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_dorsal_scapular_nerve",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Rhomboid minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_femoral_nerve_left_to_iliacus_left",
       "type": "innervates",
       "from": "femoral_nerve_left",
@@ -12249,6 +13495,136 @@
       }
     },
     {
+      "id": "innervates_inferior_subscapular_nerve_left_to_subscapularis_left",
+      "type": "innervates",
+      "from": "inferior_subscapular_nerve_left",
+      "to": "subscapularis_left",
+      "note": "Inferior portion of muscle",
+      "sources": [
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        },
+        {
+          "sourceId": "pmc6620204_subscapularis_innervation",
+          "locator": "Full Text"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_inferior_subscapular_nerve_left_to_teres_major_left",
+      "type": "innervates",
+      "from": "inferior_subscapular_nerve_left",
+      "to": "teres_major_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_major",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_inferior_subscapular_nerve_right_to_subscapularis_right",
+      "type": "innervates",
+      "from": "inferior_subscapular_nerve_right",
+      "to": "subscapularis_right",
+      "note": "Inferior portion of muscle",
+      "sources": [
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        },
+        {
+          "sourceId": "pmc6620204_subscapularis_innervation",
+          "locator": "Full Text"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_inferior_subscapular_nerve_right_to_teres_major_right",
+      "type": "innervates",
+      "from": "inferior_subscapular_nerve_right",
+      "to": "teres_major_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_major",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_brachial_plexus_head_neck",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_lateral_pectoral_nerve_left_to_pectoralis_major_left",
+      "type": "innervates",
+      "from": "lateral_pectoral_nerve_left",
+      "to": "pectoralis_major_left",
+      "note": "Clavicular head (communicates via ansa pectoralis)",
+      "sources": [
+        {
+          "sourceId": "statpearls_upper_limb_nerves",
+          "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+        },
+        {
+          "sourceId": "statpearls_thorax_muscles",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_lateral_pectoral_nerve_right_to_pectoralis_major_right",
+      "type": "innervates",
+      "from": "lateral_pectoral_nerve_right",
+      "to": "pectoralis_major_right",
+      "note": "Clavicular head (communicates via ansa pectoralis)",
+      "sources": [
+        {
+          "sourceId": "statpearls_upper_limb_nerves",
+          "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+        },
+        {
+          "sourceId": "statpearls_thorax_muscles",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_lateral_plantar_nerve_left_to_abductor_digiti_minimi_of_foot_left",
       "type": "innervates",
       "from": "lateral_plantar_nerve_left",
@@ -12605,6 +13981,134 @@
       }
     },
     {
+      "id": "innervates_long_thoracic_nerve_left_to_serratus_anterior_left",
+      "type": "innervates",
+      "from": "long_thoracic_nerve_left",
+      "to": "serratus_anterior_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_long_thoracic_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Serratus anterior"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_long_thoracic_nerve_right_to_serratus_anterior_right",
+      "type": "innervates",
+      "from": "long_thoracic_nerve_right",
+      "to": "serratus_anterior_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_long_thoracic_nerve",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Serratus anterior"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_medial_pectoral_nerve_left_to_pectoralis_major_left",
+      "type": "innervates",
+      "from": "medial_pectoral_nerve_left",
+      "to": "pectoralis_major_left",
+      "note": "Sternocostal (lower) head",
+      "sources": [
+        {
+          "sourceId": "statpearls_medial_pectoral_nerves",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_nerves",
+          "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_medial_pectoral_nerve_left_to_pectoralis_minor_left",
+      "type": "innervates",
+      "from": "medial_pectoral_nerve_left",
+      "to": "pectoralis_minor_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_medial_pectoral_nerves",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Pectoralis minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_medial_pectoral_nerve_right_to_pectoralis_major_right",
+      "type": "innervates",
+      "from": "medial_pectoral_nerve_right",
+      "to": "pectoralis_major_right",
+      "note": "Sternocostal (lower) head",
+      "sources": [
+        {
+          "sourceId": "statpearls_medial_pectoral_nerves",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_nerves",
+          "locator": "Nerves, Lesions of the Cords of the Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_medial_pectoral_nerve_right_to_pectoralis_minor_right",
+      "type": "innervates",
+      "from": "medial_pectoral_nerve_right",
+      "to": "pectoralis_minor_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_medial_pectoral_nerves",
+          "locator": "Introduction & Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Pectoralis minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_medial_plantar_nerve_left_to_abductor_hallucis_left",
       "type": "innervates",
       "from": "medial_plantar_nerve_left",
@@ -12849,6 +14353,28 @@
       }
     },
     {
+      "id": "innervates_median_nerve_left_to_lumbrical_muscles_of_hand_left",
+      "type": "innervates",
+      "from": "median_nerve_left",
+      "to": "lumbrical_muscles_of_hand_left",
+      "note": "Lateral two lumbricals (digits 2 and 3)",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_lumbrical_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Lumbricals & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_median_nerve_left_to_palmaris_longus_left",
       "type": "innervates",
       "from": "median_nerve_left",
@@ -12933,6 +14459,28 @@
       }
     },
     {
+      "id": "innervates_median_nerve_right_to_lumbrical_muscles_of_hand_right",
+      "type": "innervates",
+      "from": "median_nerve_right",
+      "to": "lumbrical_muscles_of_hand_right",
+      "note": "Lateral two lumbricals (digits 2 and 3)",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_lumbrical_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Lumbricals & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_median_nerve_right_to_palmaris_longus_right",
       "type": "innervates",
       "from": "median_nerve_right",
@@ -12972,6 +14520,94 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_axillary_nerve_left_to_deltoid_left",
+      "type": "innervates",
+      "from": "muscular_branches_of_axillary_nerve_left",
+      "to": "deltoid_left",
+      "note": "Anterior branch to anterior/middle deltoid; posterior branch to posterior deltoid",
+      "sources": [
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function & Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc13241291_shoulder_surgery_nerves",
+          "locator": "Axillary Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_axillary_nerve_left_to_teres_minor_left",
+      "type": "innervates",
+      "from": "muscular_branches_of_axillary_nerve_left",
+      "to": "teres_minor_left",
+      "note": "Via posterior branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function & Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_axillary_nerve_right_to_deltoid_right",
+      "type": "innervates",
+      "from": "muscular_branches_of_axillary_nerve_right",
+      "to": "deltoid_right",
+      "note": "Anterior branch to anterior/middle deltoid; posterior branch to posterior deltoid",
+      "sources": [
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function & Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "pmc13241291_shoulder_surgery_nerves",
+          "locator": "Axillary Nerve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_muscular_branches_of_axillary_nerve_right_to_teres_minor_right",
+      "type": "innervates",
+      "from": "muscular_branches_of_axillary_nerve_right",
+      "to": "teres_minor_right",
+      "note": "Via posterior branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_axillary_nerve",
+          "locator": "Structure and Function & Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -14277,6 +15913,48 @@
       }
     },
     {
+      "id": "innervates_subclavian_nerve_left_to_subclavius_left",
+      "type": "innervates",
+      "from": "subclavian_nerve_left",
+      "to": "subclavius_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_pectoral_muscles",
+          "locator": "Nerves, Subclavius"
+        },
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_subclavian_nerve_right_to_subclavius_right",
+      "type": "innervates",
+      "from": "subclavian_nerve_right",
+      "to": "subclavius_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_pectoral_muscles",
+          "locator": "Nerves, Subclavius"
+        },
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_superficial_fibular_nerve_left_to_fibularis_brevis_left",
       "type": "innervates",
       "from": "superficial_fibular_nerve_left",
@@ -14592,6 +16270,176 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_superior_subscapular_nerve_left_to_subscapularis_left",
+      "type": "innervates",
+      "from": "superior_subscapular_nerve_left",
+      "to": "subscapularis_left",
+      "note": "Superior portion of muscle",
+      "sources": [
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        },
+        {
+          "sourceId": "pmc6620204_subscapularis_innervation",
+          "locator": "Full Text"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_superior_subscapular_nerve_right_to_subscapularis_right",
+      "type": "innervates",
+      "from": "superior_subscapular_nerve_right",
+      "to": "subscapularis_right",
+      "note": "Superior portion of muscle",
+      "sources": [
+        {
+          "sourceId": "statpearls_cervical_nerves",
+          "locator": "Structure and Function, Brachial Plexus"
+        },
+        {
+          "sourceId": "pmc6620204_subscapularis_innervation",
+          "locator": "Full Text"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_suprascapular_nerve_left_to_infraspinatus_left",
+      "type": "innervates",
+      "from": "suprascapular_nerve_left",
+      "to": "infraspinatus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_suprascapular_nerve_left_to_supraspinatus_left",
+      "type": "innervates",
+      "from": "suprascapular_nerve_left",
+      "to": "supraspinatus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_suprascapular_nerve_right_to_infraspinatus_right",
+      "type": "innervates",
+      "from": "suprascapular_nerve_right",
+      "to": "infraspinatus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_suprascapular_nerve_right_to_supraspinatus_right",
+      "type": "innervates",
+      "from": "suprascapular_nerve_right",
+      "to": "supraspinatus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Structure and Function & Muscles"
+        },
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_thoracodorsal_nerve_left_to_latissimus_dorsi_left",
+      "type": "innervates",
+      "from": "thoracodorsal_nerve_left",
+      "to": "latissimus_dorsi_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_thoracodorsal_nerves",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Latissmus dorsi"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_thoracodorsal_nerve_right_to_latissimus_dorsi_right",
+      "type": "innervates",
+      "from": "thoracodorsal_nerve_right",
+      "to": "latissimus_dorsi_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_thoracodorsal_nerves",
+          "locator": "Introduction & Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Latissmus dorsi"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -15153,6 +17001,28 @@
       }
     },
     {
+      "id": "innervates_ulnar_nerve_left_to_dorsal_interossei_muscles_of_hand_left",
+      "type": "innervates",
+      "from": "ulnar_nerve_left",
+      "to": "dorsal_interossei_muscles_of_hand_left",
+      "note": "All four dorsal interossei (digits 2–4) via deep branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Introduction & Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Interossei & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_ulnar_nerve_left_to_flexor_carpi_ulnaris_left",
       "type": "innervates",
       "from": "ulnar_nerve_left",
@@ -15200,6 +17070,72 @@
       }
     },
     {
+      "id": "innervates_ulnar_nerve_left_to_lumbrical_muscles_of_hand_left",
+      "type": "innervates",
+      "from": "ulnar_nerve_left",
+      "to": "lumbrical_muscles_of_hand_left",
+      "note": "Medial two lumbricals (digits 4 and 5) via deep branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_lumbrical_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Lumbricals & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_ulnar_nerve_left_to_palmar_interossei_left",
+      "type": "innervates",
+      "from": "ulnar_nerve_left",
+      "to": "palmar_interossei_left",
+      "note": "Palmar interossei (digits 2, 4, and 5) via deep branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_interossei_muscles",
+          "locator": "Introduction & Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Interossei & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_ulnar_nerve_right_to_dorsal_interossei_muscles_of_hand_right",
+      "type": "innervates",
+      "from": "ulnar_nerve_right",
+      "to": "dorsal_interossei_muscles_of_hand_right",
+      "note": "All four dorsal interossei (digits 2–4) via deep branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Introduction & Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Interossei & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "innervates_ulnar_nerve_right_to_flexor_carpi_ulnaris_right",
       "type": "innervates",
       "from": "ulnar_nerve_right",
@@ -15244,6 +17180,50 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "innervates_ulnar_nerve_right_to_lumbrical_muscles_of_hand_right",
+      "type": "innervates",
+      "from": "ulnar_nerve_right",
+      "to": "lumbrical_muscles_of_hand_right",
+      "note": "Medial two lumbricals (digits 4 and 5) via deep branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_lumbrical_muscles",
+          "locator": "Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Lumbricals & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "innervates_ulnar_nerve_right_to_palmar_interossei_right",
+      "type": "innervates",
+      "from": "ulnar_nerve_right",
+      "to": "palmar_interossei_right",
+      "note": "Palmar interossei (digits 2, 4, and 5) via deep branch",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_interossei_muscles",
+          "locator": "Introduction & Nerves"
+        },
+        {
+          "sourceId": "statpearls_hand_intrinsic_muscles",
+          "locator": "Structure and Function, Interossei & Nerves"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16182,6 +18162,138 @@
         {
           "sourceId": "pmc_forefoot_ultrasound_2022",
           "locator": "Section 3.4 — Sesamoids and Osseous Components"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_dorsal_interossei_muscles_of_hand_left_to_phalanges_of_index_finger_left",
+      "type": "inserts_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "phalanges_of_index_finger_left",
+      "note": "1st dorsal interosseous, radial base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_dorsal_interossei_muscles_of_hand_left_to_phalanges_of_middle_finger_left",
+      "type": "inserts_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "phalanges_of_middle_finger_left",
+      "note": "2nd (radial) and 3rd (ulnar) dorsal interossei, bases of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_dorsal_interossei_muscles_of_hand_left_to_phalanges_of_ring_finger_left",
+      "type": "inserts_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "phalanges_of_ring_finger_left",
+      "note": "4th dorsal interosseous, ulnar base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_interossei_muscles",
+          "locator": "Structure and Function, Dorsal Interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_dorsal_interossei_muscles_of_hand_right_to_phalanges_of_index_finger_right",
+      "type": "inserts_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "phalanges_of_index_finger_right",
+      "note": "1st dorsal interosseous, radial base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_dorsal_interossei_muscles_of_hand_right_to_phalanges_of_middle_finger_right",
+      "type": "inserts_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "phalanges_of_middle_finger_right",
+      "note": "2nd (radial) and 3rd (ulnar) dorsal interossei, bases of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_dorsal_interossei_muscles_of_hand_right_to_phalanges_of_ring_finger_right",
+      "type": "inserts_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "phalanges_of_ring_finger_right",
+      "note": "4th dorsal interosseous, ulnar base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_interossei_muscles",
+          "locator": "Structure and Function, Dorsal Interossei"
         }
       ],
       "verification": {
@@ -18735,6 +20847,50 @@
       }
     },
     {
+      "id": "inserts_on_infraspinatus_left_to_humerus_left",
+      "type": "inserts_on",
+      "from": "infraspinatus_left",
+      "to": "humerus_left",
+      "note": "Middle facet of greater tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_infraspinatus_right_to_humerus_right",
+      "type": "inserts_on",
+      "from": "infraspinatus_right",
+      "to": "humerus_right",
+      "note": "Middle facet of greater tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_suprascapular_nerve",
+          "locator": "Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "inserts_on_lumbrical_muscles_of_foot_left_to_phalanges_of_fourth_toe_left",
       "type": "inserts_on",
       "from": "lumbrical_muscles_of_foot_left",
@@ -19050,6 +21206,138 @@
         {
           "sourceId": "pmc_intrinsic_foot_muscles_2024",
           "locator": "Section 3.4 — Lateral Plantar Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_palmar_interossei_left_to_phalanges_of_index_finger_left",
+      "type": "inserts_on",
+      "from": "palmar_interossei_left",
+      "to": "phalanges_of_index_finger_left",
+      "note": "Ulnar base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_palmar_interossei_left_to_phalanges_of_little_finger_left",
+      "type": "inserts_on",
+      "from": "palmar_interossei_left",
+      "to": "phalanges_of_little_finger_left",
+      "note": "Radial base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_palmar_interossei_left_to_phalanges_of_ring_finger_left",
+      "type": "inserts_on",
+      "from": "palmar_interossei_left",
+      "to": "phalanges_of_ring_finger_left",
+      "note": "Radial base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_palmar_interossei_right_to_phalanges_of_index_finger_right",
+      "type": "inserts_on",
+      "from": "palmar_interossei_right",
+      "to": "phalanges_of_index_finger_right",
+      "note": "Ulnar base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_palmar_interossei_right_to_phalanges_of_little_finger_right",
+      "type": "inserts_on",
+      "from": "palmar_interossei_right",
+      "to": "phalanges_of_little_finger_right",
+      "note": "Radial base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_palmar_interossei_right_to_phalanges_of_ring_finger_right",
+      "type": "inserts_on",
+      "from": "palmar_interossei_right",
+      "to": "phalanges_of_ring_finger_right",
+      "note": "Radial base of proximal phalanx and extensor hood",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
         }
       ],
       "verification": {
@@ -19835,6 +22123,50 @@
       }
     },
     {
+      "id": "inserts_on_subscapularis_left_to_humerus_left",
+      "type": "inserts_on",
+      "from": "subscapularis_left",
+      "to": "humerus_left",
+      "note": "Lesser tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Subscapularis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_subscapularis_right_to_humerus_right",
+      "type": "inserts_on",
+      "from": "subscapularis_right",
+      "to": "humerus_right",
+      "note": "Lesser tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Subscapularis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "inserts_on_superior_gemellus_left_to_femur_left",
       "type": "inserts_on",
       "from": "superior_gemellus_left",
@@ -19928,6 +22260,138 @@
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inserts_on_supraspinatus_left_to_humerus_left",
+      "type": "inserts_on",
+      "from": "supraspinatus_left",
+      "to": "humerus_left",
+      "note": "Superior facet of greater tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_supraspinatus_right_to_humerus_right",
+      "type": "inserts_on",
+      "from": "supraspinatus_right",
+      "to": "humerus_right",
+      "note": "Superior facet of greater tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_teres_major_left_to_humerus_left",
+      "type": "inserts_on",
+      "from": "teres_major_left",
+      "to": "humerus_left",
+      "note": "Medial lip of intertubercular groove",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_major",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Teres major"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_teres_major_right_to_humerus_right",
+      "type": "inserts_on",
+      "from": "teres_major_right",
+      "to": "humerus_right",
+      "note": "Medial lip of intertubercular groove",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_major",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Teres major"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_teres_minor_left_to_humerus_left",
+      "type": "inserts_on",
+      "from": "teres_minor_left",
+      "to": "humerus_left",
+      "note": "Inferior facet of greater tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Teres minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inserts_on_teres_minor_right_to_humerus_right",
+      "type": "inserts_on",
+      "from": "teres_minor_right",
+      "to": "humerus_right",
+      "note": "Inferior facet of greater tubercle",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Teres minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21850,6 +24314,226 @@
         {
           "sourceId": "gray_1918_foot",
           "locator": "Fourth Layer — Interossei dorsales [42]"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_left_to_fifth_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "fifth_metacarpal_bone_left",
+      "note": "4th dorsal interosseous, adjacent shaft surface",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_left_to_first_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "first_metacarpal_bone_left",
+      "note": "1st dorsal interosseous, adjacent shaft surface",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_left_to_fourth_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "fourth_metacarpal_bone_left",
+      "note": "3rd and 4th dorsal interossei, adjacent shaft surfaces",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_left_to_second_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "second_metacarpal_bone_left",
+      "note": "1st and 2nd dorsal interossei, adjacent shaft surfaces",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_left_to_third_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_left",
+      "to": "third_metacarpal_bone_left",
+      "note": "2nd and 3rd dorsal interossei, adjacent shaft surfaces",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_right_to_fifth_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "fifth_metacarpal_bone_right",
+      "note": "4th dorsal interosseous, adjacent shaft surface",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_right_to_first_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "first_metacarpal_bone_right",
+      "note": "1st dorsal interosseous, adjacent shaft surface",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_right_to_fourth_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "fourth_metacarpal_bone_right",
+      "note": "3rd and 4th dorsal interossei, adjacent shaft surfaces",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_right_to_second_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "second_metacarpal_bone_right",
+      "note": "1st and 2nd dorsal interossei, adjacent shaft surfaces",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_dorsal_interossei_muscles_of_hand_right_to_third_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "dorsal_interossei_muscles_of_hand_right",
+      "to": "third_metacarpal_bone_right",
+      "note": "2nd and 3rd dorsal interossei, adjacent shaft surfaces",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_hand_dorsal_interossei",
+          "locator": "Structure and Function"
         }
       ],
       "verification": {
@@ -23831,6 +26515,50 @@
       }
     },
     {
+      "id": "originates_on_infraspinatus_left_to_scapula_left",
+      "type": "originates_on",
+      "from": "infraspinatus_left",
+      "to": "scapula_left",
+      "note": "Infraspinous fossa of posterior scapula",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_infraspinatus_right_to_scapula_right",
+      "type": "originates_on",
+      "from": "infraspinatus_right",
+      "to": "scapula_right",
+      "note": "Infraspinous fossa of posterior scapula",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "originates_on_obturator_externus_left_to_hip_bone_left",
       "type": "originates_on",
       "from": "obturator_externus_left",
@@ -23926,6 +26654,138 @@
         {
           "sourceId": "statpearls_hip",
           "locator": "Muscles — Short External Rotators"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_palmar_interossei_left_to_fifth_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "palmar_interossei_left",
+      "to": "fifth_metacarpal_bone_left",
+      "note": "Radial/palmar side of 5th metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_palmar_interossei_left_to_fourth_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "palmar_interossei_left",
+      "to": "fourth_metacarpal_bone_left",
+      "note": "Radial/palmar side of 4th metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_palmar_interossei_left_to_second_metacarpal_bone_left",
+      "type": "originates_on",
+      "from": "palmar_interossei_left",
+      "to": "second_metacarpal_bone_left",
+      "note": "Ulnar/palmar side of 2nd metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_palmar_interossei_right_to_fifth_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "palmar_interossei_right",
+      "to": "fifth_metacarpal_bone_right",
+      "note": "Radial/palmar side of 5th metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_palmar_interossei_right_to_fourth_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "palmar_interossei_right",
+      "to": "fourth_metacarpal_bone_right",
+      "note": "Radial/palmar side of 4th metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_palmar_interossei_right_to_second_metacarpal_bone_right",
+      "type": "originates_on",
+      "from": "palmar_interossei_right",
+      "to": "second_metacarpal_bone_right",
+      "note": "Ulnar/palmar side of 2nd metacarpal",
+      "sources": [
+        {
+          "sourceId": "statpearls_hand_bones",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_upper_limb_muscles",
+          "locator": "Muscles, Short Muscles, Palmar interossei"
         }
       ],
       "verification": {
@@ -25127,6 +27987,50 @@
       }
     },
     {
+      "id": "originates_on_subscapularis_left_to_scapula_left",
+      "type": "originates_on",
+      "from": "subscapularis_left",
+      "to": "scapula_left",
+      "note": "Subscapular fossa on anterior surface",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Structure and Function & Muscles, Subscapularis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_subscapularis_right_to_scapula_right",
+      "type": "originates_on",
+      "from": "subscapularis_right",
+      "to": "scapula_right",
+      "note": "Subscapular fossa on anterior surface",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Structure and Function & Muscles, Subscapularis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "originates_on_superior_gemellus_left_to_hip_bone_left",
       "type": "originates_on",
       "from": "superior_gemellus_left",
@@ -25267,6 +28171,50 @@
       }
     },
     {
+      "id": "originates_on_supraspinatus_left_to_scapula_left",
+      "type": "originates_on",
+      "from": "supraspinatus_left",
+      "to": "scapula_left",
+      "note": "Supraspinous fossa of posterior scapula",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Supraspinatus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_supraspinatus_right_to_scapula_right",
+      "type": "originates_on",
+      "from": "supraspinatus_right",
+      "to": "scapula_right",
+      "note": "Supraspinous fossa of posterior scapula",
+      "sources": [
+        {
+          "sourceId": "statpearls_rotator_cuff",
+          "locator": "Muscles"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Supraspinatus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
       "id": "originates_on_tensor_fasciae_latae_left_to_hip_bone_left",
       "type": "originates_on",
       "from": "tensor_fasciae_latae_left",
@@ -25310,6 +28258,94 @@
         {
           "sourceId": "statpearls_hip",
           "locator": "Muscles — Hip Abductors"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_teres_major_left_to_scapula_left",
+      "type": "originates_on",
+      "from": "teres_major_left",
+      "to": "scapula_left",
+      "note": "Posterior surface of inferior angle and lower lateral border",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_major",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_teres_major_right_to_scapula_right",
+      "type": "originates_on",
+      "from": "teres_major_right",
+      "to": "scapula_right",
+      "note": "Posterior surface of inferior angle and lower lateral border",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_major",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapulohumeral_muscles",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_teres_minor_left_to_scapula_left",
+      "type": "originates_on",
+      "from": "teres_minor_left",
+      "to": "scapula_left",
+      "note": "Posterior surface along upper lateral border",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Teres minor"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "originates_on_teres_minor_right_to_scapula_right",
+      "type": "originates_on",
+      "from": "teres_minor_right",
+      "to": "scapula_right",
+      "note": "Posterior surface along upper lateral border",
+      "sources": [
+        {
+          "sourceId": "statpearls_teres_minor",
+          "locator": "Structure and Function, Anatomy"
+        },
+        {
+          "sourceId": "statpearls_scapula",
+          "locator": "Muscles, Teres minor"
         }
       ],
       "verification": {

@@ -13,6 +13,13 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'arm-plexus-facts',
+    date: '2026-12-18',
+    title: 'Brachial plexus, rotator cuff and nerve injuries',
+    text: 'New arm structures with sources, and classic signs such as wrist drop and claw hand. Checked by AI only.',
+    regionId: 'shoulder_right',
+  },
+  {
     id: 'legs-complete',
     date: '2026-12-18',
     title: 'The legs are complete',
