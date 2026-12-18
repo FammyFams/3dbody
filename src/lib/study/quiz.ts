@@ -9,6 +9,8 @@
  *   correct set. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
  *   posterior interosseous nerve (a radial-nerve continuation) supplies.
  * - Edges whose note qualifies the fact (partial, variable, indirect…) are never used as the answer.
+ * - A muscle with no innervation in the data is never a wrong answer to "which muscle does N
+ *   innervate": unlisted means unknown, and N might truly supply it.
  * - Arterial-supply questions are not generated: supply data is known to be incomplete, so an
  *   unlisted artery might truly supply the structure and must not be presented as wrong.
  */
@@ -140,6 +142,24 @@ function sortedIds(ids: Iterable<Id>): Id[] {
   return [...ids].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
 }
 
+/** Top-level regions (e.g. right lower limb) that contain the structure. */
+function rootRegions(index: AtlasIndex, id: Id): readonly Id[] {
+  return index.regions
+    .getRegionsForStructure(id)
+    .filter((regionId) => index.regions.getAncestors(regionId).length === 0);
+}
+
+/**
+ * Picks wrong answers from the same limb as the question: an arm muscle among leg muscles would give
+ * the answer away. `nearIds` are the subject and the answer, since some (e.g. the brachial plexus
+ * cords) are in no region. Returns null when the limb has too few safe ones, so the question is not asked.
+ */
+function pickDistractors(index: AtlasIndex, pool: readonly Id[], nearIds: readonly Id[], rng: () => number): Id[] | null {
+  const roots = new Set(nearIds.flatMap((id) => rootRegions(index, id)));
+  const near = pool.filter((id) => rootRegions(index, id).some((regionId) => roots.has(regionId)));
+  return near.length < OPTION_COUNT - 1 ? null : shuffle(near, rng).slice(0, OPTION_COUNT - 1);
+}
+
 function buildFromTemplate(
   index: AtlasIndex,
   adj: Adjacency,
@@ -168,6 +188,8 @@ function buildFromTemplate(
     for (const nerve of continuityClosure(adj, [subjectId])) {
       for (const rel of adj.byNode.get(nerve) ?? []) if (rel.type === 'innervates' && rel.from === nerve) excluded.add(rel.to);
     }
+    const known = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.to));
+    for (const s of index.structures) if (!known.has(s.id)) excluded.add(s.id);
   }
   const side = sideOf(index, subjectId);
   const pool = sortedIds(
@@ -175,8 +197,8 @@ function buildFromTemplate(
       .filter((s) => s.side === side && !excluded.has(s.id) && kindOf(index, s.id) === template.answerKind)
       .map((s) => s.id),
   );
-  if (pool.length < OPTION_COUNT - 1) return null;
-  const distractors = shuffle(pool, rng).slice(0, OPTION_COUNT - 1);
+  const distractors = pickDistractors(index, pool, [subjectId, answerId], rng);
+  if (!distractors) return null;
   const options = shuffle([answerId, ...distractors], rng).map((id) => ({ structureId: id, label: formatNodeLabel(id, index) }));
   const subjectLabel = formatNodeLabel(subjectId, index);
   const label = getEdgeLabel(answerEdge.type, false);
@@ -272,8 +294,8 @@ export function generateIdentifyQuestion(
   );
   const inCandidates = pool.filter((id) => bound.includes(id));
   const preferred = inCandidates.length >= OPTION_COUNT - 1 ? inCandidates : pool;
-  if (preferred.length < OPTION_COUNT - 1) return null;
-  const distractors = shuffle(preferred, rng).slice(0, OPTION_COUNT - 1);
+  const distractors = pickDistractors(index, preferred, [subjectId], rng);
+  if (!distractors) return null;
   return {
     key: `identify:${subjectId}`,
     kind: 'identify',

@@ -159,4 +159,32 @@ describe('identify questions', () => {
       expect(index.structuresById.get(q!.subjectId)?.geometry).toBe('bound');
     }
   });
+
+  it('never offers a muscle whose nerve is unknown as a wrong answer', () => {
+    const innervated = new Set(index.relationships.filter((r) => r.type === 'innervates').map((r) => r.to));
+    expect(innervated.has('opponens_digiti_minimi_muscle_of_foot_right')).toBe(false);
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['innervates'] })) {
+        for (const o of q.options) expect(innervated.has(o.structureId), `${q.key}: ${o.label}`).toBe(true);
+      }
+    }
+  });
+
+  it('takes wrong answers from the same limb as the question', () => {
+    const limbs = (id: string) =>
+      index.regions.getRegionsForStructure(id).filter((r) => index.regions.getAncestors(r).length === 0);
+    for (const seed of SEEDS) {
+      const questions = [
+        ...generateQuestionPool(index, { subjectIds: allIds, seed }),
+        ...Array.from({ length: 40 }, (_, i) => generateIdentifyQuestion(index, allIds, seed + i)).filter((q) => q !== null),
+      ];
+      for (const q of questions) {
+        const home = [...limbs(q.subjectId), ...limbs(q.answerId)];
+        for (const o of q.options) {
+          if (o.structureId === q.answerId) continue;
+          expect(limbs(o.structureId).some((r) => home.includes(r)), `${q.key}: ${o.label}`).toBe(true);
+        }
+      }
+    }
+  });
 });
