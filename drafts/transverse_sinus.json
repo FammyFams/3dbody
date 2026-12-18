@@ -1,0 +1,44 @@
+{
+  "conceptId": "transverse_sinus",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The transverse sinuses are a pair of large veins situated near the lambdoid suture.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "Blood from the transverse sinuses flows into the sigmoid sinuses.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The transverse sinuses receive blood from the occipital, sagittal, and straight sinuses.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "Blood moves from the transverse sinuses into the sigmoid sinuses before entering the internal jugular vein.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13485500",
+      "title": "Ventriculoperitoneal shunt versus transverse sinus stenting in idiopathic intracranial hypertension: A systematic review and meta-analysis",
+      "author": "Hafiz B, Turkistani A, Alharthi W, Alsindi T, Arif RF, Binmahfoodh M, Aref M",
+      "version": "Brain & spine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485500/",
+      "doi": "10.1016/j.bas.2026.106264",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

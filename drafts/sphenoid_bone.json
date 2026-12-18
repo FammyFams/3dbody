@@ -1,0 +1,50 @@
+{
+  "conceptId": "sphenoid_bone",
+  "kind": "bone",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This bone connects to many other bones of the skull.",
+      "sourceId": "pmc_12384024",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The sphenoid is a central bone that connects to nearly every other bone in the skull.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This bone creates the anterior walls and the floor of the middle cranial fossa.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The hypophyseal fossa within the sella turcica contains the pituitary gland.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The sphenoid contains various openings that allow nerves and blood vessels to pass through.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12384024",
+      "title": "The Developing Human Sphenoid Bone: Linking Embryological Development to Adult Morphology",
+      "author": "Triantafyllou G, Piagkou M",
+      "version": "Biology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12384024/",
+      "doi": "10.3390/biology14081090",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

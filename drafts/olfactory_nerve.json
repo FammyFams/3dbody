@@ -1,0 +1,71 @@
+{
+  "conceptId": "olfactory_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "Nervus terminalis fibers within the olfactory nerve bypass the olfactory bulb to reach various areas of the forebrain.",
+      "sourceId": "pmc_8075028",
+      "locator": "Explanations for contradictory reports on neuron infection and neuro-invasion"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to one side of the nerve often results in only minor deficits because the other side compensates.",
+      "sourceId": "pmc_9651502",
+      "locator": "What to ask? The clinical history"
+    },
+    {
+      "field": "clinical",
+      "value": "Injuries to the nerve can occur as it passes through the cribriform plate or due to trauma to the olfactory bulb.",
+      "sourceId": "pmc_9651502",
+      "locator": "Combined central and peripheral olfactory impairment"
+    },
+    {
+      "field": "sensory",
+      "value": "The olfactory nerve is the primary structure that enables the sense of smell.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "New sensory neurons grow their axons into the central nervous system by following the existing olfactory nerve fibers.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "clinical",
+      "value": "Anosmia can occur when medications like antibiotics destroy the neurons responsible for smell.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "clinical",
+      "value": "Inflammation from allergies or respiratory issues can lead to a temporary loss of smell.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_8075028",
+      "title": "The olfactory nerve is not a likely route to brain infection in COVID-19: a critical review of data from humans and animal models",
+      "author": "Butowt R, Meunier N, Bryche B, von Bartheld CS",
+      "version": "Acta neuropathologica (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075028/",
+      "doi": "10.1007/s00401-021-02314-2",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9651502",
+      "title": "Olfactory nerve: from ugly duckling to swan",
+      "author": "Mermelstein S, Pereira VER, Serrano PL, Pastor RACA, Araujo AQC",
+      "version": "Arquivos de neuro-psiquiatria (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9651502/",
+      "doi": "10.1590/0004-282x-anp-2020-0529",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

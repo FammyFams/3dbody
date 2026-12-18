@@ -1,0 +1,44 @@
+{
+  "conceptId": "adductor_pollicis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The adductor pollicis muscle is used as a metric to identify muscle loss and malnutrition in patients.",
+      "sourceId": "pmc_6047893",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Edema can interfere with the accuracy of measurements taken on the adductor pollicis muscle.",
+      "sourceId": "pmc_6047893",
+      "locator": "Discussion"
+    },
+    {
+      "field": "action",
+      "value": "This muscle pulls the thumb toward the body.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It originates from the capitate bone and the second through fourth metacarpal bases.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6047893",
+      "title": "Use of adductor pollicis muscle thickness in hospitalized or ambulatory patients: a systematic review",
+      "author": "Soares BGFDS, Vicentini AP",
+      "version": "Revista latino-americana de enfermagem (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6047893/",
+      "doi": "10.1590/1518-8345.2045.2960",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

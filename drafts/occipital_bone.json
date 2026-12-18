@@ -1,0 +1,56 @@
+{
+  "conceptId": "occipital_bone",
+  "kind": "bone",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Tumors in this bone typically appear on the left side and may involve the clivus.",
+      "sourceId": "pmc_10338621",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The occipital bone is a single structure that makes up the back of the skull and the rear part of the cranial cavity base.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The foramen magnum is a large opening in this bone that lets the spinal cord leave the skull.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The occipital condyles are oval structures that connect the skull to the first cervical vertebra.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "clinical",
+      "value": "Injuries to the base of the occipital bone can cause basilar fractures that might damage the carotid canal artery.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The occipital bone is located on the back of the skull.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10338621",
+      "title": "Occipital bone and tumor-induced osteomalacia: a rare tumor site for an uncommon paraneoplastic syndrome",
+      "author": "Colangelo L, Sonato C, Cipriani C, Pepe J, Farinacci G, Palmisano B, Occhiuto M, Riminucci M, Corsi A, Minisola S",
+      "version": "Archives of osteoporosis (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10338621/",
+      "doi": "10.1007/s11657-023-01305-y",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "conceptId": "posterior_inferior_cerebellar_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This artery provides circulation to the choroid plexus and the lower portions of the cerebellar hemispheres.",
+      "sourceId": "pmc_7646108",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The PICA originates from the vertebral artery at a distance of about 16 to 17 mm below the junction where the basilar artery forms.",
+      "sourceId": "pmc_7646108",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12296865",
+      "title": "Distal posterior inferior cerebellar artery dissecting aneurysms: a systematic review and meta-analysis",
+      "author": "Ismail M, Kinjo N, Al-Taie RH, Tahhan IS, Loulida H, Spiotta AM",
+      "version": "Acta neurochirurgica (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296865/",
+      "doi": "10.1007/s00701-025-06603-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7646108",
+      "title": "Clinical Importance of the Posterior Inferior Cerebellar Artery: A Review of the Literature",
+      "author": "Miao HL, Zhang DY, Wang T, Jiao XT, Jiao LQ",
+      "version": "International journal of medical sciences (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7646108/",
+      "doi": "10.7150/ijms.49137",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}
