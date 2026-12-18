@@ -1,0 +1,53 @@
+{
+  "conceptId": "serratus_posterior_superior",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The serratus posterior superior is a muscle that can cause pain in the upper arm and shoulder.",
+      "sourceId": "pmc_13584452",
+      "locator": "Background"
+    },
+    {
+      "field": "clinical",
+      "value": "Tenderness located near the superior angle of the scapula often stems from this muscle.",
+      "sourceId": "pmc_13584452",
+      "locator": "Background"
+    },
+    {
+      "field": "summary",
+      "value": "The serratus posterior superior muscle is a structure that can be targeted for blocks to treat cervicoscapular pain.",
+      "sourceId": "pmc_12307858",
+      "locator": "Background"
+    },
+    {
+      "field": "clinical",
+      "value": "Injecting local anesthetic into this muscle may provide relief by functioning as an interfascial block.",
+      "sourceId": "pmc_12307858",
+      "locator": "Background"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13584452",
+      "title": "Clinical efficacy of ultrasound-guided serratus posterior superior intercostal plane block in unilateral cervicothoracic myofascial pain syndrome: a retrospective study",
+      "author": "Tan S, Baydogan Tan BG, Reisli R, Tuncer Uzun S",
+      "version": "BMC anesthesiology (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13584452/",
+      "doi": "10.1186/s12871-026-03956-z",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12307858",
+      "title": "Ultrasound-guided serratus posterior superior muscle block for myofascial pain syndrome in the cervicoscapular region: a report of three cases",
+      "author": "Sawada A, Yamakage M",
+      "version": "JA clinical reports (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12307858/",
+      "doi": "10.1186/s40981-025-00807-7",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

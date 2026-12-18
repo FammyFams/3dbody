@@ -1,0 +1,53 @@
+{
+  "conceptId": "lingual_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The lingual nerve provides sensory input to the anterior tongue, the floor of the mouth, and the mandibular lingual gingiva.",
+      "sourceId": "pmc_12249358",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "sensory",
+      "value": "This nerve also carries parasympathetic fibers from the submandibular ganglion to the glands of the sublingual and anterior lingual regions.",
+      "sourceId": "pmc_12249358",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to the lingual nerve during dental or oral surgeries can negatively impact a patient's quality of life.",
+      "sourceId": "pmc_12249358",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The lingual nerve is a somatosensory nerve that originates from the mandibular branch of the trigeminal nerve.",
+      "sourceId": "pmc_12297093",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12249358",
+      "title": "Challenges in Diagnosing the Course of the Lingual Nerve for Clinical Practice and Research",
+      "author": "Ngeow WC, Tay HW, Sarna K, Cheah CW, Raj M, Acharya SK, Koo ZZ, Wey MC",
+      "version": "Diagnostics (Basel, Switzerland) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12249358/",
+      "doi": "10.3390/diagnostics15131609",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12297093",
+      "title": "Neurosensory outcomes following permanent lingual nerve injury in surgical removal of mandibular third molars: a systematic review and meta-analysis",
+      "author": "Garjan JH, Sheykhian M, Rahbar M, Sharifi A",
+      "version": "The Saudi dental journal (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12297093/",
+      "doi": "10.1007/s44445-025-00033-y",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

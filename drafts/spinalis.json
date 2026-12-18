@@ -1,0 +1,16 @@
+{
+  "conceptId": "spinalis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This group consists of three specific muscles located in the head, cervical, and thoracic regions.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

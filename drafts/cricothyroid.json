@@ -4,6 +4,29 @@
   "status": "draft, not reviewed",
   "model": "gemma4-12b",
   "createdOn": "2026-12-18",
-  "claims": [],
-  "sources": []
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The cricothyroid joint is a structure that contains synovial tissues and a capsule.",
+      "sourceId": "pmc_4819078",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This joint is described as being nearly flat in shape.",
+      "sourceId": "pmc_4819078",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_4819078",
+      "title": "Synovial tissue morphology of the cricoarytenoid joint in the elderly: a histological comparison with the cricothyroid joint",
+      "author": "Katsumura S, Yamamoto M, Kitamura K, Kasahara M, Katori Y, Abe S",
+      "version": "Anatomy & cell biology (2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4819078/",
+      "doi": "10.5115/acb.2016.49.1.61",
+      "accessedOn": "2026-12-18"
+    }
+  ]
 }

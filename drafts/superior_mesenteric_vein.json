@@ -1,0 +1,52 @@
+{
+  "conceptId": "superior_mesenteric_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superior mesenteric vein can develop a blood clot, which may lead to issues with the viability of the small intestine.",
+      "sourceId": "pmc_3015484",
+      "locator": "CASE REPORT"
+    },
+    {
+      "field": "clinical",
+      "value": "Surgeons may need to remove the superior mesenteric vein along with the pancreas to ensure all cancer is cleared.",
+      "sourceId": "pmc_5464812",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "course",
+      "value": "The superior mesenteric vein joins with the splenic vein to form the hepatic portal vein at the L2 level.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The veins of the small intestine flow alongside the arteries to enter this vein.",
+      "sourceId": "openstax_ap_2e_ch23_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_3015484",
+      "title": "Superior mesenteric vein thrombosis following laparoscopic Nissen fundoplication",
+      "author": "Steele SR, Martin MJ, Garafalo T, Ko TM, Place RJ",
+      "version": "JSLS : Journal of the Society of Laparoendoscopic Surgeons (2003)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3015484/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_5464812",
+      "title": "Histopathologic tumor invasion of superior mesenteric vein/ portal vein is a poor prognostic indicator in patients with pancreatic ductal adenocarcinoma: results from a systematic review and meta-analysis",
+      "author": "Song A, Liu F, Wu L, Si X, Zhou Y",
+      "version": "Oncotarget (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5464812/",
+      "doi": "10.18632/oncotarget.15938",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

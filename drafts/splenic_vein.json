@@ -1,0 +1,59 @@
+{
+  "conceptId": "splenic_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The splenic vein is a vessel whose blockage can lead to a condition known as sinistral portal hypertension.",
+      "sourceId": "pmc_8582504",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Occlusion of this vein, often caused by pancreatic issues, results in gastric variceal bleeding while the portal vein remains open.",
+      "sourceId": "pmc_8582504",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The splenic vein connects with the inferior mesenteric vein to form an anastomosis.",
+      "sourceId": "pmc_8582504",
+      "locator": "2. Pathogenesis of SPH"
+    },
+    {
+      "field": "summary",
+      "value": "The splenic vein originates from the spleen, pancreas, stomach, and the inferior mesenteric vein.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The splenic vein joins with the superior mesenteric vein to create the hepatic portal vein at the L2 level.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12192409",
+      "title": "Necessity and Reconstruction Methods of Splenic Vein After Resection of the Portomesenteric Junction During Resections for Pancreatic Cancer",
+      "author": "Alarabiyat M, Chatzizacharias N",
+      "version": "Current oncology (Toronto, Ont.) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12192409/",
+      "doi": "10.3390/curroncol32060316",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8582504",
+      "title": "Sinistral Portal Hypertension after Pancreaticoduodenectomy with Splenic Vein Resection: Pathogenesis and Its Prevention",
+      "author": "Ono Y, Inoue Y, Kato T, Matsueda K, Oba A, Sato T, Ito H, Saiura A, Takahashi Y",
+      "version": "Cancers (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8582504/",
+      "doi": "10.3390/cancers13215334",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

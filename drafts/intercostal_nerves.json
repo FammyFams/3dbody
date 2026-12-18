@@ -1,0 +1,44 @@
+{
+  "conceptId": "intercostal_nerves",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The intercostal nerves are the anterior rami of the thoracic spinal nerves.",
+      "sourceId": "pmc_13198931",
+      "locator": "Introduction"
+    },
+    {
+      "field": "sensory",
+      "value": "The lateral cutaneous branch of the intercostal nerve is traditionally viewed as a nerve that only provides sensation.",
+      "sourceId": "pmc_13198931",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "Research indicates that the lateral cutaneous branch actually provides motor innervation to certain muscles.",
+      "sourceId": "pmc_13198931",
+      "locator": "Conclusions"
+    },
+    {
+      "field": "summary",
+      "value": "Intercostal nerves originate from the thoracic spinal nerves spanning T2 to T11.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13198931",
+      "title": "Anatomical Study of the Lateral Cutaneous Branch of the Intercostal Nerves in the Intramuscular Portion",
+      "author": "Huttin G, Mari R, Challita R, Rieussec C, Caillard G, Rabattu PY, Forli A, Lafosse T, Bouyer M",
+      "version": "Cureus (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198931/",
+      "doi": "10.7759/cureus.107665",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

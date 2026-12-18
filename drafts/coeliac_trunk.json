@@ -1,0 +1,38 @@
+{
+  "conceptId": "coeliac_trunk",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The coeliac trunk is the initial unpaired branch of the abdominal aorta, typically originating at the T12–L1 vertebrae.",
+      "sourceId": "pmc_13739956",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This artery provides blood to various foregut organs, including the stomach, liver, spleen, and parts of the duodenum.",
+      "sourceId": "pmc_13739956",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The vessel typically splits into three main arteries: the left gastric, common hepatic, and splenic.",
+      "sourceId": "pmc_13739956",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13739956",
+      "title": "Anatomical variations of the coeliac trunk: a scoping review of classification systems",
+      "author": "Campbell D, de Gail QL, Spence AD",
+      "version": "Irish journal of medical science (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13739956/",
+      "doi": "10.1007/s11845-026-04490-0",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

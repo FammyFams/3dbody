@@ -1,0 +1,71 @@
+{
+  "conceptId": "pulmonary_trunk",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The pulmonary trunk can develop an aneurysm that may press against the left main coronary artery.",
+      "sourceId": "pmc_11249871",
+      "locator": "Text"
+    },
+    {
+      "field": "summary",
+      "value": "The pulmonary trunk is a vessel that can experience a dissection if there is a gap between a guidewire and a dilator lumen.",
+      "sourceId": "pmc_7018386",
+      "locator": "4. Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The pulmonary trunk is the solitary vessel that leaves the right ventricle.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels toward the heart's upper surface before splitting into the left and right pulmonary arteries.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The pulmonary trunk serves as the source for the arteries that deliver blood to the pulmonary capillaries.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The pulmonary trunk receives deoxygenated blood from the right ventricle to transport it to the lungs.",
+      "sourceId": "openstax_ap_2e_ch19_1",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "These are the only arteries in the body after birth that transport deoxygenated blood.",
+      "sourceId": "openstax_ap_2e_ch19_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11249871",
+      "title": "Eisenmenger syndrome complicated by the presence of an aneurysm of the pulmonary trunk and compression of the left main coronary artery",
+      "author": "Jarocki M, Błaziak M, Florek K, Wietrzyk W, Modrzejewska K, Kuliczkowski W",
+      "version": "Postepy w kardiologii interwencyjnej = Advances in interventional cardiology (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11249871/",
+      "doi": "10.5114/aic.2024.139688",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7018386",
+      "title": "Stage 1 hybrid palliation of hypoplastic left heart syndrome: an initial experience in pulmonary trunk approach, procedural modifications, and complication management",
+      "author": "Akay E, Işık O, Engin AY, Çakır V",
+      "version": "Turkish journal of medical sciences (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7018386/",
+      "doi": "10.3906/sag-1903-143",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

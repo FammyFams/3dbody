@@ -1,0 +1,32 @@
+{
+  "conceptId": "posterior_circumflex_humeral_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This artery usually follows a curved path moving dorsally toward the humeral head.",
+      "sourceId": "pmc_5306316",
+      "locator": "Anatomy, branching pattern and course of PCHA and DBA"
+    },
+    {
+      "field": "clinical",
+      "value": "Aneurysms or thrombi in this artery can cause ischemic digits in overhead athletes due to arterial emboli.",
+      "sourceId": "pmc_5306316",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_5306316",
+      "title": "Ultrasound assessment of the posterior circumflex humeral artery in elite volleyball players: Aneurysm prevalence, anatomy, branching pattern and vessel characteristics",
+      "author": "van de Pol D, Maas M, Terpstra A, Pannekoek-Hekman M, Alaeikhanehshir S, Kuijer PP, Planken RN",
+      "version": "European radiology (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5306316/",
+      "doi": "10.1007/s00330-016-4401-8",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

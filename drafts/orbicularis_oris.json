@@ -1,0 +1,32 @@
+{
+  "conceptId": "orbicularis_oris",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Muscle weakness in the orbicularis oris contributes to difficulties with sucking, oral sealing, and jaw stability.",
+      "sourceId": "pmc_8658604",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The orbicularis oris is a muscle located beneath the lips that controls the movement of substances entering or leaving the oral cavity.",
+      "sourceId": "openstax_ap_2e_ch23_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_8658604",
+      "title": "The Electrical Activity of the Orbicularis Oris Muscle in Children with Down Syndrome-A Preliminary Study",
+      "author": "Szyszka-Sommerfeld L, Sycińska-Dziarnowska M, Woźniak K, Machoy M, Wilczyński S, Turkina A, Spagnuolo G",
+      "version": "Journal of clinical medicine (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8658604/",
+      "doi": "10.3390/jcm10235611",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

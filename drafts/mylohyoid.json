@@ -1,0 +1,65 @@
+{
+  "conceptId": "mylohyoid",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The mylohyoid nerve provides motor innervation to the mylohyoid and anterior digastric muscles.",
+      "sourceId": "pmc_6449580",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Fractures of the lingual mandible frequently occur along the path of the mylohyoid groove.",
+      "sourceId": "pmc_6449580",
+      "locator": "Relationship of Mandibular Fracture to the Mylohyoid Groove"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to the cutaneous branches of this nerve during chin surgery can result in temporary loss of sensation in the lower chin area.",
+      "sourceId": "pmc_7586056",
+      "locator": "Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "Injuring the connections between the mylohyoid nerve and the lingual nerve during third molar extraction can impair sensation in the front two-thirds of the tongue.",
+      "sourceId": "pmc_7586056",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The mylohyoid muscle functions to lift the hyoid bone and assists in pushing the tongue toward the roof of the mouth.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle lifts the hyoid bone to push food toward the pharynx while swallowing.",
+      "sourceId": "openstax_ap_2e_ch11_3_figures",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6449580",
+      "title": "Clinical anatomy of the nerve to the mylohyoid",
+      "author": "Choi P, Iwanaga J, Dupont G, Oskouian RJ, Tubbs RS",
+      "version": "Anatomy & cell biology (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449580/",
+      "doi": "10.5115/acb.2019.52.1.12",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7586056",
+      "title": "Anomalies and Clinical Significance of Mylohyoid Nerve: A Review",
+      "author": "Kini S, Somayaji K, Acharya S, Sampath S",
+      "version": "Clinical, cosmetic and investigational dentistry (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7586056/",
+      "doi": "10.2147/ccide.s269882",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

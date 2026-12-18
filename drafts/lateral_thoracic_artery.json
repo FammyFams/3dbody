@@ -4,6 +4,44 @@
   "status": "draft, not reviewed",
   "model": "gemma4-12b",
   "createdOn": "2026-12-18",
-  "claims": [],
-  "sources": []
+  "claims": [
+    {
+      "field": "course",
+      "value": "The artery travels deep to the pectoralis minor muscle while accompanied by the lateral thoracic vein.",
+      "sourceId": "pmc_11836202",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The lateral thoracic artery can form abnormal connections with the branches of the pulmonary artery.",
+      "sourceId": "pmc_6951026",
+      "locator": "Background"
+    },
+    {
+      "field": "clinical",
+      "value": "High systemic pressure from this artery can cause vessels to rupture and lead to severe coughing up of blood.",
+      "sourceId": "pmc_6951026",
+      "locator": "Discussion and conclusion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11836202",
+      "title": "Rare bilateral anatomical variation of the lateral thoracic artery: duplicated arteries with unique origins and pathways",
+      "author": "Rimmer M, J Peacock W, Shivkumar K, Mori S",
+      "version": "Surgical and radiologic anatomy : SRA (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836202/",
+      "doi": "10.1007/s00276-025-03587-y",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_6951026",
+      "title": "A case of Marfan syndrome with massive haemoptysis from collaterals of the lateral thoracic artery",
+      "author": "Yabuuchi Y, Goto H, Nonaka M, Tachi H, Akiyama T, Arai N, Ishikawa H, Hyodo K, Nemoto K, Miura Y, Hase I, Usui S, Oh-Ishi S, Hayashihara K, Saito T, Chonan T",
+      "version": "BMC pulmonary medicine (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6951026/",
+      "doi": "10.1186/s12890-019-1033-1",
+      "accessedOn": "2026-12-18"
+    }
+  ]
 }

@@ -1,0 +1,38 @@
+{
+  "conceptId": "occipital_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The occipital artery begins at the posterior section of the external carotid artery.",
+      "sourceId": "pmc_10559367",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood to the meninges, muscles, and skin through various branches.",
+      "sourceId": "pmc_10559367",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "clinical",
+      "value": "Understanding this artery's anatomy is vital to prevent severe issues during the embolization of vascular or neoplastic conditions.",
+      "sourceId": "pmc_10559367",
+      "locator": "INTRODUCTION"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10559367",
+      "title": "Occipital artery: Anatomical variations and neurosurgical applications",
+      "author": "Muthana A, Al-Gertani MR, Ahmed FO, Etaiwi AK, Al-Badri SG, Atallah O, Algabri MH, Ismail M, Hoz SS",
+      "version": "Surgical neurology international (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10559367/",
+      "doi": "10.25259/sni_598_2023",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}
