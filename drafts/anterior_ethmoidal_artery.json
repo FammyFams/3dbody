@@ -1,0 +1,65 @@
+{
+  "conceptId": "anterior_ethmoidal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The anterior ethmoidal artery originates from the ophthalmic artery.",
+      "sourceId": "pmc_10971245",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the anterior ethmoidal foramen and canal to reach the anterior cranial fossa.",
+      "sourceId": "pmc_10971245",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "Extracranial branches provide blood to the nasal cavity, septum, frontal sinus, and anterior ethmoidal cells.",
+      "sourceId": "pmc_10971245",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Accidental damage to this artery can happen during surgery when removing the ethmoid lamellae.",
+      "sourceId": "pmc_10971245",
+      "locator": "4. Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The anterior ethmoidal artery provides branches that form a mucosal flap involving the nasal floor and septum.",
+      "sourceId": "pmc_13669966",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This flap is moved using a base or pedicle located at its superior end.",
+      "sourceId": "pmc_13669966",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10971245",
+      "title": "The Complete Anatomy of the Anterior Ethmoidal Artery: A Meta-Analysis with Implications for Sinus and Skull Base Surgery",
+      "author": "Szczepanek E, Toppich J, Ostrowski P, Bonczar M, Nasser A, Dziedzic M, Walocha J, Koziej M",
+      "version": "Journal of clinical medicine (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10971245/",
+      "doi": "10.3390/jcm13061695",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13669966",
+      "title": "Success of Anterior Ethmoidal Artery Flaps for Nasal Septal Perforation Repair: A Systematic Review",
+      "author": "Shah HP, Tsao E, Sayyed A, Dorris CS, Craig JR, Spielman DB",
+      "version": "The Laryngoscope (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13669966/",
+      "doi": "10.1002/lary.70719",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

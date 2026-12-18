@@ -1,0 +1,65 @@
+{
+  "conceptId": "stylohyoid",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The styloid process is a slender bony projection originating from the petrous portion of the temporal bone.",
+      "sourceId": "pmc_11988981",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "Several ligaments and muscles, such as the stylohyoid and styloglossus, attach to this structure to facilitate movement.",
+      "sourceId": "pmc_11988981",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This structure projects forward and downward into the parapharyngeal space from its posterior position near the tympanic plate.",
+      "sourceId": "pmc_11988981",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "An elongated styloid process can lead to Eagle syndrome, while fractures may cause misdiagnosed cervical pain.",
+      "sourceId": "pmc_11988981",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "action",
+      "value": "This muscle helps coordinate the movement of the tongue, pharynx, hyoid bone, and mandible.",
+      "sourceId": "pmc_12649854",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The stylohyoid muscle originates from the retrocondylar ridge rather than the temporal bone.",
+      "sourceId": "pmc_12649854",
+      "locator": "2.4. Associated Muscular, Fasciae and Connective Derivatives"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11988981",
+      "title": "The Anatomy of the Stylohyoid Chain: A Systematic Review with Meta-Analysis",
+      "author": "Triantafyllou G, Paschopoulos I, Duparc F, Tsakotos G, Papadopoulos-Manolarakis P, Piagkou M",
+      "version": "Diagnostics (Basel, Switzerland) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11988981/",
+      "doi": "10.3390/diagnostics15070925",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12649854",
+      "title": "The Stylohyoid Complex: An Update on Its Embryology, Comparative Anatomy and Human Variations",
+      "author": "Piagkou M, Triantafyllou G",
+      "version": "Biology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12649854/",
+      "doi": "10.3390/biology14111500",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

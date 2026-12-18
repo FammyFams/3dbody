@@ -1,0 +1,83 @@
+{
+  "conceptId": "inferior_oblique",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Surgeons may perform procedures on this muscle to treat conditions like dissociated vertical deviations or V pattern strabismus.",
+      "sourceId": "pmc_5525602",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Moving the muscle tendon forward can weaken its action to correct severe overaction.",
+      "sourceId": "pmc_5525602",
+      "locator": "English literature, from 1900 to 2000"
+    },
+    {
+      "field": "clinical",
+      "value": "Relocating the muscle can cause a condition called antielevation syndrome, which limits the ability to move the eye upward.",
+      "sourceId": "pmc_5525602",
+      "locator": "English literature, from 1900 to 2000"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior oblique muscle originates from the maxillary bone's periosteum and attaches to the back of the globe.",
+      "sourceId": "pmc_4502171",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "action",
+      "value": "This muscle primarily functions as an excycloductor, with secondary roles in elevation and abduction.",
+      "sourceId": "pmc_4502171",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "clinical",
+      "value": "A palsy of the fourth cranial nerve can lead to inferior oblique overaction, a frequent cause of vertical strabismus in adults.",
+      "sourceId": "pmc_4502171",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior oblique is an extraocular muscle that starts at the orbital floor and attaches to the eye's inferolateral surface.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle rotates the eye outward when it contracts.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior oblique works to balance the pull of the inferior rectus muscle.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_5525602",
+      "title": "Historical review of inferior oblique muscle surgery",
+      "author": "Sato M",
+      "version": "Taiwan journal of ophthalmology (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5525602/",
+      "doi": "10.4103/tjo.tjo_21_17",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_4502171",
+      "title": "Uses of the Inferior Oblique Muscle in Strabismus Surgery",
+      "author": "Stager D, Dao LM, Felius J",
+      "version": "Middle East African journal of ophthalmology (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4502171/",
+      "doi": "10.4103/0974-9233.159723",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

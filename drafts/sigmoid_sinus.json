@@ -1,0 +1,53 @@
+{
+  "conceptId": "sigmoid_sinus",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The posterior division of the middle meningeal artery provides blood to the dura surrounding the sigmoid sinus.",
+      "sourceId": "pmc_6299407",
+      "locator": "Main meningeal vessel"
+    },
+    {
+      "field": "course",
+      "value": "The superior portion of the sigmoid sinus receives dural supply from the mastoid transosseous branch of the occipital artery.",
+      "sourceId": "pmc_6299407",
+      "locator": "Main meningeal vessel"
+    },
+    {
+      "field": "summary",
+      "value": "The sigmoid sinus is a large vein that carries blood from the transverse sinuses.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the jugular foramen to reach the internal jugular vein.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13509635",
+      "title": "Sigmoid Sinus Wall Reconstruction for Venous Pulsatile Tinnitus: A Critical Review of Surgical Outcomes, Hemodynamic Evidence, and Pressure-Associated Findings",
+      "author": "Mamikoglu B, Ramakrishnan P, Al-Mufti F, Gianoli G",
+      "version": "Audiology research (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13509635/",
+      "doi": "10.3390/audiolres16040106",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_6299407",
+      "title": "Current status of endovascular treatment for dural arteriovenous fistula of the transverse-sigmoid sinus: A literature review",
+      "author": "Xu K, Yang X, Li C, Yu J",
+      "version": "International journal of medical sciences (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6299407/",
+      "doi": "10.7150/ijms.27683",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

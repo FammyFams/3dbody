@@ -1,0 +1,56 @@
+{
+  "conceptId": "hepatic_portal_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The hepatic portal vein serves as the primary vessel for transporting nutrient-dense blood from the intestines, stomach, gallbladder, pancreas, and spleen to the liver.",
+      "sourceId": "pmc_11612438",
+      "locator": "Anatomy and function of the HPV"
+    },
+    {
+      "field": "course",
+      "value": "This vessel is formed by the joining of the superior mesenteric vein and the splenic vein.",
+      "sourceId": "pmc_11612438",
+      "locator": "Anatomy and function of the HPV"
+    },
+    {
+      "field": "summary",
+      "value": "The hepatic portal vein provides about 75% of the total blood supply to the liver.",
+      "sourceId": "pmc_11612438",
+      "locator": "Anatomy and function of the HPV"
+    },
+    {
+      "field": "course",
+      "value": "This vein starts at the L2 level where the splenic and superior mesenteric veins join together.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The portal system functions by moving blood from initial capillaries in the digestive tract to specialized capillaries in the liver.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The hepatic portal vein transports blood containing nutrients from the small intestine to the liver.",
+      "sourceId": "openstax_ap_2e_ch23_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11612438",
+      "title": "A systematic review and meta-analysis: prevalence and clinical implications of anatomical variants of the hepatic portal vein",
+      "author": "Valenzuela-Fuenzalida JJ, Rodríguez-Osorio B, Salgado-Torres C, Nova-Baeza P, Orellana-Donoso M, Bruna-Mejías A, Avila-Sepulveda R, Becerra-Farfán Á, Rodríguez-Luengo M, Sanchis-Gimeno J, Granite G, Gutiérrez-Espinoza H",
+      "version": "Scientific reports (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612438/",
+      "doi": "10.1038/s41598-024-81543-3",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

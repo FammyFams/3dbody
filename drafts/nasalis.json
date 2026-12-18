@@ -1,0 +1,44 @@
+{
+  "conceptId": "nasalis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The nasalis muscle is composed of two distinct sections: the transverse and the alar parts.",
+      "sourceId": "pmc_10714083",
+      "locator": "Anatomy of the nasalis muscle"
+    },
+    {
+      "field": "action",
+      "value": "The transverse portion of the muscle contracts to make the nostrils narrower.",
+      "sourceId": "pmc_10714083",
+      "locator": "Anatomy of the nasalis muscle"
+    },
+    {
+      "field": "action",
+      "value": "The alar portion of the muscle functions to expand the nostrils.",
+      "sourceId": "pmc_10714083",
+      "locator": "Anatomy of the nasalis muscle"
+    },
+    {
+      "field": "clinical",
+      "value": "Paralyzing the nasalis muscle with botulinum toxin can lift a nose tip that has plunged downward.",
+      "sourceId": "pmc_10714083",
+      "locator": "Discussion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10714083",
+      "title": "Botulinum neurotoxin injection for treating plunged nose and post-rhinoplasty: anatomical perspectives of depressor septi nasi, nasalis, leveator labii superioris alaeque nasi muscle",
+      "author": "Yi KH, Lee JH, Kim SO, Hu H, Lee HJ, Choi YJ, Ahn TH, Kim HJ",
+      "version": "Anatomy & cell biology (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714083/",
+      "doi": "10.5115/acb.23.054",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

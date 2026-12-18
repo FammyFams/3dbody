@@ -1,0 +1,53 @@
+{
+  "conceptId": "facial_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The facial artery is the primary vascular structure of the face.",
+      "sourceId": "pmc_12392242",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The artery provides the lateral nasal artery and becomes the angular artery to connect with the dorsal nasal artery.",
+      "sourceId": "pmc_12392242",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Understanding the variations of this artery helps prevent complications during reconstructive surgeries and aesthetic injections.",
+      "sourceId": "pmc_12392242",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The premasseteric branch starts in the submandibular area, moves across the mandible, and follows the masseter muscle's front edge.",
+      "sourceId": "pmc_7574994",
+      "locator": "Left premasseteric branch (dotted arrow) of the facial artery (solid arrow) in a Caucasian"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12392242",
+      "title": "Evaluation of Facial Artery Course Variations, Diameters, and Depth Using Doppler Ultrasonography: A Systematic Review and Meta-Analysis",
+      "author": "Pourani MR, Ebrahimzade M, Goudarzi E, Kassir M, Robati R, Moravvej H, Abdollahimajd F",
+      "version": "Journal of cosmetic dermatology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12392242/",
+      "doi": "10.1111/jocd.70431",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7574994",
+      "title": "The Premasseteric Branch of the Facial Artery: A Review and Translation of Adachi's Work",
+      "author": "Bordes SJ, Zarrintan S, Iwanaga J, Loukas M, Tubbs RS",
+      "version": "Cureus (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7574994/",
+      "doi": "10.7759/cureus.10538",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

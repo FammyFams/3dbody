@@ -1,0 +1,53 @@
+{
+  "conceptId": "anterior_cerebral_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The anterior cerebral artery provides blood to the frontal and parietal lobes, the corpus callosum, and deep structures like the basal ganglia.",
+      "sourceId": "pmc_12730729",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The artery eventually splits into the callosomarginal and pericallosal branches.",
+      "sourceId": "pmc_12730729",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood flow to the frontal lobe of the brain.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood flow to the frontal lobe of the brain.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12730729",
+      "title": "Anatomical Variations and Morphometric Features of the Anterior Cerebral Artery: A Systematic Review and Meta-Analysis of 24,015 Cases",
+      "author": "Bonczar M, Możdżeń K, Murawska A, Toppich J, Ostrowski P, Elsaftawy A, Yevstifeieva A, Koziej M, Grzonkowska M, Orkisz S, Żytkowski A, Wysocki P, Polguj M, Wysiadecki G",
+      "version": "Brain sciences (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12730729/",
+      "doi": "10.3390/brainsci15121277",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12346034",
+      "title": "Morphological Variations of the Anterior Cerebral Artery: A Systematic Review with Meta-Analysis of 85,316 Patients",
+      "author": "Triantafyllou G, Paschopoulos I, Kamoutsis K, Papadopoulos-Manolarakis P, Valenzuela-Fuenzalida JJ, Sanchis-Gimeno J, Bruna-Mejias A, Riveros-Valdés A, Arkoudis NA, Samolis A, Tsakotos G, Piagkou M",
+      "version": "Diagnostics (Basel, Switzerland) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346034/",
+      "doi": "10.3390/diagnostics15151893",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "conceptId": "superior_intercostal_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superior intercostal vein serves as a pathway for blood traveling from the hemiazygos vein to the brachiocephalic vein.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The hemiazygos vein connects to the brachiocephalic vein through the superior intercostal vein.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

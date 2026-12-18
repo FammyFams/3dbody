@@ -1,0 +1,65 @@
+{
+  "conceptId": "testicular_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The testicular artery typically begins from the abdominal aorta at a point below the renal artery.",
+      "sourceId": "pmc_9060165",
+      "locator": "COMMENT"
+    },
+    {
+      "field": "course",
+      "value": "Anatomical variations in the pattern of these arteries occur in over a quarter of cases.",
+      "sourceId": "pmc_9060165",
+      "locator": "COMMENT"
+    },
+    {
+      "field": "course",
+      "value": "These arteries typically emerge from the front side of the abdominal aorta near the second lumbar vertebra.",
+      "sourceId": "pmc_6449590",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The vessel normally travels downward and outward toward the deep inguinal ring while staying next to the testicular vein.",
+      "sourceId": "pmc_6449590",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage or compression of this artery can result in a lack of oxygen to the gonads, potentially causing testicular atrophy.",
+      "sourceId": "pmc_6449590",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This vessel exits the body cavity to become part of the spermatic cord.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9060165",
+      "title": "Editorial Comment: Anatomy of testicular artery: A proposal for a classification with MDCT angiography",
+      "author": "Logsdon NT, Favorito LA",
+      "version": "International braz j urol : official journal of the Brazilian Society of Urology (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9060165/",
+      "doi": "10.1590/s1677-5538.ibju.2022.03.03",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_6449590",
+      "title": "Unique variation of the left testicular artery passing through a vascular hiatus in renal vein",
+      "author": "Padur AA, Kumar N",
+      "version": "Anatomy & cell biology (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449590/",
+      "doi": "10.5115/acb.2019.52.1.105",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

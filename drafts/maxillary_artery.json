@@ -1,0 +1,41 @@
+{
+  "conceptId": "maxillary_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The lateral type of this artery follows a superficial path toward the lateral pterygoid muscle.",
+      "sourceId": "pmc_12190534",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "A pseudoaneurysm of the maxillary artery can lead to complications such as central retinal artery occlusion via emboli.",
+      "sourceId": "pmc_12190534",
+      "locator": "1. Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12190534",
+      "title": "A Comparative Analysis of Radiological Imaging and Surgical Treatments for Maxillary Artery Pseudoaneurysms, Based on a Literature Review and Our Clinical Experience",
+      "author": "Samól K, Michcik A, Wojciechowska B, Polcyn A, Garbacewicz Ł, Drogoszewska B",
+      "version": "Biomedicines (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190534/",
+      "doi": "10.3390/biomedicines13061410",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_10811120",
+      "title": "Fascinating wonderful network: Rete mirabile of the maxillary artery in cats - minireview",
+      "author": "Korim F, Kuricová M, Vdoviaková K, Krešáková L",
+      "version": "Veterinary research communications (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10811120/",
+      "doi": "10.1007/s11259-023-10181-3",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "conceptId": "trigeminal_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "Trigeminal neuralgia is a painful condition involving the trigeminal nerve that causes sudden, severe facial pain.",
+      "sourceId": "pmc_13852026",
+      "locator": "Trigeminal neuralgia"
+    },
+    {
+      "field": "sensory",
+      "value": "The trigeminal nerve's maxillary and mandibular branches are the primary areas affected by this condition.",
+      "sourceId": "pmc_13852026",
+      "locator": "Trigeminal neuralgia"
+    },
+    {
+      "field": "course",
+      "value": "Classical trigeminal neuralgia is often caused by the compression of the nerve root entry zone by neurovascular structures.",
+      "sourceId": "pmc_13852026",
+      "locator": "Trigeminal neuralgia"
+    },
+    {
+      "field": "summary",
+      "value": "The trigeminal nerve manages facial skin sensations and the muscles used for chewing.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11637152",
+      "title": "Therapeutic modalities for iatrogenic late paresthesia in oral tissues innervated by mandibular branch of trigeminal nerve: a systematic review",
+      "author": "Keykha E, Tahmasebi E, Hadilou M",
+      "version": "Maxillofacial plastic and reconstructive surgery (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11637152/",
+      "doi": "10.1186/s40902-024-00438-5",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13852026",
+      "title": "Photobiomodulation therapy for burning mouth syndrome, trigeminal neuralgia, myofascial pain, Bell's palsy, and trigeminal nerve injuries: a critical narrative review",
+      "author": "Sayal L, Hamadah O, Alzahrani A, Ali Muthanna MA, Alnour A, Gera S, Abdo A, Hashem Alamash H, Aqlan T, Al Moaleem MM",
+      "version": "Lasers in medical science (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852026/",
+      "doi": "10.1007/s10103-026-05124-8",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

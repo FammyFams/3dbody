@@ -1,0 +1,38 @@
+{
+  "conceptId": "occipital_sinus",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The occipital sinus is a small dural venous structure located along the internal occipital crest.",
+      "sourceId": "pmc_11755198",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The size of the occipital sinus typically decreases during the second half of pregnancy and continues to shrink with age.",
+      "sourceId": "pmc_11755198",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This vessel carries blood to both the transverse sinuses and the vertebral veins.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11755198",
+      "title": "Dominant Occipital Sinus: A Rare Anatomical Variant With Potentially Catastrophic Consequences if Unrecognized Preoperatively",
+      "author": "Khan A, Moon R, Costa M, Casanova-Martinez D, Teo M",
+      "version": "Cureus (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11755198/",
+      "doi": "10.7759/cureus.76296",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

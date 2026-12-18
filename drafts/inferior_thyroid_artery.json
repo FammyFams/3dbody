@@ -1,0 +1,47 @@
+{
+  "conceptId": "inferior_thyroid_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The inferior thyroid artery provides blood to the lower and side parts of the thyroid gland and nearby muscles.",
+      "sourceId": "pmc_12345916",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This artery usually originates as a branch from the thyrocervical trunk.",
+      "sourceId": "pmc_12345916",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior thyroid artery originates from the thyrocervical trunk to provide blood to the thyroid gland.",
+      "sourceId": "pmc_7524559",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12345916",
+      "title": "A Systematic Review of Anatomical Variations of the Inferior Thyroid Artery: Clinical and Surgical Considerations",
+      "author": "Bruna-Mejias A, Pérez-Farías C, Prieto-Heredia T, Vergara-Vargas F, Martínez-Cid J, Sanchis-Gimeno J, Afandi-Rebolledo S, Valdés-Orrego I, Nova-Baeza P, Suazo-Santibáñez A, Valenzuela-Fuenzalida JJ, Orellana-Donoso M",
+      "version": "Diagnostics (Basel, Switzerland) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345916/",
+      "doi": "10.3390/diagnostics15151858",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7524559",
+      "title": "The Anatomical Relationship of Inferior Thyroid Artery and Recurrent Laryngeal Nerve: A Review of the Literature and Its Clinical Importance",
+      "author": "Noussios G, Chatzis I, Konstantinidis S, Filo E, Spyrou A, Karavasilis G, Katsourakis A",
+      "version": "Journal of clinical medicine research (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7524559/",
+      "doi": "10.14740/jocmr4296",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "conceptId": "genitofemoral_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The genitofemoral nerve is the anatomical structure located closest to the adductor longus tendon footprint.",
+      "sourceId": "pmc_11551379",
+      "locator": "Conclusions"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11551379",
+      "title": "The Genitofemoral Nerve Is the Structure Closest to the Tendon Footprint and Is Most at Risk for Iatrogenic Injury During Proximal Adductor Longus Repair: A Cadaveric Anatomy Study",
+      "author": "Capurro B, Chapman RS, Kaplan DJ, Kazi O, Alvero AB, Holland TC, Rice M, Nho SJ",
+      "version": "Arthroscopy, sports medicine, and rehabilitation (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11551379/",
+      "doi": "10.1016/j.asmr.2024.100970",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12534313",
+      "title": "A multilevel variation of the sensory branches of the lumbar plexus with an accessory genitofemoral nerve",
+      "author": "Stoyanov D, Pavlov SP",
+      "version": "Surgical and radiologic anatomy : SRA (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534313/",
+      "doi": "10.1007/s00276-025-03729-2",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

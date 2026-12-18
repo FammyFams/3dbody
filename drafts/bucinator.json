@@ -1,0 +1,38 @@
+{
+  "conceptId": "bucinator",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The buccinator muscle starts at the pterygomandibular raphe and joins the orbicularis oris muscle.",
+      "sourceId": "pmc_3800381",
+      "locator": "Anatomy"
+    },
+    {
+      "field": "summary",
+      "value": "The muscle is bounded by the maxillary vestibule above and the mandibular vestibule and external oblique ridges below.",
+      "sourceId": "pmc_3800381",
+      "locator": "Anatomy"
+    },
+    {
+      "field": "summary",
+      "value": "The facial nerve provides motor supply while the buccal nerve provides sensory input to the muscle.",
+      "sourceId": "pmc_3800381",
+      "locator": "Anatomy"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_3800381",
+      "title": "Buccinator-based myomucosal flaps in intraoral reconstruction: A review and new classification",
+      "author": "Rahpeyma A, Khajehahmadi S",
+      "version": "National journal of maxillofacial surgery (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3800381/",
+      "doi": "10.4103/0975-5950.117875",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

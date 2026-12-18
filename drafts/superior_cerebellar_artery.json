@@ -1,0 +1,32 @@
+{
+  "conceptId": "superior_cerebellar_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superior cerebellar artery originates from the distal basilar artery and travels in a posterolateral direction.",
+      "sourceId": "pmc_10376954",
+      "locator": "1.1. Background on the Superior Cerebellar Artery"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood to the pons, cerebral peduncle, upper cerebellum, and cerebellar peduncles.",
+      "sourceId": "pmc_10376954",
+      "locator": "1.1. Background on the Superior Cerebellar Artery"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10376954",
+      "title": "The Superior Cerebellar Artery: Variability and Clinical Significance",
+      "author": "Malicki M, Szmyd BM, Bobeff EJ, Karuga FF, Piotrowski MM, Kościołek D, Wanibuchi S, Radek M, Jaskólski DJ",
+      "version": "Biomedicines (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10376954/",
+      "doi": "10.3390/biomedicines11072009",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

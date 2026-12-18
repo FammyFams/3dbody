@@ -1,0 +1,47 @@
+{
+  "conceptId": "orbicularis_oculi",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "The lower portion of the orbicularis oculi is important for the drainage of tears.",
+      "sourceId": "pmc_11021255",
+      "locator": "Electrode placement for orbicularis oculi muscle stimulation"
+    },
+    {
+      "field": "summary",
+      "value": "The orbicularis oculi is the main muscle used for closing the eyelid, blinking, and protecting the cornea.",
+      "sourceId": "pmc_12682644",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Paralysis of this muscle can cause the eyelid to retract or turn outward, potentially leading to corneal damage or perforation.",
+      "sourceId": "pmc_12682644",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11021255",
+      "title": "Future treatment options for facial nerve palsy: a review on electrical stimulation devices for the orbicularis oculi muscle",
+      "author": "Scherrer E, Chaloupka K",
+      "version": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11021255/",
+      "doi": "10.1007/s10072-023-07226-5",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12682644",
+      "title": "Periocular motor neurotization: a systematic review of techniques and outcomes in orbicularis oculi reinnervation",
+      "author": "Abu Osba A, Abdullah M, Oyesode O, Hussain A",
+      "version": "Frontiers in ophthalmology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12682644/",
+      "doi": "10.3389/fopht.2025.1687560",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

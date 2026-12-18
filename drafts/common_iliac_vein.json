@@ -1,0 +1,88 @@
+{
+  "conceptId": "common_iliac_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The common iliac vein is a vessel located within the pelvic region where lymph nodes are situated.",
+      "sourceId": "pmc_13299109",
+      "locator": "I NTERVENTIONS"
+    },
+    {
+      "field": "summary",
+      "value": "Damage to the common iliac vein is a traumatic condition that can lead to high mortality rates.",
+      "sourceId": "pmc_11702443",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Narrowing of the common iliac vein may require anticoagulant therapy to prevent deep vein thrombosis.",
+      "sourceId": "pmc_11702443",
+      "locator": "Conclusions"
+    },
+    {
+      "field": "summary",
+      "value": "The common iliac veins are created when the external iliac and hypogastric veins merge.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "These vessels travel upward at an angle to join together and create the inferior vena cava.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The left common iliac vein is longer and follows a more slanted path than the right one.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The common iliac veins do not contain any valves.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The common iliac vein is created by the merging of the internal and external iliac veins.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "These veins join together at the L5 vertebrae to create the inferior vena cava.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The left common iliac vein receives blood flow from the sacral area.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13299109",
+      "title": "Delayed Hemorrhage Revealing a Common Iliac Vein Injury During Laparoscopic Lymphadenectomy Using a Vessel-sealing System",
+      "author": "Yamauchi K, Sekiyama K, Horie A, Mieda H, Otsuki M, Nakamura S, Kawai E, Iwai N, Kojima M, Kozono Y, Okuda A, Yoshioka Y, Higuchi T",
+      "version": "Gynecology and minimally invasive therapy (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13299109/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_11702443",
+      "title": "Common Iliac Vein Injury Due to a Rectal Impalement Wound Treated Conservatively",
+      "author": "Yoshino Y, Tagami T, Otake K, Inoue J",
+      "version": "The American journal of case reports (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11702443/",
+      "doi": "10.12659/ajcr.945414",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

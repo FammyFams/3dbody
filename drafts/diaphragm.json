@@ -1,0 +1,77 @@
+{
+  "conceptId": "diaphragm",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Patients with certain respiratory conditions are at a higher risk for significant diaphragm impairment following nerve blocks.",
+      "sourceId": "pmc_13111579",
+      "locator": "Identification of Patients at Risk and Ultrasound Evaluation of the Diaphragm"
+    },
+    {
+      "field": "summary",
+      "value": "Mechanical ventilation can cause structural and functional damage to the diaphragm, a condition known as ventilator-induced diaphragm dysfunction.",
+      "sourceId": "pmc_13562137",
+      "locator": "Diaphragm injury"
+    },
+    {
+      "field": "clinical",
+      "value": "The diaphragm can suffer from overassistance myotrauma when excessive ventilator support leads to muscle unloading and rapid atrophy.",
+      "sourceId": "pmc_13562137",
+      "locator": "Diaphragm injury"
+    },
+    {
+      "field": "clinical",
+      "value": "Underassistance myotrauma occurs when high respiratory drive and insufficient ventilator help cause load-induced injury to the diaphragm.",
+      "sourceId": "pmc_13562137",
+      "locator": "Diaphragm injury"
+    },
+    {
+      "field": "clinical",
+      "value": "The diaphragm may experience longitudinal atrophy and impaired length-tension relationships if it is shortened by the application of high PEEP.",
+      "sourceId": "pmc_13562137",
+      "locator": "Diaphragm injury"
+    },
+    {
+      "field": "summary",
+      "value": "The diaphragm is a dome-shaped muscle that divides the abdominal and thoracic cavities.",
+      "sourceId": "openstax_ap_2e_ch11_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle contains three specific openings that allow various structures to pass between the abdomen and thorax.",
+      "sourceId": "openstax_ap_2e_ch11_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior vena cava carries blood from the lower limbs and the pelvic and abdominal areas.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13111579",
+      "title": "Regional anesthesia strategies for proximal humerus fracture surgery: anatomical considerations, diaphragm-sparing techniques, and expert perspectives-a narrative review",
+      "author": "Spasari E, Cirillo D, Sepolvere G, Ranieri G, Santonastaso DP, Terracciano G, de Giovanni R, Malfi P, Cozzolino A, Coviello A",
+      "version": "Langenbeck's archives of surgery (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13111579/",
+      "doi": "10.1007/s00423-026-03980-0",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13562137",
+      "title": "Lung- and diaphragm-protective mechanical ventilation in acute respiratory distress syndrome",
+      "author": "Plens GM, Morris IS, Greendyk R, Castellví-Font A, Jonkman AH, Grieco DL, Alcala GC, Dianti J, Amato MBP, Dres M, Bihari S, Khemani RG, Brochard L, Itagaki T, Goligher EC",
+      "version": "Intensive care medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13562137/",
+      "doi": "10.1007/s00134-026-08535-x",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

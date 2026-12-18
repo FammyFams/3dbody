@@ -1,0 +1,59 @@
+{
+  "conceptId": "medial_pterygoid",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The medial pterygoid is a pair of muscles that function to facilitate chewing.",
+      "sourceId": "pmc_12942214",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle is composed of two distinct parts known as the deep and superficial heads.",
+      "sourceId": "pmc_12942214",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Implants placed within this muscle do not typically cause pain or dysfunction.",
+      "sourceId": "pmc_12942214",
+      "locator": "4. Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The medial pterygoid is a primary muscle responsible for elevating the mandible.",
+      "sourceId": "pmc_13506625",
+      "locator": "Craniofacial landmark and muscle measurements"
+    },
+    {
+      "field": "summary",
+      "value": "The medial pterygoid is a muscle that helps with chewing and moving food inside the mouth.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12942214",
+      "title": "Medial Pterygoid Muscles Penetration by Tubero-Pterygoid Implants: Clinical, Anatomical and Statistical Insights Regarding Temporo-Mandibular Disorders (TMDs)",
+      "author": "Pałka Ł, Gaur V, Fodor C, Gębska M, Jani M, Bieńkowska M, Dalewski B",
+      "version": "Life (Basel, Switzerland) (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12942214/",
+      "doi": "10.3390/life16020350",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13506625",
+      "title": "Craniofacial morphology and its association with masseter and medial pterygoid muscle thickness among adults from a population-based sample",
+      "author": "Spilz A, Schwahn C, Krey KF, Bülow R, Völzke H, Krüger M, Daboul A",
+      "version": "Clinical oral investigations (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13506625/",
+      "doi": "10.1007/s00784-026-07102-4",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

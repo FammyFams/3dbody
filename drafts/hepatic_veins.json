@@ -1,0 +1,74 @@
+{
+  "conceptId": "hepatic_veins",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The hepatic veins are valve-free, thin-walled vessels that carry blood from the liver's central vein to the inferior vena cava.",
+      "sourceId": "pmc_6198311",
+      "locator": "APPLIED ANATOMY: LIVER LOBES, SECTORS AND HEPATIC VEINS"
+    },
+    {
+      "field": "course",
+      "value": "The three primary hepatic veins are intersegmental and divide the liver into four distinct sectors.",
+      "sourceId": "pmc_6198311",
+      "locator": "APPLIED ANATOMY: LIVER LOBES, SECTORS AND HEPATIC VEINS"
+    },
+    {
+      "field": "clinical",
+      "value": "Obstruction of venous drainage from a liver segment can lead to postoperative issues, requiring separate anastomosis to maintain flow.",
+      "sourceId": "pmc_6198311",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The hepatic veins originate within the liver tissue at the ends of the hepatic artery and portal vein.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The upper group of these veins typically contains three large vessels that empty into the inferior vena cava.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "These veins lack valves and are positioned in direct contact with the liver's tissue.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "Blood from these veins flows directly into the right atrium instead of entering the superior vena cava.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The liver receives blood from both the hepatic artery and the portal vein.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "Blood leaves the liver through three specific veins to enter the inferior vena cava.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6198311",
+      "title": "Linear endoscopic ultrasound evaluation of hepatic veins",
+      "author": "Sharma M, Somani P, Rameshbabu CS",
+      "version": "World journal of gastrointestinal endoscopy (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198311/",
+      "doi": "10.4253/wjge.v10.i10.283",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

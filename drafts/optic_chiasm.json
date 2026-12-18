@@ -1,0 +1,59 @@
+{
+  "conceptId": "optic_chiasm",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Tumors of the skull base can cause compression of the optic chiasm.",
+      "sourceId": "pmc_13032787",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "clinical",
+      "value": "The primary objective in treating these tumors is to protect and restore vision.",
+      "sourceId": "pmc_13032787",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "summary",
+      "value": "The optic chiasm is an X-shaped anatomical structure created where the optic nerves cross each other.",
+      "sourceId": "pmc_10668906",
+      "locator": "A NATOMICAL S TRUCTURE OF THE O PTIC C HIASM"
+    },
+    {
+      "field": "course",
+      "value": "This structure is positioned in front of the cerebral peduncles.",
+      "sourceId": "pmc_10668906",
+      "locator": "A NATOMICAL S TRUCTURE OF THE O PTIC C HIASM"
+    },
+    {
+      "field": "course",
+      "value": "The optic nerves are situated in front of the chiasm, while the optic tracts are located behind it.",
+      "sourceId": "pmc_10668906",
+      "locator": "A NATOMICAL S TRUCTURE OF THE O PTIC C HIASM"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13032787",
+      "title": "Endoscopic Endonasal Approach Versus Transcranial Microsurgery in the Management of Skull Base Tumors With Optic Chiasm Compression: A Systematic Review and Meta-Analysis",
+      "author": "Jiménez-Sánchez J, Fiallos Baldeón RD, Zamora-Amezcua KN, Buitrago Navarro JF, Miranda De La Paz HD, García AP, Ceja M, Chávez Fuenmayor SA",
+      "version": "Cureus (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13032787/",
+      "doi": "10.7759/cureus.104297",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_10668906",
+      "title": "Ultrasound Assessment of the Fetal Optic Chiasm",
+      "author": "Wang JT, Chang TY",
+      "version": "Journal of medical ultrasound (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10668906/",
+      "doi": "10.4103/jmu.jmu_69_23",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

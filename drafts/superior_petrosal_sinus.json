@@ -1,0 +1,35 @@
+{
+  "conceptId": "superior_petrosal_sinus",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This structure drains into the superior petrosal vein and its associated tributaries.",
+      "sourceId": "pmc_10904989",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10904989",
+      "title": "Dural arteriovenous fistula involving superior petrosal sinus with petrosal venous drainage in association with cerebral venous thrombosis: Literature review and illustrative case",
+      "author": "Iampreechakul P, Wangtanaphat K, Chuntaroj S, Khunvutthidee S, Wattanasen Y, Hangsapruek S, Lertbutsayanukul P, Siriwimonmas S",
+      "version": "World neurosurgery: X (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10904989/",
+      "doi": "10.1016/j.wnsx.2024.100300",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7769095",
+      "title": "Direct drainage of the basal vein of Rosenthal into the superior petrosal sinus: a literature review",
+      "author": "Gutierrez S, Iwanaga J, Dumont AS, Tubbs RS",
+      "version": "Anatomy & cell biology (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769095/",
+      "doi": "10.5115/acb.20.199",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

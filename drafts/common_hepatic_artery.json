@@ -1,0 +1,38 @@
+{
+  "conceptId": "common_hepatic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The common hepatic artery in this patient originated from the superior mesenteric artery.",
+      "sourceId": "pmc_9327273",
+      "locator": "Case presentation"
+    },
+    {
+      "field": "course",
+      "value": "The vessel branches into the right and left hepatic arteries before it reaches the liver.",
+      "sourceId": "pmc_9327273",
+      "locator": "Discussion and conclusions"
+    },
+    {
+      "field": "clinical",
+      "value": "Cutting the common hepatic artery to restore blood flow could stop the blood supply to the pancreatic head.",
+      "sourceId": "pmc_9327273",
+      "locator": "Discussion and conclusions"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9327273",
+      "title": "Situs inversus totalis with local metastasis of gallbladder carcinoma and variation of the common hepatic artery",
+      "author": "Zhang C, Zhang B, Huang H, Hu Q, Jin Y, Yu Q, Wang J, Zhang X, Zhang Y",
+      "version": "BMC gastroenterology (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9327273/",
+      "doi": "10.1186/s12876-022-02377-9",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

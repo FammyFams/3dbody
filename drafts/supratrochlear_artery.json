@@ -1,0 +1,59 @@
+{
+  "conceptId": "supratrochlear_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The supratrochlear artery is a terminal branch of the ophthalmic artery, which stems from the internal carotid system.",
+      "sourceId": "pmc_12534076",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "course",
+      "value": "This vessel starts near the trochlea and moves upward through the frontalis and corrugator muscles.",
+      "sourceId": "pmc_12534076",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "summary",
+      "value": "The artery provides blood to the soft tissues, the glabellar area, and the medial forehead.",
+      "sourceId": "pmc_12534076",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "clinical",
+      "value": "This artery is considered highly susceptible to damage during cosmetic surgeries.",
+      "sourceId": "pmc_12534076",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "course",
+      "value": "After leaving the orbit, this vessel moves upward toward the forehead about 2 cm from the center.",
+      "sourceId": "pmc_7105260",
+      "locator": "Introduction and background"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12534076",
+      "title": "The Supratrochlear Artery: Anatomy, Variations, and Clinical Relevance in Aesthetic Surgery",
+      "author": "Merizaj X, Haxhiu N, Tsakotos G, Chrysikos D, Troupis T",
+      "version": "Cureus (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534076/",
+      "doi": "10.7759/cureus.92563",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7105260",
+      "title": "The Supratrochlear Artery Revisited: An Anatomic Review in Favor of Modern Cosmetic Applications in the Area",
+      "author": "Agorgianitis L, Panagouli E, Tsakotos G, Tsoucalas G, Filippou D",
+      "version": "Cureus (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7105260/",
+      "doi": "10.7759/cureus.7141",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

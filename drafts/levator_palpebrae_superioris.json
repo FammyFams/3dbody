@@ -1,0 +1,50 @@
+{
+  "conceptId": "levator_palpebrae_superioris",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The muscle originates from the lesser wing of the sphenoid bone.",
+      "sourceId": "pmc_8263133",
+      "locator": "THE LPS FROM COLUMBUS TO MODERN TIMES"
+    },
+    {
+      "field": "summary",
+      "value": "The levator palpebrae superioris is a muscle located in the orbit.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle lifts and pulls back the upper eyelid.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The oculomotor nerve provides the innervation for this muscle.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The levator palpebrae superioris is an extraocular muscle that is supplied by the oculomotor nerve.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_8263133",
+      "title": "Milestones in Oculofacial Plastic and Reconstructive Surgery: The Discovery of the Levator Palpebrae Superioris and Its Subsequent History",
+      "author": "Reifler DM",
+      "version": "Ophthalmic plastic and reconstructive surgery (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8263133/",
+      "doi": "10.1097/iop.0000000000001867",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

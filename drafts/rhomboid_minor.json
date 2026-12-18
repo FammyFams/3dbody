@@ -1,0 +1,56 @@
+{
+  "conceptId": "rhomboid_minor",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This muscle is located slightly above and in front of the lower trapezius.",
+      "sourceId": "pmc_8178634",
+      "locator": "Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "The rhomboid minor has a traction vector that is similar to that of the subscapularis.",
+      "sourceId": "pmc_8178634",
+      "locator": "Text"
+    },
+    {
+      "field": "clinical",
+      "value": "Transferring the rhomboid minor tendon to the subscapularis footprint is feasible with a low risk of compressing its neurovascular pedicle.",
+      "sourceId": "pmc_8178634",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The rhomboid minor is a muscle located on the posterior thorax.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The rhomboid minor is a muscle situated on the posterior thorax.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle retracts the scapula toward the midline when it contracts.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_8178634",
+      "title": "Feasibility of lower trapezius and rhomboid minor transfer for irreparable subscapularis tears: an anatomic cadaveric study",
+      "author": "Cartaya M, Canales P, Werthel JD, Hovsepian JM, Valenti P",
+      "version": "JSES international (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8178634/",
+      "doi": "10.1016/j.jseint.2021.01.007",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

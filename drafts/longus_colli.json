@@ -1,0 +1,47 @@
+{
+  "conceptId": "longus_colli",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This muscle is composed of three segments that extend from the C1 anterior arch down to the T1-T3 vertebrae.",
+      "sourceId": "pmc_12881045",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The longus colli muscle is composed of three distinct parts: the vertical, inferior oblique, and superior oblique.",
+      "sourceId": "pmc_9422725",
+      "locator": "Imaging studies"
+    },
+    {
+      "field": "summary",
+      "value": "Calcification typically occurs in the superior oblique portion of this muscle at the C1–C2 vertebrae.",
+      "sourceId": "pmc_9422725",
+      "locator": "Imaging studies"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12881045",
+      "title": "Longus colli calcific tendinitis, an uncommon cause of neck pain. A short series of cases and review of literature",
+      "author": "Combalia A, Zelada-Castro K, Alemany X, Vargas-Reverón C, Muñoz-Mahamud E",
+      "version": "International orthopaedics (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12881045/",
+      "doi": "10.1007/s00264-025-06713-y",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9422725",
+      "title": "Acute longus colli tendinitis and otolaryngology",
+      "author": "Siag K, Mazzawi S, Paker M, Biener R, Ghanayim R, Lumelsky D",
+      "version": "Brazilian journal of otorhinolaryngology (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9422725/",
+      "doi": "10.1016/j.bjorl.2020.10.018",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

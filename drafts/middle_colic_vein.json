@@ -1,0 +1,44 @@
+{
+  "conceptId": "middle_colic_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The middle colic vein typically empties into the superior mesenteric vein while draining the transverse colon.",
+      "sourceId": "pmc_6101511",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "course",
+      "value": "This vessel follows the same anatomical path as the middle colic artery.",
+      "sourceId": "pmc_6101511",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "course",
+      "value": "The vein is located near the lower edge of the pancreas.",
+      "sourceId": "pmc_6101511",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "In some cases, the middle colic vein may drain into the splenic vein instead of its usual destination.",
+      "sourceId": "pmc_6101511",
+      "locator": "CASE REPORT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6101511",
+      "title": "Middle colic vein draining to splenic vein: a rare anatomic variation encountered during a right hemicolectomy",
+      "author": "Chrysikos D, Sgantzos M, Tsiaoussis J, Piperos T, Varlatzidou A, Bonatsos V, Theodoropoulos P, Noussios G, Troupis T, Papapanagiotou I, Mariolis-Sapsakos T",
+      "version": "Journal of surgical case reports (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6101511/",
+      "doi": "10.1093/jscr/rjy220",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

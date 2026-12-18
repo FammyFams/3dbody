@@ -1,0 +1,41 @@
+{
+  "conceptId": "longissimus",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The longissimus dorsi is one of the specific beef muscles that shows improved tenderness when using the pelvic suspension technique.",
+      "sourceId": "pmc_7810402",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This group includes three specific muscles that correspond to the head, cervical, and thoracic areas.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11959807",
+      "title": "One-stage posterior debridement approach combined with autogenous bone grafting and internal fixation for the treatment of adult thoracic or lumbar suppurative spondylitis via the multifidus and longissimus interspaces",
+      "author": "Guo Y, Yang Y, Chen Z, Feng D, Lei F",
+      "version": "Journal of orthopaedic surgery and research (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11959807/",
+      "doi": "10.1186/s13018-025-05735-x",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7810402",
+      "title": "Effect of Carcass Electrical Stimulation and Suspension Methods on Meat Quality Characteristics of Longissimus lumborum of Young Buffalo ( Bubalus bubalis ) Bulls",
+      "author": "Jaspal MH, Ijaz M, Akhtar MJ, Nasir J, Ullah S, Badar IH, Yar MK, Ahmad A",
+      "version": "Food science of animal resources (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7810402/",
+      "doi": "10.5851/kosfa.2020.e70",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

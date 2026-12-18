@@ -1,0 +1,41 @@
+{
+  "conceptId": "retromandibular_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The retromandibular vein is a significant vessel located in the parotid region.",
+      "sourceId": "pmc_12356132",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The retromandibular vein is a vessel whose position relative to the mandibular ramus can be categorized into three lateral types.",
+      "sourceId": "pmc_10895111",
+      "locator": "RMV course categorization and measurement parameters"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12356132",
+      "title": "An Atypical Anatomical Variation in Facial Nerve Position: Temporal Branch Lateral and Main Trunk Medial to the Retromandibular Vein in a Series of Three Cadaveric Cases With Clinical Implications",
+      "author": "Suchomlinov A, Noel G, Moradi A",
+      "version": "Laryngoscope investigative otolaryngology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356132/",
+      "doi": "10.1002/lio2.70233",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_10895111",
+      "title": "Contrast-enhanced computed tomography of retromandibular vein position and course patterns relative to the mandible during sagittal split ramus osteotomy",
+      "author": "Sugahara K, Oiwa K, Matsunaga S, Odaka K, Hirouchi H, Koyachi M, Kasahara N, Tachiki C, Nishii Y, Wolff KD, Katakura A",
+      "version": "Quantitative imaging in medicine and surgery (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895111/",
+      "doi": "10.21037/qims-23-1301",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "conceptId": "trochlear_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The trochlear nerve provides motor innervation to the superior oblique muscle on the opposite side of the body.",
+      "sourceId": "pmc_12691472",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This nerve is unique because it completely crosses over and exits from the dorsal side of the brain.",
+      "sourceId": "pmc_12691472",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to this nerve causes the eye to turn upward and outward, leading to vertical double vision.",
+      "sourceId": "pmc_12691472",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to this nerve can result in double vision and headaches.",
+      "sourceId": "pmc_12482753",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "clinical",
+      "value": "The nerve is easily damaged during surgery because of its long path and small size.",
+      "sourceId": "pmc_12482753",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The trochlear nerve is a cranial nerve that manages specific eye movements.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It functions by governing a distinct extraocular muscle.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The trochlear nerve provides the motor supply to the superior oblique muscle.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12691472",
+      "title": "Trochlear Nerve Palsy: A Systematic Review of Etiologies and Diagnostic Insights",
+      "author": "Alexandrou A, Georgiou N, Botis GG, Vezakis I, Triantafyllou G, Christodoulaki E, Pishiaras H, Samolis A, Christakos N, Kalamatianos T, Lamprianidis I, Kakkos I, Matsopoulos GK, Tsakotos G, Tzortzi O, Piagkou M",
+      "version": "Diagnostics (Basel, Switzerland) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12691472/",
+      "doi": "10.3390/diagnostics15233082",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12482753",
+      "title": "Trochlear nerve palsy associated with intracranial aneurysms: Scoping review",
+      "author": "Muthana A, Alsubaihawi ZA, Alhadeethi BM, Al-Anssari ZI, Al-Ghuraibawi MA, Al-Jumaili AO, Al-Khafaji AO, Alaraji ZA, Salih HA, Sharma M, Hoz SS",
+      "version": "Surgical neurology international (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12482753/",
+      "doi": "10.25259/sni_570_2025",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

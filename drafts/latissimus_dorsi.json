@@ -1,0 +1,89 @@
+{
+  "conceptId": "latissimus_dorsi",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The latissimus dorsi is the largest muscle located in the upper trunk.",
+      "sourceId": "pmc_13523285",
+      "locator": "Origin, course, and insertion"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle originates from the lower thoracic vertebrae, the iliac crest, the ribs, and the scapula.",
+      "sourceId": "pmc_13523285",
+      "locator": "Origin, course, and insertion"
+    },
+    {
+      "field": "summary",
+      "value": "The thoracodorsal nerve and thoracodorsal artery supply the muscle.",
+      "sourceId": "pmc_13523285",
+      "locator": "Anatomical hazards relevant to tendon transfer"
+    },
+    {
+      "field": "clinical",
+      "value": "A rupture of the transferred tendon is the most significant complication and leads to revision surgery.",
+      "sourceId": "pmc_13523285",
+      "locator": "Complications and failure predictors"
+    },
+    {
+      "field": "summary",
+      "value": "The latissimus dorsi is a large muscle that crosses the glenohumeral joint and helps control the movement of the humeral head.",
+      "sourceId": "pmc_13510307",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "action",
+      "value": "This muscle is responsible for moving the humerus through internal rotation, adduction, and extension.",
+      "sourceId": "pmc_13510307",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "The muscle plays a role in changing joint reaction forces and movement patterns in the shoulder during active abduction.",
+      "sourceId": "pmc_13510307",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The latissimus dorsi provides fibrous aponeuroses that strengthen the triceps brachii muscle.",
+      "sourceId": "gray_1918_arm",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The latissimus dorsi is a large, triangular muscle situated on the lower back.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "As an axial muscle, it functions to pull the elbow backward or move the elbows outward.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13523285",
+      "title": "Surgical anatomy, biomechanics and clinical outcomes of latissimus dorsi transfer for irreparable rotator cuff tears: a review",
+      "author": "Hovsepian JM, Cartaya MA, Glaser J, Oehler N, Solovyov I, Abi Mansour C, Avila JC, Vogt S",
+      "version": "Journal of orthopaedic surgery and research (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13523285/",
+      "doi": "10.1186/s13018-026-07200-9",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13510307",
+      "title": "Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review",
+      "author": "Di Fonza D, Di Claudio G, Colantuono G, Persichini L, Cerulo N, Sangregorio B, Buonsenso A, Fiorilli G, Calcagno G, di Cagno A",
+      "version": "Journal of functional morphology and kinesiology (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510307/",
+      "doi": "10.3390/jfmk11030315",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

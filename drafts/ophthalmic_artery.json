@@ -1,0 +1,59 @@
+{
+  "conceptId": "ophthalmic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The ophthalmic artery is the primary vessel providing blood to the orbit and various surrounding structures.",
+      "sourceId": "pmc_12274229",
+      "locator": "Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "Blockage of the central retinal artery, a branch of the ophthalmic artery, can cause a sudden loss of vision.",
+      "sourceId": "pmc_12274229",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The ophthalmic artery contains numerous turns and points where it branches.",
+      "sourceId": "pmc_11878728",
+      "locator": "Risk factors and pathophysiology"
+    },
+    {
+      "field": "clinical",
+      "value": "Aneurysms in this vessel can cause a mass effect on nearby orbital structures.",
+      "sourceId": "pmc_11878728",
+      "locator": "Risk factors and pathophysiology"
+    },
+    {
+      "field": "summary",
+      "value": "The ophthalmic artery is a primary vessel that delivers blood to the eyes.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12274229",
+      "title": "The complete anatomy of the ophthalmic artery: a meta-analysis with clinical implications",
+      "author": "Kwiecińska M, Bonczar M, Plutecki D, Michalczak M, Pająk Z, Canon R, Elsaftawy A, Walocha J, Koziej M, Ostrowski P",
+      "version": "Neurosurgical review (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274229/",
+      "doi": "10.1007/s10143-025-03731-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_11878728",
+      "title": "Intraorbital ophthalmic artery aneurysm: A systematic review",
+      "author": "Al-Shalchy AK, Bani-Saad AA, Badran SA, Bani Saad M, Algabri MH, Ismail M",
+      "version": "Surgical neurology international (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11878728/",
+      "doi": "10.25259/sni_1026_2024",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "conceptId": "depressor_septi_nasi",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The depressor septi nasi is a muscle that connects the movement of the nose and the lips.",
+      "sourceId": "pmc_10714083",
+      "locator": "Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "A well-developed depressor septi nasi muscle can cause the tip of the nose to appear sunken.",
+      "sourceId": "pmc_10714083",
+      "locator": "Introduction"
+    },
+    {
+      "field": "action",
+      "value": "Paralyzing this muscle with botulinum toxin can lift the nose tip and lengthen the philtrum.",
+      "sourceId": "pmc_10714083",
+      "locator": "Discussion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10714083",
+      "title": "Botulinum neurotoxin injection for treating plunged nose and post-rhinoplasty: anatomical perspectives of depressor septi nasi, nasalis, leveator labii superioris alaeque nasi muscle",
+      "author": "Yi KH, Lee JH, Kim SO, Hu H, Lee HJ, Choi YJ, Ahn TH, Kim HJ",
+      "version": "Anatomy & cell biology (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714083/",
+      "doi": "10.5115/acb.23.054",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

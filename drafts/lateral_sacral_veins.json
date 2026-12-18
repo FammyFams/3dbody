@@ -1,0 +1,28 @@
+{
+  "conceptId": "lateral_sacral_veins",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "These veins are located on the front side of the sacrum.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "They travel alongside the lateral sacral arteries and terminate in the hypogastric vein.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The common iliac veins may occasionally receive these veins.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

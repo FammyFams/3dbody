@@ -1,0 +1,16 @@
+{
+  "conceptId": "opponens_pollicis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "action",
+      "value": "This muscle allows the thumb to move across the palm to contact the other fingers.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

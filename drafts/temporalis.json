@@ -1,0 +1,52 @@
+{
+  "conceptId": "temporalis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Surgeries like temporalis myoplasty may result in a more spontaneous smile due to denser muscle innervation.",
+      "sourceId": "pmc_11652740",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The temporalis muscle has a featherlike anatomical structure.",
+      "sourceId": "pmc_3385063",
+      "locator": "Modified hemicoronal approach (V2)"
+    },
+    {
+      "field": "summary",
+      "value": "The temporalis is a muscle that helps move the lower jaw backward.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle works alongside the masseter to perform the action of chewing.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11652740",
+      "title": "Variation and distribution in temporalis muscle innervation: A systematic review and meta-analysis of anatomical studies",
+      "author": "Wong ZY, Ou KQ, Ingels KJAO, van Heerbeek N, Pouwels S",
+      "version": "JPRAS open (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11652740/",
+      "doi": "10.1016/j.jpra.2024.10.018",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_3385063",
+      "title": "A comprehensive approach to long-standing facial paralysis based on lengthening temporalis myoplasty",
+      "author": "Labbè D, Bussu F, Iodice A",
+      "version": "Acta otorhinolaryngologica Italica : organo ufficiale della Societa italiana di otorinolaringologia e chirurgia cervico-facciale (2012)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3385063/",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

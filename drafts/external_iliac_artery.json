@@ -1,0 +1,47 @@
+{
+  "conceptId": "external_iliac_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The external iliac artery can experience chronic total occlusion, which may lead to the reconstitution of the common femoral artery through pelvic collateral circulation.",
+      "sourceId": "pmc_13826896",
+      "locator": "Case Presentation"
+    },
+    {
+      "field": "clinical",
+      "value": "Patients with an external iliac artery occlusion may experience pain even when they are not moving.",
+      "sourceId": "pmc_3529708",
+      "locator": "Material and Methods"
+    },
+    {
+      "field": "course",
+      "value": "It transitions into the femoral artery once it passes through the body wall.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13826896",
+      "title": "Trans-Patch Retrograde Re-Entry During Hybrid Revascularization of an External Iliac Artery Chronic Total Occlusion: A Technical Note and Review of Re-Entry Strategies",
+      "author": "Amatya B, Mukherjee D",
+      "version": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826896/",
+      "doi": "10.1002/ccd.70937",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_3529708",
+      "title": "Assessment of effectiveness of endovascular treatment of common and external iliac artery stenosis/occlusion using self-expanding Jaguar SM stents",
+      "author": "Kordecki K, Lukasiewicz A, Nowicki M, Lewszuk A, Kowalewski R, Panek B, Zawadzki M, Michalak P, Gacko M, Lebkowska U",
+      "version": "Polish journal of radiology (2012)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529708/",
+      "doi": "10.12659/pjr.883625",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

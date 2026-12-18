@@ -1,0 +1,59 @@
+{
+  "conceptId": "lateral_pterygoid",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "action",
+      "value": "The muscle functions to move the mandible at the temporomandibular joint.",
+      "sourceId": "pmc_12566349",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "The muscle's fibers are important for prosthodontists when determining the centric relation of the jaw.",
+      "sourceId": "pmc_11676357",
+      "locator": "3.2. Insertions of the Lateral Pterygoid Muscle"
+    },
+    {
+      "field": "summary",
+      "value": "The lateral pterygoid plates are bony structures that provide an area for muscles involved in mastication to attach.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The lateral pterygoid is a muscle that helps with chewing and moving food inside the mouth.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle functions to close the mouth, move the jaw forward, and shift it side-to-side.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12566349",
+      "title": "Morphological Spectrum of the Lateral Pterygoid Muscle: Radioanatomical Analysis, Systematic Review, and Meta-Analytic Synthesis",
+      "author": "Triantafyllou G, Papadopoulos-Manolarakis P, Arkoudis NA, Velonakis G, Samolis A, Vassiou K, Fiska A, Piagkou M",
+      "version": "Medicina (Kaunas, Lithuania) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12566349/",
+      "doi": "10.3390/medicina61101780",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_11676357",
+      "title": "Debate on the Morphological Variability of the Lateral Pterygoid Muscle-Discrepancies, Speculations and New Original Anatomical Samples",
+      "author": "Rusu MC, Toader C, Tudose RC, Grigoriţă LO",
+      "version": "Medicina (Kaunas, Lithuania) (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11676357/",
+      "doi": "10.3390/medicina60121913",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "conceptId": "inferior_pancreaticoduodenal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The inferior pancreaticoduodenal artery originates from the superior mesenteric artery.",
+      "sourceId": "pmc_3893903",
+      "locator": "Posterior inferior pancreaticoduodenal artery"
+    },
+    {
+      "field": "course",
+      "value": "The posterior inferior pancreaticoduodenal artery serves as a landmark for nerve fibers traveling to the pancreatic head and uncinate process.",
+      "sourceId": "pmc_3893903",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Tumors in the pancreatic head can spread backward along the posterior inferior pancreaticoduodenal artery to encase the superior mesenteric artery.",
+      "sourceId": "pmc_3893903",
+      "locator": "Extrapancreatic neural plexus"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_3893903",
+      "title": "Three-dimensional volume-rendered multidetector CT imaging of the posterior inferior pancreaticoduodenal artery: its anatomy and role in diagnosing extrapancreatic perineural invasion",
+      "author": "Patel BN, Giacomini C, Jeffrey RB, Willmann JK, Olcott E",
+      "version": "Cancer imaging : the official publication of the International Cancer Imaging Society (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3893903/",
+      "doi": "10.1102/1470-7330.2013.0051",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

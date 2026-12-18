@@ -1,0 +1,59 @@
+{
+  "conceptId": "left_colic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The left colic artery is a vessel that can be preserved during radical rectal cancer surgery to improve patient outcomes.",
+      "sourceId": "pmc_12812900",
+      "locator": "Conclusion"
+    },
+    {
+      "field": "clinical",
+      "value": "Keeping the left colic artery intact is linked to improved urinary and bowel function after surgery.",
+      "sourceId": "pmc_12812900",
+      "locator": "Conclusion"
+    },
+    {
+      "field": "clinical",
+      "value": "High ligation of the inferior mesenteric artery may increase the risk of functional issues compared to preserving the left colic artery.",
+      "sourceId": "pmc_12812900",
+      "locator": "Urinary and sexual function"
+    },
+    {
+      "field": "summary",
+      "value": "The left colic artery originates from the inferior mesenteric artery.",
+      "sourceId": "pmc_12863895",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides the primary blood supply for the sigmoid and descending colon.",
+      "sourceId": "pmc_12863895",
+      "locator": "1. Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12812900",
+      "title": "Left colic artery-preserving radical rectal cancer surgery: a literature review",
+      "author": "Yang X, Sun Y, Hu Q",
+      "version": "Frontiers in surgery (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12812900/",
+      "doi": "10.3389/fsurg.2025.1644048",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12863895",
+      "title": "Advantages of skeletonizing the left colic artery in low anterior resection cases related to vascularity with ICG: A systematic review",
+      "author": "Rashid S, Zeeshan M, Rehman A, Adeel M, Parveen A",
+      "version": "Medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863895/",
+      "doi": "10.1097/md.0000000000044491",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "conceptId": "multifidus",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The multifidus muscle serves as a vital stabilizer for the lumbar spine by reacting to posture and movement.",
+      "sourceId": "pmc_12470410",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Impaired function of the multifidus can lead to chronic low back pain through muscle inhibition and a loss of spinal stability.",
+      "sourceId": "pmc_12470410",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "The multifidus muscle may undergo atrophy or dysfunction if it is unintentionally denervated during certain procedures.",
+      "sourceId": "pmc_12470410",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The multifidus muscle is a key component of the paraspinal muscles that is essential for spinal mobility and stability.",
+      "sourceId": "pmc_11685752",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The multifidus is a muscle located in the lumbar area.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle assists in the lateral flexion and extension of the spine.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12470410",
+      "title": "Evidence of Multifidus Changes Post-Lumbar Radiofrequency Ablation: A Narrative Literature Review",
+      "author": "Garcia AJ, Lee DW, Leavitt L, Tieppo Francio V",
+      "version": "Journal of clinical medicine (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12470410/",
+      "doi": "10.3390/jcm14186462",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_11685752",
+      "title": "Structural changes of the multifidus in animal models of intervertebral disk degeneration: a systematic review",
+      "author": "Wang Y, Zhao X, Zhang X, Yang Y, Zhang W, Liu S, Liu Z, Zhang L, Wang K, Wu H",
+      "version": "Frontiers in surgery (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11685752/",
+      "doi": "10.3389/fsurg.2024.1482821",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

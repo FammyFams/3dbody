@@ -1,0 +1,65 @@
+{
+  "conceptId": "superior_epigastric_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superior epigastric artery provides blood to the front part of the abdominal wall and connects with the deep inferior epigastric artery.",
+      "sourceId": "pmc_12551727",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The perforators from this vessel supply skin in a horizontal direction toward the center of the body.",
+      "sourceId": "pmc_12551727",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "clinical",
+      "value": "The superior epigastric artery perforator flap is a reliable reconstructive choice because it is easy to harvest and causes little damage to the donor site.",
+      "sourceId": "pmc_12551727",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The superior epigastric artery is a terminal branch of the internal thoracic artery.",
+      "sourceId": "pmc_13179270",
+      "locator": "The anatomic results"
+    },
+    {
+      "field": "course",
+      "value": "The artery enters the rectus abdominis muscle and joins with the inferior epigastric artery.",
+      "sourceId": "pmc_13179270",
+      "locator": "The anatomic results"
+    },
+    {
+      "field": "summary",
+      "value": "The superior epigastric artery is a vessel located in the chest and abdominal wall, positioned in front of the pleural and peritoneal cavities.",
+      "sourceId": "pmc_13179270",
+      "locator": "Discussion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12551727",
+      "title": "Superior Epigastric Artery Perforator Flap for Chest and Abdominal Reconstruction: Anatomical Study and Clinical Application",
+      "author": "Loper MH, Elkahly M, Maqusi S, Barreiro GC",
+      "version": "Plastic and reconstructive surgery. Global open (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12551727/",
+      "doi": "10.1097/gox.0000000000007089",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13179270",
+      "title": "Investigating the misguided path of the superior epigastric artery: an anatomical study of 40 human donors",
+      "author": "Ahmic E, Swatek P, Bamberg P, Mykoliuk I, Roj A, Busau A, Lindenmann J",
+      "version": "Anatomical science international (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13179270/",
+      "doi": "10.1007/s12565-025-00884-9",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}
