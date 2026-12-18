@@ -1,0 +1,71 @@
+{
+  "conceptId": "glossopharyngeal_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The glossopharyngeal nerve is a mixed nerve that carries motor, sensory, and autonomic fibers.",
+      "sourceId": "pmc_6108977",
+      "locator": "Origin in the brain stem"
+    },
+    {
+      "field": "summary",
+      "value": "The glossopharyngeal nerve consists of motor, sensory, and parasympathetic fibers.",
+      "sourceId": "pmc_9942470",
+      "locator": "Anatomy"
+    },
+    {
+      "field": "sensory",
+      "value": "It transmits information from chemoreceptors and baroreceptors near the carotid artery and aortic arch.",
+      "sourceId": "pmc_9942470",
+      "locator": "Anatomy"
+    },
+    {
+      "field": "summary",
+      "value": "The glossopharyngeal nerve manages salivary secretion, taste perception, and muscles of the upper throat and mouth.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "sensory",
+      "value": "This nerve contains fibers that trigger the process of salivation.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The glossopharyngeal nerve includes fibers that connect to autonomic ganglia.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "Sensory neurons that detect chemicals in saliva are part of the glossopharyngeal nerve.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6108977",
+      "title": "Tracking the glossopharyngeal nerve pathway through anatomical references in cross-sectional imaging techniques: a pictorial review",
+      "author": "García Santos JM, Sánchez Jiménez S, Tovar Pérez M, Moreno Cascales M, Lailhacar Marty J, Fernández-Villacañas Marín MA",
+      "version": "Insights into imaging (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6108977/",
+      "doi": "10.1007/s13244-018-0630-5",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9942470",
+      "title": "GLOSSOPHARYNGEAL NERVE AS A SOURCE OF OROFACIAL PAIN - DIAGNOSTIC AND THERAPEUTIC CHALLENGES",
+      "author": "Šklebar D, Vučemilo L, Šklebar T",
+      "version": "Acta clinica Croatica (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9942470/",
+      "doi": "10.20471/acc.2022.61.s2.11",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "conceptId": "superior_mesenteric_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superior mesenteric artery originates from the front of the aorta.",
+      "sourceId": "pmc_7448888",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "course",
+      "value": "This vessel is positioned behind the pancreas and splenic vein at the L1-L2 level.",
+      "sourceId": "pmc_7448888",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The superior mesenteric artery is a vessel that can compress the duodenum against the aorta.",
+      "sourceId": "pmc_12472377",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "When the artery moves medially due to fat loss, it can cause a blockage of the duodenum.",
+      "sourceId": "pmc_12472377",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood to the pancreas, the small intestine, and most of the large intestine.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It originates about 2.5 cm below the celiac trunk.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7448888",
+      "title": "ANATOMICAL VARIATIONS OF THE SUPERIOR MESENTERIC ARTERY AND ITS CLINICAL AND SURGICAL IMPLICATIONS IN HUMANS",
+      "author": "Silva NGOD, Barbosa ABM, Silva NA, AraÚjo DN, Assis TO",
+      "version": "Arquivos brasileiros de cirurgia digestiva : ABCD = Brazilian archives of digestive surgery (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7448888/",
+      "doi": "10.1590/0102-672020190001e1508",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12472377",
+      "title": "Predictors of Successful Weight Restoration in the Treatment of Superior Mesenteric Artery Syndrome: A Systematic Review",
+      "author": "Gibson D, Plotkin M, Foster M, Mehler PS",
+      "version": "Nutrients (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12472377/",
+      "doi": "10.3390/nu17182998",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "conceptId": "internal_jugular_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The internal jugular vein begins at the jugular foramen and terminates at the brachiocephalic vein.",
+      "sourceId": "pmc_7926529",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The internal jugular vein is part of a vascular sheath that also contains the vagus nerve and carotid arteries.",
+      "sourceId": "pmc_7926529",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Blockage of this vein can lead to dangerous conditions like pulmonary embolism or superior vena cava syndrome.",
+      "sourceId": "pmc_7926529",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The internal jugular vein can be used to sample parathyroid hormone levels to help locate abnormal glands.",
+      "sourceId": "pmc_12816074",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The internal jugular vein serves as a primary drainage route for blood originating in the brain.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The vein travels through the jugular canal and foramen, running alongside the common carotid artery.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The internal jugular vein primarily collects blood from the brain and accepts the superficial facial vein.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels alongside the common carotid artery and moves through the jugular foramen and canal.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7926529",
+      "title": "Internal Jugular Vein Thrombosis: Etiology, Symptomatology, Diagnosis and Current Treatment",
+      "author": "Scerrati A, Menegatti E, Zamboni M, Malagoni AM, Tessari M, Galeotti R, Zamboni P",
+      "version": "Diagnostics (Basel, Switzerland) (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7926529/",
+      "doi": "10.3390/diagnostics11020378",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12816074",
+      "title": "Bilateral internal jugular vein (BIJV) sampling during surgery for primary hyperparathyroidism (PHPT) - scoping review of evidence and search for an optimal definition for lateralisation",
+      "author": "Prakash V, Kamalakkannan N, Balasubramanian SP",
+      "version": "Langenbeck's archives of surgery (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12816074/",
+      "doi": "10.1007/s00423-025-03957-5",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "conceptId": "superior_oblique",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "action",
+      "value": "Because of its specific angle, the contraction of this muscle causes the eye to rotate outward.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

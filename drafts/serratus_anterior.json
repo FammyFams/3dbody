@@ -1,0 +1,41 @@
+{
+  "conceptId": "serratus_anterior",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The serratus anterior is a muscle that can be targeted for regional anesthesia to manage pain.",
+      "sourceId": "pmc_13221997",
+      "locator": "Anatomical Considerations and Mechanism of Action of IPP, PSP, and SAP Blocks"
+    },
+    {
+      "field": "action",
+      "value": "Anesthesia can be delivered either in the space above or below the serratus anterior muscle.",
+      "sourceId": "pmc_13221997",
+      "locator": "Anatomical Considerations and Mechanism of Action of IPP, PSP, and SAP Blocks"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13732016",
+      "title": "Breathe Easier: Evaluating Serratus Anterior Plane Block for Rib Fracture Analgesia-A Systematic Review and Meta-analysis",
+      "author": "Alverina C, Salwaa SF, 'Azizy SA, Edwar PPM",
+      "version": "Thoracic research and practice (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13732016/",
+      "doi": "10.4274/thoracrespract.2026.2026-1-12",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13221997",
+      "title": "Interpectoral and Pectoserratus Plane Blocks Compared with Serratus Anterior Plane Blocks for Postoperative Pain Management in Breast Surgery (Mastectomy, Lumpectomy, and Reconstruction): A Narrative Review",
+      "author": "Wolf MC, Thompson FC, Manthei M, Shetty V, Brandt W, Tirumala S, Shekoohi S, Ahmadzadeh S",
+      "version": "Journal of pain research (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221997/",
+      "doi": "10.2147/jpr.s599379",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

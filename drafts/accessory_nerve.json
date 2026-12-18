@@ -1,0 +1,47 @@
+{
+  "conceptId": "accessory_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The spinal accessory nerve is identified as the eleventh cranial nerve.",
+      "sourceId": "pmc_13692526",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This nerve provides motor control to the trapezius and sternocleidomastoid muscles.",
+      "sourceId": "pmc_13692526",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The spinal accessory nerve manages the muscles of the neck in conjunction with cervical spinal nerves.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11143051",
+      "title": "A detailed review of the spinal accessory nerve and its anatomical variations with cadaveric illustration",
+      "author": "Roberts SO, Cardozo A",
+      "version": "Anatomical science international (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11143051/",
+      "doi": "10.1007/s12565-024-00770-w",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13692526",
+      "title": "Rehabilitation of Spinal Accessory Nerve Injury and Shoulder Dysfunction Following Neck Dissection for Head and Neck Cancer: A Narrative Review",
+      "author": "Calciano R, Ferrara PE, Cutaia A, Lama E, Sanfilippo A, Rabini A, de Sire A, Ronconi G",
+      "version": "Journal of functional morphology and kinesiology (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13692526/",
+      "doi": "10.3390/jfmk11040382",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

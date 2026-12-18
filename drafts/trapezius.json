@@ -1,0 +1,53 @@
+{
+  "conceptId": "trapezius",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Patients with whiplash injuries often exhibit higher stiffness in the trapezius muscle compared to healthy individuals.",
+      "sourceId": "pmc_9267389",
+      "locator": "2. Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "A reduction in trapezius muscle stiffness does not necessarily correlate with a patient's reported recovery status.",
+      "sourceId": "pmc_9267389",
+      "locator": "1.2. Evaluation of the Hypothesis"
+    },
+    {
+      "field": "action",
+      "value": "This muscle elevates the shoulders, tilts the head back, and pulls the shoulder blades together.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It attaches to the clavicle along with the scapula's acromion and spine.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9267389",
+      "title": "Lack of Objective Measurement in the Initial Screening and Follow-Up of Patients Who Report Whiplash Injury-Is Elastography of the Trapezius Muscle an Answer?",
+      "author": "Aljinović J, Barun B, Benzon B, Poljičanin A, Vlak T",
+      "version": "Journal of clinical medicine (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9267389/",
+      "doi": "10.3390/jcm11133851",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7035035",
+      "title": "The effect of focused extracorporeal shock wave therapy on myofascial pain syndrome of trapezius: A systematic review and meta-analysis",
+      "author": "Yoo JI, Oh MK, Chun SW, Lee SU, Lee CH",
+      "version": "Medicine (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7035035/",
+      "doi": "10.1097/md.0000000000019085",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

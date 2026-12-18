@@ -1,0 +1,65 @@
+{
+  "conceptId": "masseter",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The masseter muscle is a primary part of the chewing system and consists of a superficial and a deep head.",
+      "sourceId": "pmc_12467995",
+      "locator": "1.1. Classical Division of the Masseter Muscle: Superficial and Deep Heads"
+    },
+    {
+      "field": "summary",
+      "value": "The superficial head starts at the zygomatic arch and attaches to the mandibular ramus, while the deep head is located further back.",
+      "sourceId": "pmc_12467995",
+      "locator": "1.1. Classical Division of the Masseter Muscle: Superficial and Deep Heads"
+    },
+    {
+      "field": "action",
+      "value": "The masseteric nerve, which comes from the mandibular nerve, provides the main nerve supply to the masseter muscle.",
+      "sourceId": "pmc_12467995",
+      "locator": "3.3. Vascular and Neural Variants: The Course of the Masseteric Nerve"
+    },
+    {
+      "field": "clinical",
+      "value": "The masseteric artery may pass through the deep head of the masseter, which could cause issues during certain surgeries.",
+      "sourceId": "pmc_12467995",
+      "locator": "3.3. Vascular and Neural Variants: The Course of the Masseteric Nerve"
+    },
+    {
+      "field": "clinical",
+      "value": "Cutting the nerve for facial reanimation does not cause the masseter muscle to waste away or lose function.",
+      "sourceId": "pmc_7933725",
+      "locator": "ANATOMY"
+    },
+    {
+      "field": "clinical",
+      "value": "Preserving the proximal branches of the nerve prevents the formation of a hollow area around the mandible angle.",
+      "sourceId": "pmc_7933725",
+      "locator": "MASSETER MOTOR NERVE TRANSFER"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12467995",
+      "title": "The Deep Head of the Masseter Muscle: A Classification-Based Anatomical and Surgical Framework",
+      "author": "Okoń A, Landfald IC, Olewnik Ł",
+      "version": "Biomedicines (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12467995/",
+      "doi": "10.3390/biomedicines13092201",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7933725",
+      "title": "Masseter nerve-based facial palsy reconstruction",
+      "author": "Park H, Jeong SS, Oh TS",
+      "version": "Archives of craniofacial surgery (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7933725/",
+      "doi": "10.7181/acfs.2020.00682",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "conceptId": "lateral_rectus",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "action",
+      "value": "This muscle is responsible for moving the eye outward, a movement known as abduction.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The abducens nerve provides the nerve supply for the lateral rectus.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}
