@@ -218,4 +218,31 @@ test.describe('3D Body WebGL viewer, labels, picking, and visibility tools', () 
 
     tracker.assertClean();
   });
+
+  test('labels of related structures never overlap each other', async ({ page }, testInfo) => {
+    const tracker = await setupIsolatedPage(page);
+    await page.goto(
+      '/3dbody/?region=forearm_right&systems=nervous,skeletal,muscular&structure=deep_branch_of_radial_nerve_right',
+      { waitUntil: 'networkidle' },
+    );
+    await waitForViewportReady(page, 900);
+    await expect(page.locator('.viewport-label--selected')).toBeInViewport();
+
+    const boxes = await page.locator('.viewport-label').evaluateAll((els) =>
+      els
+        .map((el) => ({ text: el.textContent ?? '', rect: el.getBoundingClientRect() }))
+        .filter(({ rect }) => rect.right > 0 && rect.bottom > 0)
+        .map(({ text, rect }) => ({ text, l: rect.left, r: rect.right, t: rect.top, b: rect.bottom })),
+    );
+    expect(boxes.length).toBeGreaterThan(1);
+    boxes.forEach((a, i) => {
+      for (const b of boxes.slice(i + 1)) {
+        const apart = a.r <= b.l || b.r <= a.l || a.b <= b.t || b.b <= a.t;
+        expect(apart, `"${a.text}" overlaps "${b.text}"`).toBe(true);
+      }
+    });
+    const isMobile = testInfo.project.name.includes('mobile');
+    await page.screenshot({ path: `test-results/${isMobile ? 'mobile' : 'desktop'}-labels.png` });
+    tracker.assertClean();
+  });
 });

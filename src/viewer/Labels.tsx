@@ -2,14 +2,17 @@ import { useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { Html } from '@react-three/drei';
 import { formatNodeLabel, type AtlasIndex, type Id } from '@/lib/anatomy/index';
+import {
+  estimateLabelWidth,
+  LABEL_BOTTOM_MARGIN,
+  LABEL_TOP_MARGIN,
+  layoutLabels,
+  type LabelAnchor,
+} from './labelLayout';
 import type { SceneRegistry, WorldBounds } from './sceneRegistry';
 
 const MAX_DIRECT_RELATION_LABELS = 6;
 const OFFSCREEN_POS: [number, number] = [-9999, -9999];
-const COLLISION_DX = 150;
-const COLLISION_DY = 28;
-const TOP_MARGIN_PX = 38;
-const BOTTOM_MARGIN_PX = 16;
 
 const cornerVec = new THREE.Vector3();
 const centerVec = new THREE.Vector3();
@@ -93,8 +96,55 @@ function computeAnchorScreenPos(
   const verticalGap = isSelected ? 10 : 8;
   const edgePadX = Math.min(115, size.width * 0.35);
   const x = clamp(centerX, edgePadX, size.width - edgePadX);
-  const y = clamp(minScreenY - verticalGap, TOP_MARGIN_PX, size.height - BOTTOM_MARGIN_PX);
+  const y = clamp(minScreenY - verticalGap, LABEL_TOP_MARGIN, size.height - LABEL_BOTTOM_MARGIN);
   return [x, y];
+}
+
+interface LabelLayoutCache {
+  readonly entries: readonly LabelEntry[];
+  readonly view: THREE.Matrix4;
+  readonly projection: THREE.Matrix4;
+  readonly width: number;
+  readonly height: number;
+  readonly positions: ReadonlyMap<Id, readonly [number, number]>;
+}
+
+/** Lays out all labels together, once per camera pose, viewport size and label set. */
+function getLayout(
+  cache: LabelLayoutCache | null,
+  entries: readonly LabelEntry[],
+  camera: THREE.Camera,
+  size: { width: number; height: number },
+): LabelLayoutCache {
+  if (
+    cache !== null &&
+    cache.entries === entries &&
+    cache.width === size.width &&
+    cache.height === size.height &&
+    cache.view.equals(camera.matrixWorldInverse) &&
+    cache.projection.equals(camera.projectionMatrix)
+  ) {
+    return cache;
+  }
+  const anchors: LabelAnchor[] = [];
+  for (const entry of entries) {
+    const pos = computeAnchorScreenPos(entry.bounds, entry.isSelected, camera, size);
+    if (!pos) continue;
+    anchors.push({
+      id: entry.structureId,
+      x: pos[0],
+      y: pos[1],
+      width: estimateLabelWidth(entry.text, entry.isSelected),
+    });
+  }
+  return {
+    entries,
+    view: camera.matrixWorldInverse.clone(),
+    projection: camera.projectionMatrix.clone(),
+    width: size.width,
+    height: size.height,
+    positions: layoutLabels(anchors, size.height),
+  };
 }
 
 /**
@@ -113,7 +163,7 @@ export function Labels({
   registryVersion,
   onSelectStructure,
 }: LabelsProps) {
-  const placedRef = useRef<Map<Id, { x: number; y: number }>>(new Map());
+  const layoutRef = useRef<LabelLayoutCache | null>(null);
 
   const entries = useMemo<readonly LabelEntry[]>(() => {
     if (!visible || isTweening || selectedId === null) {
@@ -164,42 +214,10 @@ export function Labels({
           zIndexRange={entry.isSelected ? [20, 11] : [10, 1]}
           pointerEvents="none"
           calculatePosition={(_el, camera, size) => {
-            const placed = placedRef.current;
-            if (placed.has(entry.structureId)) {
-              placed.clear();
-            }
-
-            const pos = computeAnchorScreenPos(entry.bounds, entry.isSelected, camera, size);
-            if (!pos) {
-              return OFFSCREEN_POS;
-            }
-
-            const x = pos[0];
-            let y = pos[1];
-
-            if (!entry.isSelected && placed.size > 0) {
-              for (let attempt = 0; attempt < 4; attempt += 1) {
-                let overlaps = false;
-                for (const other of placed.values()) {
-                  if (
-                    Math.abs(other.x - x) < COLLISION_DX &&
-                    Math.abs(other.y - y) < COLLISION_DY
-                  ) {
-                    overlaps = true;
-                    break;
-                  }
-                }
-                if (!overlaps) break;
-                const nextUp = y - COLLISION_DY;
-                y =
-                  nextUp >= TOP_MARGIN_PX
-                    ? nextUp
-                    : Math.min(size.height - BOTTOM_MARGIN_PX, y + COLLISION_DY);
-              }
-            }
-
-            placed.set(entry.structureId, { x, y });
-            return [x, y];
+            const layout = getLayout(layoutRef.current, entries, camera, size);
+            layoutRef.current = layout;
+            const pos = layout.positions.get(entry.structureId);
+            return pos ? [pos[0], pos[1]] : OFFSCREEN_POS;
           }}
         >
           <button
