@@ -1,0 +1,34 @@
+{
+  "conceptId": "semispinalis_colli",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The semispinalis colli is a muscle composed of fleshy and tendinous fibers.",
+      "sourceId": "gray_1918_6_the_fasci_and_muscles_of_the_trunk_a_the_deep_muscles_of_the_back",
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle originates from the upper thoracic transverse processes and attaches to the cervical spinous processes.",
+      "sourceId": "gray_1918_6_the_fasci_and_muscles_of_the_trunk_a_the_deep_muscles_of_the_back",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The portion of the muscle linked to the axis is the most substantial and primarily muscular.",
+      "sourceId": "gray_1918_6_the_fasci_and_muscles_of_the_trunk_a_the_deep_muscles_of_the_back",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

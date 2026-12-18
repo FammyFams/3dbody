@@ -9,7 +9,9 @@
       "field": "action",
       "value": "This muscle allows the thumb to move across the palm to contact the other fingers.",
       "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     }
   ],
   "sources": []

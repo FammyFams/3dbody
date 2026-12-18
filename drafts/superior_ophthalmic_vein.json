@@ -9,7 +9,9 @@
       "field": "course",
       "value": "The superior ophthalmic vein forms a communication between the facial vein and the cavernous sinus.",
       "sourceId": "pmc_9877525",
-      "locator": "2.1. Typical anatomy"
+      "locator": "2.1. Typical anatomy",
+      "usefulness": 3,
+      "check": "ok"
     }
   ],
   "sources": [

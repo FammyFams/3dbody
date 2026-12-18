@@ -9,31 +9,42 @@
       "field": "summary",
       "value": "The inferior petrosal sinus is a venous structure used to collect blood for measuring ACTH levels.",
       "sourceId": "pmc_7499975",
-      "locator": "Background"
+      "locator": "Background",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The sinus may have branches connecting to the cavernous sinus or show frequent return of blood from the opposite side.",
       "sourceId": "pmc_7499975",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior petrosal sinus serves as a drainage pathway for blood coming from the pituitary gland.",
       "sourceId": "pmc_13138407",
-      "locator": "Study Selection and Data Extraction"
+      "locator": "Study Selection and Data Extraction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Blood from this sinus eventually flows into the internal jugular vein.",
       "sourceId": "pmc_13138407",
-      "locator": "Study Selection and Data Extraction"
+      "locator": "Study Selection and Data Extraction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The connection between the inferior petrosal sinus and the internal jugular vein can vary in several anatomical configurations.",
       "sourceId": "pmc_13138407",
-      "locator": "Supporting Literature Summary"
+      "locator": "Supporting Literature Summary",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "junction of the IPS and IJV: The quote describes the junction, not the sinus itself."
     }
   ],
   "sources": [

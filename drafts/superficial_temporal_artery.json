@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The superficial temporal artery is a final branch of the external carotid artery.",
       "sourceId": "pmc_10116177",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel provides blood to various regions of the face and scalp.",
       "sourceId": "pmc_10116177",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "It moves toward the temporal crest and enters the subcutaneous plane to reach the forehead muscle.",
       "sourceId": "pmc_10116177",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The wall of a superficial temporal artery aneurysm is thin and lacks the internal elastic lamina.",
       "sourceId": "pmc_9805649",
-      "locator": "Case report"
+      "locator": "Case report",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

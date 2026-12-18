@@ -1,0 +1,53 @@
+{
+  "conceptId": "scalenus_anterior",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The scalenus anterior is a muscle that serves as a landmark for the three segments of the subclavian artery.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "usefulness": 4,
+      "check": "other structure",
+      "why": "subclavian artery: The quote describes the artery's division, not the muscle's function."
+    },
+    {
+      "field": "summary",
+      "value": "The second segment of the subclavian artery is located directly behind this muscle.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "usefulness": 4,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The third segment of the subclavian artery travels from the lateral edge of this muscle toward the first rib.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "usefulness": 4,
+      "check": "other structure",
+      "why": "subclavian artery: The quote describes the path of the subclavian artery, not the muscle."
+    },
+    {
+      "field": "summary",
+      "value": "This muscle separates the subclavian vein from the subclavian artery.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "usefulness": 5,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The anterior vertebral vein travels between the scalenus anterior and the longus capitis muscles.",
+      "sourceId": "gray_1918_3b_2_the_veins_of_the_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "Anterior vertebral vein: The quote describes the path of the anterior vertebral vein."
+    }
+  ],
+  "sources": []
+}

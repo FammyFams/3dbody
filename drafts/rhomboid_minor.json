@@ -9,37 +9,42 @@
       "field": "summary",
       "value": "This muscle is located slightly above and in front of the lower trapezius.",
       "sourceId": "pmc_8178634",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The rhomboid minor has a traction vector that is similar to that of the subscapularis.",
       "sourceId": "pmc_8178634",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "lower trapezius: The quote refers to the lower trapezius, not the rhomboid minor."
     },
     {
       "field": "clinical",
       "value": "Transferring the rhomboid minor tendon to the subscapularis footprint is feasible with a low risk of compressing its neurovascular pedicle.",
       "sourceId": "pmc_8178634",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The rhomboid minor is a muscle located on the posterior thorax.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "The rhomboid minor is a muscle situated on the posterior thorax.",
-      "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle retracts the scapula toward the midline when it contracts.",
       "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

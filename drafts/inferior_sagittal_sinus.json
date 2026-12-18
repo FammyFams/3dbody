@@ -9,13 +9,9 @@
       "field": "course",
       "value": "Blood from these sinuses eventually flows into the vertebral vein or the inferior jugular vein.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
-    },
-    {
-      "field": "course",
-      "value": "Blood from these sinuses eventually flows into the vertebral vein or the inferior jugular vein.",
-      "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": []

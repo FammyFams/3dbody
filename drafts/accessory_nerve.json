@@ -9,19 +9,25 @@
       "field": "summary",
       "value": "The spinal accessory nerve is identified as the eleventh cranial nerve.",
       "sourceId": "pmc_13692526",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This nerve provides motor control to the trapezius and sternocleidomastoid muscles.",
       "sourceId": "pmc_13692526",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The spinal accessory nerve manages the muscles of the neck in conjunction with cervical spinal nerves.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

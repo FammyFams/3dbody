@@ -9,37 +9,51 @@
       "field": "summary",
       "value": "The styloid process is a slender bony projection originating from the petrous portion of the temporal bone.",
       "sourceId": "pmc_11988981",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Several ligaments and muscles, such as the stylohyoid and styloglossus, attach to this structure to facilitate movement.",
       "sourceId": "pmc_11988981",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "Styloid process: The quote specifies attachments are to the SP, not the stylohyoid."
     },
     {
       "field": "summary",
       "value": "This structure projects forward and downward into the parapharyngeal space from its posterior position near the tympanic plate.",
       "sourceId": "pmc_11988981",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "Styloid process: The quote describes the styloid process, not the stylohyoid muscle."
     },
     {
       "field": "clinical",
       "value": "An elongated styloid process can lead to Eagle syndrome, while fractures may cause misdiagnosed cervical pain.",
       "sourceId": "pmc_11988981",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle helps coordinate the movement of the tongue, pharynx, hyoid bone, and mandible.",
       "sourceId": "pmc_12649854",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The stylohyoid muscle originates from the retrocondylar ridge rather than the temporal bone.",
       "sourceId": "pmc_12649854",
-      "locator": "2.4. Associated Muscular, Fasciae and Connective Derivatives"
+      "locator": "2.4. Associated Muscular, Fasciae and Connective Derivatives",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

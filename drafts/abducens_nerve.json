@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The abducens nerve is the sixth cranial nerve which sends signals to the lateral rectus muscle to move the eye outward.",
       "sourceId": "pmc_12577912",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The nucleus of the abducens nerve is located at the pontomedullary junction in a medial and dorsal position.",
       "sourceId": "pmc_12577912",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage to this nerve can cause double vision and difficulty moving the eye toward the outside.",
       "sourceId": "pmc_12577912",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The abducens nerve provides the motor supply to the lateral rectus muscle, which moves the eye outward.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     }
   ],
   "sources": [

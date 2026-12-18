@@ -1,0 +1,34 @@
+{
+  "conceptId": "posterior_auricular_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This vein originates from a network on the head that connects to the occipital and superficial temporal veins.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "It merges with the posterior branch of the posterior facial vein to create the external jugular vein.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The vessel receives blood from the stylomastoid vein and various vessels on the ear's cranial surface.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

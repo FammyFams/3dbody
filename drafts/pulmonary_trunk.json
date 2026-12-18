@@ -9,43 +9,57 @@
       "field": "summary",
       "value": "The pulmonary trunk can develop an aneurysm that may press against the left main coronary artery.",
       "sourceId": "pmc_11249871",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pulmonary trunk is a vessel that can experience a dissection if there is a gap between a guidewire and a dilator lumen.",
       "sourceId": "pmc_7018386",
-      "locator": "4. Discussion"
+      "locator": "4. Discussion",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pulmonary trunk is the solitary vessel that leaves the right ventricle.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel travels toward the heart's upper surface before splitting into the left and right pulmonary arteries.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pulmonary trunk serves as the source for the arteries that deliver blood to the pulmonary capillaries.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pulmonary trunk receives deoxygenated blood from the right ventricle to transport it to the lungs.",
       "sourceId": "openstax_ap_2e_ch19_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These are the only arteries in the body after birth that transport deoxygenated blood.",
       "sourceId": "openstax_ap_2e_ch19_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

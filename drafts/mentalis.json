@@ -9,7 +9,10 @@
       "field": "clinical",
       "value": "Injecting toxins into the upper or lateral parts of the muscle can cause lower lip drooping or mouth dysfunction.",
       "sourceId": "pmc_10520866",
-      "locator": "Injection points for mentalis muscle"
+      "locator": "Injection points for mentalis muscle",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "orbicularis oris and depressor labii inferioris: The quote specifies the toxin affects other muscles, not mentalis."
     }
   ],
   "sources": [

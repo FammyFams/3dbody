@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The central retinal artery is the primary vessel that provides oxygenated blood to the retina.",
       "sourceId": "pmc_13164096",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Occlusion of the artery can be reversed if blood flow is restored quickly through fibrinolysis.",
       "sourceId": "pmc_13073387",
-      "locator": "1.3. Mechanistic Rationale for HBOT Versus IVT"
+      "locator": "1.3. Mechanistic Rationale for HBOT Versus IVT",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

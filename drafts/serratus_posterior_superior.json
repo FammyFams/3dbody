@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The serratus posterior superior is a muscle that can cause pain in the upper arm and shoulder.",
       "sourceId": "pmc_13584452",
-      "locator": "Background"
+      "locator": "Background",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Tenderness located near the superior angle of the scapula often stems from this muscle.",
       "sourceId": "pmc_13584452",
-      "locator": "Background"
+      "locator": "Background",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The serratus posterior superior muscle is a structure that can be targeted for blocks to treat cervicoscapular pain.",
       "sourceId": "pmc_12307858",
-      "locator": "Background"
+      "locator": "Background",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Injecting local anesthetic into this muscle may provide relief by functioning as an interfascial block.",
       "sourceId": "pmc_12307858",
-      "locator": "Background"
+      "locator": "Background",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

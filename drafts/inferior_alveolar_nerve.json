@@ -9,19 +9,25 @@
       "field": "course",
       "value": "This nerve travels through the infratemporal fossa and moves alongside the inferior alveolar vessels inside the mandible.",
       "sourceId": "pmc_13676312",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The nerve follows a path within the mandibular canal heading toward the mental foramen.",
       "sourceId": "pmc_13676312",
-      "locator": "Cadaveric demonstration of the extra- and intramandibular course of the inferior alveolar "
+      "locator": "Cadaveric demonstration of the extra- and intramandibular course of the inferior alveolar ",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Injuries to the nerve can negatively affect a patient's ability to chew, speak, and maintain their mental well-being.",
       "sourceId": "pmc_13750254",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

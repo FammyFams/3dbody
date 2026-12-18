@@ -9,7 +9,9 @@
       "field": "summary",
       "value": "The mental nerve features an anterior loop that requires precise preoperative evaluation during dental implant planning.",
       "sourceId": "pmc_9226233",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

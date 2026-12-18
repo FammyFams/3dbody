@@ -1,0 +1,26 @@
+{
+  "conceptId": "lingual_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "These veins originate from the various surfaces of the tongue and terminate in the internal jugular vein.",
+      "sourceId": "gray_1918_3b_2_the_veins_of_the_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The vessels travel posteriorly following the path of the lingual artery.",
+      "sourceId": "gray_1918_3b_2_the_veins_of_the_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

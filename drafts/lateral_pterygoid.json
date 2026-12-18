@@ -9,31 +9,42 @@
       "field": "action",
       "value": "The muscle functions to move the mandible at the temporomandibular joint.",
       "sourceId": "pmc_12566349",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The muscle's fibers are important for prosthodontists when determining the centric relation of the jaw.",
       "sourceId": "pmc_11676357",
-      "locator": "3.2. Insertions of the Lateral Pterygoid Muscle"
+      "locator": "3.2. Insertions of the Lateral Pterygoid Muscle",
+      "usefulness": 2,
+      "check": "filler",
+      "why": "The fact describes clinical importance to prosthodontists, which is filler."
     },
     {
       "field": "summary",
       "value": "The lateral pterygoid plates are bony structures that provide an area for muscles involved in mastication to attach.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The lateral pterygoid is a muscle that helps with chewing and moving food inside the mouth.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle functions to close the mouth, move the jaw forward, and shift it side-to-side.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

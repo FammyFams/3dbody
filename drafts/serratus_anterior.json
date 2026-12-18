@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The serratus anterior is a muscle that can be targeted for regional anesthesia to manage pain.",
       "sourceId": "pmc_13221997",
-      "locator": "Anatomical Considerations and Mechanism of Action of IPP, PSP, and SAP Blocks"
+      "locator": "Anatomical Considerations and Mechanism of Action of IPP, PSP, and SAP Blocks",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "Anesthesia can be delivered either in the space above or below the serratus anterior muscle.",
       "sourceId": "pmc_13221997",
-      "locator": "Anatomical Considerations and Mechanism of Action of IPP, PSP, and SAP Blocks"
+      "locator": "Anatomical Considerations and Mechanism of Action of IPP, PSP, and SAP Blocks",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

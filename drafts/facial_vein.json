@@ -9,25 +9,35 @@
       "field": "summary",
       "value": "The facial vein typically flows in a straight oblique path to join the internal jugular vein.",
       "sourceId": "pmc_9877525",
-      "locator": "2.1. Typical anatomy"
+      "locator": "2.1. Typical anatomy",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The facial vein is formed by the continuation of the angular vein.",
       "sourceId": "pmc_9877525",
-      "locator": "2.1. Typical anatomy"
+      "locator": "2.1. Typical anatomy",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Multiple veins, including the middle temporal vein and superficial temporal vein, can join to form the external jugular vein which then connects to the facial vein.",
       "sourceId": "pmc_9877525",
-      "locator": "2.1. Typical anatomy"
+      "locator": "2.1. Typical anatomy",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "External jugular vein: The quote describes the formation of the EJV, not the FV."
     },
     {
       "field": "course",
       "value": "This vein travels through the jugular canal and foramen while running alongside the common carotid artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "Internal jugular vein: Quote describes the internal jugular vein, not the facial vein."
     }
   ],
   "sources": [

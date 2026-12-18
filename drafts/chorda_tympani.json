@@ -1,0 +1,44 @@
+{
+  "conceptId": "chorda_tympani",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "sensory",
+      "value": "The chorda tympani carries taste signals from the front two-thirds of the tongue.",
+      "sourceId": "gray_1918_4e_composition_and_central_connections_of_the_spinal_nerves",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "These fibers are intended to connect with the tractus solitarius and end in its nucleus.",
+      "sourceId": "gray_1918_4e_composition_and_central_connections_of_the_spinal_nerves",
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "Preganglionic sympathetic fibers are partially distributed through the chorda tympani to the submaxillary ganglion.",
+      "sourceId": "gray_1918_4e_composition_and_central_connections_of_the_spinal_nerves",
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9449228",
+      "title": "Chorda tympani schwannoma: one new case revealed during malignant otitis externa and review of the literature",
+      "author": "Montava M, Giusiano S, Jolibert M, Lavieille JP",
+      "version": "Brazilian journal of otorhinolaryngology (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449228/",
+      "doi": "10.1016/j.bjorl.2015.11.011",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

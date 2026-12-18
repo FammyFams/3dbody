@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The inferior epigastric vein is a vessel that can be joined to the internal spermatic vein.",
       "sourceId": "pmc_10196765",
-      "locator": "Opening of the extraperitoneal space"
+      "locator": "Opening of the extraperitoneal space",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Surgeons identify the inferior epigastric vein and its associated arteries using a microvascular Doppler probe.",
       "sourceId": "pmc_10196765",
-      "locator": "Left spermatic-inferior epigastric vein anastomosis"
+      "locator": "Left spermatic-inferior epigastric vein anastomosis",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel is created by the merging of the inferior epigastric artery's accompanying veins.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vein connects with the superior epigastric vein at a point above.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

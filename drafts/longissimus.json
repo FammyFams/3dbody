@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The longissimus dorsi is one of the specific beef muscles that shows improved tenderness when using the pelvic suspension technique.",
       "sourceId": "pmc_7810402",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This group includes three specific muscles that correspond to the head, cervical, and thoracic areas.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

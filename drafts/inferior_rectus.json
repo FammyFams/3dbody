@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The inferior rectus is a muscle that moves the eyeball downward and toward the nose.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior oblique muscle works to balance the pull of the inferior rectus.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,25 +9,34 @@
       "field": "clinical",
       "value": "Patients with whiplash injuries often exhibit higher stiffness in the trapezius muscle compared to healthy individuals.",
       "sourceId": "pmc_9267389",
-      "locator": "2. Discussion"
+      "locator": "2. Discussion",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A reduction in trapezius muscle stiffness does not necessarily correlate with a patient's reported recovery status.",
       "sourceId": "pmc_9267389",
-      "locator": "1.2. Evaluation of the Hypothesis"
+      "locator": "1.2. Evaluation of the Hypothesis",
+      "usefulness": 1,
+      "check": "filler",
+      "why": "The fact describes a clinical correlation, not anatomical/functional properties."
     },
     {
       "field": "action",
       "value": "This muscle elevates the shoulders, tilts the head back, and pulls the shoulder blades together.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It attaches to the clavicle along with the scapula's acromion and spine.",
       "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

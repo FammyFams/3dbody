@@ -9,37 +9,51 @@
       "field": "clinical",
       "value": "Tumors in this bone typically appear on the left side and may involve the clivus.",
       "sourceId": "pmc_10338621",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 1,
+      "check": "filler",
+      "why": "The quote describes specific case observations, not general tumor patterns."
     },
     {
       "field": "summary",
       "value": "The occipital bone is a single structure that makes up the back of the skull and the rear part of the cranial cavity base.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The foramen magnum is a large opening in this bone that lets the spinal cord leave the skull.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The occipital condyles are oval structures that connect the skull to the first cervical vertebra.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Injuries to the base of the occipital bone can cause basilar fractures that might damage the carotid canal artery.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The occipital bone is located on the back of the skull.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "occipital belly of the occipitofrontalis muscle: The quote describes the muscle belly, not the bone itself."
     }
   ],
   "sources": [

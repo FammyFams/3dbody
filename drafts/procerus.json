@@ -9,37 +9,52 @@
       "field": "summary",
       "value": "S. procerus is a primary pest that affects rice and water bamboo in East Asian regions.",
       "sourceId": "pmc_4449008",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "Saccharosydne procerus (green slender plant hopper): The structure is a muscle, but the fact describes an insect."
     },
     {
       "field": "summary",
       "value": "This insect species exists in two distinct forms based on wing transparency and the presence of a black spot.",
       "sourceId": "pmc_4449008",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "Saccharosydne procerus: The structure is a muscle, but the quote describes an insect."
     },
     {
       "field": "clinical",
       "value": "The appearance of black spots on the wings occurs after the insect emerges and remains constant throughout its adult life.",
       "sourceId": "pmc_4449008",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "Saccharosydne procerus: The fact describes an insect species, not the Procerus muscle."
     },
     {
       "field": "summary",
       "value": "The procerus is a facial muscle that plays a significant role in moving the eyebrow.",
       "sourceId": "pmc_13290356",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle pulls the inner part of the eyebrows toward the bottom.",
       "sourceId": "pmc_13290356",
-      "locator": "ANATOMICAL DETAILS"
+      "locator": "ANATOMICAL DETAILS",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "This sign is frequently observed in patients with progressive supranuclear palsy.",
       "sourceId": "pmc_13290356",
-      "locator": "CONCLUSION"
+      "locator": "CONCLUSION",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

@@ -1,0 +1,26 @@
+{
+  "conceptId": "appendicular_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The appendicular artery travels behind the ileum's end and enters the vermiform process's mesentery.",
+      "sourceId": "gray_1918_5a_2_the_abdominal_aorta",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel travels along the mesentery's edge before branching out to provide blood to the vermiform process.",
+      "sourceId": "gray_1918_5a_2_the_abdominal_aorta",
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

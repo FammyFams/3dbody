@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The cricothyroid joint is a structure that contains synovial tissues and a capsule.",
       "sourceId": "pmc_4819078",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This joint is described as being nearly flat in shape.",
       "sourceId": "pmc_4819078",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

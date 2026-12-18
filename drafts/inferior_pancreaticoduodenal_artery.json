@@ -9,19 +9,26 @@
       "field": "summary",
       "value": "The inferior pancreaticoduodenal artery originates from the superior mesenteric artery.",
       "sourceId": "pmc_3893903",
-      "locator": "Posterior inferior pancreaticoduodenal artery"
+      "locator": "Posterior inferior pancreaticoduodenal artery",
+      "usefulness": 5,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The posterior inferior pancreaticoduodenal artery serves as a landmark for nerve fibers traveling to the pancreatic head and uncinate process.",
       "sourceId": "pmc_3893903",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Tumors in the pancreatic head can spread backward along the posterior inferior pancreaticoduodenal artery to encase the superior mesenteric artery.",
       "sourceId": "pmc_3893903",
-      "locator": "Extrapancreatic neural plexus"
+      "locator": "Extrapancreatic neural plexus",
+      "usefulness": 4,
+      "check": "other structure",
+      "why": "Plexus pancreaticus capitalis 2 (PPC2): The quote describes tumor spread along a nerve pathway (PPC2)."
     }
   ],
   "sources": [

@@ -9,25 +9,34 @@
       "field": "course",
       "value": "This artery typically travels in a straight or downward-curving horizontal path across the side of the face.",
       "sourceId": "pmc_13016736",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vessel usually begins at the superficial temporal artery, though it can sometimes start from the maxillary or external carotid arteries.",
       "sourceId": "pmc_13016736",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The facial artery may take over the blood supply to the lateral face if the transverse facial artery is missing.",
       "sourceId": "pmc_13016736",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "facial artery: The quote describes the facial artery's compensatory role, not the TFA."
     },
     {
       "field": "clinical",
       "value": "The artery is susceptible to damage during the surgical lifting of the skin or the superficial musculoaponeurotic system.",
       "sourceId": "pmc_6366864",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

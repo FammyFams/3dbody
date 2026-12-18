@@ -9,25 +9,34 @@
       "field": "sensory",
       "value": "Branches of the maxillary nerve provide the sensation for both the soft and hard palate.",
       "sourceId": "pmc_11198960",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The maxillary nerve can be accessed through the pterygopalatine fossa via an intraoral route by going through the greater palatine canal.",
       "sourceId": "pmc_11198960",
-      "locator": "Technique of Maxillary Nerve Block Administration"
+      "locator": "Technique of Maxillary Nerve Block Administration",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "An infrazygomatic approach involves inserting a needle below the zygomatic arch toward the pterygopalatine fossa.",
       "sourceId": "pmc_11198960",
-      "locator": "Technique of Maxillary Nerve Block Administration"
+      "locator": "Technique of Maxillary Nerve Block Administration",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "needle: The quote describes the needle's path, not the nerve itself."
     },
     {
       "field": "course",
       "value": "The maxillary nerve follows a complex path involving the foramen rotundum, the pterygopalatine fossa, and the infraorbital canal.",
       "sourceId": "pmc_12804568",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 3,
+      "check": "ok"
     }
   ],
   "sources": [

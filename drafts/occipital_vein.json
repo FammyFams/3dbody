@@ -1,0 +1,43 @@
+{
+  "conceptId": "occipital_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The deep cervical vein originates in the suboccipital area through connections with the occipital vein.",
+      "sourceId": "gray_1918_3b_2_the_veins_of_the_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "Deep cervical vein: The quote describes the origin of the deep cervical vein."
+    },
+    {
+      "field": "summary",
+      "value": "The occipital vein originates from a network of vessels located at the rear of the skull's top.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the suboccipital triangle to merge with the vertebral and deep cervical veins.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The vein may terminate in the internal jugular or flow into the external jugular via the posterior auricular vein.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

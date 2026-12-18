@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The retromandibular vein is a significant vessel located in the parotid region.",
       "sourceId": "pmc_12356132",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The retromandibular vein is a vessel whose position relative to the mandibular ramus can be categorized into three lateral types.",
       "sourceId": "pmc_10895111",
-      "locator": "RMV course categorization and measurement parameters"
+      "locator": "RMV course categorization and measurement parameters",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

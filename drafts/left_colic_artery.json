@@ -9,31 +9,42 @@
       "field": "summary",
       "value": "The left colic artery is a vessel that can be preserved during radical rectal cancer surgery to improve patient outcomes.",
       "sourceId": "pmc_12812900",
-      "locator": "Conclusion"
+      "locator": "Conclusion",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Keeping the left colic artery intact is linked to improved urinary and bowel function after surgery.",
       "sourceId": "pmc_12812900",
-      "locator": "Conclusion"
+      "locator": "Conclusion",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "High ligation of the inferior mesenteric artery may increase the risk of functional issues compared to preserving the left colic artery.",
       "sourceId": "pmc_12812900",
-      "locator": "Urinary and sexual function"
+      "locator": "Urinary and sexual function",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "inferior mesenteric artery: The quote compares IMA ligation to left colic artery preservation."
     },
     {
       "field": "summary",
       "value": "The left colic artery originates from the inferior mesenteric artery.",
       "sourceId": "pmc_12863895",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel provides the primary blood supply for the sigmoid and descending colon.",
       "sourceId": "pmc_12863895",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

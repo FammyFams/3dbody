@@ -9,61 +9,82 @@
       "field": "summary",
       "value": "The latissimus dorsi is the largest muscle located in the upper trunk.",
       "sourceId": "pmc_13523285",
-      "locator": "Origin, course, and insertion"
+      "locator": "Origin, course, and insertion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle originates from the lower thoracic vertebrae, the iliac crest, the ribs, and the scapula.",
       "sourceId": "pmc_13523285",
-      "locator": "Origin, course, and insertion"
+      "locator": "Origin, course, and insertion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The thoracodorsal nerve and thoracodorsal artery supply the muscle.",
       "sourceId": "pmc_13523285",
-      "locator": "Anatomical hazards relevant to tendon transfer"
+      "locator": "Anatomical hazards relevant to tendon transfer",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A rupture of the transferred tendon is the most significant complication and leads to revision surgery.",
       "sourceId": "pmc_13523285",
-      "locator": "Complications and failure predictors"
+      "locator": "Complications and failure predictors",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The latissimus dorsi is a large muscle that crosses the glenohumeral joint and helps control the movement of the humeral head.",
       "sourceId": "pmc_13510307",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle is responsible for moving the humerus through internal rotation, adduction, and extension.",
       "sourceId": "pmc_13510307",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The muscle plays a role in changing joint reaction forces and movement patterns in the shoulder during active abduction.",
       "sourceId": "pmc_13510307",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The latissimus dorsi provides fibrous aponeuroses that strengthen the triceps brachii muscle.",
       "sourceId": "gray_1918_arm",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "Brachial fascia: The quote describes the brachial fascia, not the latissimus dorsi."
     },
     {
       "field": "summary",
       "value": "The latissimus dorsi is a large, triangular muscle situated on the lower back.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "As an axial muscle, it functions to pull the elbow backward or move the elbows outward.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

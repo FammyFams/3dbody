@@ -9,49 +9,66 @@
       "field": "clinical",
       "value": "Patients with certain respiratory conditions are at a higher risk for significant diaphragm impairment following nerve blocks.",
       "sourceId": "pmc_13111579",
-      "locator": "Identification of Patients at Risk and Ultrasound Evaluation of the Diaphragm"
+      "locator": "Identification of Patients at Risk and Ultrasound Evaluation of the Diaphragm",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Mechanical ventilation can cause structural and functional damage to the diaphragm, a condition known as ventilator-induced diaphragm dysfunction.",
       "sourceId": "pmc_13562137",
-      "locator": "Diaphragm injury"
+      "locator": "Diaphragm injury",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The diaphragm can suffer from overassistance myotrauma when excessive ventilator support leads to muscle unloading and rapid atrophy.",
       "sourceId": "pmc_13562137",
-      "locator": "Diaphragm injury"
+      "locator": "Diaphragm injury",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Underassistance myotrauma occurs when high respiratory drive and insufficient ventilator help cause load-induced injury to the diaphragm.",
       "sourceId": "pmc_13562137",
-      "locator": "Diaphragm injury"
+      "locator": "Diaphragm injury",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The diaphragm may experience longitudinal atrophy and impaired length-tension relationships if it is shortened by the application of high PEEP.",
       "sourceId": "pmc_13562137",
-      "locator": "Diaphragm injury"
+      "locator": "Diaphragm injury",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The diaphragm is a dome-shaped muscle that divides the abdominal and thoracic cavities.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle contains three specific openings that allow various structures to pass between the abdomen and thorax.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior vena cava carries blood from the lower limbs and the pelvic and abdominal areas.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "inferior vena cava: The quote describes the inferior vena cava, not the diaphragm."
     }
   ],
   "sources": [

@@ -1,0 +1,43 @@
+{
+  "conceptId": "inferior_alveolar_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This vessel travels through the mandibular canal alongside the inferior alveolar nerve.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The artery travels downward toward the mandibular foramen on the medial side of the mandibular ramus.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior alveolar artery produces a lingual branch that provides blood to the mouth's mucous membrane.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The artery proceeds toward the mandibular foramen by passing between the ramus of the mandible and the sphenomandibular ligament.",
+      "sourceId": "gray_1918_5e_the_trigeminal_nerve",
+      "locator": "text",
+      "usefulness": 3,
+      "check": "other structure",
+      "why": "Inferior alveolar nerve: The quote describes the nerve's path, not the artery's path."
+    }
+  ],
+  "sources": []
+}

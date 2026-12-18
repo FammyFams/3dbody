@@ -9,19 +9,25 @@
       "field": "course",
       "value": "This vein is located deep to the gluteus maximus muscle and sits on or just medial to the ischial spine.",
       "sourceId": "pmc_12999470",
-      "locator": "Subjects and methods"
+      "locator": "Subjects and methods",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These veins act as accompanying vessels for the internal pudendal artery.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "They originate from the deep veins of the penis and eventually merge into the hypogastric vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

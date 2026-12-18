@@ -9,7 +9,9 @@
       "field": "summary",
       "value": "The genitofemoral nerve is the anatomical structure located closest to the adductor longus tendon footprint.",
       "sourceId": "pmc_11551379",
-      "locator": "Conclusions"
+      "locator": "Conclusions",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

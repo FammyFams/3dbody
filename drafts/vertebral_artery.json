@@ -9,73 +9,73 @@
       "field": "summary",
       "value": "The vertebral artery travels through the bones of the cervical spine.",
       "sourceId": "pmc_12072270",
-      "locator": "3. Associated Cervical Spine Trauma"
+      "locator": "3. Associated Cervical Spine Trauma",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage to this artery can lead to a stroke due to blood flow failure or traveling clots.",
       "sourceId": "pmc_12072270",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Injuries to the artery can occur when the vessel is stretched or compressed by ligaments and bones.",
       "sourceId": "pmc_12072270",
-      "locator": "3. Associated Cervical Spine Trauma"
+      "locator": "3. Associated Cervical Spine Trauma",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vertebral artery travels through a corridor formed by the transverse foramen from the C6 to the C1 vertebrae.",
       "sourceId": "pmc_11342292",
-      "locator": "Incidence of vertebral artery injury"
+      "locator": "Incidence of vertebral artery injury",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Blunt injuries to the vertebral artery can result in strokes that are either hemorrhagic or ischemic in nature.",
       "sourceId": "pmc_11342292",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The vertebral artery originates from the subclavian artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It provides blood flow to the spinal cord and the brain.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The two vertebral arteries merge to create the basilar artery at the medulla oblongata.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "The vertebral artery is a branch of the subclavian artery.",
-      "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel travels through the cervical vertebrae and the skull's base to reach the cranial cavity.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "It provides blood flow to the spinal cord and the brain.",
-      "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
-    },
-    {
-      "field": "course",
-      "value": "The two vertebral arteries merge to create the basilar artery at the medulla oblongata.",
-      "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

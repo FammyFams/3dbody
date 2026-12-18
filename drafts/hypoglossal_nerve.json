@@ -9,19 +9,25 @@
       "field": "course",
       "value": "The nerve is located in close proximity to the extracranial internal carotid artery at the skull base.",
       "sourceId": "pmc_13517042",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage to this nerve can result in tongue deviation, difficulty speaking or swallowing, and atrophy of the tongue.",
       "sourceId": "pmc_13517042",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 5,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Nerve dysfunction may occur due to mechanical pressure from an expanding arterial wall or lack of blood supply.",
       "sourceId": "pmc_13517042",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

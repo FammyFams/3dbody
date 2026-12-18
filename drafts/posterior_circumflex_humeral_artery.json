@@ -9,13 +9,17 @@
       "field": "course",
       "value": "This artery usually follows a curved path moving dorsally toward the humeral head.",
       "sourceId": "pmc_5306316",
-      "locator": "Anatomy, branching pattern and course of PCHA and DBA"
+      "locator": "Anatomy, branching pattern and course of PCHA and DBA",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Aneurysms or thrombi in this artery can cause ischemic digits in overhead athletes due to arterial emboli.",
       "sourceId": "pmc_5306316",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

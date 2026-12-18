@@ -9,19 +9,25 @@
       "field": "summary",
       "value": "The proper hepatic artery is a branch of the common hepatic artery.",
       "sourceId": "pmc_11964118",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel provides blood to the liver via its left and right hepatic branches.",
       "sourceId": "pmc_11964118",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The right hepatic artery branch also supplies the gallbladder through the cystic artery.",
       "sourceId": "pmc_11964118",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

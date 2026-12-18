@@ -9,19 +9,25 @@
       "field": "summary",
       "value": "The pericallosal artery provides blood flow to the corpus callosum and nearby brain areas.",
       "sourceId": "pmc_11965253",
-      "locator": "Anatomy and embryology of the pericallosal artery (PCA)"
+      "locator": "Anatomy and embryology of the pericallosal artery (PCA)",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel travels through the lamina terminalis cistern and the interhemispheric fissure before reaching the callosal cistern.",
       "sourceId": "pmc_11965253",
-      "locator": "Anatomy and embryology of the pericallosal artery (PCA)"
+      "locator": "Anatomy and embryology of the pericallosal artery (PCA)",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The artery is often identified as the A3 segment of the anterior cerebral artery because it extends into the pericallosal sulcus.",
       "sourceId": "pmc_11965253",
-      "locator": "Anatomy and embryology of the pericallosal artery (PCA)"
+      "locator": "Anatomy and embryology of the pericallosal artery (PCA)",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

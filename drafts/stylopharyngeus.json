@@ -9,7 +9,9 @@
       "field": "summary",
       "value": "The stylopharyngeus is one of three internal longitudinal muscles that lift the pharynx.",
       "sourceId": "pmc_7769097",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

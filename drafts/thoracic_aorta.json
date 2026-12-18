@@ -9,43 +9,57 @@
       "field": "summary",
       "value": "The thoracic aorta is the body's largest elastic artery and is divided into two main sections by the diaphragm.",
       "sourceId": "pmc_10340427",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Thoracic aortic disease includes conditions such as aneurysms and dissections.",
       "sourceId": "pmc_5524021",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Injuries to the thoracic aorta, specifically acute type A dissections, carry a high risk of death during surgery.",
       "sourceId": "pmc_5524021",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Patients with thoracic aortic disease face significant mortality risks.",
       "sourceId": "pmc_5524021",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel provides blood to the organs and the wall of the thoracic cavity.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The thoracic aorta is the portion of the aorta located above the diaphragm.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel provides the primary blood supply for the visceral and parietal branches.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

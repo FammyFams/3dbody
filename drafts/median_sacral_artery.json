@@ -9,19 +9,25 @@
       "field": "clinical",
       "value": "The artery can be damaged during medical procedures or through trans-catheter embolization for rectal bleeding.",
       "sourceId": "pmc_8102800",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The artery may enlarge significantly if the common iliac artery becomes blocked.",
       "sourceId": "pmc_7320209",
-      "locator": "CASE REPORT"
+      "locator": "CASE REPORT",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This artery can occasionally produce a fifth pair of lumbar arteries.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,37 +9,49 @@
       "field": "summary",
       "value": "The testicular artery typically begins from the abdominal aorta at a point below the renal artery.",
       "sourceId": "pmc_9060165",
-      "locator": "COMMENT"
+      "locator": "COMMENT",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Anatomical variations in the pattern of these arteries occur in over a quarter of cases.",
       "sourceId": "pmc_9060165",
-      "locator": "COMMENT"
+      "locator": "COMMENT",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These arteries typically emerge from the front side of the abdominal aorta near the second lumbar vertebra.",
       "sourceId": "pmc_6449590",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vessel normally travels downward and outward toward the deep inguinal ring while staying next to the testicular vein.",
       "sourceId": "pmc_6449590",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage or compression of this artery can result in a lack of oxygen to the gonads, potentially causing testicular atrophy.",
       "sourceId": "pmc_6449590",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel exits the body cavity to become part of the spermatic cord.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

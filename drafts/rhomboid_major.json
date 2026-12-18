@@ -9,37 +9,41 @@
       "field": "summary",
       "value": "The rhomboid major is a muscle that can experience traction tears.",
       "sourceId": "pmc_4529945",
-      "locator": "2. Case Report"
+      "locator": "2. Case Report",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The rhomboid major is a muscle located on the posterior thorax.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle stabilizes the scapula by causing it to retract and rotate inferiorly.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "The rhomboid major is a muscle situated on the posterior thorax.",
-      "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "Contraction of this muscle pulls the scapula toward the midline, moving the shoulder backward.",
       "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle connects the thoracic vertebrae to the medial edge of the scapula.",
       "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

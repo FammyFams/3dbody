@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The omohyoid is an infrahyoid muscle that helps move and stabilize the hyoid bone and the larynx.",
       "sourceId": "pmc_12519019",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The omohyoid muscle is unique among the infrahyoid muscles because it can show variations on both sides of the body.",
       "sourceId": "pmc_12519019",
-      "locator": "Omohyoid variation"
+      "locator": "Omohyoid variation",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle consists of two bellies joined by a middle tendon.",
       "sourceId": "pmc_12915739",
-      "locator": "STRUCTURE"
+      "locator": "STRUCTURE",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Cutting the omohyoid muscle can improve surgical visibility and reduce operation time without causing functional issues.",
       "sourceId": "pmc_12915739",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

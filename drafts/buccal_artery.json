@@ -1,0 +1,26 @@
+{
+  "conceptId": "buccal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This artery travels diagonally forward between the internal pterygoid and the temporalis muscle insertion.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "It connects with the infraorbital and external maxillary arteries through various branches.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

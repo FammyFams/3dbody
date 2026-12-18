@@ -9,19 +9,25 @@
       "field": "summary",
       "value": "This muscle is composed of three segments that extend from the C1 anterior arch down to the T1-T3 vertebrae.",
       "sourceId": "pmc_12881045",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The longus colli muscle is composed of three distinct parts: the vertical, inferior oblique, and superior oblique.",
       "sourceId": "pmc_9422725",
-      "locator": "Imaging studies"
+      "locator": "Imaging studies",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Calcification typically occurs in the superior oblique portion of this muscle at the C1–C2 vertebrae.",
       "sourceId": "pmc_9422725",
-      "locator": "Imaging studies"
+      "locator": "Imaging studies",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The thyrocervical trunk is a vessel that can give rise to the inferior thyroid artery and the vertebral artery.",
       "sourceId": "pmc_13068082",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This structure originates from the subclavian artery.",
       "sourceId": "pmc_13068082",
-      "locator": "Text"
+      "locator": "Text",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It typically gives off four branches, including the inferior thyroid, suprascapular, and transverse cervical arteries.",
       "sourceId": "pmc_9902411",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "In most instances, the trunk branches away from the subclavian artery in an anterior direction.",
       "sourceId": "pmc_9902411",
-      "locator": "Results"
+      "locator": "Results",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

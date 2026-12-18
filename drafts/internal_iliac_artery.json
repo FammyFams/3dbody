@@ -9,67 +9,91 @@
       "field": "summary",
       "value": "The internal iliac artery serves as the main artery for the pelvis.",
       "sourceId": "pmc_10801552",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel provides blood to the pelvic organs, the perineum, the gluteal area, and the pelvic walls.",
       "sourceId": "pmc_10801552",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Ligating this artery can be done to manage severe bleeding without affecting future pregnancy results.",
       "sourceId": "pmc_10801552",
-      "locator": "10. Fertility and Pregnancy Outcomes following IIA Ligation"
+      "locator": "10. Fertility and Pregnancy Outcomes following IIA Ligation",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Occluding the internal iliac artery with a balloon helps decrease the amount of blood lost during surgery.",
       "sourceId": "pmc_7931359",
-      "locator": "Intraoperative blood loss index (mL)"
+      "locator": "Intraoperative blood loss index (mL)",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Blocking this artery may lower the rate of hysterectomies required for patients.",
       "sourceId": "pmc_7931359",
-      "locator": "Intraoperative blood loss index (mL)"
+      "locator": "Intraoperative blood loss index (mL)",
+      "usefulness": 1,
+      "check": "not proved",
+      "why": "Quote refers to blood loss index, not hysterectomy rates."
     },
     {
       "field": "summary",
       "value": "The internal iliac artery provides blood to the bladder, pelvic walls, external genitalia, and the inner femoral area.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "In women, these arteries also supply the vagina and the uterus.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The common iliac arteries divide into the internal and external iliac arteries near the lumbar-sacral joint.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "common iliac artery: The quote describes the division of the common iliac artery."
     },
     {
       "field": "summary",
       "value": "The internal iliac artery provides blood to the pelvic organs, the buttock, and the inner thigh.",
       "sourceId": "gray_1918_iliac_arteries",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This short vessel originates at the common iliac bifurcation and travels toward the greater sciatic foramen.",
       "sourceId": "gray_1918_iliac_arteries",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The artery splits into two main branches, which are the anterior and posterior trunks.",
       "sourceId": "gray_1918_iliac_arteries",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The superior rectus is an extraocular muscle that can be moved to the lateral rectus insertion site during surgery.",
       "sourceId": "pmc_8801395",
-      "locator": "Surgical Techniques of SRT"
+      "locator": "Surgical Techniques of SRT",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "The superior rectus moves the eyes upward and toward the nose.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "The eye rotates upward when this specific muscle contracts.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle pulls at an angle of about 20 degrees rather than moving directly upward.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     }
   ],
   "sources": [

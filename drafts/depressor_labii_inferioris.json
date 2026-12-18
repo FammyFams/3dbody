@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The depressor labii inferioris is a primary muscle that moves the lower lip downward during a smile.",
       "sourceId": "pmc_11626216",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle receives its nerve supply from the marginal mandibular nerve, which originates from the facial nerve.",
       "sourceId": "pmc_11626216",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

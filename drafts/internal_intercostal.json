@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The internal intercostals are muscles situated near the sternum on the medial side of the body.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The internal intercostals are positioned directly beneath the external intercostal muscles.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": []

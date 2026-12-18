@@ -9,61 +9,82 @@
       "field": "summary",
       "value": "The common iliac vein is a vessel located within the pelvic region where lymph nodes are situated.",
       "sourceId": "pmc_13299109",
-      "locator": "I NTERVENTIONS"
+      "locator": "I NTERVENTIONS",
+      "usefulness": 1,
+      "check": "other structure",
+      "why": "common iliac lymph nodes: Quote describes lymph nodes being excised, not the vein's location."
     },
     {
       "field": "summary",
       "value": "Damage to the common iliac vein is a traumatic condition that can lead to high mortality rates.",
       "sourceId": "pmc_11702443",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Narrowing of the common iliac vein may require anticoagulant therapy to prevent deep vein thrombosis.",
       "sourceId": "pmc_11702443",
-      "locator": "Conclusions"
+      "locator": "Conclusions",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The common iliac veins are created when the external iliac and hypogastric veins merge.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These vessels travel upward at an angle to join together and create the inferior vena cava.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The left common iliac vein is longer and follows a more slanted path than the right one.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The common iliac veins do not contain any valves.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The common iliac vein is created by the merging of the internal and external iliac veins.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These veins join together at the L5 vertebrae to create the inferior vena cava.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The left common iliac vein receives blood flow from the sacral area.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

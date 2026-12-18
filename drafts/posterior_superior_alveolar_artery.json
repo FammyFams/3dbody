@@ -9,19 +9,25 @@
       "field": "summary",
       "value": "The posterior superior alveolar artery is a vessel located within the bone that connects with the infraorbital artery.",
       "sourceId": "pmc_12691095",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This artery travels along the side of the maxillary sinus.",
       "sourceId": "pmc_12691095",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damaging this artery during sinus membrane elevation can cause major bleeding and hurt the stability of the graft.",
       "sourceId": "pmc_12691095",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

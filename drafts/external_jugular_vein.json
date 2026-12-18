@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The external jugular vein flows over the sternocleidomastoid muscle and empties into the subclavian vein.",
       "sourceId": "pmc_10052824",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel passes through the deep cervical fascia during its descent.",
       "sourceId": "pmc_10052824",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Several veins, including the facial vein and occipital vein, can serve as tributaries to the external jugular vein.",
       "sourceId": "pmc_10052824",
-      "locator": "2.3. The External Jugular Vein’s Tributaries"
+      "locator": "2.3. The External Jugular Vein’s Tributaries",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vein eventually drains into the subclavian vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

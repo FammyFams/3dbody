@@ -1,0 +1,34 @@
+{
+  "conceptId": "serratus_posterior_inferior",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This muscle is located where the thoracic and lumbar regions meet and has an irregular quadrilateral shape.",
+      "sourceId": "gray_1918_6c_the_muscles_of_the_thorax",
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "It inserts into the bottom edges of the four lowest ribs, moving in an upward and outward direction.",
+      "sourceId": "gray_1918_6c_the_muscles_of_the_thorax",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The Serratus posterior inferior receives nerve branches from the final three lower intercostal nerves.",
+      "sourceId": "gray_1918_6c_the_thoracic_nerves",
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

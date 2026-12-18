@@ -9,31 +9,41 @@
       "field": "summary",
       "value": "The ophthalmic artery is the primary vessel providing blood to the orbit and various surrounding structures.",
       "sourceId": "pmc_12274229",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Blockage of the central retinal artery, a branch of the ophthalmic artery, can cause a sudden loss of vision.",
       "sourceId": "pmc_12274229",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The ophthalmic artery contains numerous turns and points where it branches.",
       "sourceId": "pmc_11878728",
-      "locator": "Risk factors and pathophysiology"
+      "locator": "Risk factors and pathophysiology",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Aneurysms in this vessel can cause a mass effect on nearby orbital structures.",
       "sourceId": "pmc_11878728",
-      "locator": "Risk factors and pathophysiology"
+      "locator": "Risk factors and pathophysiology",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The ophthalmic artery is a primary vessel that delivers blood to the eyes.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

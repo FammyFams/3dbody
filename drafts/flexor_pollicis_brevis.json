@@ -9,37 +9,49 @@
       "field": "summary",
       "value": "The flexor pollicis brevis is a muscle that consists of two distinct parts called the superficial and deep heads.",
       "sourceId": "pmc_5721304",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The flexor pollicis brevis muscle is located on the radial side of the thumb's metacarpophalangeal joint.",
       "sourceId": "pmc_12946208",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle provides dynamic stability to the metacarpophalangeal joint.",
       "sourceId": "pmc_12946208",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The aponeurosis of the flexor pollicis brevis is joined with the joint capsule.",
       "sourceId": "pmc_12946208",
-      "locator": "Histological analysis of the MCP joint"
+      "locator": "Histological analysis of the MCP joint",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The flexor pollicis brevis is a thenar muscle that performs thumb flexion.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle originates from the trapezium and flexor retinaculum to insert on the thumb's proximal phalanx.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

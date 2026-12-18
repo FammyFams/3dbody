@@ -9,37 +9,49 @@
       "field": "summary",
       "value": "The vertebral vein is a vessel located near the internal jugular vein in the neck.",
       "sourceId": "pmc_9363795",
-      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation"
+      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vein travels along the side of the cervical vertebrae, moving through the transverse foramina starting from the atlas.",
       "sourceId": "pmc_9363795",
-      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation"
+      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "As it moves downward, the vessel sits in front of the first part of the subclavian artery.",
       "sourceId": "pmc_9363795",
-      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation"
+      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Rotating the head too much can change vessel positions, leading to accidental needle entry into the vertebral vein.",
       "sourceId": "pmc_9363795",
-      "locator": "C onclusion"
+      "locator": "C onclusion",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The vertebral vein is the venous equivalent of the vertebral artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These vessels originate from the spinal cord and brain base, traveling through the cervical intervertebral foramina.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

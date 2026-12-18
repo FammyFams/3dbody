@@ -9,19 +9,26 @@
       "field": "summary",
       "value": "The deep inferior epigastric artery perforator flap is the main method used for autologous breast reconstruction.",
       "sourceId": "pmc_13315313",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The DIEP flap is defined as a skin flap based on the inferior epigastric artery that does not include the rectus abdominis muscle.",
       "sourceId": "pmc_9929810",
-      "locator": "Methods"
+      "locator": "Methods",
+      "usefulness": 3,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior epigastric artery is a vessel that joins with the venæ comitantes to form the inferior epigastric vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "other structure",
+      "why": "Inferior epigastric vein: The quote describes the formation of the vein, not the artery."
     }
   ],
   "sources": [

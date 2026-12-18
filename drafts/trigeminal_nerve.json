@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "Trigeminal neuralgia is a painful condition involving the trigeminal nerve that causes sudden, severe facial pain.",
       "sourceId": "pmc_13852026",
-      "locator": "Trigeminal neuralgia"
+      "locator": "Trigeminal neuralgia",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "sensory",
       "value": "The trigeminal nerve's maxillary and mandibular branches are the primary areas affected by this condition.",
       "sourceId": "pmc_13852026",
-      "locator": "Trigeminal neuralgia"
+      "locator": "Trigeminal neuralgia",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Classical trigeminal neuralgia is often caused by the compression of the nerve root entry zone by neurovascular structures.",
       "sourceId": "pmc_13852026",
-      "locator": "Trigeminal neuralgia"
+      "locator": "Trigeminal neuralgia",
+      "usefulness": 4,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The trigeminal nerve manages facial skin sensations and the muscles used for chewing.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

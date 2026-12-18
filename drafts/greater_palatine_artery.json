@@ -9,19 +9,25 @@
       "field": "summary",
       "value": "The greater palatine artery provides the primary blood supply to the hard palate's mucosa.",
       "sourceId": "pmc_9899171",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This artery begins at the descending palatine artery and travels down through the greater palatine canal.",
       "sourceId": "pmc_9899171",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vessel exits the canal to reach the hard palate via the greater palatine foramen.",
       "sourceId": "pmc_9899171",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

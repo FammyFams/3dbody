@@ -9,43 +9,43 @@
       "field": "summary",
       "value": "The subclavius muscle is a structure that may help regulate the movement of the upper limb.",
       "sourceId": "pmc_8742971",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "usefulness": 1,
+      "check": "filler",
+      "why": "The fact is a vague generalization of function from animal studies."
     },
     {
       "field": "summary",
       "value": "The muscle can have a fibrous expansion that attaches to the coracoid process.",
       "sourceId": "pmc_8742971",
-      "locator": "Anatomical preparation"
+      "locator": "Anatomical preparation",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Knowledge of the subclavius anatomy is important for understanding neural compression syndromes.",
       "sourceId": "pmc_8742971",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "usefulness": 1,
+      "check": "filler",
+      "why": "The fact is a vague statement about clinical importance, not anatomy."
     },
     {
       "field": "summary",
       "value": "The subclavius is an anterior muscle of the thorax.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle stabilizes the clavicle by depressing it during movement.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "The subclavius is a muscle located on the anterior thorax.",
-      "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
-    },
-    {
-      "field": "action",
-      "value": "This muscle stabilizes the clavicle by pulling it downward during movement.",
-      "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

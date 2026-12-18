@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The corrugator supercilii muscle serves as a pathway for the supratrochlear and supraorbital nerves.",
       "sourceId": "pmc_4516933",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The supratrochlear nerve can enter this muscle as one nerve or split into two branches.",
       "sourceId": "pmc_4516933",
-      "locator": "2. Results"
+      "locator": "2. Results",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The corrugator supercilii muscle is responsible for creating wrinkles above the eyebrows.",
       "sourceId": "pmc_13433588",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The muscle is located near the branches of the supraorbital nerve and artery.",
       "sourceId": "pmc_13433588",
-      "locator": "Dissection Protocol"
+      "locator": "Dissection Protocol",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

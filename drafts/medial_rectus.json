@@ -9,7 +9,9 @@
       "field": "action",
       "value": "The eye moves toward the medial rectus whenever this muscle contracts.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

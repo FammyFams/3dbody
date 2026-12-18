@@ -9,25 +9,33 @@
       "field": "summary",
       "value": "The intercostal nerves are the anterior rami of the thoracic spinal nerves.",
       "sourceId": "pmc_13198931",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "sensory",
       "value": "The lateral cutaneous branch of the intercostal nerve is traditionally viewed as a nerve that only provides sensation.",
       "sourceId": "pmc_13198931",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Research indicates that the lateral cutaneous branch actually provides motor innervation to certain muscles.",
       "sourceId": "pmc_13198931",
-      "locator": "Conclusions"
+      "locator": "Conclusions",
+      "usefulness": 1,
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Intercostal nerves originate from the thoracic spinal nerves spanning T2 to T11.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": [

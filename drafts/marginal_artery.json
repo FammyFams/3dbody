@@ -9,13 +9,17 @@
       "field": "summary",
       "value": "The left marginal artery normally provides blood flow to the lateral myocardium of the left ventricle.",
       "sourceId": "pmc_12887354",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 2,
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A complete lack of the left marginal artery is considered an uncommon anatomical variation.",
       "sourceId": "pmc_12887354",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "usefulness": 1,
+      "check": "ok"
     }
   ],
   "sources": [

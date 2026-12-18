@@ -9,7 +9,9 @@
       "field": "summary",
       "value": "The hyoglossus is a muscle that starts at the hyoid bone and moves the tongue to flatten it and point downward.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "usefulness": 2,
+      "check": "ok"
     }
   ],
   "sources": []
