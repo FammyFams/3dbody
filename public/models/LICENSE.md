@@ -28,7 +28,7 @@ The upstream Z-Anatomy FBX models were modified by the reproducible Node build p
 - Baked world transforms into glTF meters (`+Y` up, `+Z` anterior, `-X` anatomical right, `+X` anatomical left).
 - Dropped upstream materials, UVs, tangents, and vertex colors while retaining positions and normals.
 - Renamed pickable structure nodes to `s__<structureId>__<partIndex>` with `extras.structureId`, and non-pickable overview context nodes to `context__skeleton` and `context__body_surface`.
-- Applied conservative per-primitive simplification (`MeshoptSimplifier`, error ≤ 0.1%, verified world bounding-box drift ≤ 0.3 mm) only on dense bone/muscle meshes (> 3,000 triangles), and heavier simplification on the non-pickable `overview` context meshes; left upper-limb nerves, arteries, and veins unsimplified.
+- Applied conservative per-primitive simplification (`MeshoptSimplifier`, error ≤ 0.1%, verified world bounding-box drift ≤ 0.3 mm) on dense bone/muscle meshes (> 3,000 triangles); simplified nerves, arteries, and veins (> 500 triangles) with an error limit of 0.1 mm and the same bounding-box check; and applied heavier simplification to the non-pickable `overview` context meshes.
 - Applied attribute quantization (`KHR_mesh_quantization`) and meshopt compression (`EXT_meshopt_compression`, level `medium`), verified post-decode within 0.5 mm world bounding-box tolerance on every structure node.
 
 ## Application Source Code

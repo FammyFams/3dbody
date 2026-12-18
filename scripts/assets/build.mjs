@@ -311,11 +311,16 @@ function compactGeometry(positions, normals, indices) {
   return { positions: newPos, normals: newNorm, indices: newIndices };
 }
 
+/** Nerves and vessels are thin tubes. */
+function isTubular(system) {
+  return system === 'nervous' || system === 'arterial' || system === 'venous';
+}
+
 /**
  * Safely simplify a single baked geometry using MeshoptSimplifier.
  * Returns original geometry if simplification produces empty geometry or exceeds bbox tolerance.
  */
-function simplifyBakedGeometry(geom, { ratio, error, maxBboxDelta }) {
+function simplifyBakedGeometry(geom, { ratio, error, maxBboxDelta, errorInMetres = false }) {
   const origTris = Math.floor(geom.indices.length / 3);
   const targetIndices = Math.max(12, Math.floor(origTris * ratio) * 3);
   if (targetIndices >= geom.indices.length) {
@@ -328,7 +333,7 @@ function simplifyBakedGeometry(geom, { ratio, error, maxBboxDelta }) {
     3,
     targetIndices,
     error,
-    ['LockBorder'],
+    errorInMetres ? ['LockBorder', 'ErrorAbsolute'] : ['LockBorder'],
   );
 
   if (simplifiedIndices.length < 12 || simplifiedIndices.length >= geom.indices.length) {
@@ -1068,6 +1073,18 @@ async function main() {
             outGeom = simp.geom;
             simplifiedNodeCount++;
           }
+        } else if (isTubular(bundle.system) && rawTris > 500) {
+          // Thin tubes: a limit relative to a long nerve's size would flatten it, so use a fixed one.
+          const simp = simplifyBakedGeometry(rawGeom, {
+            ratio: 0.3,
+            error: 0.0001,
+            errorInMetres: true,
+            maxBboxDelta: 0.0003,
+          });
+          if (simp.simplified) {
+            outGeom = simp.geom;
+            simplifiedNodeCount++;
+          }
         }
 
         const outTris = Math.floor(outGeom.indices.length / 3);
@@ -1169,7 +1186,9 @@ async function main() {
     ];
     if (simplifiedNodeCount > 0) {
       modifications.push(
-        `Per-primitive MeshoptSimplifier on dense ${bundle.system} meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; ${simplifiedNodeCount} nodes simplified)`,
+        isTubular(bundle.system)
+          ? `Per-primitive MeshoptSimplifier on ${bundle.system} meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; ${simplifiedNodeCount} nodes simplified)`
+          : `Per-primitive MeshoptSimplifier on dense ${bundle.system} meshes (>3000 tris, error<=0.1%, bbox drift<=0.3mm; ${simplifiedNodeCount} nodes simplified)`,
       );
     }
     modifications.push(

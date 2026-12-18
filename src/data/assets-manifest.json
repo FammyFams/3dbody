@@ -2,9 +2,9 @@
   "assets": [
     {
       "id": "abdomen_left_arterial",
-      "path": "models/abdomen-left-arterial.5a14c0ef.glb",
-      "sha256": "5a14c0efde479bd3d30787fa0b3312c5b82cb8613915470caca5a93cb3170586",
-      "bytes": 90920,
+      "path": "models/abdomen-left-arterial.566c7a38.glb",
+      "sha256": "566c7a380b480646814b2f042ad34740570be2d93f3c9b04847031750fb4a8aa",
+      "bytes": 54912,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -20,6 +20,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -78,9 +79,9 @@
     },
     {
       "id": "abdomen_left_nervous",
-      "path": "models/abdomen-left-nervous.f9e5b963.glb",
-      "sha256": "f9e5b9631a652a827837fc977836aac5b2dfcadd2642d6ade2236dfe6756f5d0",
-      "bytes": 38712,
+      "path": "models/abdomen-left-nervous.a09b58bb.glb",
+      "sha256": "a09b58bb096dbbb88578dc1df604cb8b26eb2456563097286c38e9acd677ec16",
+      "bytes": 15852,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -96,6 +97,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 2 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -110,9 +112,9 @@
     },
     {
       "id": "abdomen_left_venous",
-      "path": "models/abdomen-left-venous.2faaf85c.glb",
-      "sha256": "2faaf85c4bf284151964fde0cf1418095494e46534a9a4973fdde3b02ae2923f",
-      "bytes": 62856,
+      "path": "models/abdomen-left-venous.cf93e008.glb",
+      "sha256": "cf93e008c5d55ce1e0cd9ec1eeed35d0314a6454568c97f301c56ee319003107",
+      "bytes": 41900,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -128,6 +130,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -176,9 +179,9 @@
     },
     {
       "id": "abdomen_right_arterial",
-      "path": "models/abdomen-right-arterial.b6b65feb.glb",
-      "sha256": "b6b65feb4cefb3759183134e3901387d3ae740b0c75a05cced160d5988230f01",
-      "bytes": 96728,
+      "path": "models/abdomen-right-arterial.0a7bc2d9.glb",
+      "sha256": "0a7bc2d9948145c9eddba54aca53edf2126a62a09221cce096c2a22465dc0c67",
+      "bytes": 58956,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -194,6 +197,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 6 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -252,9 +256,9 @@
     },
     {
       "id": "abdomen_right_nervous",
-      "path": "models/abdomen-right-nervous.8265b238.glb",
-      "sha256": "8265b238c220ac1e0c58b16a7c48ec7f9448d78fe80dc7439c2ee4cddcce0c4b",
-      "bytes": 38236,
+      "path": "models/abdomen-right-nervous.932c25b1.glb",
+      "sha256": "932c25b1eaffc7f685c883bb34752d981e249c2e4eb8318da20220d37e8d731c",
+      "bytes": 15812,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -270,6 +274,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 2 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -284,9 +289,9 @@
     },
     {
       "id": "abdomen_right_venous",
-      "path": "models/abdomen-right-venous.26ba2479.glb",
-      "sha256": "26ba24796af526149250312cd0a35da0ce5613cc0d240e92f07f8aa444d94e94",
-      "bytes": 84308,
+      "path": "models/abdomen-right-venous.83797b8f.glb",
+      "sha256": "83797b8f2c7df3bad18c72f3842aee37b6ee440e8f50834c3618eab339bd81e8",
+      "bytes": 43712,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -302,6 +307,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 4 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -319,9 +325,9 @@
     },
     {
       "id": "abdomen_unpaired_arterial",
-      "path": "models/abdomen-unpaired-arterial.fd8b4241.glb",
-      "sha256": "fd8b4241ff351ea41ca948e9eb6d8ca707301bd3d5584f2889e7761b1429b074",
-      "bytes": 280680,
+      "path": "models/abdomen-unpaired-arterial.421321c3.glb",
+      "sha256": "421321c3e2ea7a4cefe6da90df38ad14589085d58d962cadf9777dbbaf8c68cd",
+      "bytes": 181008,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -337,6 +343,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 16 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -368,9 +375,9 @@
     },
     {
       "id": "abdomen_unpaired_venous",
-      "path": "models/abdomen-unpaired-venous.7d40f24d.glb",
-      "sha256": "7d40f24d85539c0c6ddedd209a6803f084ed3f631bc618b29c3ef5eaa2781037",
-      "bytes": 160976,
+      "path": "models/abdomen-unpaired-venous.5c2a96d4.glb",
+      "sha256": "5c2a96d4bc722c1e1feef466f095aa47c1a34b3e1acf9c96f117ded6e49d7ad6",
+      "bytes": 102232,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -386,6 +393,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 8 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -462,9 +470,9 @@
     },
     {
       "id": "back_left_nervous",
-      "path": "models/back-left-nervous.5521373f.glb",
-      "sha256": "5521373f23c79f31405929c010e9faaf349852efa344faecf6a013856e6dcd33",
-      "bytes": 106952,
+      "path": "models/back-left-nervous.db6f463d.glb",
+      "sha256": "db6f463da4a54b5f46db45e89330c162ec550f0b687d8cb92a7a5b68fac54cd8",
+      "bytes": 52788,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -480,6 +488,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 2 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -495,9 +504,9 @@
     },
     {
       "id": "back_midline_nervous",
-      "path": "models/back-midline-nervous.66dbd2ce.glb",
-      "sha256": "66dbd2ce909a5353312e6917266bb41e266dfc7abc2e802ff8d09f1ee5aa7205",
-      "bytes": 88748,
+      "path": "models/back-midline-nervous.dae16806.glb",
+      "sha256": "dae1680603475e11ce6d2b069d0b76a97ee888199aeb7cf68f7c239f9bb0e7aa",
+      "bytes": 32764,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -513,6 +522,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 1 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -627,9 +637,9 @@
     },
     {
       "id": "back_right_nervous",
-      "path": "models/back-right-nervous.73cad12f.glb",
-      "sha256": "73cad12f7445f04f4f4f07ebb19f5c45dc66f9872310383e4892c018302eb01a",
-      "bytes": 107484,
+      "path": "models/back-right-nervous.061b373e.glb",
+      "sha256": "061b373e1c5feb0f51bb6c9c87ffa520e230508627d592812ad2206ce79c6a10",
+      "bytes": 52760,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -645,6 +655,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 2 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -660,9 +671,9 @@
     },
     {
       "id": "head_neck_left_arterial",
-      "path": "models/head-neck-left-arterial.c0b34a49.glb",
-      "sha256": "c0b34a493bcad2bf296244d86ff2050ad448ca9157010a4204b0d922af8f6f3f",
-      "bytes": 1896324,
+      "path": "models/head-neck-left-arterial.5449b749.glb",
+      "sha256": "5449b749fa2eec663bf867cede8b03d27decd8a4dff56af6a5ff6933e30e5b9e",
+      "bytes": 765144,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -678,6 +689,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 66 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -859,9 +871,9 @@
     },
     {
       "id": "head_neck_left_nervous",
-      "path": "models/head-neck-left-nervous.ab1901cd.glb",
-      "sha256": "ab1901cd318715c81b95ba4e72e61c361f8105ff9e4c1ba7a0695c75cc303f96",
-      "bytes": 1259132,
+      "path": "models/head-neck-left-nervous.0a30f14f.glb",
+      "sha256": "0a30f14f51c9a7ffe981cb888d3005da3ec4d217b44b0e2be747aa23d1cb0309",
+      "bytes": 458704,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -877,6 +889,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 26 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -975,9 +988,9 @@
     },
     {
       "id": "head_neck_left_venous",
-      "path": "models/head-neck-left-venous.8571af65.glb",
-      "sha256": "8571af65e205965e5f24774baae8bebb7ff9deb5e75ed69a27bb696a3fd68cf3",
-      "bytes": 222072,
+      "path": "models/head-neck-left-venous.e8c782d2.glb",
+      "sha256": "e8c782d2e273412c3eaebf83e332e56b9e285e7df0c27f4427fdb3ebb1817d0d",
+      "bytes": 137720,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -993,6 +1006,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 16 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1094,9 +1108,9 @@
     },
     {
       "id": "head_neck_midline_nervous",
-      "path": "models/head-neck-midline-nervous.3d9d50a3.glb",
-      "sha256": "3d9d50a3edcd182f9f4ce5a69f760cdbdc7edf22e75cc1fa9e6cc2075a977023",
-      "bytes": 15888,
+      "path": "models/head-neck-midline-nervous.f61d99eb.glb",
+      "sha256": "f61d99ebe44b2977a3bf2b72bf55f2fa5760435fe629650edc87d66cdda251a3",
+      "bytes": 7352,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1112,6 +1126,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 2 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1175,9 +1190,9 @@
     },
     {
       "id": "head_neck_midline_venous",
-      "path": "models/head-neck-midline-venous.984ed46f.glb",
-      "sha256": "984ed46fccf2c1fee0a0c5d3e29eac774d9f7140ff94bbbda15b736515b43796",
-      "bytes": 196348,
+      "path": "models/head-neck-midline-venous.8a013681.glb",
+      "sha256": "8a01368133ea037d26a4d4f061bcd9dc0190c463395538f1abe4dd6e8fb2c200",
+      "bytes": 84036,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1193,6 +1208,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1212,9 +1228,9 @@
     },
     {
       "id": "head_neck_right_arterial",
-      "path": "models/head-neck-right-arterial.59370123.glb",
-      "sha256": "59370123dc4e1abd488c08c310fbd447f50f536a007b41868c983ac33ab9607a",
-      "bytes": 1891776,
+      "path": "models/head-neck-right-arterial.ef5c9826.glb",
+      "sha256": "ef5c9826f9c902d5f881517f4d12bcb37aa56a69bf1af030dadee39e5d52d9b6",
+      "bytes": 765076,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1230,6 +1246,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 66 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1411,9 +1428,9 @@
     },
     {
       "id": "head_neck_right_nervous",
-      "path": "models/head-neck-right-nervous.409a96ea.glb",
-      "sha256": "409a96ea5e70a2dec55068eb334878b589a32d595572e79d8a871233262ee184",
-      "bytes": 1454220,
+      "path": "models/head-neck-right-nervous.40b7e2e8.glb",
+      "sha256": "40b7e2e873a25556e9c4abefa34226434632e9bbb7bccdbb26d5623238ee135d",
+      "bytes": 521816,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1429,6 +1446,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 26 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1527,9 +1545,9 @@
     },
     {
       "id": "head_neck_right_venous",
-      "path": "models/head-neck-right-venous.79d2a441.glb",
-      "sha256": "79d2a441a401c9ae5841025e51005a4b0e953647be678dbdabaad39727d3230e",
-      "bytes": 221992,
+      "path": "models/head-neck-right-venous.609a3a2b.glb",
+      "sha256": "609a3a2bc905f1914c8d950d2853d0a6965628d33be1f876d9e28327fbdd6b2b",
+      "bytes": 137856,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1545,6 +1563,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 16 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1583,9 +1602,9 @@
     },
     {
       "id": "lower_limb_left_arterial",
-      "path": "models/lower-limb-left-arterial.36326a4f.glb",
-      "sha256": "36326a4f1f6109b4c7c7073523e600d6badc71c76fe0feff5398d87517732252",
-      "bytes": 473404,
+      "path": "models/lower-limb-left-arterial.7199961b.glb",
+      "sha256": "7199961b8975b8dd721d94081b1b0e07db213dcdf88124ac325d1fc5abd19dc8",
+      "bytes": 279668,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1601,6 +1620,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 30 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1736,9 +1756,9 @@
     },
     {
       "id": "lower_limb_left_nervous",
-      "path": "models/lower-limb-left-nervous.c9edb889.glb",
-      "sha256": "c9edb88953a8af32ad9822d80cebf3ffa19d854aad870edebf437e7d8c63bde9",
-      "bytes": 698816,
+      "path": "models/lower-limb-left-nervous.b404d9b6.glb",
+      "sha256": "b404d9b6aa6921db326c14a078b99ccf0b6867d23da11a44c05d28a1a5c7ec30",
+      "bytes": 283928,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1754,6 +1774,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 32 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1852,9 +1873,9 @@
     },
     {
       "id": "lower_limb_left_venous",
-      "path": "models/lower-limb-left-venous.d7fb9c26.glb",
-      "sha256": "d7fb9c26519a07810be3f13d04c5837cdcc2447335f47ada30b24db24be9a37c",
-      "bytes": 402564,
+      "path": "models/lower-limb-left-venous.ec625b1f.glb",
+      "sha256": "ec625b1f62b2d4268424925540201e19f297e5b300492863d496552b64d3f7f8",
+      "bytes": 235636,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1870,6 +1891,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 21 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -1904,9 +1926,9 @@
     },
     {
       "id": "lower_limb_right_arterial",
-      "path": "models/lower-limb-right-arterial.ee0f431c.glb",
-      "sha256": "ee0f431c0ec0e5a11e465be65144c5a368fe156a3a327eb85256fcaf2b408088",
-      "bytes": 473060,
+      "path": "models/lower-limb-right-arterial.186f6208.glb",
+      "sha256": "186f62088337a53bcde09197f31b6680dcffead028e7a10078e9d1cdb7d657ea",
+      "bytes": 280256,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -1922,6 +1944,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 30 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2057,9 +2080,9 @@
     },
     {
       "id": "lower_limb_right_nervous",
-      "path": "models/lower-limb-right-nervous.be2d1d20.glb",
-      "sha256": "be2d1d2039801e19e0484d36a8f1135fbc82066215be6e3a07f24dc56671ae83",
-      "bytes": 690740,
+      "path": "models/lower-limb-right-nervous.0ff9a6e4.glb",
+      "sha256": "0ff9a6e4ece365c3109c59e2396d0bb8ad82ac244af37ddc3c187d487ce7bbfe",
+      "bytes": 284336,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2075,6 +2098,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 32 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2173,9 +2197,9 @@
     },
     {
       "id": "lower_limb_right_venous",
-      "path": "models/lower-limb-right-venous.8ca0616b.glb",
-      "sha256": "8ca0616b92c88c01c435f99817427e01f5a968928522ab88bbbf2ad0c8404c98",
-      "bytes": 402228,
+      "path": "models/lower-limb-right-venous.100d6067.glb",
+      "sha256": "100d6067a059d7319b2886a79c27873cf821b4c8fdd72e19b2376fa779cf6a20",
+      "bytes": 235496,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2191,6 +2215,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 21 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2254,9 +2279,9 @@
     },
     {
       "id": "pelvis_left_arterial",
-      "path": "models/pelvis-left-arterial.85c517da.glb",
-      "sha256": "85c517da6a3530b36a36b17b820f3fe5a801541467687cfd402278203147ec4e",
-      "bytes": 156492,
+      "path": "models/pelvis-left-arterial.c7601565.glb",
+      "sha256": "c7601565329ce9d6a80904450adee47fee9810c6c8e006b572a6781ca1c73b18",
+      "bytes": 90028,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2272,6 +2297,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 7 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2335,9 +2361,9 @@
     },
     {
       "id": "pelvis_left_nervous",
-      "path": "models/pelvis-left-nervous.e2a35d7e.glb",
-      "sha256": "e2a35d7e29650b950f31a9bc014d24320dc50f0f2d97f06df84c769e9cb3ffaf",
-      "bytes": 63560,
+      "path": "models/pelvis-left-nervous.7487a1d9.glb",
+      "sha256": "7487a1d9248830da67338a7113d8b72cb387d10d921207a11514c26ec8f1408e",
+      "bytes": 27388,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2353,6 +2379,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 4 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2401,9 +2428,9 @@
     },
     {
       "id": "pelvis_left_venous",
-      "path": "models/pelvis-left-venous.836a4286.glb",
-      "sha256": "836a428671225423452e6c1ae35bf33557b6e1570c4a772540817773bc6d3612",
-      "bytes": 77728,
+      "path": "models/pelvis-left-venous.183bd2ea.glb",
+      "sha256": "183bd2eafefec2de03fd1c7a34b29fbd9fe20a6c277e49f79ba08da4159fdc2e",
+      "bytes": 50668,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2419,6 +2446,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2439,9 +2467,9 @@
     },
     {
       "id": "pelvis_midline_arterial",
-      "path": "models/pelvis-midline-arterial.41603660.glb",
-      "sha256": "41603660579b4e7e952f61b1556b34f0a8e62bea0efeed83e3eb84d4140eb516",
-      "bytes": 9928,
+      "path": "models/pelvis-midline-arterial.dd76454b.glb",
+      "sha256": "dd76454bf669e18cbdaf569fbeda5a0278d1e6046330d4d6ad97682f1c63acba",
+      "bytes": 5792,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2457,6 +2485,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 1 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2503,9 +2532,9 @@
     },
     {
       "id": "pelvis_midline_venous",
-      "path": "models/pelvis-midline-venous.afdca237.glb",
-      "sha256": "afdca2376cdc63b5fa35df32ffb5b1a493237f2b837f0716db7616d0d9633a0f",
-      "bytes": 22024,
+      "path": "models/pelvis-midline-venous.25b804b6.glb",
+      "sha256": "25b804b680e27ddc8e4ed84affdbbeb3cced2a7519a38780c2c74b39009fb1e5",
+      "bytes": 10516,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2521,6 +2550,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 2 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2535,9 +2565,9 @@
     },
     {
       "id": "pelvis_right_arterial",
-      "path": "models/pelvis-right-arterial.d87c2878.glb",
-      "sha256": "d87c2878b0bed5f63e5a89576edafaeb614484bb93638173bf15be2c818c8a13",
-      "bytes": 160824,
+      "path": "models/pelvis-right-arterial.da2b8f5a.glb",
+      "sha256": "da2b8f5af886cf92626dfab0eeeb4b681265922db7848ef5e74432a8bdef372b",
+      "bytes": 91832,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2553,6 +2583,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 7 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2616,9 +2647,9 @@
     },
     {
       "id": "pelvis_right_nervous",
-      "path": "models/pelvis-right-nervous.f756f748.glb",
-      "sha256": "f756f748941ef8c4d5645c77eb1b5705d4d010871ddddad01d7f431612f236ab",
-      "bytes": 63832,
+      "path": "models/pelvis-right-nervous.35d1204f.glb",
+      "sha256": "35d1204fc726f2b101b5509bba72feeaba1d025499312b300eb7ccdaf38dfd75",
+      "bytes": 27432,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2634,6 +2665,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 4 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2682,9 +2714,9 @@
     },
     {
       "id": "pelvis_right_venous",
-      "path": "models/pelvis-right-venous.01efa0bf.glb",
-      "sha256": "01efa0bf219a0ce55abc04e4460b062b273d678c148e9c365f488092ae678d1e",
-      "bytes": 76964,
+      "path": "models/pelvis-right-venous.25589275.glb",
+      "sha256": "25589275e0b8824cdd5020c8042cbf26a993a07e50658dc2733c3f309873acac",
+      "bytes": 49708,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2700,6 +2732,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2720,9 +2753,9 @@
     },
     {
       "id": "pelvis_unpaired_arterial",
-      "path": "models/pelvis-unpaired-arterial.115592b3.glb",
-      "sha256": "115592b317ee4d769b5848e56bb51416d397479befd3637be4e1be112acf92a0",
-      "bytes": 8864,
+      "path": "models/pelvis-unpaired-arterial.9a119bf3.glb",
+      "sha256": "9a119bf37837c42d6fb3fc0889c9efd1a2edfb3dc2706752fc386e1b1be732be",
+      "bytes": 8632,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2738,6 +2771,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 1 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2751,9 +2785,9 @@
     },
     {
       "id": "thorax_left_arterial",
-      "path": "models/thorax-left-arterial.1d20e9f7.glb",
-      "sha256": "1d20e9f7ac8524e0cc0b69f1f9d26077bbe5d6609bca29bb8b4e45d2b3992d1f",
-      "bytes": 203288,
+      "path": "models/thorax-left-arterial.505d7294.glb",
+      "sha256": "505d7294745a6ccbb7660aebc5b550e362a9175742d3e2046db505de419a5981",
+      "bytes": 132512,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2769,6 +2803,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 8 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2831,9 +2866,9 @@
     },
     {
       "id": "thorax_left_nervous",
-      "path": "models/thorax-left-nervous.16e232b4.glb",
-      "sha256": "16e232b45dc9dff616381e67553470d1878bab4510ff40ca04efde1a9c93e860",
-      "bytes": 634820,
+      "path": "models/thorax-left-nervous.c8e24f0b.glb",
+      "sha256": "c8e24f0b69209a806dbb8ad1227ee90b6386f28496df7a4814920d80e4e89d4c",
+      "bytes": 227724,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2849,6 +2884,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 3 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -2916,9 +2952,9 @@
     },
     {
       "id": "thorax_left_venous",
-      "path": "models/thorax-left-venous.7518422f.glb",
-      "sha256": "7518422f5b0baa46fedc6ada90499e6a0ae1211fde5a05f255a3ba63acd916c6",
-      "bytes": 215724,
+      "path": "models/thorax-left-venous.97c5d9cb.glb",
+      "sha256": "97c5d9cb1e060f028aacd3ec67888bd57166df95a75e48bc703b408234f64a51",
+      "bytes": 142604,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -2934,6 +2970,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3020,9 +3057,9 @@
     },
     {
       "id": "thorax_right_arterial",
-      "path": "models/thorax-right-arterial.359f3c96.glb",
-      "sha256": "359f3c9668f8362f68a0da03c720c928ae2e1f523c11adffc471072fd16f6b52",
-      "bytes": 216388,
+      "path": "models/thorax-right-arterial.8af7f059.glb",
+      "sha256": "8af7f0595a29807ddfb5f240656afebb7ff16f82aeb8ff9074cc42b6105231d0",
+      "bytes": 143052,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3038,6 +3075,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 7 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3100,9 +3138,9 @@
     },
     {
       "id": "thorax_right_nervous",
-      "path": "models/thorax-right-nervous.301abc20.glb",
-      "sha256": "301abc203cd218a4210ca5f6d41b088854dc3a320b92118f47fd26c9cc1e85dd",
-      "bytes": 634024,
+      "path": "models/thorax-right-nervous.0a6047e3.glb",
+      "sha256": "0a6047e3b65ecf692db1086cee0563d2e3891d15ca5b2dab73e65feeb6fed954",
+      "bytes": 227436,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3118,6 +3156,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 3 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3185,9 +3224,9 @@
     },
     {
       "id": "thorax_right_venous",
-      "path": "models/thorax-right-venous.7335a076.glb",
-      "sha256": "7335a076520f2b4d730f62d9205964ade40c736929a94e0ecd90d73931940bac",
-      "bytes": 281776,
+      "path": "models/thorax-right-venous.23094cf7.glb",
+      "sha256": "23094cf780e4713fc9dada86f90cdec9481c05be2ebf84c8ab753333af79a71f",
+      "bytes": 167528,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3203,6 +3242,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 7 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3224,9 +3264,9 @@
     },
     {
       "id": "thorax_unpaired_arterial",
-      "path": "models/thorax-unpaired-arterial.14d39608.glb",
-      "sha256": "14d3960824fcd4fa7ea5d472cb9085be9e9e44d339455e638a585228e1d8b35d",
-      "bytes": 63476,
+      "path": "models/thorax-unpaired-arterial.6eeb605f.glb",
+      "sha256": "6eeb605f03ffa9ac03f02ebbbe9f070da6b1ca9946213b64f107a6a131809aa0",
+      "bytes": 37812,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3242,6 +3282,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 1 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3260,9 +3301,9 @@
     },
     {
       "id": "thorax_unpaired_venous",
-      "path": "models/thorax-unpaired-venous.4c40bbdf.glb",
-      "sha256": "4c40bbdf49f17feb4314644bee88c56e159984c4c7d0beab14543a2cda0cc60e",
-      "bytes": 47676,
+      "path": "models/thorax-unpaired-venous.4f2559be.glb",
+      "sha256": "4f2559be785d3103ad014219e5899996f93e819d730342321e168fff826cbb89",
+      "bytes": 32952,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3278,6 +3319,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 3 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3294,9 +3336,9 @@
     },
     {
       "id": "upper_limb_left_arterial",
-      "path": "models/upper-limb-left-arterial.44c5509f.glb",
-      "sha256": "44c5509f656479e4d07fe79b9dec0109cf9c165882dc7aea5639187cbbc8f7ce",
-      "bytes": 70172,
+      "path": "models/upper-limb-left-arterial.9a69f904.glb",
+      "sha256": "9a69f9042b2d7d99c80959b333f7fcda29922c9eacd4d519d485194d04dea249",
+      "bytes": 62520,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3312,6 +3354,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3391,9 +3434,9 @@
     },
     {
       "id": "upper_limb_left_nervous",
-      "path": "models/upper-limb-left-nervous.95fc0d18.glb",
-      "sha256": "95fc0d18fa08f3bacf276330f5dccc36312421cf6704a94a4337767f018c266b",
-      "bytes": 235108,
+      "path": "models/upper-limb-left-nervous.52e712ba.glb",
+      "sha256": "52e712ba6f42e2b1495cf2fb651583afb0519394419dfa7c14da6b7070d27361",
+      "bytes": 101216,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3409,6 +3452,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 16 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3489,9 +3533,9 @@
     },
     {
       "id": "upper_limb_left_venous",
-      "path": "models/upper-limb-left-venous.34c99191.glb",
-      "sha256": "34c9919141d8b672126fc4efe3f62f7763979f42186cca1856331fb32c4b6701",
-      "bytes": 87276,
+      "path": "models/upper-limb-left-venous.8658feb3.glb",
+      "sha256": "8658feb327af331cda7a69210b9a4e710cfe14ae38564a66d39cd1e80d724a31",
+      "bytes": 67044,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3507,6 +3551,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 8 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3527,9 +3572,9 @@
     },
     {
       "id": "upper_limb_right_arterial",
-      "path": "models/upper-limb-right-arterial.33629178.glb",
-      "sha256": "33629178c59d851645c21cb7b0f43d526821ccbf463c7bfd97076a80f0885f8a",
-      "bytes": 69184,
+      "path": "models/upper-limb-right-arterial.becdf2c2.glb",
+      "sha256": "becdf2c255ea581bb644835c1f151810ffc957cfc76965edfaafa3da8c532307",
+      "bytes": 61572,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3545,6 +3590,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on arterial meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 5 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3624,9 +3670,9 @@
     },
     {
       "id": "upper_limb_right_nervous",
-      "path": "models/upper-limb-right-nervous.4cc68795.glb",
-      "sha256": "4cc687951f31d1a3f2889b94319eb4ee5824552dc972cf7528725e582a1e0ed5",
-      "bytes": 236188,
+      "path": "models/upper-limb-right-nervous.e8d20847.glb",
+      "sha256": "e8d208477d8588ad7ab8865bda8e209f63a198e0c43ec670b510347e698ef19e",
+      "bytes": 100904,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3642,6 +3688,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 16 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
@@ -3722,9 +3769,9 @@
     },
     {
       "id": "upper_limb_right_venous",
-      "path": "models/upper-limb-right-venous.813fbd84.glb",
-      "sha256": "813fbd84b7eaa930e0cc3a2dab4597e1edd85f5c4f9ad173b9feabd5c8af6ad9",
-      "bytes": 87356,
+      "path": "models/upper-limb-right-venous.089e9d66.glb",
+      "sha256": "089e9d668a0bbb4bc28893b45bc56a16024be129399788fe2e2e26962bbce5ba",
+      "bytes": 66808,
       "source": "Z-Anatomy (derived from BodyParts3D)",
       "author": "Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science",
       "url": "https://github.com/Z-Anatomy/Unity-app_Z-Anatomy/tree/24cd3fb4873e546f5c569e80361fcd47de8a2936/Z-Anatomy%20PC/Assets/Models/1.0%20Models",
@@ -3740,6 +3787,7 @@
         "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
         "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
         "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on venous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 8 nodes simplified)",
         "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
       ],
       "structureIds": [
