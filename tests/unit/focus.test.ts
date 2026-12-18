@@ -4,6 +4,7 @@ import {
   computeFitDistance,
   computeFocusPose,
   FOCUS_PADDING_FACTOR,
+  isJointRegion,
   shouldFocusStructureOnSelect,
 } from '@/viewer/focus';
 import { MODEL_FRAME } from '@/viewer/frame';
@@ -98,5 +99,14 @@ describe('focus distance math and camera presets (src/viewer/focus.ts & frame.ts
     expect(shouldFocusStructureOnSelect('bound')).toBe(true);
     expect(shouldFocusStructureOnSelect('text_only')).toBe(false);
     expect(shouldFocusStructureOnSelect(undefined)).toBe(false);
+  });
+
+  it('frames only paired joint regions by their click zone', () => {
+    for (const id of ['knee_right', 'knee_left', 'hip_left', 'ankle_right', 'shoulder_left', 'elbow_right', 'wrist_left']) {
+      expect(isJointRegion(id), id).toBe(true);
+    }
+    for (const id of ['thigh_right', 'foot_left', 'lower_limb_right', 'forearm_right', 'knee', 'knee_right_extra']) {
+      expect(isJointRegion(id), id).toBe(false);
+    }
   });
 });
