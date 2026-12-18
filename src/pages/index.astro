@@ -1,5 +1,6 @@
 ---
 import Base from '@/layouts/Base.astro';
+import Welcome from '@/components/Welcome.astro';
 import { AtlasApp } from '@/components/atlas/AtlasApp';
 import { assetUrl } from '@/lib/paths';
 
@@ -13,6 +14,7 @@ const creditsHref = assetUrl('credits');
   description="Interactive 3D human anatomy study atlas for medical students."
   bodyClass="atlas-body"
 >
+  <Welcome />
   <AtlasApp client:only="react" />
   <noscript>
     <main id="main-content" class="noscript-banner">

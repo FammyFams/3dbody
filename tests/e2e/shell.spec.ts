@@ -371,4 +371,33 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
       expect(overlaps, `overlapping controls at ${width}px`).toEqual([]);
     }
   });
+
+  test('welcome screen covers loading, opens the atlas once per visit, and stays out of shared links', async ({
+    page,
+  }) => {
+    const tracker = await setupIsolatedPage(page, { welcome: true });
+    const welcome = page.getByRole('dialog', { name: '3D Body' });
+    const begin = welcome.getByRole('button', { name: "Let's begin" });
+
+    // A shared link opens what it points to.
+    await page.goto('/3dbody/?region=hand_right');
+    await expect(page.locator('main canvas')).toBeVisible();
+    await expect(welcome).toBeHidden();
+
+    // The models load while the welcome screen is open.
+    await page.goto('/3dbody/');
+    await expect(begin).toBeFocused();
+    await expect(welcome.getByText('The 3D body is ready.')).toBeVisible({ timeout: 45_000 });
+    await expect(welcome).toBeVisible();
+
+    await begin.click();
+    await expect(welcome).toBeHidden();
+    await expect(page.locator('.viewport-overlay--loading')).toHaveCount(0);
+
+    // Not again after a reload in the same visit.
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await expect(page.locator('main canvas')).toBeVisible();
+    await expect(welcome).toBeHidden();
+    tracker.assertClean();
+  });
 });

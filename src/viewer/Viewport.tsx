@@ -807,8 +807,13 @@ function AtlasScene({
 }
 
 function LoadingOverlay() {
-  const { active, progress, item } = useProgress();
+  const { active, progress, item, loaded } = useProgress();
   const rounded = Math.round(progress);
+
+  // The welcome screen (Welcome.astro) is outside the app and reads this to say the models are ready.
+  useEffect(() => {
+    if (!active && loaded > 0) document.documentElement.dataset['modelsReady'] = '';
+  }, [active, loaded]);
 
   return (
     <div

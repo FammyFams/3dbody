@@ -12,7 +12,21 @@ export interface RuntimeErrorTracker {
  * Blocks all third-party network requests so e2e runs stay hermetically local
  * and fail loudly if the app unexpectedly requires an external CDN.
  */
-export async function setupIsolatedPage(page: Page): Promise<RuntimeErrorTracker> {
+export async function setupIsolatedPage(
+  page: Page,
+  { welcome = false }: { readonly welcome?: boolean } = {},
+): Promise<RuntimeErrorTracker> {
+  // The welcome screen covers the app, so only the test about it lets it appear.
+  if (!welcome) {
+    await page.addInitScript(() => {
+      try {
+        sessionStorage.setItem('3dbody-welcomed', '1');
+      } catch {
+        // Blank pages have no storage.
+      }
+    });
+  }
+
   const consoleErrors: string[] = [];
   const pageErrors: string[] = [];
   const blockedExternalUrls: string[] = [];

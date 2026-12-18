@@ -1,0 +1,182 @@
+---
+import { assetUrl } from '@/lib/paths';
+
+const logoHref = assetUrl('favicon.svg');
+const systems = [
+  { label: 'Nerves', color: 'var(--color-system-nerve)' },
+  { label: 'Arteries', color: 'var(--color-system-artery)' },
+  { label: 'Veins', color: 'var(--color-system-vein)' },
+  { label: 'Bones', color: 'var(--color-system-bone)' },
+  { label: 'Muscles', color: 'var(--color-system-muscle)' },
+];
+---
+
+{/* Part of the static page, so it shows before the app's code arrives. The app and its 3D models load
+   behind it. Without JavaScript the dialog never opens. */}
+<dialog id="welcome" class="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-intro">
+  <form method="dialog" class="welcome-card">
+    <img src={logoHref} alt="" width="56" height="56" />
+    <h2 id="welcome-title">3D Body</h2>
+    <p id="welcome-intro" class="welcome-intro">
+      Explore the human body in 3D. Choose a system, click any structure, and see what it connects to.
+    </p>
+    <ul class="welcome-systems">
+      {systems.map(({ label, color }) => (
+        <li>
+          <span class="welcome-swatch" style={`background-color: ${color}`} aria-hidden="true" />
+          {label}
+        </li>
+      ))}
+    </ul>
+    <button class="welcome-begin" autofocus>Let's begin</button>
+    <p class="welcome-status" role="status">
+      <span class="welcome-loading">Loading the 3D body…</span>
+      <span class="welcome-ready">The 3D body is ready.</span>
+    </p>
+    <p class="welcome-note">
+      For studying only, not for medical decisions. Facts are checked by AI against sources and have not
+      been reviewed by a medical professional.
+    </p>
+  </form>
+</dialog>
+<script is:inline>
+  (() => {
+    const KEY = '3dbody-welcomed';
+    const dialog = document.getElementById('welcome');
+    let seen = false;
+    try {
+      seen = sessionStorage.getItem(KEY) !== null;
+    } catch {
+      // Storage may be unavailable; show the welcome screen again.
+    }
+    // A link to a region or structure should open it directly.
+    if (seen || location.search !== '' || typeof dialog.showModal !== 'function') return;
+    dialog.addEventListener('close', () => {
+      try {
+        sessionStorage.setItem(KEY, '1');
+      } catch {
+        // Not remembered without storage.
+      }
+    });
+    dialog.showModal();
+  })();
+</script>
+
+<style>
+  .welcome {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    padding: var(--space-4);
+    border: 0;
+    overflow-y: auto;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    opacity: 0;
+    transition:
+      opacity 200ms ease-out,
+      overlay 200ms allow-discrete,
+      display 200ms allow-discrete;
+  }
+
+  .welcome[open] {
+    display: grid;
+    opacity: 1;
+  }
+
+  .welcome::backdrop {
+    background: none;
+  }
+
+  .welcome-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 30rem;
+    margin: auto;
+    text-align: center;
+  }
+
+  h2 {
+    margin-top: var(--space-4);
+    font-size: var(--text-2xl);
+    line-height: var(--leading-tight);
+    letter-spacing: -0.02em;
+  }
+
+  .welcome-intro {
+    margin-top: var(--space-3);
+    font-size: var(--text-md);
+    line-height: var(--leading-relaxed);
+    color: var(--text-secondary);
+  }
+
+  .welcome-systems {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-4);
+    margin-top: var(--space-5);
+    padding: 0;
+    list-style: none;
+    font-size: var(--text-sm);
+  }
+
+  .welcome-systems li {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .welcome-swatch {
+    width: 12px;
+    height: 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-xs);
+  }
+
+  .welcome-begin {
+    min-height: 48px;
+    margin-top: var(--space-8);
+    padding: 0 var(--space-8);
+    border: 0;
+    border-radius: var(--radius-md);
+    background-color: var(--accent-primary);
+    color: var(--bg-surface);
+    font-size: var(--text-md);
+    font-weight: 600;
+  }
+
+  .welcome-begin:hover {
+    background-color: var(--accent-primary-hover);
+  }
+
+  .welcome-status {
+    margin-top: var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+  }
+
+  .welcome-ready,
+  :global(html[data-models-ready]) .welcome-loading {
+    display: none;
+  }
+
+  :global(html[data-models-ready]) .welcome-ready {
+    display: inline;
+  }
+
+  .welcome-note {
+    margin-top: var(--space-8);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .welcome {
+      transition: none;
+    }
+  }
+</style>
