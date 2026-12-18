@@ -11,15 +11,30 @@ import type { AtlasState } from '@/state/atlas';
 
 export const OVERVIEW_ASSET_ID = 'overview';
 
+export interface StartingBodyPart {
+  readonly label: string;
+  readonly regionIds: readonly Id[];
+}
+
 /**
- * Default regions loaded when no region is active and nothing outside them is selected.
- * Keeps the initial view matching both upper limbs while preventing bundles
- * from other body regions from downloading on initial load.
+ * Body parts of the starting view (no region active), in loading order. The first part always loads;
+ * each further part is added while the whole view stays within its byte budget.
  */
-export const DEFAULT_UNSCOPED_REGION_IDS: readonly Id[] = [
-  'upper_limb_left',
-  'upper_limb_right',
+export const STARTING_BODY_PARTS: readonly StartingBodyPart[] = [
+  { label: 'Arms', regionIds: ['upper_limb_left', 'upper_limb_right'] },
+  { label: 'Trunk', regionIds: ['trunk'] },
+  { label: 'Legs', regionIds: ['lower_limb_left', 'lower_limb_right'] },
+  { label: 'Head and neck', regionIds: ['head_and_neck'] },
 ];
+
+/** Computers: fits the whole body with every system that exists today (about 30 MB). */
+export const STARTING_VIEW_BYTE_BUDGET = 32 * 1024 * 1024;
+/** Phones have less memory and slower connections: nerves, arteries, veins or bones one at a time. */
+export const MOBILE_STARTING_VIEW_BYTE_BUDGET = 8 * 1024 * 1024;
+
+export function startingByteBudget(isMobile: boolean): number {
+  return isMobile ? MOBILE_STARTING_VIEW_BYTE_BUDGET : STARTING_VIEW_BYTE_BUDGET;
+}
 
 /**
  * Maximum total manifest bytes kept mounted across active + recently used
@@ -38,8 +53,8 @@ export type BundleRequestState = Pick<
 >;
 
 export interface RequestedBundlesOptions {
-  readonly showSkeletonContext?: boolean;
-  readonly defaultRegionIds?: readonly Id[];
+  readonly startingParts?: readonly StartingBodyPart[];
+  readonly startingByteBudget?: number;
 }
 
 export interface MountedBundleCacheEntry {
@@ -65,18 +80,59 @@ interface BundleRequestScope {
   readonly selectedId: Id | null;
   readonly activeRegionMembers: ReadonlySet<Id>;
   readonly directRelatedIds: ReadonlySet<Id>;
-  readonly useDefaultScope: boolean;
-  readonly defaultScopeMembers: ReadonlySet<Id>;
+  readonly startingAssetIds: ReadonlySet<Id>;
 }
 
 function compareAscii(a: string, b: string): number {
   return a < b ? -1 : a > b ? 1 : 0;
 }
 
+/** Picks the body parts of the starting view that fit the byte budget, and names the ones that do not. */
+export function planStartingView(
+  state: BundleRequestState,
+  index: AtlasIndex,
+  options?: RequestedBundlesOptions,
+): { readonly assetIds: ReadonlySet<Id>; readonly omittedParts: readonly string[] } {
+  const parts = (options?.startingParts ?? STARTING_BODY_PARTS).map(({ label, regionIds }) => ({
+    label,
+    members: new Set(regionIds.flatMap((id) => [...index.regions.getExpandedMembers(id)])),
+  }));
+  // A selection that no part contains (a deep link, for example) does not pull the starting view in.
+  const inStartingView =
+    state.regionId === null &&
+    (state.selectedId === null || parts.some((part) => part.members.has(state.selectedId!)));
+  if (!inStartingView) return { assetIds: EMPTY_ID_SET, omittedParts: [] };
+
+  const budget = options?.startingByteBudget ?? STARTING_VIEW_BYTE_BUDGET;
+  const expandedSystems = expandSystemIds(state.activeSystemIds, index.systemsById);
+  const isActive = (id: Id) =>
+    index.structuresById.get(id)?.systems.some((systemId) => expandedSystems.has(systemId)) ?? false;
+  const assetIds = new Set<Id>();
+  const omittedParts: string[] = [];
+  let bytes = index.manifest.assets.find((a) => a.id === OVERVIEW_ASSET_ID)?.bytes ?? 0;
+
+  parts.forEach(({ label, members }, i) => {
+    const added = index.manifest.assets.filter(
+      (a) =>
+        a.id !== OVERVIEW_ASSET_ID &&
+        !assetIds.has(a.id) &&
+        a.structureIds.some((id) => members.has(id) && isActive(id)),
+    );
+    const addedBytes = added.reduce((sum, a) => sum + a.bytes, 0);
+    if (i > 0 && bytes + addedBytes > budget) {
+      omittedParts.push(label);
+      return;
+    }
+    bytes += addedBytes;
+    for (const a of added) assetIds.add(a.id);
+  });
+  return { assetIds, omittedParts };
+}
+
 function buildBundleRequestScope(
   state: BundleRequestState,
   index: AtlasIndex,
-  defaultRegionIds: readonly Id[],
+  options?: RequestedBundlesOptions,
 ): BundleRequestScope {
   const expandedSystems = expandSystemIds(state.activeSystemIds, index.systemsById);
   const selectedId =
@@ -99,28 +155,12 @@ function buildBundleRequestScope(
     }
   }
 
-  const defaultScopeMembers = new Set<Id>();
-  if (state.regionId === null) {
-    for (const regionId of defaultRegionIds) {
-      const members = index.regions.getExpandedMembers(regionId);
-      for (const structureId of members) {
-        defaultScopeMembers.add(structureId);
-      }
-    }
-  }
-  // Selecting something in the starting view must not make the rest of that view disappear. A
-  // selection elsewhere in the body (e.g. a deep link) does not pull the starting view in.
-  const useDefaultScope =
-    state.regionId === null &&
-    (state.selectedId === null || defaultScopeMembers.has(state.selectedId));
-
   return {
     expandedSystems,
     selectedId,
     activeRegionMembers,
     directRelatedIds,
-    useDefaultScope,
-    defaultScopeMembers,
+    startingAssetIds: planStartingView(state, index, options).assetIds,
   };
 }
 
@@ -136,7 +176,6 @@ function classifyAssetEntry(
   let matchesSelected = false;
   let matchesRegion = false;
   let matchesRelated = false;
-  let matchesDefault = false;
 
   for (const structureId of entry.structureIds) {
     const structure = index.structuresById.get(structureId);
@@ -160,9 +199,6 @@ function classifyAssetEntry(
     if (scope.directRelatedIds.has(structureId)) {
       matchesRelated = true;
     }
-    if (scope.useDefaultScope && scope.defaultScopeMembers.has(structureId)) {
-      matchesDefault = true;
-    }
   }
 
   if (matchesSelected) {
@@ -171,7 +207,7 @@ function classifyAssetEntry(
   if (matchesRegion) {
     return { requested: true, priority: 1 };
   }
-  if (matchesRelated || matchesDefault) {
+  if (matchesRelated || scope.startingAssetIds.has(entry.id)) {
     return { requested: true, priority: 2 };
   }
   return { requested: false, priority: 4 };
@@ -188,8 +224,8 @@ function classifyAssetEntry(
  *   1. It contains the selected structure.
  *   2. It contains a member of the active region (expanded members).
  *   3. It contains a structure directly related (depth 1) to the selected structure.
- *   4. No region is active, nothing outside `defaultRegionIds` is selected, and it overlaps
- *      `defaultRegionIds`.
+ *   4. No region is active and it belongs to a body part of the starting view that fits the byte
+ *      budget (see `planStartingView`).
  */
 export function isAssetEntryRequested(
   entry: AssetManifestEntry,
@@ -197,8 +233,7 @@ export function isAssetEntryRequested(
   index: AtlasIndex,
   options?: RequestedBundlesOptions,
 ): boolean {
-  const defaultRegionIds = options?.defaultRegionIds ?? DEFAULT_UNSCOPED_REGION_IDS;
-  const scope = buildBundleRequestScope(state, index, defaultRegionIds);
+  const scope = buildBundleRequestScope(state, index, options);
   return classifyAssetEntry(entry, scope, index).requested;
 }
 
@@ -207,7 +242,7 @@ export function isAssetEntryRequested(
  * Priority order:
  * 0. Bundle containing the currently selected structure
  * 1. Bundles overlapping the active region
- * 2. Bundles containing directly related structures (or default unscoped regions)
+ * 2. Bundles containing directly related structures (or the starting view)
  * 3. `overview` bundle
  */
 export function getRequestedAssetEntries(
@@ -215,8 +250,7 @@ export function getRequestedAssetEntries(
   index: AtlasIndex,
   options?: RequestedBundlesOptions,
 ): readonly AssetManifestEntry[] {
-  const defaultRegionIds = options?.defaultRegionIds ?? DEFAULT_UNSCOPED_REGION_IDS;
-  const scope = buildBundleRequestScope(state, index, defaultRegionIds);
+  const scope = buildBundleRequestScope(state, index, options);
 
   const ranked: { readonly entry: AssetManifestEntry; readonly priority: number }[] = [];
   for (const entry of index.manifest.assets) {

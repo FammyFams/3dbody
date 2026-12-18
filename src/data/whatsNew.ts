@@ -13,6 +13,12 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'whole-body-start',
+    date: '2026-12-18',
+    title: 'The whole body from the start',
+    text: 'The first view now shows your chosen systems in the whole body, not only in the arms.',
+  },
+  {
     id: 'pick-region-whole-body',
     date: '2026-12-18',
     title: 'Pick region covers the whole body',

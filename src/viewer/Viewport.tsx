@@ -11,6 +11,8 @@ import { buildRelatedDepthMap, FOCUS_ONLY_OPACITY } from './appearance';
 import {
   createMountedBundleCache,
   getRequestedAssetEntries,
+  planStartingView,
+  startingByteBudget,
   reconcileMountedBundles,
   shouldRenderSkeletonContext,
   type MountedBundleCache,
@@ -249,8 +251,8 @@ function AtlasScene({
   );
 
   const requestedEntries = useMemo(
-    () => getRequestedAssetEntries(atlasState, index),
-    [atlasState, index],
+    () => getRequestedAssetEntries(atlasState, index, { startingByteBudget: startingByteBudget(isMobile) }),
+    [atlasState, index, isMobile],
   );
 
   const requestedAssetIds = useMemo(
@@ -880,6 +882,11 @@ export function Viewport({
 
   const palette = useMemo(() => SCENE_PALETTES[theme], [theme]);
 
+  const { omittedParts } = useMemo(
+    () => planStartingView(atlasState, index, { startingByteBudget: startingByteBudget(isMobile) }),
+    [atlasState, index, isMobile],
+  );
+
   const handleManualRestore = useCallback(() => {
     cleanupContextListenersRef.current?.();
     cleanupContextListenersRef.current = null;
@@ -1021,6 +1028,10 @@ export function Viewport({
       {regionPickMode ? (
         <div className="viewport-mode-banner" role="status">
           Region pick mode active — select a highlighted region volume
+        </div>
+      ) : omittedParts.length > 0 ? (
+        <div className="viewport-mode-banner viewport-mode-banner--note" role="status">
+          Not fully loaded: {omittedParts.join(', ')}. Choose a region to see more.
         </div>
       ) : null}
 

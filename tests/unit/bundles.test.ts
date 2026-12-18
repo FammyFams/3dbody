@@ -7,7 +7,9 @@ import {
 import { createAtlasStore } from '@/state/atlas';
 import {
   createMountedBundleCache,
-  DEFAULT_UNSCOPED_REGION_IDS,
+  MOBILE_STARTING_VIEW_BYTE_BUDGET,
+  planStartingView,
+  STARTING_BODY_PARTS,
   getRequestedAssetEntries,
   isAssetEntryRequested,
   OVERVIEW_ASSET_ID,
@@ -465,21 +467,26 @@ describe('viewer bundle selection and reconciliation (src/viewer/bundles.ts)', (
 });
 
 describe('region-scoped bundle loading and LRU byte cap (three-region synthetic manifest)', () => {
-  it('loads only the named default region set plus overview when no region or selection is active', () => {
+  it('loads the body parts of the starting view that fit the byte budget, always including the first', () => {
     const index = buildThreeRegionAtlasIndex();
     const store = createAtlasStore(index); // active: ['nervous'], region: null, selected: null
 
-    expect(DEFAULT_UNSCOPED_REGION_IDS).toEqual(['upper_limb_left', 'upper_limb_right']);
-
-    const ids = getRequestedAssetEntries(store.getState(), index).map((e) => e.id);
+    const startingParts = [
+      { label: 'Arms', regionIds: ['upper_limb_left', 'upper_limb_right'] },
+      { label: 'Leg', regionIds: ['lower_limb_right'] },
+    ];
+    const ids = getRequestedAssetEntries(store.getState(), index, { startingParts, startingByteBudget: 1 }).map((e) => e.id);
+    expect(planStartingView(store.getState(), index, { startingParts, startingByteBudget: 1 }).omittedParts).toEqual(['Leg']);
+    const all = getRequestedAssetEntries(store.getState(), index, { startingParts }).map((e) => e.id);
+    expect(all).toEqual(['bundle_a_nervous', 'bundle_b_nervous', 'bundle_c_distal_nervous', 'bundle_c_nervous', 'overview']);
     expect(ids).toEqual(['bundle_a_nervous', 'bundle_b_nervous', 'overview']);
     expect(ids).not.toContain('bundle_c_nervous');
     expect(ids).not.toContain('bundle_c_distal_nervous');
     expect(ids).not.toContain('bundle_a_arterial');
 
-    // Custom defaultRegionIds override works without hard-coding region names
+    // Works without hard-coding region names
     const customIds = getRequestedAssetEntries(store.getState(), index, {
-      defaultRegionIds: ['lower_limb_right'],
+      startingParts: [{ label: 'Leg', regionIds: ['lower_limb_right'] }],
     }).map((e) => e.id);
     expect(customIds).toEqual(['bundle_c_distal_nervous', 'bundle_c_nervous', 'overview']);
   });
@@ -528,11 +535,11 @@ describe('region-scoped bundle loading and LRU byte cap (three-region synthetic 
     expect(ids).toEqual(['bundle_a_nervous', 'bundle_b_nervous', 'overview']);
     expect(ids).not.toContain('bundle_c_nervous');
 
-    // Selecting a structure with no active region does NOT pull in default regions
+    // With no starting view, a selection loads only itself and what it is directly related to
     store.getState().setRegion(null);
     store.getState().select('ll_nerve_distal_right');
-    // Directly related to ll_nerve_right (bundle_c_nervous), NOT upper limbs
-    expect(getRequestedAssetEntries(store.getState(), index).map((e) => e.id)).toEqual([
+    // Directly related to ll_nerve_right (bundle_c_nervous), not to the upper limbs
+    expect(getRequestedAssetEntries(store.getState(), index, { startingParts: [] }).map((e) => e.id)).toEqual([
       'bundle_c_distal_nervous',
       'bundle_c_nervous',
       'overview',
@@ -677,28 +684,35 @@ describe('region-scoped bundle loading and LRU byte cap (three-region synthetic 
       regionProxies: regionProxiesJson.regionProxies,
     } as unknown as AtlasData);
 
-    // Scenario 1: no region + default systems (['nervous'])
+    // Scenario 1: no region + default systems (['nervous']) shows the nerves of the whole body
     const store = createAtlasStore(realIndex);
-    expect(getRequestedAssetEntries(store.getState(), realIndex).map((e) => e.id)).toEqual([
-      'upper_limb_left_nervous',
-      'upper_limb_right_nervous',
-      'overview',
-    ]);
+    const wholeBodyNerves = realIndex.manifest.assets
+      .map((a) => a.id)
+      .filter((id) => id.endsWith('_nervous') || id === 'overview')
+      .sort();
+    const requested = () => getRequestedAssetEntries(store.getState(), realIndex).map((e) => e.id).sort();
+    expect(requested()).toEqual(wholeBodyNerves);
 
-    // Selecting one arm's nerve without a region keeps the other arm in view
+    // Selecting a nerve without a region keeps the rest of the body in view
     store.getState().select('median_nerve_left');
-    expect(getRequestedAssetEntries(store.getState(), realIndex).map((e) => e.id)).toEqual([
-      'upper_limb_left_nervous',
-      'upper_limb_right_nervous',
-      'overview',
-    ]);
-    // ...but a selection outside the default regions does not load them
+    expect(requested()).toEqual(wholeBodyNerves);
+    // ...but a selection outside the starting view does not load it
     expect(
       getRequestedAssetEntries(store.getState(), realIndex, {
-        defaultRegionIds: ['hand_right'],
+        startingParts: [{ label: 'Hand', regionIds: ['hand_right'] }],
       }).map((e) => e.id),
     ).toEqual(['upper_limb_left_nervous', 'overview']);
     store.getState().select(null);
+
+    // Phones get the whole body for nerves alone; only computers get it for every system together
+    const omitted = (startingByteBudget?: number) =>
+      planStartingView(store.getState(), realIndex, startingByteBudget ? { startingByteBudget } : undefined).omittedParts;
+    expect(omitted(MOBILE_STARTING_VIEW_BYTE_BUDGET)).toEqual([]);
+    for (const id of ['arterial', 'venous', 'skeletal', 'muscular']) store.getState().toggleSystem(id);
+    expect(omitted()).toEqual([]);
+    expect(omitted(MOBILE_STARTING_VIEW_BYTE_BUDGET)).toContain('Head and neck');
+    expect(omitted(MOBILE_STARTING_VIEW_BYTE_BUDGET).length).toBeLessThan(STARTING_BODY_PARTS.length);
+    for (const id of ['arterial', 'venous', 'skeletal', 'muscular']) store.getState().toggleSystem(id);
 
     // Scenario 2: forearm_right + nervous
     store.getState().setRegion('forearm_right');
