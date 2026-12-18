@@ -196,6 +196,11 @@ export interface MeshBinding {
   readonly verification: Verification;
 }
 
+/** The part of a binding that reaches the browser; astro.config.mjs leaves the rest out. */
+export type ViewerBinding = Pick<MeshBinding, 'structureId' | 'side' | 'assetId' | 'nodeName'> & {
+  readonly verification: Pick<Verification, 'status'>;
+};
+
 export interface AssetLicense {
   readonly id: string;
   readonly url: string;

@@ -6,6 +6,7 @@ import {
   type Concept,
   type Id,
   type MeshBinding,
+  type ViewerBinding,
   type Relationship,
   type Source,
   type SystemDef,
@@ -29,7 +30,7 @@ export interface AtlasIndex {
   readonly graph: Graph;
   readonly searchIndex: SearchIndex;
   readonly manifest: AssetManifest;
-  readonly bindingsByStructureId: ReadonlyMap<Id, readonly MeshBinding[]>;
+  readonly bindingsByStructureId: ReadonlyMap<Id, readonly ViewerBinding[]>;
 }
 
 function compareAscii(a: string, b: string): number {
@@ -199,7 +200,7 @@ export function buildAtlasIndex(data: AtlasData): AtlasIndex {
       bindingsMutable.set(binding.structureId, [binding]);
     }
   }
-  const bindingsByStructureId = new Map<Id, readonly MeshBinding[]>();
+  const bindingsByStructureId = new Map<Id, readonly ViewerBinding[]>();
   for (const [sId, list] of bindingsMutable.entries()) {
     list.sort((a, b) => compareAscii(a.nodeName, b.nodeName));
     bindingsByStructureId.set(sId, list);
