@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { formatNodeLabel, type AtlasIndex, type Id, type SourceRef } from '@/lib/anatomy/index';
 import { buildFlashcards, orderDeck } from '@/lib/study/flashcards';
 import { generateIdentifyQuestion, generateQuiz, type QuizQuestion } from '@/lib/study/quiz';
@@ -71,23 +71,46 @@ function SourceList({ index, refs }: { index: AtlasIndex; refs: readonly SourceR
   );
 }
 
+/**
+ * Moves focus to the returned ref whenever `key` changes (and on first render if `focusOnMount`).
+ * The control that caused the change disappears or becomes disabled, which would otherwise drop
+ * keyboard focus.
+ */
+function useFocusOnChange<T extends HTMLElement>(key: string | number, focusOnMount = false) {
+  const ref = useRef<T | null>(null);
+  const previous = useRef<string | number | null>(focusOnMount ? null : key);
+  useEffect(() => {
+    if (previous.current === key) return;
+    previous.current = key;
+    ref.current?.focus();
+  }, [key]);
+  return ref;
+}
+
 function QuestionCard({
   index,
   question,
+  questionNumber,
+  focusOnMount = false,
   chosenId,
   onChoose,
 }: {
   index: AtlasIndex;
   question: QuizQuestion;
+  /** Changes with every new question, even when the same one comes up twice. */
+  questionNumber: number;
+  /** True when a control that no longer exists (e.g. "New quiz") opened this question. */
+  focusOnMount?: boolean;
   chosenId: Id | null;
   onChoose: (id: Id) => void;
 }) {
+  const promptRef = useFocusOnChange<HTMLParagraphElement>(questionNumber, focusOnMount);
   const answered = chosenId !== null;
   const correct = chosenId === question.answerId;
   const sources = uniqueSources(index, question.evidenceEdgeIds);
   return (
     <div className="study-question">
-      <p className="study-prompt" id={`q-${question.key}`}>{question.prompt}</p>
+      <p className="study-prompt" id={`q-${question.key}`} ref={promptRef} tabIndex={-1}>{question.prompt}</p>
       <div className="study-options" role="group" aria-labelledby={`q-${question.key}`}>
         {question.options.map((option) => {
           const isAnswer = option.structureId === question.answerId;
@@ -100,9 +123,11 @@ function QuestionCard({
               key={option.structureId}
               type="button"
               className={`study-option${state}`}
-              disabled={answered}
+              aria-disabled={answered}
               aria-pressed={isChosen}
-              onClick={() => onChoose(option.structureId)}
+              onClick={() => {
+                if (!answered) onChoose(option.structureId);
+              }}
             >
               {option.label}
               {answered && isAnswer ? <span className="study-option-tag"> — correct answer</span> : null}
@@ -111,9 +136,17 @@ function QuestionCard({
           );
         })}
       </div>
+      {/* Always mounted: screen readers only announce changes inside an existing live region. */}
+      <div role="status" className={answered ? 'study-verdict-slot' : undefined}>
+        {answered ? (
+          <p className={correct ? 'study-verdict is-correct' : 'study-verdict is-wrong'}>
+            {correct ? 'Correct' : 'Not quite'}
+            {correct ? null : <span className="sr-only">. The answer is {formatNodeLabel(question.answerId, index)}.</span>}
+          </p>
+        ) : null}
+      </div>
       {answered ? (
-        <div className="study-feedback" role="status">
-          <p className={correct ? 'study-verdict is-correct' : 'study-verdict is-wrong'}>{correct ? 'Correct' : 'Not quite'}</p>
+        <div className="study-feedback">
           <p className="study-why">
             <strong>Why: </strong>
             {question.explanation}
@@ -138,6 +171,7 @@ function QuestionCard({
 
 function QuizView({ index, scopeIds, scopeLabel, onProgress, onFocus, onShowInAtlas }: Omit<StudyPanelProps, 'mode' | 'progress'>) {
   const [seed, setSeed] = useState<number>(() => newSeed());
+  const [firstSeed] = useState(seed);
   const questions = useMemo(() => generateQuiz(index, { subjectIds: scopeIds, seed, count: QUIZ_LENGTH }), [index, scopeIds, seed]);
   const [position, setPosition] = useState(0);
   const [answers, setAnswers] = useState<readonly (Id | null)[]>([]);
@@ -150,6 +184,7 @@ function QuizView({ index, scopeIds, scopeLabel, onProgress, onFocus, onShowInAt
   }, [questions]);
 
   const finished = questions.length > 0 && position >= questions.length;
+  const scoreRef = useFocusOnChange<HTMLParagraphElement>(finished ? 'finished' : 'running');
   const current = finished ? undefined : questions[position];
   const chosen = answers[position] ?? null;
   const score = questions.reduce((n, q, i) => n + (answers[i] === q.answerId ? 1 : 0), 0);
@@ -175,7 +210,7 @@ function QuizView({ index, scopeIds, scopeLabel, onProgress, onFocus, onShowInAt
     const mistakes = questions.filter((q, i) => answers[i] !== q.answerId);
     return (
       <div className="study-summary">
-        <p className="study-score">
+        <p className="study-score" ref={scoreRef} tabIndex={-1}>
           Score: {score} / {questions.length}
         </p>
         {mistakes.length > 0 ? (
@@ -207,9 +242,10 @@ function QuizView({ index, scopeIds, scopeLabel, onProgress, onFocus, onShowInAt
       </p>
       {current ? (
         <QuestionCard
-          key={current.key}
           index={index}
           question={current}
+          questionNumber={position}
+          focusOnMount={seed !== firstSeed}
           chosenId={chosen}
           onChoose={(id) => setAnswers((prev) => {
             const next = [...prev];
@@ -247,9 +283,9 @@ function IdentifyView({ index, scopeIds, scopeLabel, onFocus, onShowInAtlas }: O
         {tally.right} / {tally.total} correct this session · {scopeLabel}
       </p>
       <QuestionCard
-        key={question.key + seed}
         index={index}
         question={question}
+        questionNumber={seed}
         chosenId={chosen}
         onChoose={(id) => {
           setChosen(id);
@@ -285,6 +321,7 @@ function FlashcardsView({ index, scopeIds, scopeLabel, progress, onProgress, onF
   }, [deck]);
 
   const card = deck.length > 0 ? deck[position % deck.length] : undefined;
+  const cardRef = useFocusOnChange<HTMLDivElement>(`${position}:${flipped ? 'back' : 'front'}`);
   useEffect(() => {
     if (card) onFocus({ subjectId: card.structureId, reveal: flipped });
   }, [card, flipped, onFocus]);
@@ -302,7 +339,7 @@ function FlashcardsView({ index, scopeIds, scopeLabel, progress, onProgress, onF
       <p className="study-progress-line">
         Card {(position % deck.length) + 1} of {deck.length} · box {getFlashcardBox(progress, card.structureId)} · {scopeLabel}
       </p>
-      <div className="study-card">
+      <div className="study-card" ref={cardRef} tabIndex={-1} role="group" aria-label={flipped ? 'Flashcard answer' : 'Flashcard'}>
         <p className="study-card-title">{card.title}</p>
         {card.latinName ? <p className="details-latin-name">{card.latinName}</p> : null}
         {flipped ? (

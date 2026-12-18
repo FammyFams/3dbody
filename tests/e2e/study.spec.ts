@@ -50,6 +50,12 @@ test.describe('Study modes, bookmarks and saved progress', () => {
     const score = scoreText?.match(/(\d+) \/ (\d+)/);
     expect(Number(score?.[2])).toBe(total);
 
+    // Focus follows the content when the pressed button disappears.
+    await expect(area.locator('.study-score')).toBeFocused();
+    await area.getByRole('button', { name: 'New quiz' }).click();
+    await expect(progressLine).toContainText('Question 1 of ');
+    await expect(area.locator('.study-prompt')).toBeFocused();
+
     await page.reload({ waitUntil: 'networkidle' });
     await expect(page.locator('.atlas-sidebar--left')).toContainText(
       `last quiz ${score?.[1]}/${total}`,
@@ -128,6 +134,48 @@ test.describe('Study modes, bookmarks and saved progress', () => {
     await expect(details.getByRole('button', { name: 'Bookmarked' })).toBeVisible();
     await expect(page).toHaveURL(/structure=radius_right/);
     await page.screenshot({ path: 'test-results/desktop-bookmark.png' });
+    tracker.assertClean();
+  });
+
+  test('keyboard focus is never lost while answering, advancing or flipping cards', async ({
+    page,
+  }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Keyboard flow');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto(FOREARM, { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+    const area = await openStudyArea(page, false);
+
+    await area.getByRole('radio', { name: 'Explore' }).focus();
+    await page.keyboard.press('ArrowRight');
+    await expect(area.getByRole('radio', { name: 'Identify' })).toBeFocused();
+    await page.keyboard.press('ArrowRight');
+    await expect(area.getByRole('radio', { name: 'Quiz' })).toBeFocused();
+
+    const option = area.locator('.study-option').first();
+    await option.focus();
+    await page.keyboard.press('Enter');
+    await expect(area.getByRole('status')).toContainText(/Correct|Not quite/);
+    await expect(option).toBeFocused();
+
+    // A second press must not change the recorded answer.
+    const before = await area.locator('.study-options').innerText();
+    await area.locator('.study-option').nth(1).focus();
+    await page.keyboard.press('Enter');
+    expect(await area.locator('.study-options').innerText()).toBe(before);
+
+    await area.getByRole('button', { name: 'Next question' }).focus();
+    await page.keyboard.press('Enter');
+    await expect(area.locator('.study-panel .study-progress-line')).toContainText('Question 2 of ');
+    await expect(area.locator('.study-prompt')).toBeFocused();
+
+    await area.getByRole('radio', { name: 'Flashcards' }).click();
+    await area.getByRole('button', { name: 'Reveal answer' }).focus();
+    await page.keyboard.press('Enter');
+    await expect(area.getByRole('group', { name: 'Flashcard answer' })).toBeFocused();
+    await area.getByRole('button', { name: 'Knew it' }).focus();
+    await page.keyboard.press('Enter');
+    await expect(area.getByRole('group', { name: 'Flashcard', exact: true })).toBeFocused();
     tracker.assertClean();
   });
 });
