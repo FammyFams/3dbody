@@ -258,6 +258,15 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "openstax_ap_2e_ch11_4",
+      "title": "Anatomy and Physiology 2e — Section 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "openstax_ap_2e_ch11_6",
       "title": "Anatomy and Physiology 2e — Section 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
       "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
@@ -267,11 +276,47 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "openstax_ap_2e_ch13_4",
+      "title": "Anatomy and Physiology 2e — Section 13.4 The Peripheral Nervous System",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch14_1",
+      "title": "Anatomy and Physiology 2e — Section 14.1 Sensory Perception",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch19_1",
+      "title": "Anatomy and Physiology 2e — Section 19.1 Heart Anatomy",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "openstax_ap_2e_ch20_5",
       "title": "Anatomy and Physiology 2e — Section 20.5 Circulatory Pathways",
       "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
       "version": "2e",
       "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "openstax_ap_2e_ch25_2",
+      "title": "Anatomy and Physiology 2e — Section 25.2 Gross Anatomy of Urine Transport",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
       "isbn": "978-1-711494-06-7",
       "accessedOn": "2026-12-18"
     },
@@ -706,6 +751,222 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9995099/",
       "doi": "10.1097/GOX.0000000000004853",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc_10220103",
+      "title": "Endovascular Therapy in Acute Isolated Posterior Cerebral Artery Occlusion : Systematic Review and Meta-analysis",
+      "author": "Abdelnaby R, Mohamed KA, ELgenidy A, Sonbol YT, Bedewy MM, Aboutaleb AM, Dardeer KT, Heikal HA, Gawish HM, Nikoubashman O, Reich A, Pinho J",
+      "version": "Clinical neuroradiology (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220103/",
+      "doi": "10.1007/s00062-022-01221-7",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12109007",
+      "title": "An In-Depth Review of the Azygos Vein and Its Clinical Significance",
+      "author": "Stolarczyk A, Włodarczyk N, Zielinska N, Ruzik K, Triantafyllou G, Piagkou M, Olewnik Ł",
+      "version": "Biomedicines (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12109007/",
+      "doi": "10.3390/biomedicines13051013",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12232415",
+      "title": "Imaging modalities used in follow-up after coil embolization of splenic artery aneurysm - a systematic review",
+      "author": "Lamparski KJ, Procyk G, Sajdek M, Gąsecka A, Dryjańska-Lamparska A, Maj E, Januszewicz M, Wojtaszek M",
+      "version": "Polish journal of radiology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232415/",
+      "doi": "10.5114/pjr/203730",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12412266",
+      "title": "Anatomical Variations of the Internal Carotid Artery: A Systematic Review",
+      "author": "Carneiro da Costa A, Rodrigues de Sousa L, Alexandre Alves VA, Ramos Martins C, Leitão Batista L, Bandeira Ferraz AA, Habib N, Barreto de Melo Rêgo MJ",
+      "version": "Cureus (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412266/",
+      "doi": "10.7759/cureus.89435",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12472377",
+      "title": "Predictors of Successful Weight Restoration in the Treatment of Superior Mesenteric Artery Syndrome: A Systematic Review",
+      "author": "Gibson D, Plotkin M, Foster M, Mehler PS",
+      "version": "Nutrients (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12472377/",
+      "doi": "10.3390/nu17182998",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12619343",
+      "title": "Precision medicine exploration of postpartum rectus abdominis muscle separation: from basic research to clinical practice",
+      "author": "Huang M, Huang Z, Huang H",
+      "version": "BMC surgery (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12619343/",
+      "doi": "10.1186/s12893-025-03285-x",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12686932",
+      "title": "Mitigating facial nerve injury risks in aesthetic surgery: A narrative review of surgical practices and anatomicsal challenges",
+      "author": "Abushehab A, Nguyen SH, Sauve J, Meshram P, ALNafisee D, Vakayil V, Schubert W, Kabir R, Patel N, Fazio A, Weinhaus AJ, Harmon J",
+      "version": "JPRAS open (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12686932/",
+      "doi": "10.1016/j.jpra.2025.10.026",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12702764",
+      "title": "Unraveling the immune response in optic nerve injury: implications for retinal ganglion cell protection",
+      "author": "Xu K, Yu L, Zhang N, Dong M, Xing Y, Yang N",
+      "version": "Frontiers in immunology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12702764/",
+      "doi": "10.3389/fimmu.2025.1671438",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12730729",
+      "title": "Anatomical Variations and Morphometric Features of the Anterior Cerebral Artery: A Systematic Review and Meta-Analysis of 24,015 Cases",
+      "author": "Bonczar M, Możdżeń K, Murawska A, Toppich J, Ostrowski P, Elsaftawy A, Yevstifeieva A, Koziej M, Grzonkowska M, Orkisz S, Żytkowski A, Wysocki P, Polguj M, Wysiadecki G",
+      "version": "Brain sciences (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12730729/",
+      "doi": "10.3390/brainsci15121277",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12833207",
+      "title": "A rare pair: two cases of clinically isolated pulmonary artery aneurysm",
+      "author": "Cassidy-Nolan D, Cote C, de Waard D, Castonguay M, Bakowsky V, Herman C",
+      "version": "Therapeutic advances in cardiovascular disease (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12833207/",
+      "doi": "10.1177/17539447251410305",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12908042",
+      "title": "Anatomical Variation of the Pudendal Nerve and Related Structures",
+      "author": "Yang J, Webb KE, Carrington EV, Cullen EM, Digesu A, Everaert K, Ibrahim A, Kemp H, Mears A, Panicker JN, Drake MJ",
+      "version": "European urology open science (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12908042/",
+      "doi": "10.1016/j.euros.2026.01.015",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13164285",
+      "title": "Oculomotor Nerve Palsy-Etiologies, Symptoms and Diagnosis: A Systematic Review with Meta-Analysis",
+      "author": "Bolou K, Triantafyllou G, Arkoudis NA, Papadopoulos-Manolarakis P, Chatziralli I, Papadopoulos V, Velonakis G, Piagkou M",
+      "version": "Diagnostics (Basel, Switzerland) (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164285/",
+      "doi": "10.3390/diagnostics16091401",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13298574",
+      "title": "Renal Vein Thrombosis: A Narrative Review",
+      "author": "Riva N, Gatt A, Gauci MA, Roberts L, Thachil J, Borg-Xuereb C",
+      "version": "Diagnostics (Basel, Switzerland) (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298574/",
+      "doi": "10.3390/diagnostics16121805",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13328238",
+      "title": "Anatomic variations in basilar artery termination: a systematic review and meta-analysis with presentation of an illustrative case",
+      "author": "Jayapala D, Narayan A, Wijayawardhana S, Villar-Puchades R, Mariajoseph F, Gonsalvez DG, Mathangasinghe Y",
+      "version": "Surgical and radiologic anatomy : SRA (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13328238/",
+      "doi": "10.1007/s00276-026-03927-6",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13413164",
+      "title": "Anatomical Variations of the Splenic Artery: Clinical and Surgical Implications-A Systematic Review",
+      "author": "Prodan-Bărbulescu C, Ghenciu LA, Neamțu C, Hajjar R, Faur IF, Faur IA, Vlăduț Feier CI, Varga NI, Bolintineanu S, Dobrescu A, Brebu D",
+      "version": "Life (Basel, Switzerland) (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13413164/",
+      "doi": "10.3390/life16071077",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13477793",
+      "title": "Pudendal Nerve Entrapment Within Alcock's Canal as a Compartment-Like Syndrome: A Systematic Review",
+      "author": "Okoye J, Hamid Mohammed MI, Subhedar D, Abdalla Mohamed MI, Shetty S, Ali R",
+      "version": "Cureus (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13477793/",
+      "doi": "10.7759/cureus.112846",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13658481",
+      "title": "Anatomical variation in the cervical branch of the facial nerve: a systematic review",
+      "author": "Mano JP, Dave S, Saiyed MF, Ma Y, Tzafetta K, Al-Ani S",
+      "version": "Surgical and radiologic anatomy : SRA (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658481/",
+      "doi": "10.1007/s00276-026-03969-w",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13804763",
+      "title": "Course and Branching of the Oculomotor Nerve: A Systematic Review and Clinical Considerations",
+      "author": "Tomala N, Wideł P, Rosik D, Szczepaniak J, Garbarz M, Królikowska A, Kluba D, Pioterek O, Drążyk M, Domagała Z",
+      "version": "Journal of clinical medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804763/",
+      "doi": "10.3390/jcm15228847",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_5742442",
+      "title": "What Each Clinical Anatomist Has to Know about Left Renal Vein Entrapment Syndrome (Nutcracker Syndrome): A Review of the Most Important Findings",
+      "author": "Orczyk K, Wysiadecki G, Majos A, Stefańczyk L, Topol M, Polguj M",
+      "version": "BioMed research international (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5742442/",
+      "doi": "10.1155/2017/1746570",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_6420487",
+      "title": "A qualitative literature review exploring the role of the inguinal ligament in the context of inguinal disruption management",
+      "author": "Clelland AD, Varsou O",
+      "version": "Surgical and radiologic anatomy : SRA (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420487/",
+      "doi": "10.1007/s00276-018-2170-6",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7448888",
+      "title": "ANATOMICAL VARIATIONS OF THE SUPERIOR MESENTERIC ARTERY AND ITS CLINICAL AND SURGICAL IMPLICATIONS IN HUMANS",
+      "author": "Silva NGOD, Barbosa ABM, Silva NA, AraÚjo DN, Assis TO",
+      "version": "Arquivos brasileiros de cirurgia digestiva : ABCD = Brazilian archives of digestive surgery (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7448888/",
+      "doi": "10.1590/0102-672020190001e1508",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8493721",
+      "title": "Different causes and diverse outcomes of extremely rare septic cavernous sinus thrombosis complicated with internal carotid artery stenosis",
+      "author": "Chen BA, Liu ZH, Chuang CC, Lee CC",
+      "version": "European journal of medical research (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8493721/",
+      "doi": "10.1186/s40001-021-00588-6",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8576071",
+      "title": "Role of the Cervical Anterior Spinal Artery in the Endovascular Treatment of Vascular Diseases: Bystander, Accomplice, Victim, or Friend?",
+      "author": "Zhang K, Li C, Hou K, Yu J",
+      "version": "Frontiers in neurology (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576071/",
+      "doi": "10.3389/fneur.2021.761006",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9805643",
+      "title": "The coexistence of anterior communicating artery aneurysm and meningioma: A literature review and illustrative case",
+      "author": "Algburi HA, Sharma M, Ismail M, Albulaihed SA, Al-Gertani MR, Majeed SN, Hasan HM, Idris OS, Andaluz N, Hoz SS",
+      "version": "Surgical neurology international (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805643/",
+      "doi": "10.25259/sni_1039_2022",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_ain_syndrome_2011",

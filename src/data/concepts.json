@@ -25,12 +25,23 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The abdominal aorta is the part of the aorta between the aortic hiatus of the diaphragm and the common iliac arteries.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -1342,12 +1353,34 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The anterior cerebral artery mainly supplies the medial and superior parts of the frontal lobe and the anterior part of the parietal lobe, as well as parts of the corpus callosum.",
+            "sources": [
+              {
+                "sourceId": "pmc_12730729",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It typically ends by dividing into the pericallosal and callosomarginal arteries.",
+            "sources": [
+              {
+                "sourceId": "pmc_12730729",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -1441,12 +1474,45 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The anterior communicating artery joins the right and left anterior cerebral arteries.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "With the first segments of the anterior cerebral arteries, it forms the anterior part of the circle of Willis.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "It is the most common site of intracranial aneurysms.",
+            "sources": [
+              {
+                "sourceId": "pmc_9805643",
+                "locator": "INTRODUCTION"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -2347,12 +2413,34 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The anterior spinal artery supplies the anterior two-thirds of the spinal cord.",
+            "sources": [
+              {
+                "sourceId": "pmc_8576071",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "In the neck, it arises from the intracranial part of the vertebral artery.",
+            "sources": [
+              {
+                "sourceId": "pmc_8576071",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3297,12 +3385,34 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "course": [
+          {
+            "value": "The azygos vein begins in the upper abdomen, passes through the diaphragm and ascends on the right side of the vertebral column to the superior vena cava.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "If the inferior vena cava is blocked, the azygos vein can carry blood from the lower body back to the right atrium.",
+            "sources": [
+              {
+                "sourceId": "pmc_12109007",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -3330,12 +3440,45 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The basilar artery supplies the brain stem and cerebellum and gives rise to the posterior cerebral arteries.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It is formed by the union of the two vertebral arteries.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The point where the basilar artery ends is a common site of aneurysms.",
+            "sources": [
+              {
+                "sourceId": "pmc_13328238",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -4658,12 +4801,34 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "course": [
+          {
+            "value": "Blood from the cavernous sinus flows into the petrosal sinuses and then the internal jugular vein.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Cavernous sinus thrombosis is rarely accompanied by narrowing or blockage of the internal carotid artery, which can cause severe neurological deficits.",
+            "sources": [
+              {
+                "sourceId": "pmc_8493721",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9977,12 +10142,34 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The facial nerve (CN VII) carries motor fibers to the muscles of facial expression, parasympathetic fibers to the salivary and lacrimal glands, and sensory fibers for taste.",
+            "sources": [
+              {
+                "sourceId": "pmc_12686932",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Within the parotid gland, the facial nerve gives off five motor branches that spread across the face and neck.",
+            "sources": [
+              {
+                "sourceId": "pmc_13658481",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -15170,12 +15357,34 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The inferior mesenteric artery supplies the distal part of the large intestine, including the rectum.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It is an unpaired branch of the abdominal aorta.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -15875,12 +16084,38 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "The inferior vena cava returns blood to the heart from the abdomen, pelvis and lower limbs.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              },
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Inferior Vena Cava"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It lies mainly to the right of the vertebral column and the aorta.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16163,12 +16398,34 @@
         ]
       },
       "description": {
-        "kind": "ligament"
+        "kind": "ligament",
+        "summary": [
+          {
+            "value": "The inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle.",
+            "sources": [
+              {
+                "sourceId": "pmc_6420487",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The femoral artery begins just behind the inguinal ligament, midway between the anterior superior iliac spine and the pubic symphysis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_femoral_artery",
+                "locator": "The Femoral Artery"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16604,12 +16861,45 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The internal carotid artery is one of the main sources of blood to the brain.",
+            "sources": [
+              {
+                "sourceId": "pmc_12412266",
+                "locator": "Introduction and background"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It arises from the common carotid artery, begins at the carotid sinus and passes through the carotid canal of the temporal bone to the base of the brain.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The carotid sinus, the widened start of the internal carotid artery, contains baroreceptors.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18468,12 +18758,23 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The left gastric artery is a branch of the celiac trunk that supplies the stomach.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -23833,12 +24134,54 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The oculomotor nerve (CN III) controls four of the extraocular muscles, helps lift the upper eyelid and constricts the pupil.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch13_4",
+                "locator": "Section 13.4"
+              }
+            ]
+          },
+          {
+            "value": "It carries both somatic motor and parasympathetic fibers.",
+            "sources": [
+              {
+                "sourceId": "pmc_13164285",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "The oculomotor nerve arises between the cerebral peduncles, from the oculomotor nucleus and the Edinger–Westphal nucleus.",
+            "sources": [
+              {
+                "sourceId": "pmc_13804763",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Oculomotor nerve palsy typically leaves the eye turned down and out, because the lateral rectus and superior oblique act unopposed, often with a drooping eyelid (ptosis).",
+            "sources": [
+              {
+                "sourceId": "pmc_13164285",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -24166,12 +24509,54 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The optic nerve (CN II) is formed by the axons of retinal ganglion cells, which leave the eye at the optic disc.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch14_1",
+                "locator": "Section 14.1"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "Visual signals travel through the optic nerve to the lateral geniculate nucleus of the thalamus.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch14_1",
+                "locator": "Section 14.1"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "There are no photoreceptors where the optic nerve leaves the retina, which creates the blind spot.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch14_1",
+                "locator": "Section 14.1"
+              }
+            ]
+          },
+          {
+            "value": "Optic nerve injury is a major cause of irreversible vision loss, mainly because retinal ganglion cells degenerate.",
+            "sources": [
+              {
+                "sourceId": "pmc_12702764",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -27074,12 +27459,45 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The posterior cerebral artery supplies the posterior part of the cerebrum and the brain stem.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It arises from the basilar artery and forms part of the posterior segment of the circle of Willis.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "An infarct in its territory can cause visual field defects, reduced alertness, and motor and neuropsychological deficits.",
+            "sources": [
+              {
+                "sourceId": "pmc_10220103",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -29202,12 +29620,63 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The pudendal nerve carries sensory, motor and autonomic fibers to the distal anal canal, urethra, perineum and genitals.",
+            "sources": [
+              {
+                "sourceId": "pmc_12908042",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It arises from the ventral rami of S2, S3 and S4 and passes between the piriformis and ischiococcygeus muscles.",
+            "sources": [
+              {
+                "sourceId": "pmc_12908042",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "In the pudendal canal it divides into the inferior rectal nerve, the perineal nerve and the dorsal nerve of the penis or clitoris.",
+            "sources": [
+              {
+                "sourceId": "pmc_12908042",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The pudendal nerve gives voluntary control of the external urethral sphincter.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch25_2",
+                "locator": "Section 25.2"
+              }
+            ]
+          },
+          {
+            "value": "It is most open to compression between the sacrospinous and sacrotuberous ligaments and in the pudendal (Alcock's) canal.",
+            "sources": [
+              {
+                "sourceId": "pmc_13477793",
+                "locator": "Introduction and background"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -29226,12 +29695,34 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The pulmonary arteries carry blood that is low in oxygen and relatively high in carbon dioxide.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch19_1",
+                "locator": "Section 19.1"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A pulmonary artery aneurysm can compress a coronary artery (acute coronary syndrome), the recurrent laryngeal nerve (hoarseness) or a bronchus (respiratory distress).",
+            "sources": [
+              {
+                "sourceId": "pmc_12833207",
+                "locator": "Defining pulmonary artery aneurysms"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -30050,12 +30541,45 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The rectus abdominis is a pair of long muscles that run the length of the trunk from the pubic crest and symphysis, enclosed by the rectus sheath.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch11_4",
+                "locator": "Section 11.4"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "It flexes the vertebral column, as in sitting up.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch11_4",
+                "locator": "Section 11.4"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Thinning and widening of the linea alba can separate the two rectus muscles.",
+            "sources": [
+              {
+                "sourceId": "pmc_12619343",
+                "locator": "Molecular and cellular insights into pathological mechanisms"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -30341,12 +30865,23 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The renal arteries branch repeatedly to supply the kidneys.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -30365,12 +30900,76 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "Each renal vein drains a kidney into the inferior vena cava.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "The renal veins pass in front of the renal arteries. The left renal vein is longer because the inferior vena cava lies to the right of the aorta.",
+            "sources": [
+              {
+                "sourceId": "pmc_13298574",
+                "locator": "1. Introduction"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          },
+          {
+            "value": "The left renal vein crosses in front of the aorta, just below the origin of the superior mesenteric artery.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Renal Veins"
+              }
+            ]
+          },
+          {
+            "value": "The left renal vein receives the left gonadal and left inferior phrenic veins and usually the left suprarenal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_lower_limb_veins",
+                "locator": "The Renal Veins"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Compression of the left renal vein (nutcracker syndrome) can cause blood in the urine and, if untreated, renal vein thrombosis and kidney damage.",
+            "sources": [
+              {
+                "sourceId": "pmc_5742442",
+                "locator": "6. Treatment"
+              }
+            ]
+          },
+          {
+            "value": "The left kidney is usually preferred for donation because its renal vein is longer.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -32815,12 +33414,49 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The splenic artery supplies the spleen and is usually a branch of the celiac trunk.",
+            "sources": [
+              {
+                "sourceId": "pmc_13413164",
+                "locator": "3.4.1. Origin of the Splenic Artery"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It often follows a tortuous (winding) course.",
+            "sources": [
+              {
+                "sourceId": "pmc_13413164",
+                "locator": "3.4.2. Course"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Rupture of a splenic artery aneurysm has a reported mortality of 10–25%.",
+            "sources": [
+              {
+                "sourceId": "pmc_12232415",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -35209,12 +35845,45 @@
         ]
       },
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The superior mesenteric artery supplies the small intestine, the pancreas and most of the large intestine.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch20_5",
+                "locator": "Section 20.5"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It arises from the front of the aorta, behind the body of the pancreas and the splenic vein.",
+            "sources": [
+              {
+                "sourceId": "pmc_7448888",
+                "locator": "INTRODUCTION"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Loss of the mesenteric fat pad, for example after weight loss, can let the superior mesenteric artery compress the third part of the duodenum against the aorta and obstruct it.",
+            "sources": [
+              {
+                "sourceId": "pmc_12472377",
+                "locator": "1. Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -39632,12 +40301,60 @@
         ]
       },
       "description": {
-        "kind": "nerve"
+        "kind": "nerve",
+        "summary": [
+          {
+            "value": "The vagus nerve (CN X) is a mixed nerve that helps regulate the organs of the chest and upper abdomen.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch13_4",
+                "locator": "Section 13.4"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch14_1",
+                "locator": "Section 14.1"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "The vagus nerve mainly targets autonomic ganglia in the thoracic and upper abdominal cavities.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch13_4",
+                "locator": "Section 13.4"
+              }
+            ]
+          }
+        ],
+        "sensory": [
+          {
+            "value": "The vagus nerve supplies taste buds at the very back of the tongue, next to the pharynx.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch14_1",
+                "locator": "Section 14.1"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The vagus nerve takes part in the gag reflex.",
+            "sources": [
+              {
+                "sourceId": "openstax_ap_2e_ch14_1",
+                "locator": "Section 14.1"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemma4-12b, checked by claude-opus-5-5",
+        "checkedOn": "2026-12-18"
       }
     },
     {
