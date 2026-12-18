@@ -311,4 +311,64 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     await expect(page.locator('.sheet-toggle')).toBeFocused();
     tracker.assertClean();
   });
+
+  test("What's new lists recent additions and opens the region they are in", async ({ page }, testInfo) => {
+    const isMobile = testInfo.project.name.includes('mobile');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+    const toolbar = page.getByRole('banner');
+
+    if (isMobile) {
+      await toolbar.getByRole('button', { name: 'Systems' }).click();
+      const drawer = page.locator('#atlas-nav-drawer');
+      await drawer.getByText("What's new", { exact: true }).click();
+      await drawer.getByRole('button', { name: 'Show: Head and neck in 3D' }).click();
+      await expect(page.locator('.sheet-toggle')).toBeFocused();
+    } else {
+      const button = toolbar.getByRole('button', { name: "What's new" });
+      const panel = page.getByRole('region', { name: "What's new" });
+      await expect(panel).toBeHidden();
+
+      await button.click();
+      await expect(panel).toBeVisible();
+      await page.keyboard.press('Escape');
+      await expect(panel).toBeHidden();
+      await expect(button).toBeFocused();
+
+      await button.click();
+      await page.locator('#main-content').click({ position: { x: 20, y: 400 } });
+      await expect(panel).toBeHidden();
+
+      await button.click();
+      await panel.getByRole('button', { name: 'Show: Head and neck in 3D' }).click();
+      await expect(panel).toBeHidden();
+      await expect(button).toBeFocused();
+    }
+    await expect(page).toHaveURL(/region=head_and_neck/);
+    tracker.assertClean();
+  });
+
+  test('toolbar controls never overlap at narrow desktop widths', async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Desktop toolbar');
+    await setupIsolatedPage(page);
+    await page.setViewportSize({ width: 1024, height: 800 });
+    await page.goto('/3dbody/');
+    await expect(page.getByRole('banner').getByRole('button', { name: "What's new" })).toBeVisible();
+
+    for (const width of [1024, 1139, 1140, 1280]) {
+      await page.setViewportSize({ width, height: 800 });
+      const overlaps = await page.locator('.atlas-toolbar').evaluate((toolbar) => {
+        const controls = [...toolbar.querySelectorAll('h1, input, button, a')]
+          .map((el) => ({ name: el.textContent?.trim() || el.id, box: el.getBoundingClientRect() }))
+          .filter(({ box }) => box.width > 0)
+          .sort((a, b) => a.box.left - b.box.left);
+        return controls
+          .slice(1)
+          .filter(({ box }, i) => box.left < (controls[i]?.box.right ?? 0) - 0.5)
+          .map(({ name }) => name);
+      });
+      expect(overlaps, `overlapping controls at ${width}px`).toEqual([]);
+    }
+  });
 });

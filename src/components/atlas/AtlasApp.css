@@ -192,6 +192,79 @@
   gap: 4px;
 }
 
+/* What's new: toolbar panel on desktop, expandable list in the mobile drawer */
+.whats-new {
+  position: relative;
+}
+
+.whats-new-panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 20rem;
+  max-height: min(28rem, calc(100dvh - var(--toolbar-height) - var(--space-4)));
+  overflow-y: auto;
+  padding: 0 var(--space-3);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  z-index: 50;
+}
+
+.whats-new-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.whats-new-item {
+  padding: var(--space-3) 0;
+}
+
+.whats-new-item + .whats-new-item {
+  border-top: 1px solid var(--border-default);
+}
+
+.whats-new-item-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.whats-new-title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.whats-new-date {
+  flex-shrink: 0;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.whats-new-text {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.whats-new-item .tool-btn {
+  margin-top: var(--space-2);
+}
+
+.whats-new-drawer {
+  margin-top: var(--space-3);
+}
+
+.whats-new-drawer summary {
+  padding: var(--space-2) 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
 /* Desktop workbench grid */
 .atlas-workspace {
   position: relative;
@@ -843,6 +916,25 @@
   flex-wrap: wrap;
   gap: var(--space-1);
   margin-top: var(--space-2);
+}
+
+/* Narrow desktop: the search box gives up width so the toolbar buttons never overlap */
+@media (min-width: 1024px) {
+  .atlas-toolbar > .toolbar-group:first-child,
+  .atlas-toolbar > .toolbar-group:last-child {
+    flex-shrink: 0;
+  }
+}
+
+/* Logo only: the name stays available to screen readers */
+@media (min-width: 1024px) and (max-width: 1139px) {
+  .toolbar-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }
 
 /* Mobile & narrow tablet layout (< 1024px) */

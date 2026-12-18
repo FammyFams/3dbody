@@ -25,6 +25,7 @@ import { DetailsPanel } from './DetailsPanel';
 import { LeftSidebar } from './LeftSidebar';
 import { SearchCombobox } from './SearchCombobox';
 import { STUDY_MODES, StudyLists, StudyModeTabs, StudyPanel, type StudyFocus, type StudyMode } from './StudyPanel';
+import { WhatsNewList, WhatsNewMenu } from './WhatsNew';
 import './AtlasApp.css';
 
 const DESKTOP_MEDIA_QUERY = '(min-width: 1024px)';
@@ -509,6 +510,8 @@ export function AtlasApp() {
         </div>
 
         <div className="toolbar-group">
+          <WhatsNewMenu onShowRegion={handleSelectRegion} />
+
           <div className="toolbar-group toolbar-views desktop-only" role="group" aria-label="Camera views">
             {VIEW_PRESETS.map((item) => (
               <button
@@ -668,6 +671,10 @@ export function AtlasApp() {
                     </button>
                   ))}
                 </div>
+                <details className="whats-new-drawer">
+                  <summary>What's new</summary>
+                  <WhatsNewList onShowRegion={handleSelectRegion} />
+                </details>
               </div>
             </>
           ) : null}

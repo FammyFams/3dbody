@@ -1,0 +1,49 @@
+import type { Id } from '@/lib/anatomy/index';
+
+export interface WhatsNewItem {
+  readonly id: string;
+  /** Day it went live, as YYYY-MM-DD. */
+  readonly date: string;
+  readonly title: string;
+  readonly text: string;
+  /** Region that "Show" opens in the 3D view. */
+  readonly regionId?: Id;
+}
+
+/** Newest first. Add an entry at the top when something students can notice goes live. */
+export const WHATS_NEW: readonly WhatsNewItem[] = [
+  {
+    id: 'head-and-neck',
+    date: '2026-12-17',
+    title: 'Head and neck in 3D',
+    text: 'Bones, muscles, nerves, arteries and veins. Most have a name and a model only; facts come later.',
+    regionId: 'head_and_neck',
+  },
+  {
+    id: 'trunk',
+    date: '2026-12-17',
+    title: 'Trunk in 3D',
+    text: 'Thorax, abdomen, pelvis and back. Most structures have a name and a model only; facts come later.',
+    regionId: 'trunk',
+  },
+  {
+    id: 'arm-joints',
+    date: '2026-12-17',
+    title: 'Shoulder, elbow and wrist',
+    text: 'Each arm joint is now a region of its own.',
+    regionId: 'shoulder_right',
+  },
+  {
+    id: 'legs',
+    date: '2026-12-17',
+    title: 'Legs in 3D, with nerve facts',
+    text: 'Both legs from hip to foot, with cited facts for the nerves.',
+    regionId: 'lower_limb_right',
+  },
+  {
+    id: 'study-modes',
+    date: '2026-12-17',
+    title: 'Study modes',
+    text: 'Quiz, flashcards and Identify, plus bookmarks and progress saved in your browser.',
+  },
+];
