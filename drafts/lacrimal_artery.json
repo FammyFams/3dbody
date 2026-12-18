@@ -1,0 +1,39 @@
+{
+  "conceptId": "lacrimal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This vessel travels along the upper edge of the lateral rectus muscle.",
+      "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The artery sends terminal branches to the conjunctiva and the eyelids.",
+      "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The lacrimal artery can originate from the middle meningeal artery instead of the ophthalmic artery.",
+      "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "These connecting vessels pass through the sphenoid's great wing and the zygomatic bone.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "other structure",
+      "why": "anterior temporal artery: The quote describes the anterior temporal artery communicating with the lacrimal artery."
+    }
+  ],
+  "sources": []
+}

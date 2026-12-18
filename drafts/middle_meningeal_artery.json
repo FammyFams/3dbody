@@ -1,0 +1,38 @@
+{
+  "conceptId": "middle_meningeal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The artery passes between the two roots of the auriculotemporal nerve as it moves upward.",
+      "sourceId": "gray_1918_5e_the_trigeminal_nerve",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The middle meningeal artery is located posteriorly in relation to the otic ganglion.",
+      "sourceId": "gray_1918_5e_the_trigeminal_nerve",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The artery travels through the foramen spinosum to enter the skull.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The artery's branches primarily nourish the bones rather than the dura mater.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

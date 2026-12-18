@@ -1,0 +1,17 @@
+{
+  "conceptId": "sternohyoid",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This muscle travels upward and toward the midline to reach its insertion point.",
+      "sourceId": "gray_1918_5c_the_supra_and_infrahyoid_muscles",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,25 @@
+{
+  "conceptId": "maxillary_veins",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The posterior facial vein is created by the merging of the internal maxillary and superficial temporal veins.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the parotid gland, staying above the external carotid artery and under the facial nerve.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "check": "other structure",
+      "why": "posterior facial vein: The quote describes the posterior facial vein, not the maxillary veins."
+    }
+  ],
+  "sources": []
+}

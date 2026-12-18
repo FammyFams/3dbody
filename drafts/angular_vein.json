@@ -1,0 +1,46 @@
+{
+  "conceptId": "angular_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The angular vein is created when the frontal and supraorbital veins merge.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels diagonally down toward the lower edge of the eye socket.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "It eventually transforms into the anterior facial vein.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "It connects the anterior facial vein to the cavernous sinus via the nasofrontal vein.",
+      "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "It connects to the internal jugular vein via the inferior petrosal sinus and a carotid artery venous plexus.",
+      "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
+      "locator": "text",
+      "check": "other structure",
+      "why": "Cavernous sinus: The quote describes the cavernous sinus, not the angular vein."
+    }
+  ],
+  "sources": []
+}

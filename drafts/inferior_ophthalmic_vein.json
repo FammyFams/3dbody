@@ -1,0 +1,31 @@
+{
+  "conceptId": "inferior_ophthalmic_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This vein originates from a network located on the medial and floor areas of the orbit.",
+      "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "It collects blood from the lower rectus and oblique muscles, the lacrimal sac, and the eyelids.",
+      "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The vessel travels toward the back of the lower orbit before splitting into two distinct paths.",
+      "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

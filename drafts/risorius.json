@@ -1,0 +1,39 @@
+{
+  "conceptId": "risorius",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The Risorius is a thin group of fibers that is widest at its starting point.",
+      "sourceId": "gray_1918_4d_the_muscles_of_the_mouth",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle begins in the fascia above the Masseter and ends in the skin at the corner of the mouth.",
+      "sourceId": "gray_1918_4d_the_muscles_of_the_mouth",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "action",
+      "value": "The muscle pulls the corner of the mouth backward to create a grimace.",
+      "sourceId": "gray_1918_4d_the_muscles_of_the_mouth",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel travels across the face by resting on the buccinator and caninus muscles.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "other structure",
+      "why": "Facial artery: The quote describes the facial artery, not the Risorius muscle."
+    }
+  ],
+  "sources": []
+}

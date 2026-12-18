@@ -1,0 +1,17 @@
+{
+  "conceptId": "accessory_hemi_azygos_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The size of the accessory hemiazygos vein is inversely related to the size of the highest left intercostal vein.",
+      "sourceId": "gray_1918_3c_the_veins_of_the_upper_extremity_and_thorax",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

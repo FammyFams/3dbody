@@ -1,0 +1,31 @@
+{
+  "conceptId": "ascending_pharyngeal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The ascending pharyngeal artery is the smallest vessel branching from the external carotid.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The artery travels upward between the pharynx and internal carotid to reach the skull base.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "It is located deep in the neck, positioned under the Stylopharyngeus muscle.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

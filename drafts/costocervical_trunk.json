@@ -1,0 +1,62 @@
+{
+  "conceptId": "costocervical_trunk",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The costocervical trunk is also known as the superior intercostal artery.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "This vessel originates from the posterior upper section of the subclavian artery.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "It travels backward to provide the profunda cervicalis and then descends as the highest intercostal artery.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The artery moves behind the pleura and connects with the first aortic intercostal.",
+      "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The descending branch is the primary division of the occipital artery that travels down the posterior neck.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "other structure",
+      "why": "Occipital artery: The quote describes the occipital artery, not the costocervical trunk."
+    },
+    {
+      "field": "course",
+      "value": "The deep part of this vessel travels between the semispinales capitis and colli muscles.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "other structure",
+      "why": "Descending Branch of the occipital artery: The quote describes the descending branch, not the costocervical trunk."
+    },
+    {
+      "field": "clinical",
+      "value": "These vessel connections provide alternative blood flow if the common carotid or subclavian arteries are tied off.",
+      "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
+      "locator": "text",
+      "check": "other structure",
+      "why": "Occipital artery: The quote describes the occipital artery's anastomosis, not the trunk itself."
+    }
+  ],
+  "sources": []
+}

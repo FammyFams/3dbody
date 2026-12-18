@@ -1,0 +1,31 @@
+{
+  "conceptId": "short_posterior_ciliary_arteries",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "These vessels originate from the ophthalmic artery or its branches and number between six and twelve.",
+      "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "They travel forward around the optic nerve to reach the back of the eye, entering the sclera near the nerve opening.",
+      "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "summary",
+      "value": "The arteries provide blood to the ciliary processes and the choroid.",
+      "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}

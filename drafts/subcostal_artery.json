@@ -1,0 +1,31 @@
+{
+  "conceptId": "subcostal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "These vessels are the bottom pair of branches originating from the thoracic aorta and follow the intercostal arteries.",
+      "sourceId": "gray_1918_5_the_arteries_of_the_trunk_a_the_descending_aorta",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "The arteries travel along the bottom edge of the twelfth rib, situated behind the kidney and before the Quadratus lumborum.",
+      "sourceId": "gray_1918_5_the_arteries_of_the_trunk_a_the_descending_aorta",
+      "locator": "text",
+      "check": "ok"
+    },
+    {
+      "field": "course",
+      "value": "They penetrate the Transversus abdominis aponeurosis to connect with the lumbar, lower intercostal, and superior epigastric arteries.",
+      "sourceId": "gray_1918_5_the_arteries_of_the_trunk_a_the_descending_aorta",
+      "locator": "text",
+      "check": "ok"
+    }
+  ],
+  "sources": []
+}
