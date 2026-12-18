@@ -10,8 +10,8 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 251,
-    "foundStructureCount": 502,
+    "foundConceptCount": 250,
+    "foundStructureCount": 500,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
@@ -2918,28 +2918,6 @@
           "structureId": "medial_circumflex_femoral_veins_right",
           "nodes": [
             "Medial circumflex femoral veins.r"
-          ]
-        }
-      }
-    },
-    {
-      "conceptId": "medial_crural_cutaneous_branches_of_saphenous_nerve",
-      "kind": "nerve",
-      "systems": [
-        "nervous"
-      ],
-      "sourceFile": "NervousSystem100.fbx",
-      "sides": {
-        "left": {
-          "structureId": "medial_crural_cutaneous_branches_of_saphenous_nerve_left",
-          "nodes": [
-            "Medial crural cutaneous branches of saphenous nerve.l"
-          ]
-        },
-        "right": {
-          "structureId": "medial_crural_cutaneous_branches_of_saphenous_nerve_right",
-          "nodes": [
-            "Medial crural cutaneous branches of saphenous nerve.r"
           ]
         }
       }

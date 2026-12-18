@@ -7439,46 +7439,6 @@
       }
     },
     {
-      "id": "medial_crural_cutaneous_branches_of_saphenous_nerve_left",
-      "conceptId": "medial_crural_cutaneous_branches_of_saphenous_nerve",
-      "side": "left",
-      "systems": [
-        "nervous"
-      ],
-      "geometry": "bound",
-      "sources": [
-        {
-          "sourceId": "z_anatomy_unity_24cd3fb",
-          "locator": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.l"
-        }
-      ],
-      "verification": {
-        "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
-    },
-    {
-      "id": "medial_crural_cutaneous_branches_of_saphenous_nerve_right",
-      "conceptId": "medial_crural_cutaneous_branches_of_saphenous_nerve",
-      "side": "right",
-      "systems": [
-        "nervous"
-      ],
-      "geometry": "bound",
-      "sources": [
-        {
-          "sourceId": "z_anatomy_unity_24cd3fb",
-          "locator": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.r"
-        }
-      ],
-      "verification": {
-        "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
-    },
-    {
       "id": "medial_cuneiform_bone_left",
       "conceptId": "medial_cuneiform_bone",
       "side": "left",

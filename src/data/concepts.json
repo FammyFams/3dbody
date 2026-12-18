@@ -6785,39 +6785,6 @@
       }
     },
     {
-      "id": "medial_crural_cutaneous_branches_of_saphenous_nerve",
-      "name": {
-        "value": "Medial crural cutaneous branches of saphenous nerve",
-        "sources": [
-          {
-            "sourceId": "z_anatomy_unity_24cd3fb",
-            "locator": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.r"
-          },
-          {
-            "sourceId": "ta2_z_anatomy_4a317a3",
-            "locator": "TA2.csv row 6610 (TA2ID 6527: \"Medial crural cutaneous branches of saphenous nerve\")"
-          }
-        ]
-      },
-      "latinName": {
-        "value": "Rami cutanei mediales cruris nervi sapheni",
-        "sources": [
-          {
-            "sourceId": "ta2_z_anatomy_4a317a3",
-            "locator": "TA2.csv row 6610 (TA2ID 6527)"
-          }
-        ]
-      },
-      "description": {
-        "kind": "nerve"
-      },
-      "verification": {
-        "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
-      }
-    },
-    {
       "id": "medial_cuneiform_bone",
       "name": {
         "value": "Medial cuneiform bone",

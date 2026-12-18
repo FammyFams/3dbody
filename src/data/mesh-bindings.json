@@ -1981,24 +1981,6 @@
       }
     },
     {
-      "structureId": "medial_crural_cutaneous_branches_of_saphenous_nerve_left",
-      "side": "left",
-      "assetId": "lower_limb_left_nervous",
-      "nodeName": "s__medial_crural_cutaneous_branches_of_saphenous_nerve_left__0",
-      "sourcePart": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.l",
-      "sources": [
-        {
-          "sourceId": "z_anatomy_unity_24cd3fb",
-          "locator": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.l"
-        }
-      ],
-      "verification": {
-        "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
-      }
-    },
-    {
       "structureId": "medial_dorsal_cutaneous_nerve_of_foot_left",
       "side": "left",
       "assetId": "lower_limb_left_nervous",
@@ -5266,24 +5248,6 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Lateral plantar nerve.r"
-        }
-      ],
-      "verification": {
-        "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
-      }
-    },
-    {
-      "structureId": "medial_crural_cutaneous_branches_of_saphenous_nerve_right",
-      "side": "right",
-      "assetId": "lower_limb_right_nervous",
-      "nodeName": "s__medial_crural_cutaneous_branches_of_saphenous_nerve_right__0",
-      "sourcePart": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.r",
-      "sources": [
-        {
-          "sourceId": "z_anatomy_unity_24cd3fb",
-          "locator": "NervousSystem100.fbx: Medial crural cutaneous branches of saphenous nerve.r"
         }
       ],
       "verification": {

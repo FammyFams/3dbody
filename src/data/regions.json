@@ -1,6 +1,1842 @@
 {
   "regions": [
     {
+      "id": "ankle_left",
+      "label": "Left Ankle",
+      "side": "left",
+      "parentId": "lower_limb_left",
+      "members": [
+        {
+          "value": "anterior_tibial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_tibial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_branches_of_fibular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Calcaneal branches of fibular artery.l (position in the model, height 0.04–0.05 m)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_tendon_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "dorsalis_pedis_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_hallucis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibula_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Fibula)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_tertius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_hallucis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "gastrocnemius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "muscular_branches_of_deep_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Muscular branches of deep fibular nerve.l (position in the model, height 0.05–0.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantaris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "small_saphenous_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "soleus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "talus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            }
+          ]
+        },
+        {
+          "value": "tendon_of_extensor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibia_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tibia)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_anterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_posterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 6.2, 8.4, 9.6, 11.6, 20.5 (Ankle / Tarsal and Talocrural Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "ankle_right",
+      "label": "Right Ankle",
+      "side": "right",
+      "parentId": "lower_limb_right",
+      "members": [
+        {
+          "value": "anterior_tibial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_tibial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_branches_of_fibular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Calcaneal branches of fibular artery.r (position in the model, height 0.04–0.05 m)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_tendon_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "dorsalis_pedis_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_hallucis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibula_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Fibula)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_tertius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_hallucis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "gastrocnemius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "muscular_branches_of_deep_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Muscular branches of deep fibular nerve.r (position in the model, height 0.05–0.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantaris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "small_saphenous_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "soleus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "talus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            }
+          ]
+        },
+        {
+          "value": "tendon_of_extensor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibia_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tibia)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Ankle and Foot Joints)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_anterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_posterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 6.2, 8.4, 9.6, 11.6, 20.5 (Ankle / Tarsal and Talocrural Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "foot_left",
+      "label": "Left Foot",
+      "side": "left",
+      "parentId": "lower_limb_left",
+      "members": [
+        {
+          "value": "abductor_digiti_minimi_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "abductor_hallucis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_hallucis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "arcuate_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_branches_of_fibular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Calcaneal branches of fibular artery.l (position in the model, height 0.04–0.05 m)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_branches_of_posterior_tibial_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Calcaneal branches of posterior tibial artery.l (position in the model, height 0.04–0.05 m)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "common_plantar_digital_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Common plantar digital arteries.l (position in the model, height 0.01–0.03 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_plantar_digital_branches_of_lateral_plantar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common plantar digital branches of lateral plantar nerve.l (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_plantar_digital_branches_of_medial_plantar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common plantar digital branches of medial plantar nerve.l (position in the model, height 0.01–0.03 m)"
+            }
+          ]
+        },
+        {
+          "value": "cuboid_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "deep_plantar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep plantar artery.l (position in the model, height 0.04–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_arteries_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal digital arteries of foot.l (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_branches_of_deep_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Dorsal digital branches of deep fibular nerve.l (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_branches_of_superficial_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Dorsal digital branches of superficial fibular nerve.l (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_veins_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_interossei_muscles_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_metatarsal_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal metatarsal arteries.l (position in the model, height 0.02–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_metatarsal_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal metatarsal veins.l (position in the model, height 0.02–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_venous_arch_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "dorsalis_pedis_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_hallucis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Extensor hallucis brevis.l (position in the model, height 0.03–0.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "fifth_metatarsal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "first_metatarsal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digiti_minimi_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_hallucis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "fourth_metatarsal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "intercapitular_veins_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Intercapitular veins of foot.l (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "intermediate_cuneiform_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "intermediate_dorsal_cutaneous_nerve_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Intermediate dorsal cutaneous nerve of foot.l (position in the model, height 0.03–0.10 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_cuneiform_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_plantar_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_plantar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lateral plantar nerve.l (position in the model, height 0.02–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_plantar_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_tarsal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral tarsal artery.l (position in the model, height 0.04–0.09 m)"
+            }
+          ]
+        },
+        {
+          "value": "lumbrical_muscles_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "medial_cuneiform_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "medial_dorsal_cutaneous_nerve_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial dorsal cutaneous nerve of foot.l (position in the model, height 0.03–0.10 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_plantar_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "medial_plantar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial plantar nerve.l (position in the model, height 0.03–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_plantar_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "muscular_branches_of_deep_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Muscular branches of deep fibular nerve.l (position in the model, height 0.05–0.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "navicular_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "opponens_digiti_minimi_muscle_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: (Opponens digiti minimi muscle of foot).l (position in the model, height 0.02–0.03 m)"
+            }
+          ]
+        },
+        {
+          "value": "perforating_branches_of_plantar_metatarsal_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Perforating branches of plantar metatarsal arteries.l (position in the model, height 0.02–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_fourth_toe_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_great_toe_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_little_toe_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_second_toe_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_third_toe_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_aponeurosis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_arch_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_digital_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_interossei_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_metatarsal_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Plantar metatarsal arteries.l (position in the model, height 0.02–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_metatarsal_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Plantar metatarsal veins.l (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_venous_arch_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "proper_plantar_digital_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Proper plantar digital arteries.l (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Proper plantar digital branches of lateral plantar nerve.l (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "proper_plantar_digital_branches_of_medial_plantar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Proper plantar digital branches of medial plantar nerve.l (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "quadratus_plantae_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "second_metatarsal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "sesamoid_bones_of_foot_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 6.2 (Bone Classification — Sesamoid Bones)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_branch_of_medial_plantar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial branch of medial plantar artery.l (position in the model, height 0.02–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_transverse_metatarsal_ligament_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Superficial transverse metatarsal ligament.l (position in the model, height 0.01–0.01 m)"
+            }
+          ]
+        },
+        {
+          "value": "talus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "tendon_of_extensor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "third_metatarsal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 6.2, 8.4, 9.6, 11.6, 20.5 (Foot / Pedal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "foot_right",
+      "label": "Right Foot",
+      "side": "right",
+      "parentId": "lower_limb_right",
+      "members": [
+        {
+          "value": "abductor_digiti_minimi_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "abductor_hallucis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_hallucis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "arcuate_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_branches_of_fibular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Calcaneal branches of fibular artery.r (position in the model, height 0.04–0.05 m)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_branches_of_posterior_tibial_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Calcaneal branches of posterior tibial artery.r (position in the model, height 0.04–0.05 m)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "common_plantar_digital_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Common plantar digital arteries.r (position in the model, height 0.01–0.03 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_plantar_digital_branches_of_lateral_plantar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common plantar digital branches of lateral plantar nerve.r (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_plantar_digital_branches_of_medial_plantar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common plantar digital branches of medial plantar nerve (position in the model, height 0.01–0.03 m)"
+            }
+          ]
+        },
+        {
+          "value": "cuboid_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "deep_plantar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep plantar artery.r (position in the model, height 0.04–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_arteries_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal digital arteries of foot.r (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_branches_of_deep_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Dorsal digital branches of deep fibular nerve.r (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_branches_of_superficial_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Dorsal digital branches of superficial fibular nerve.r (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_digital_veins_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_interossei_muscles_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_metatarsal_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal metatarsal arteries.r (position in the model, height 0.02–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_metatarsal_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Dorsal metatarsal veins.r (position in the model, height 0.02–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "dorsal_venous_arch_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "dorsalis_pedis_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_hallucis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Extensor hallucis brevis.r (position in the model, height 0.03–0.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "fifth_metatarsal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "first_metatarsal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digiti_minimi_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_hallucis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "fourth_metatarsal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "intercapitular_veins_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Intercapitular veins of foot.r (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "intermediate_cuneiform_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Intermediate dorsal cutaneous nerve of foot.r (position in the model, height 0.03–0.10 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_cuneiform_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_plantar_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_plantar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lateral plantar nerve.r (position in the model, height 0.02–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_plantar_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_tarsal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral tarsal artery.r (position in the model, height 0.04–0.09 m)"
+            }
+          ]
+        },
+        {
+          "value": "lumbrical_muscles_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "medial_cuneiform_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "medial_dorsal_cutaneous_nerve_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial dorsal cutaneous nerve of foot.r (position in the model, height 0.03–0.10 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_plantar_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "medial_plantar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial plantar nerve.r (position in the model, height 0.03–0.06 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_plantar_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "muscular_branches_of_deep_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Muscular branches of deep fibular nerve.r (position in the model, height 0.05–0.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "navicular_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "opponens_digiti_minimi_muscle_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: (Opponens digiti minimi muscle of foot).r (position in the model, height 0.02–0.03 m)"
+            }
+          ]
+        },
+        {
+          "value": "perforating_branches_of_plantar_metatarsal_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Perforating branches of plantar metatarsal arteries.r (position in the model, height 0.02–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_fourth_toe_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_great_toe_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_little_toe_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_second_toe_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "phalanges_of_third_toe_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Phalanges)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_aponeurosis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_arch_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_digital_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_interossei_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_metatarsal_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Plantar metatarsal arteries.r (position in the model, height 0.02–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_metatarsal_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Plantar metatarsal veins.r (position in the model, height 0.01–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantar_venous_arch_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "proper_plantar_digital_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Proper plantar digital arteries.r (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "proper_plantar_digital_branches_of_lateral_plantar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Proper plantar digital branches of lateral plantar nerve.r (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "proper_plantar_digital_branches_of_medial_plantar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Proper plantar digital branches of medial plantar nerve.r (position in the model, height 0.01–0.02 m)"
+            }
+          ]
+        },
+        {
+          "value": "quadratus_plantae_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Intrinsic Muscles of the Foot, Figure 11.35)"
+            }
+          ]
+        },
+        {
+          "value": "second_metatarsal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "sesamoid_bones_of_foot_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 6.2 (Bone Classification — Sesamoid Bones)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_branch_of_medial_plantar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superficial branch of medial plantar artery.r (position in the model, height 0.02–0.04 m)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_transverse_metatarsal_ligament_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Superficial transverse metatarsal ligament.r (position in the model, height 0.01–0.01 m)"
+            }
+          ]
+        },
+        {
+          "value": "talus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tarsal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "tendon_of_extensor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "third_metatarsal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Metatarsal Bones)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 6.2, 8.4, 9.6, 11.6, 20.5 (Foot / Pedal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "forearm_left",
       "label": "Left Forearm",
       "side": "left",
@@ -1225,6 +3061,2904 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hip_left",
+      "label": "Left Hip",
+      "side": "left",
+      "parentId": "lower_limb_left",
+      "members": [
+        {
+          "value": "adductor_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_magnus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_root_of_posterior_femoral_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior root of posterior femoral cutaneous nerve.l (position in the model, height 0.90–0.98 m)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "femur_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Femur)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Hip Joint)"
+            }
+          ]
+        },
+        {
+          "value": "gluteus_maximus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "gluteus_medius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "gluteus_minimus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "gracilis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "iliotibial_tract_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gemellus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gluteal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior gluteal artery.l (position in the model, height 0.81–0.93 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gluteal_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior gluteal veins.l (position in the model, height 0.81–0.94 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_circumflex_femoral_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_femoral_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lateral femoral cutaneous nerve.l (position in the model, height 0.55–1.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_circumflex_femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Medial circumflex femoral artery.l (position in the model, height 0.82–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_circumflex_femoral_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "nerve_to_piriformis_muscle_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Nerve to piriformis muscle.l (position in the model, height 0.89–0.93 m)"
+            }
+          ]
+        },
+        {
+          "value": "nerve_to_quadratus_femoris_muscle_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Nerve to quadratus femoris muscle.l (position in the model, height 0.81–1.01 m)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Obturator artery.l (position in the model, height 0.85–0.90 m)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_externus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_internus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Obturator nerve.l (position in the model, height 0.86–1.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "pectineus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "piriformis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_branch_of_obturator_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior branch of obturator nerve.l (position in the model, height 0.70–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_femoral_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior femoral cutaneous nerve.l (position in the model, height 0.65–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_root_of_posterior_femoral_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior root of posterior femoral cutaneous nerve.l (position in the model, height 0.89–0.98 m)"
+            }
+          ]
+        },
+        {
+          "value": "psoas_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "quadratus_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sartorius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sciatic_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "semimembranosus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semitendinosus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gemellus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gluteal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior gluteal artery.l (position in the model, height 0.91–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gluteal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Superior gluteal nerve.l (position in the model, height 0.90–0.97 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gluteal_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior gluteal veins.l (position in the model, height 0.91–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "tensor_fasciae_latae_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.3, 8.4, 9.6, 11.6, 13.4, 20.5 (Hip / Coxal and Gluteal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hip_right",
+      "label": "Right Hip",
+      "side": "right",
+      "parentId": "lower_limb_right",
+      "members": [
+        {
+          "value": "adductor_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_magnus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_root_of_posterior_femoral_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior root of posterior femoral cutaneous nerve.r (position in the model, height 0.90–0.98 m)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "femur_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Femur)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Hip Joint)"
+            }
+          ]
+        },
+        {
+          "value": "gluteus_maximus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "gluteus_medius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "gluteus_minimus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "gracilis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "iliacus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "iliotibial_tract_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gemellus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gluteal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior gluteal artery.r (position in the model, height 0.81–0.93 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_gluteal_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior gluteal veins.r (position in the model, height 0.81–0.94 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_circumflex_femoral_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_femoral_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lateral femoral cutaneous nerve.r (position in the model, height 0.55–1.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_circumflex_femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Medial circumflex femoral artery.r (position in the model, height 0.82–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_circumflex_femoral_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "nerve_to_piriformis_muscle_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Nerve to piriformis muscle.r (position in the model, height 0.89–0.93 m)"
+            }
+          ]
+        },
+        {
+          "value": "nerve_to_quadratus_femoris_muscle_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Nerve to quadratus femoris muscle.r (position in the model, height 0.81–1.01 m)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Obturator artery.r (position in the model, height 0.85–0.90 m)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_externus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_internus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "obturator_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Obturator nerve.r (position in the model, height 0.86–1.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "pectineus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "piriformis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_branch_of_obturator_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior branch of obturator nerve.r (position in the model, height 0.70–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_femoral_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior femoral cutaneous nerve.r (position in the model, height 0.65–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_root_of_posterior_femoral_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior root of posterior femoral cutaneous nerve.r (position in the model, height 0.89–0.98 m)"
+            }
+          ]
+        },
+        {
+          "value": "psoas_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "quadratus_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sartorius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sciatic_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "semimembranosus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semitendinosus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gemellus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gluteal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior gluteal artery.r (position in the model, height 0.91–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gluteal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Superior gluteal nerve.r (position in the model, height 0.90–0.97 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_gluteal_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior gluteal veins.r (position in the model, height 0.91–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "tensor_fasciae_latae_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.3, 8.4, 9.6, 11.6, 13.4, 20.5 (Hip / Coxal and Gluteal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "knee_left",
+      "label": "Left Knee",
+      "side": "left",
+      "parentId": "lower_limb_left",
+      "members": [
+        {
+          "value": "biceps_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "common_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common fibular nerve.l (position in the model, height 0.39–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "femur_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Femur)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "fibula_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Fibula)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "gastrocnemius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "genicular_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Genicular veins.l (position in the model, height 0.37–0.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "gracilis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "iliotibial_tract_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_lateral_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior lateral genicular artery.l (position in the model, height 0.43–0.46 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_medial_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior medial genicular artery.l (position in the model, height 0.41–0.44 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_sural_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial sural cutaneous nerve.l (position in the model, height 0.41–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle genicular artery.l (position in the model, height 0.46–0.49 m)"
+            }
+          ]
+        },
+        {
+          "value": "patella_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Patella)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "patellar_anastomosis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Patellar anastomosis.l (position in the model, height 0.37–0.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantaris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "popliteal_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "popliteal_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "popliteus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sartorius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semimembranosus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semitendinosus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "small_saphenous_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "superior_lateral_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior lateral genicular artery.l (position in the model, height 0.48–0.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_medial_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior medial genicular artery.l (position in the model, height 0.43–0.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "sural_communicating_branch_of_common_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sural communicating branch of common fibular nerve.l (position in the model, height 0.35–0.40 m)"
+            }
+          ]
+        },
+        {
+          "value": "tibia_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tibia)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_intermedius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_lateralis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_medialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.4, 9.6, 11.6, 20.5 (Knee / Patellar and Popliteal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "knee_right",
+      "label": "Right Knee",
+      "side": "right",
+      "parentId": "lower_limb_right",
+      "members": [
+        {
+          "value": "biceps_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "common_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common fibular nerve.r (position in the model, height 0.39–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "femur_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Femur)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "fibula_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Fibula)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "gastrocnemius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "genicular_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Genicular veins.r (position in the model, height 0.37–0.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "gracilis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "iliotibial_tract_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_lateral_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior lateral genicular artery.r (position in the model, height 0.43–0.46 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_medial_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior medial genicular artery.r (position in the model, height 0.41–0.44 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_sural_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial sural cutaneous nerve.r (position in the model, height 0.41–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle genicular artery.r (position in the model, height 0.46–0.49 m)"
+            }
+          ]
+        },
+        {
+          "value": "patella_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Patella)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "patellar_anastomosis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Patellar anastomosis.r (position in the model, height 0.37–0.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantaris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "popliteal_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "popliteal_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "popliteus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sartorius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semimembranosus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semitendinosus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "small_saphenous_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "superior_lateral_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior lateral genicular artery.r (position in the model, height 0.48–0.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_medial_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior medial genicular artery.r (position in the model, height 0.43–0.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "sural_communicating_branch_of_common_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sural communicating branch of common fibular nerve.r (position in the model, height 0.35–0.40 m)"
+            }
+          ]
+        },
+        {
+          "value": "tibia_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tibia)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Knee Joint)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_intermedius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_lateralis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_medialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.4, 9.6, 11.6, 20.5 (Knee / Patellar and Popliteal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "leg_left",
+      "label": "Left Leg",
+      "side": "left",
+      "parentId": "lower_limb_left",
+      "members": [
+        {
+          "value": "anterior_tibial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_tibial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_tendon_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "deep_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Deep fibular nerve.l (position in the model, height 0.04–0.39 m)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_hallucis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibula_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Fibula)"
+            }
+          ]
+        },
+        {
+          "value": "fibular_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "fibular_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_tertius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_hallucis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "gastrocnemius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "great_saphenous_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "infrapatellar_branch_of_saphenous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Infrapatellar branch of saphenous nerve.l (position in the model, height 0.35–0.36 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantaris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "popliteus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "saphenous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "small_saphenous_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "soleus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Superficial fibular nerve.l (position in the model, height 0.09–0.39 m)"
+            }
+          ]
+        },
+        {
+          "value": "sural_communicating_branch_of_common_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sural communicating branch of common fibular nerve.l (position in the model, height 0.35–0.40 m)"
+            }
+          ]
+        },
+        {
+          "value": "sural_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sural nerve.l (position in the model, height 0.01–0.41 m)"
+            }
+          ]
+        },
+        {
+          "value": "tendon_of_extensor_digitorum_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibia_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tibia)"
+            }
+          ]
+        },
+        {
+          "value": "tibial_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_anterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_posterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.4, 11.6, 13.4, 20.5 (Leg / Crural Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "leg_right",
+      "label": "Right Leg",
+      "side": "right",
+      "parentId": "lower_limb_right",
+      "members": [
+        {
+          "value": "anterior_tibial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_tibial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "calcaneal_tendon_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "deep_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Deep fibular nerve.r (position in the model, height 0.04–0.39 m)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_hallucis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibula_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Fibula)"
+            }
+          ]
+        },
+        {
+          "value": "fibular_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "fibular_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "fibularis_tertius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_hallucis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "gastrocnemius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "great_saphenous_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "infrapatellar_branch_of_saphenous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Infrapatellar branch of saphenous nerve.r (position in the model, height 0.35–0.36 m)"
+            }
+          ]
+        },
+        {
+          "value": "plantaris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "popliteus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_tibial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "saphenous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "small_saphenous_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "soleus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Superficial fibular nerve.r (position in the model, height 0.09–0.39 m)"
+            }
+          ]
+        },
+        {
+          "value": "sural_communicating_branch_of_common_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sural communicating branch of common fibular nerve.r (position in the model, height 0.35–0.40 m)"
+            }
+          ]
+        },
+        {
+          "value": "sural_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sural nerve.r (position in the model, height 0.01–0.41 m)"
+            }
+          ]
+        },
+        {
+          "value": "tendon_of_extensor_digitorum_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibia_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Tibia)"
+            }
+          ]
+        },
+        {
+          "value": "tibial_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_anterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        },
+        {
+          "value": "tibialis_posterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Muscles That Move the Feet and Toes, Figure 11.33)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.4, 11.6, 13.4, 20.5 (Leg / Crural Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lower_limb_left",
+      "label": "Left Lower Limb",
+      "side": "left",
+      "members": [],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.3–8.4, 9.6, 11.6, 13.4, 20.5 (Lower Limb)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "lower_limb_right",
+      "label": "Right Lower Limb",
+      "side": "right",
+      "members": [],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.3–8.4, 9.6, 11.6, 13.4, 20.5 (Lower Limb)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thigh_left",
+      "label": "Left Thigh",
+      "side": "left",
+      "parentId": "lower_limb_left",
+      "members": [
+        {
+          "value": "adductor_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_magnus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_minimus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: (Adductor minimus).l (position in the model, height 0.73–0.83 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_branch_of_obturator_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior branch of obturator nerve.l (position in the model, height 0.56–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_cutaneous_branches_of_femoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior cutaneous branches of femoral nerve.l (position in the model, height 0.50–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "common_fibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common fibular nerve.l (position in the model, height 0.39–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "deep_femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "deep_femoral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "descending_branch_of_lateral_circumflex_femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Descending branch of lateral circumflex femoral artery.l (position in the model, height 0.50–0.83 m)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "femur_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Femur)"
+            }
+          ]
+        },
+        {
+          "value": "gracilis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "great_saphenous_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "iliotibial_tract_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_circumflex_femoral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_circumflex_femoral_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_femoral_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lateral femoral cutaneous nerve.l (position in the model, height 0.55–1.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_circumflex_femoral_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "medial_sural_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial sural cutaneous nerve.l (position in the model, height 0.41–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "pectineus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "perforating_femoral_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Perforating femoral arteries.l (position in the model, height 0.61–0.79 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_branch_of_obturator_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior branch of obturator nerve.l (position in the model, height 0.70–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_femoral_cutaneous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior femoral cutaneous nerve.l (position in the model, height 0.65–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_femoris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "saphenous_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "sartorius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sciatic_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "semimembranosus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semitendinosus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "superior_lateral_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior lateral genicular artery.l (position in the model, height 0.48–0.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_medial_genicular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior medial genicular artery.l (position in the model, height 0.43–0.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "tensor_fasciae_latae_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_intermedius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_lateralis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_medialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.4, 11.6, 13.4, 20.5 (Thigh / Femoral Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thigh_right",
+      "label": "Right Thigh",
+      "side": "right",
+      "parentId": "lower_limb_right",
+      "members": [
+        {
+          "value": "adductor_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_magnus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "adductor_minimus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: (Adductor minimus).r (position in the model, height 0.73–0.83 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_branch_of_obturator_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior branch of obturator nerve.r (position in the model, height 0.56–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_cutaneous_branches_of_femoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior cutaneous branches of femoral nerve.r (position in the model, height 0.50–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "common_fibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Common fibular nerve.r (position in the model, height 0.39–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "deep_femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "deep_femoral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "descending_branch_of_lateral_circumflex_femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Descending branch of lateral circumflex femoral artery (position in the model, height 0.50–0.83 m)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "femoral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "femur_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.4 (Bones of the Lower Limb — Femur)"
+            }
+          ]
+        },
+        {
+          "value": "gracilis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "great_saphenous_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "iliotibial_tract_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_circumflex_femoral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Lower Limbs, Table 20.10)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_circumflex_femoral_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_femoral_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lateral femoral cutaneous nerve.r (position in the model, height 0.55–1.08 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_circumflex_femoral_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Lower Limbs, Table 20.16)"
+            }
+          ]
+        },
+        {
+          "value": "medial_sural_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Medial sural cutaneous nerve.r (position in the model, height 0.41–0.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "pectineus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "perforating_femoral_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Perforating femoral arteries.r (position in the model, height 0.61–0.79 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_branch_of_obturator_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior branch of obturator nerve.r (position in the model, height 0.70–0.86 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_femoral_cutaneous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior femoral cutaneous nerve.r (position in the model, height 0.65–0.95 m)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_femoris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "saphenous_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "sartorius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "sciatic_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "semimembranosus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "semitendinosus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "superior_lateral_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior lateral genicular artery.r (position in the model, height 0.48–0.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_medial_genicular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior medial genicular artery.r (position in the model, height 0.43–0.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "tensor_fasciae_latae_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Gluteal Region Muscles That Move the Femur, Figure 11.30)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_intermedius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_lateralis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "vastus_medialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.4, 11.6, 13.4, 20.5 (Thigh / Femoral Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     },

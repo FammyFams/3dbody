@@ -10,16 +10,16 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "totals": {
-    "regionBundlesBytes": 8868236,
-    "regionBundlesMegabytes": 8.457,
+    "regionBundlesBytes": 8856848,
+    "regionBundlesMegabytes": 8.447,
     "overviewBytes": 1247584,
     "overviewMegabytes": 1.19,
-    "allModelsBytes": 10115820,
-    "allModelsMegabytes": 9.647,
+    "allModelsBytes": 10104432,
+    "allModelsMegabytes": 9.636,
     "byRegionGroup": {
       "lower_limb": {
-        "bytes": 6394908,
-        "megabytes": 6.099
+        "bytes": 6383520,
+        "megabytes": 6.088
       },
       "upper_limb": {
         "bytes": 2473328,
@@ -59,13 +59,13 @@
     },
     {
       "assetId": "lower_limb_left_nervous",
-      "path": "models/lower-limb-left-nervous.de61bc82.glb",
-      "bytes": 704496,
-      "megabytes": 0.672,
-      "structureCount": 34,
-      "nodeCount": 34,
-      "trianglesBefore": 102240,
-      "trianglesAfter": 102240,
+      "path": "models/lower-limb-left-nervous.c9edb889.glb",
+      "bytes": 698816,
+      "megabytes": 0.666,
+      "structureCount": 33,
+      "nodeCount": 33,
+      "trianglesBefore": 101664,
+      "trianglesAfter": 101664,
       "simplifiedNodeCount": 0,
       "maxBboxErrorMm": 0.0228
     },
@@ -119,13 +119,13 @@
     },
     {
       "assetId": "lower_limb_right_nervous",
-      "path": "models/lower-limb-right-nervous.467d4959.glb",
-      "bytes": 696448,
-      "megabytes": 0.664,
-      "structureCount": 34,
-      "nodeCount": 34,
-      "trianglesBefore": 102240,
-      "trianglesAfter": 102240,
+      "path": "models/lower-limb-right-nervous.be2d1d20.glb",
+      "bytes": 690740,
+      "megabytes": 0.659,
+      "structureCount": 33,
+      "nodeCount": 33,
+      "trianglesBefore": 101664,
+      "trianglesAfter": 101664,
       "simplifiedNodeCount": 0,
       "maxBboxErrorMm": 0.0227
     },
