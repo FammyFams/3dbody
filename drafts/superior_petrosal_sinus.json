@@ -10,6 +10,7 @@
       "value": "This structure drains into the superior petrosal vein and its associated tributaries.",
       "sourceId": "pmc_10904989",
       "locator": "Introduction",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

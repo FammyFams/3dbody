@@ -10,6 +10,7 @@
       "value": "The nasalis muscle is composed of two distinct sections: the transverse and the alar parts.",
       "sourceId": "pmc_10714083",
       "locator": "Anatomy of the nasalis muscle",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The transverse portion of the muscle contracts to make the nostrils narrower.",
       "sourceId": "pmc_10714083",
       "locator": "Anatomy of the nasalis muscle",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The alar portion of the muscle functions to expand the nostrils.",
       "sourceId": "pmc_10714083",
       "locator": "Anatomy of the nasalis muscle",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "Paralyzing the nasalis muscle with botulinum toxin can lift a nose tip that has plunged downward.",
       "sourceId": "pmc_10714083",
       "locator": "Discussion",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

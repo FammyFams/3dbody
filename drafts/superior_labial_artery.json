@@ -10,6 +10,7 @@
       "value": "The superior labial artery is a vessel that is bigger and more winding than the inferior labial artery.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This artery travels along the upper lip's border, positioned between the orbicularis oris and the mucous membrane.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

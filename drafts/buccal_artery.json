@@ -10,6 +10,7 @@
       "value": "This artery travels diagonally forward between the internal pterygoid and the temporalis muscle insertion.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "It connects with the infraorbital and external maxillary arteries through various branches.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

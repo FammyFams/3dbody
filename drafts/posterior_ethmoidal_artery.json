@@ -10,6 +10,7 @@
       "value": "The posterior ethmoidal artery is a vessel that travels through the posterior ethmoidal canal.",
       "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Nasal branches from this artery descend into the nasal cavity and connect with the sphenopalatine artery.",
       "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

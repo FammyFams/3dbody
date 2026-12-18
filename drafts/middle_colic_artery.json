@@ -10,6 +10,7 @@
       "value": "This artery travels downward past the bottom edge of the pancreas toward the splenic flexure.",
       "sourceId": "pmc_7644475",
       "locator": "Subjects and methods",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The middle colic artery can occasionally arise from the inferior mesenteric artery instead of the usual source.",
       "sourceId": "pmc_8741724",
       "locator": "Virtual measurements",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

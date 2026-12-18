@@ -10,6 +10,7 @@
       "value": "The iliolumbar artery originates as a branch from the posterior trunk of the hypogastric artery.",
       "sourceId": "gray_1918_iliac_arteries",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "It travels upward behind the external iliac vessels and the obturator nerve.",
       "sourceId": "gray_1918_iliac_arteries",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The vessel reaches the medial edge of the Psoas major muscle.",
       "sourceId": "gray_1918_iliac_arteries",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "This artery splits into two separate branches, one for the lumbar region and one for the iliac area.",
       "sourceId": "gray_1918_iliac_arteries",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

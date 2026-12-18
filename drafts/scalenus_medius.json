@@ -10,6 +10,7 @@
       "value": "The scalenus medius is the longest muscle among the three scalene muscles.",
       "sourceId": "gray_1918_5e_the_lateral_vertebral_muscles",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

@@ -10,6 +10,7 @@
       "value": "The platysma is a wide, thin muscle situated beneath the subcutaneous fat covering most of the neck.",
       "sourceId": "pmc_9783622",
       "locator": "2. Anatomy of the Platysma Muscle",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This muscle receives its blood supply from the suprascapular and submental arteries.",
       "sourceId": "pmc_9783622",
       "locator": "2. Anatomy of the Platysma Muscle",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The platysma originates from the pectoralis major fascia and terminates at the anterior deltoid.",
       "sourceId": "pmc_9783622",
       "locator": "2. Anatomy of the Platysma Muscle",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The platysma is a muscle used in reconstructive surgery to repair various defects in the face, mouth, and pharynx.",
       "sourceId": "pmc_3858153",
       "locator": "I. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The submental artery serves as the primary blood source for both the platysma muscle and its overlying skin.",
       "sourceId": "pmc_3858153",
       "locator": "I. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "The flap may fail due to ischemia or venous congestion, which can lead to the loss of the skin paddle or the creation of a fistula.",
       "sourceId": "pmc_3858153",
       "locator": "I. Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -52,6 +58,7 @@
       "value": "Surgical dissection, previous radiation, or scarring can impair the venous drainage and arterial supply of the muscle.",
       "sourceId": "pmc_3858153",
       "locator": "I. Introduction",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

@@ -10,6 +10,7 @@
       "value": "The occipital artery begins at the posterior section of the external carotid artery.",
       "sourceId": "pmc_10559367",
       "locator": "INTRODUCTION",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This vessel provides blood to the meninges, muscles, and skin through various branches.",
       "sourceId": "pmc_10559367",
       "locator": "INTRODUCTION",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Understanding this artery's anatomy is vital to prevent severe issues during the embolization of vascular or neoplastic conditions.",
       "sourceId": "pmc_10559367",
       "locator": "INTRODUCTION",
+      "usefulness": 1,
       "check": "filler",
       "why": "The fact is a vague statement about clinical importance."
     }

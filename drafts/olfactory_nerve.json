@@ -10,6 +10,7 @@
       "value": "Nervus terminalis fibers within the olfactory nerve bypass the olfactory bulb to reach various areas of the forebrain.",
       "sourceId": "pmc_8075028",
       "locator": "Explanations for contradictory reports on neuron infection and neuro-invasion",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Damage to one side of the nerve often results in only minor deficits because the other side compensates.",
       "sourceId": "pmc_9651502",
       "locator": "What to ask? The clinical history",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Injuries to the nerve can occur as it passes through the cribriform plate or due to trauma to the olfactory bulb.",
       "sourceId": "pmc_9651502",
       "locator": "Combined central and peripheral olfactory impairment",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The olfactory nerve is the primary structure that enables the sense of smell.",
       "sourceId": "openstax_ap_2e_ch13_4",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "New sensory neurons grow their axons into the central nervous system by following the existing olfactory nerve fibers.",
       "sourceId": "openstax_ap_2e_ch13_4",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "Anosmia can occur when medications like antibiotics destroy the neurons responsible for smell.",
       "sourceId": "openstax_ap_2e_ch14_1",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -52,6 +58,7 @@
       "value": "Inflammation from allergies or respiratory issues can lead to a temporary loss of smell.",
       "sourceId": "openstax_ap_2e_ch14_1",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

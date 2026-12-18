@@ -10,6 +10,7 @@
       "value": "The inferior ulnar collateral artery originates roughly 5 cm above the elbow.",
       "sourceId": "gray_1918_4b_2_the_brachial_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This vessel travels medially over the brachialis muscle and through the medial intermuscular septum.",
       "sourceId": "gray_1918_4b_2_the_brachial_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

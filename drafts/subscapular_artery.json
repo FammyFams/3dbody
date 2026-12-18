@@ -10,6 +10,7 @@
       "value": "The subscapular artery is the primary branch of the axillary artery and supplies blood to the posterior axillary wall and the posterior scapular area.",
       "sourceId": "pmc_11626243",
       "locator": "Introduction",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The radial nerve can occasionally entrap and compress the subscapular artery, which may lead to kinking of the vessel.",
       "sourceId": "pmc_11626243",
       "locator": "Case Report",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The subscapular artery is one of the vessels that provides blood to the rotator cuff muscles.",
       "sourceId": "pmc_10078852",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The subscapular artery divides into the thoracodorsal and circumflex scapular arteries.",
       "sourceId": "pmc_10078852",
       "locator": "The axilla",
+      "usefulness": 4,
       "check": "ok"
     }
   ],

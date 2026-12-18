@@ -10,6 +10,7 @@
       "value": "The anterior facial vein begins at the nose root as a continuation of the angular vein.",
       "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "It joins with the posterior facial vein to create the common facial vein.",
       "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
       "locator": "text",
+      "usefulness": 1,
       "check": "other structure",
       "why": "anterior facial vein: The quote describes the anterior facial vein forming the common facial vein."
     },
@@ -25,6 +27,7 @@
       "value": "The common facial vein eventually flows into the internal jugular vein.",
       "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

@@ -10,6 +10,7 @@
       "value": "The superior phrenic vein is a vessel that travels alongside the pericardiacophrenic artery.",
       "sourceId": "gray_1918_3c_the_veins_of_the_upper_extremity_and_thorax",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This vein typically empties into the internal mammary vein.",
       "sourceId": "gray_1918_3c_the_veins_of_the_upper_extremity_and_thorax",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

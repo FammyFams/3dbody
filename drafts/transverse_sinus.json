@@ -10,6 +10,7 @@
       "value": "The transverse sinuses are a pair of large veins situated near the lambdoid suture.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Blood from the transverse sinuses flows into the sigmoid sinuses.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The transverse sinuses receive blood from the occipital, sagittal, and straight sinuses.",
       "sourceId": "openstax_ap_2e_20_5",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "Blood moves from the transverse sinuses into the sigmoid sinuses before entering the internal jugular vein.",
       "sourceId": "openstax_ap_2e_20_5",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     }
   ],

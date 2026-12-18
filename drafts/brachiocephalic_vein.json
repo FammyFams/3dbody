@@ -10,6 +10,7 @@
       "value": "These aneurysms are typically found by chance during imaging, but they can cause pressure on nearby structures or burst.",
       "sourceId": "pmc_7330298",
       "locator": "Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This vessel travels across the upper mediastinum to connect with the right brachiocephalic vein and form the superior vena cava.",
       "sourceId": "pmc_9000070",
       "locator": "1. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Anomalies such as subaortic or retroesophageal courses of this vein are linked to genetic conditions and heart defects.",
       "sourceId": "pmc_9000070",
       "locator": "1. Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The absence of the left brachiocephalic vein is linked to the persistence of the left superior vena cava.",
       "sourceId": "pmc_9000070",
       "locator": "5.2. Interpretation",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The brachiocephalic veins drain the upper thoracic area and eventually join to create the superior vena cava.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

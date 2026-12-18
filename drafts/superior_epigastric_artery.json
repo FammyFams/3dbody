@@ -10,6 +10,7 @@
       "value": "The superior epigastric artery provides blood to the front part of the abdominal wall and connects with the deep inferior epigastric artery.",
       "sourceId": "pmc_12551727",
       "locator": "INTRODUCTION",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The perforators from this vessel supply skin in a horizontal direction toward the center of the body.",
       "sourceId": "pmc_12551727",
       "locator": "INTRODUCTION",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The superior epigastric artery perforator flap is a reliable reconstructive choice because it is easy to harvest and causes little damage to the donor site.",
       "sourceId": "pmc_12551727",
       "locator": "INTRODUCTION",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The superior epigastric artery is a terminal branch of the internal thoracic artery.",
       "sourceId": "pmc_13179270",
       "locator": "The anatomic results",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The artery enters the rectus abdominis muscle and joins with the inferior epigastric artery.",
       "sourceId": "pmc_13179270",
       "locator": "The anatomic results",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "The superior epigastric artery is a vessel located in the chest and abdominal wall, positioned in front of the pleural and peritoneal cavities.",
       "sourceId": "pmc_13179270",
       "locator": "Discussion",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

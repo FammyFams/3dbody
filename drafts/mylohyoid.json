@@ -10,6 +10,7 @@
       "value": "The mylohyoid nerve provides motor innervation to the mylohyoid and anterior digastric muscles.",
       "sourceId": "pmc_6449580",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Fractures of the lingual mandible frequently occur along the path of the mylohyoid groove.",
       "sourceId": "pmc_6449580",
       "locator": "Relationship of Mandibular Fracture to the Mylohyoid Groove",
+      "usefulness": 2,
       "check": "other structure",
       "why": "lingual fracture line: The quote describes the location of fracture lines, not the muscle."
     },
@@ -25,6 +27,7 @@
       "value": "Damage to the cutaneous branches of this nerve during chin surgery can result in temporary loss of sensation in the lower chin area.",
       "sourceId": "pmc_7586056",
       "locator": "Discussion",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -32,6 +35,7 @@
       "value": "Injuring the connections between the mylohyoid nerve and the lingual nerve during third molar extraction can impair sensation in the front two-thirds of the tongue.",
       "sourceId": "pmc_7586056",
       "locator": "Discussion",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -39,6 +43,7 @@
       "value": "The mylohyoid muscle functions to lift the hyoid bone and assists in pushing the tongue toward the roof of the mouth.",
       "sourceId": "openstax_ap_2e_ch11_3",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -46,6 +51,7 @@
       "value": "This muscle lifts the hyoid bone to push food toward the pharynx while swallowing.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

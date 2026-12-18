@@ -10,6 +10,7 @@
       "value": "The artery passes between the two roots of the auriculotemporal nerve as it moves upward.",
       "sourceId": "gray_1918_5e_the_trigeminal_nerve",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The middle meningeal artery is located posteriorly in relation to the otic ganglion.",
       "sourceId": "gray_1918_5e_the_trigeminal_nerve",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The artery travels through the foramen spinosum to enter the skull.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The artery's branches primarily nourish the bones rather than the dura mater.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

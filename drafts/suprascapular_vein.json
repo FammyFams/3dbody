@@ -10,6 +10,7 @@
       "value": "The suprascapular vein typically drains the same area as the suprascapular artery.",
       "sourceId": "pmc_3624714",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The vein usually stays above and in front of the suprascapular artery.",
       "sourceId": "pmc_3624714",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

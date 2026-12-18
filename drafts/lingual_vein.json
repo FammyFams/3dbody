@@ -10,6 +10,7 @@
       "value": "These veins originate from the various surfaces of the tongue and terminate in the internal jugular vein.",
       "sourceId": "gray_1918_3b_2_the_veins_of_the_neck",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The vessels travel posteriorly following the path of the lingual artery.",
       "sourceId": "gray_1918_3b_2_the_veins_of_the_neck",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

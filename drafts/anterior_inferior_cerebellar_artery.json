@@ -10,6 +10,7 @@
       "value": "The AICA is a major vessel located within the cerebellopontine angle.",
       "sourceId": "pmc_12923414",
       "locator": "Introduction",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This artery typically starts from the lateral part of the basilar artery.",
       "sourceId": "pmc_12923414",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

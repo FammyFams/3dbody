@@ -10,6 +10,7 @@
       "value": "Damage to this vein can lead to severe and difficult-to-manage bleeding within the pelvis.",
       "sourceId": "pmc_13797659",
       "locator": "1. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The internal iliac vein collects blood from the skin and organs located within the pelvis.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "This vessel originates from various minor veins, such as the umbilical veins located near the bladder.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "It joins with the external iliac vein at the lower part of the sacroiliac joint to create the common iliac vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     }
   ],

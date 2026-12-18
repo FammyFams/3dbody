@@ -10,6 +10,7 @@
       "value": "The medial pterygoid is a pair of muscles that function to facilitate chewing.",
       "sourceId": "pmc_12942214",
       "locator": "1. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This muscle is composed of two distinct parts known as the deep and superficial heads.",
       "sourceId": "pmc_12942214",
       "locator": "1. Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Implants placed within this muscle do not typically cause pain or dysfunction.",
       "sourceId": "pmc_12942214",
       "locator": "4. Discussion",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The medial pterygoid is a primary muscle responsible for elevating the mandible.",
       "sourceId": "pmc_13506625",
       "locator": "Craniofacial landmark and muscle measurements",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The medial pterygoid is a muscle that helps with chewing and moving food inside the mouth.",
       "sourceId": "openstax_ap_2e_ch11_3",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

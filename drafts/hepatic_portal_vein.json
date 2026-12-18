@@ -10,6 +10,7 @@
       "value": "The hepatic portal vein serves as the primary vessel for transporting nutrient-dense blood from the intestines, stomach, gallbladder, pancreas, and spleen to the liver.",
       "sourceId": "pmc_11612438",
       "locator": "Anatomy and function of the HPV",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This vessel is formed by the joining of the superior mesenteric vein and the splenic vein.",
       "sourceId": "pmc_11612438",
       "locator": "Anatomy and function of the HPV",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The hepatic portal vein provides about 75% of the total blood supply to the liver.",
       "sourceId": "pmc_11612438",
       "locator": "Anatomy and function of the HPV",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "This vein starts at the L2 level where the splenic and superior mesenteric veins join together.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The portal system functions by moving blood from initial capillaries in the digestive tract to specialized capillaries in the liver.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "The hepatic portal vein transports blood containing nutrients from the small intestine to the liver.",
       "sourceId": "openstax_ap_2e_ch23_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

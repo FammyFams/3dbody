@@ -10,6 +10,7 @@
       "value": "The superficial external pudendal vein joins the great saphenous vein near the fossa ovalis.",
       "sourceId": "gray_1918_lower_limb_veins",
       "locator": "text",
+      "usefulness": 2,
       "check": "other structure",
       "why": "great saphenous vein: The quote describes tributaries joining the great saphenous vein."
     }

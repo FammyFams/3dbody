@@ -10,6 +10,7 @@
       "value": "The iliohypogastric nerve is a component of the lumbar plexus that primarily originates from the first lumbar nerve.",
       "sourceId": "pmc_9186473",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Damage to this nerve during surgery can lead to postoperative neuropathies.",
       "sourceId": "pmc_9186473",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

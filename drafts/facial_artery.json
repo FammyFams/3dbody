@@ -10,6 +10,7 @@
       "value": "The facial artery is the primary vascular structure of the face.",
       "sourceId": "pmc_12392242",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The artery provides the lateral nasal artery and becomes the angular artery to connect with the dorsal nasal artery.",
       "sourceId": "pmc_12392242",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Understanding the variations of this artery helps prevent complications during reconstructive surgeries and aesthetic injections.",
       "sourceId": "pmc_12392242",
       "locator": "Introduction",
+      "usefulness": 1,
       "check": "filler",
       "why": "The fact describes clinical utility/importance rather than anatomical/functional facts."
     },
@@ -32,6 +35,7 @@
       "value": "The premasseteric branch starts in the submandibular area, moves across the mandible, and follows the masseter muscle's front edge.",
       "sourceId": "pmc_7574994",
       "locator": "Left premasseteric branch (dotted arrow) of the facial artery (solid arrow) in a Caucasian",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

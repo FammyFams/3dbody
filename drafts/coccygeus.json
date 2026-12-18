@@ -10,6 +10,7 @@
       "value": "The inferior gluteal artery provides branches to the coccygeus while inside the pelvic cavity.",
       "sourceId": "gray_1918_iliac_arteries",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

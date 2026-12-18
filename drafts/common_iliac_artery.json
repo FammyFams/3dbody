@@ -10,6 +10,7 @@
       "value": "The average length of the common iliac artery is approximately 5.59 centimeters.",
       "sourceId": "pmc_11725543",
       "locator": "Results",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The common iliac arteries are the primary vessels that distribute blood to the pelvis and the lower extremities.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The aorta splits into the left and right common iliac arteries near the fourth lumbar vertebra.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "These arteries bifurcate into the internal and external iliac arteries at the lumbar-sacral joint.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

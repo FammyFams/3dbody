@@ -10,6 +10,7 @@
       "value": "These muscles originate from the transverse process and attach to the vertebra situated above.",
       "sourceId": "gray_1918_6_the_fasci_and_muscles_of_the_trunk_a_the_deep_muscles_of_the_back",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

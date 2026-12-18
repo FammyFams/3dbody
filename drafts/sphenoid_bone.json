@@ -10,6 +10,7 @@
       "value": "This bone connects to many other bones of the skull.",
       "sourceId": "pmc_12384024",
       "locator": "1. Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The sphenoid is a central bone that connects to nearly every other bone in the skull.",
       "sourceId": "openstax_ap_2e_ch7_2",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "This bone creates the anterior walls and the floor of the middle cranial fossa.",
       "sourceId": "openstax_ap_2e_ch7_2",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The hypophyseal fossa within the sella turcica contains the pituitary gland.",
       "sourceId": "openstax_ap_2e_ch7_2",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The sphenoid contains various openings that allow nerves and blood vessels to pass through.",
       "sourceId": "openstax_ap_2e_ch7_2",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

@@ -10,6 +10,7 @@
       "value": "The vessel may arise from the middle colic artery before it splits into left and right branches.",
       "sourceId": "pmc_5719130",
       "locator": "Results",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

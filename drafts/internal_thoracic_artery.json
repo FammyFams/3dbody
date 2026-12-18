@@ -10,6 +10,7 @@
       "value": "The internal thoracic artery provides blood to the chest wall and splits into the superior epigastric and musculophrenic arteries.",
       "sourceId": "pmc_12856504",
       "locator": "Introduction and background",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The internal thoracic arteries are frequently utilized as conduits for coronary artery bypass grafting.",
       "sourceId": "pmc_8711206",
       "locator": "Background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "These arteries possess specific molecular properties that make them better than other grafts at preventing atherosclerosis.",
       "sourceId": "pmc_8711206",
       "locator": "Background",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "Harvesting the artery in a pedicled manner can impair blood flow to the sternum and cause wound complications.",
       "sourceId": "pmc_8711206",
       "locator": "Skeletonized versus pedicled ITAs harvesting",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "Skeletonizing the artery during harvest can increase the graft's length, caliber, and flow capacity.",
       "sourceId": "pmc_8711206",
       "locator": "Skeletonized versus pedicled ITAs harvesting",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "The internal thoracic artery is also known as the mammary artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -52,6 +58,7 @@
       "value": "It provides blood to the anterior chest wall, the heart's pericardium, and the thymus.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

@@ -10,6 +10,7 @@
       "value": "The anterior thoracolumbar fascia sits between the quadratus lumborum and the psoas major muscle.",
       "sourceId": "pmc_13561585",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The quadratus lumborum muscle is situated near the psoas muscle and erector spinae muscle.",
       "sourceId": "pmc_12900237",
       "locator": "INSIGHTS FROM CROSS-SECTIONAL ANATOMY",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "This muscle is associated with the thoracolumbar fascia and various fascial systems.",
       "sourceId": "pmc_12900237",
       "locator": "INTRODUCTION",
+      "usefulness": 2,
       "check": "other structure",
       "why": "Quadratus lumborum blocks (QLBs): The quote describes the block (procedure), not the muscle itself."
     },
@@ -32,6 +35,7 @@
       "value": "The quadratus lumborum is a muscle located in the posterior abdominal wall.",
       "sourceId": "openstax_ap_2e_ch11_4",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -39,6 +43,7 @@
       "value": "The lumbar branch provides blood flow to the quadratus lumborum muscle.",
       "sourceId": "gray_1918_iliac_arteries",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

@@ -10,6 +10,7 @@
       "value": "The supratrochlear artery is a terminal branch of the ophthalmic artery, which stems from the internal carotid system.",
       "sourceId": "pmc_12534076",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This vessel starts near the trochlea and moves upward through the frontalis and corrugator muscles.",
       "sourceId": "pmc_12534076",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The artery provides blood to the soft tissues, the glabellar area, and the medial forehead.",
       "sourceId": "pmc_12534076",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "This artery is considered highly susceptible to damage during cosmetic surgeries.",
       "sourceId": "pmc_12534076",
       "locator": "Introduction and background",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "After leaving the orbit, this vessel moves upward toward the forehead about 2 cm from the center.",
       "sourceId": "pmc_7105260",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

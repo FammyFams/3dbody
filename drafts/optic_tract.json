@@ -10,6 +10,7 @@
       "value": "The optic tract is the name given to visual system axons after they pass the optic chiasm.",
       "sourceId": "openstax_ap_2e_ch14_2",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This structure sends signals to the superior colliculus and two areas within the diencephalon.",
       "sourceId": "openstax_ap_2e_ch14_2",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Most of the optic tract's connections lead to the lateral geniculate nucleus in the thalamus.",
       "sourceId": "openstax_ap_2e_ch14_2",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The optic tract also provides input to the superior colliculus.",
       "sourceId": "openstax_ap_2e_ch14_2",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

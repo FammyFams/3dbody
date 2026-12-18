@@ -10,6 +10,7 @@
       "value": "The masseter muscle is a primary part of the chewing system and consists of a superficial and a deep head.",
       "sourceId": "pmc_12467995",
       "locator": "1.1. Classical Division of the Masseter Muscle: Superficial and Deep Heads",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The superficial head starts at the zygomatic arch and attaches to the mandibular ramus, while the deep head is located further back.",
       "sourceId": "pmc_12467995",
       "locator": "1.1. Classical Division of the Masseter Muscle: Superficial and Deep Heads",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The masseteric nerve, which comes from the mandibular nerve, provides the main nerve supply to the masseter muscle.",
       "sourceId": "pmc_12467995",
       "locator": "3.3. Vascular and Neural Variants: The Course of the Masseteric Nerve",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The masseteric artery may pass through the deep head of the masseter, which could cause issues during certain surgeries.",
       "sourceId": "pmc_12467995",
       "locator": "3.3. Vascular and Neural Variants: The Course of the Masseteric Nerve",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "Cutting the nerve for facial reanimation does not cause the masseter muscle to waste away or lose function.",
       "sourceId": "pmc_7933725",
       "locator": "ANATOMY",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "Preserving the proximal branches of the nerve prevents the formation of a hollow area around the mandible angle.",
       "sourceId": "pmc_7933725",
       "locator": "MASSETER MOTOR NERVE TRANSFER",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

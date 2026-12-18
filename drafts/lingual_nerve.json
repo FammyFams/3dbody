@@ -10,6 +10,7 @@
       "value": "The lingual nerve provides sensory input to the anterior tongue, the floor of the mouth, and the mandibular lingual gingiva.",
       "sourceId": "pmc_12249358",
       "locator": "1. Introduction",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This nerve also carries parasympathetic fibers from the submandibular ganglion to the glands of the sublingual and anterior lingual regions.",
       "sourceId": "pmc_12249358",
       "locator": "1. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Damage to the lingual nerve during dental or oral surgeries can negatively impact a patient's quality of life.",
       "sourceId": "pmc_12249358",
       "locator": "1. Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The lingual nerve is a somatosensory nerve that originates from the mandibular branch of the trigeminal nerve.",
       "sourceId": "pmc_12297093",
       "locator": "Introduction",
+      "usefulness": 3,
       "check": "ok"
     }
   ],

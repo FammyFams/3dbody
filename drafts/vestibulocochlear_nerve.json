@@ -10,6 +10,7 @@
       "value": "This nerve transmits neural information regarding balance from the vestibular ganglion to the brain stem and cerebellum.",
       "sourceId": "openstax_ap_2e_ch14_1",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This nerve manages the functions of equilibrium and audition.",
       "sourceId": "openstax_ap_2e_ch13_4",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

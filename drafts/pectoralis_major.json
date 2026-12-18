@@ -10,6 +10,7 @@
       "value": "The pectoralis major is a thick, fan-shaped muscle that originates from the chest bone and collarbone to reach the arm.",
       "sourceId": "pmc_11927367",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This muscle helps the arm perform internal rotation, shoulder adduction, and humerus flexion.",
       "sourceId": "pmc_11927367",
       "locator": "Introduction and background",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "If a pectoralis major tear is not treated, it may lead to disability and pain for athletes.",
       "sourceId": "pmc_11927367",
       "locator": "Introduction and background",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The pectoralis major is a muscle that originates from the sternum and clavicle and attaches to the humerus.",
       "sourceId": "pmc_10874169",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "This muscle is primarily responsible for internal rotation and adduction at the glenohumeral joint.",
       "sourceId": "pmc_10874169",
       "locator": "Introduction",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "Harvesting this muscle for reconstructive surgery can lead to a decrease in shoulder range of motion.",
       "sourceId": "pmc_10874169",
       "locator": "Shoulder range of motion",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -52,6 +58,7 @@
       "value": "The brachial fascia connects to the pectoralis major and is attached to the clavicle and scapula.",
       "sourceId": "gray_1918_arm",
       "locator": "text",
+      "usefulness": 2,
       "check": "other structure",
       "why": "brachial fascia: The quote describes the attachment of the brachial fascia, not the muscle."
     },
@@ -60,6 +67,7 @@
       "value": "Fibrous aponeuroses from the pectoralis major help strengthen the brachial fascia.",
       "sourceId": "gray_1918_arm",
       "locator": "text",
+      "usefulness": 1,
       "check": "other structure",
       "why": "Brachial fascia: The quote describes the strengthening of the brachial fascia, not the muscle."
     },
@@ -68,6 +76,7 @@
       "value": "A fibrous extension from the pectoralis major tendon helps hold the long head of the biceps in its groove.",
       "sourceId": "gray_1918_arm",
       "locator": "text",
+      "usefulness": 2,
       "check": "other structure",
       "why": "long head of the biceps: The quote describes the biceps tendon, not the pectoralis major itself."
     },
@@ -76,6 +85,7 @@
       "value": "The pectoralis major is a thick, fan-shaped muscle that covers a large part of the upper front chest.",
       "sourceId": "openstax_ap_2e",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -83,6 +93,7 @@
       "value": "This muscle is responsible for moving the humerus bone forward.",
       "sourceId": "openstax_ap_2e",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

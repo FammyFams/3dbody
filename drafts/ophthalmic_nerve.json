@@ -10,6 +10,7 @@
       "value": "Ophthalmic nerve palsy is a frequent complication that can occur in individuals suffering from tuberculous meningitis.",
       "sourceId": "pmc_12963988",
       "locator": "Discussion",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The occurrence of ophthalmic nerve palsy is linked to the presence of hydrocephalus in patients.",
       "sourceId": "pmc_12963988",
       "locator": "Discussion",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

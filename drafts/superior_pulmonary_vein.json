@@ -10,6 +10,7 @@
       "value": "The superior pulmonary vein is located at the lung's root, positioned slightly below and in front of the pulmonary artery.",
       "sourceId": "gray_1918_2_the_pulmonary_veins",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

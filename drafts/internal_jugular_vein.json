@@ -10,6 +10,7 @@
       "value": "The internal jugular vein begins at the jugular foramen and terminates at the brachiocephalic vein.",
       "sourceId": "pmc_7926529",
       "locator": "1. Introduction",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The internal jugular vein is part of a vascular sheath that also contains the vagus nerve and carotid arteries.",
       "sourceId": "pmc_7926529",
       "locator": "1. Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Blockage of this vein can lead to dangerous conditions like pulmonary embolism or superior vena cava syndrome.",
       "sourceId": "pmc_7926529",
       "locator": "1. Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The internal jugular vein can be used to sample parathyroid hormone levels to help locate abnormal glands.",
       "sourceId": "pmc_12816074",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The internal jugular vein serves as a primary drainage route for blood originating in the brain.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -45,6 +50,7 @@
       "value": "The vein travels through the jugular canal and foramen, running alongside the common carotid artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -52,6 +58,7 @@
       "value": "The internal jugular vein primarily collects blood from the brain and accepts the superficial facial vein.",
       "sourceId": "openstax_ap_2e_20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

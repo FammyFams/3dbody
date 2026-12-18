@@ -10,6 +10,7 @@
       "value": "The superior ulnar collateral artery is one of the vessels that passes through the medial intermuscular septum.",
       "sourceId": "gray_1918_arm",
       "locator": "text",
+      "usefulness": 2,
       "check": "other structure",
       "why": "medial intermuscular septum: The quote describes the septum being perforated by the artery."
     }

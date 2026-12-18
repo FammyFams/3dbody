@@ -10,6 +10,7 @@
       "value": "These vessels originate from the ophthalmic artery or its branches and number between six and twelve.",
       "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "They travel forward around the optic nerve to reach the back of the eye, entering the sclera near the nerve opening.",
       "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The arteries provide blood to the ciliary processes and the choroid.",
       "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

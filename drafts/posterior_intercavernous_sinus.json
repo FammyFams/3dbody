@@ -10,6 +10,7 @@
       "value": "The anterior and posterior intercavernous sinuses serve as the communication channels between the two cavernous sinuses.",
       "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

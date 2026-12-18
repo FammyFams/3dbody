@@ -10,6 +10,7 @@
       "value": "The posterior division of the middle meningeal artery provides blood to the dura surrounding the sigmoid sinus.",
       "sourceId": "pmc_6299407",
       "locator": "Main meningeal vessel",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The superior portion of the sigmoid sinus receives dural supply from the mastoid transosseous branch of the occipital artery.",
       "sourceId": "pmc_6299407",
       "locator": "Main meningeal vessel",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The sigmoid sinus is a large vein that carries blood from the transverse sinuses.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "This vessel travels through the jugular foramen to reach the internal jugular vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 4,
       "check": "ok"
     }
   ],

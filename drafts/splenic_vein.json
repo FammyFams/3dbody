@@ -10,6 +10,7 @@
       "value": "The splenic vein is a vessel whose blockage can lead to a condition known as sinistral portal hypertension.",
       "sourceId": "pmc_8582504",
       "locator": "1. Introduction",
+      "usefulness": 3,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Occlusion of this vein, often caused by pancreatic issues, results in gastric variceal bleeding while the portal vein remains open.",
       "sourceId": "pmc_8582504",
       "locator": "1. Introduction",
+      "usefulness": 4,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The splenic vein connects with the inferior mesenteric vein to form an anastomosis.",
       "sourceId": "pmc_8582504",
       "locator": "2. Pathogenesis of SPH",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "The splenic vein originates from the spleen, pancreas, stomach, and the inferior mesenteric vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The splenic vein joins with the superior mesenteric vein to create the hepatic portal vein at the L2 level.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 4,
       "check": "other structure",
       "why": "hepatic portal vein: The quote describes the formation of the hepatic portal vein."
     }

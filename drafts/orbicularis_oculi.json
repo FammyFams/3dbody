@@ -10,6 +10,7 @@
       "value": "The lower portion of the orbicularis oculi is important for the drainage of tears.",
       "sourceId": "pmc_11021255",
       "locator": "Electrode placement for orbicularis oculi muscle stimulation",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The orbicularis oculi is the main muscle used for closing the eyelid, blinking, and protecting the cornea.",
       "sourceId": "pmc_12682644",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Paralysis of this muscle can cause the eyelid to retract or turn outward, potentially leading to corneal damage or perforation.",
       "sourceId": "pmc_12682644",
       "locator": "Introduction",
+      "usefulness": 4,
       "check": "ok"
     }
   ],

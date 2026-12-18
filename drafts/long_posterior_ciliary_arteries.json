@@ -10,6 +10,7 @@
       "value": "These vessels travel forward along the sides of the eye between the choroid and sclera.",
       "sourceId": "gray_1918_3a_4_the_internal_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

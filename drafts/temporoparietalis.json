@@ -10,6 +10,7 @@
       "value": "The temporoparietalis muscle is a minor part of the muscles found in the craniofacial region.",
       "sourceId": "pmc_13278336",
       "locator": "INTRODUCTION",
+      "usefulness": 1,
       "check": "filler",
       "why": "The fact is a vague, non-anatomical filler statement."
     },
@@ -18,6 +19,7 @@
       "value": "It is positioned in close contact with the galea aponeurotica and the superficial musculoaponeurotic system.",
       "sourceId": "pmc_13278336",
       "locator": "INTRODUCTION",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

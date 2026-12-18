@@ -10,6 +10,7 @@
       "value": "The inferior labial artery provides blood to the lower lip's muscles, glands, and mucous membrane.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The artery travels between the orbicularis oris muscle and the underlying mucous membrane.",
       "sourceId": "gray_1918_3a_2_the_external_carotid_artery",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

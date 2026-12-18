@@ -10,6 +10,7 @@
       "value": "This vein originates from a network located on the medial and floor areas of the orbit.",
       "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "It collects blood from the lower rectus and oblique muscles, the lacrimal sac, and the eyelids.",
       "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The vessel travels toward the back of the lower orbit before splitting into two distinct paths.",
       "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

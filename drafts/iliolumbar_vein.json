@@ -10,6 +10,7 @@
       "value": "The iliolumbar vein typically connects with the common iliac vein.",
       "sourceId": "gray_1918_lower_limb_veins",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

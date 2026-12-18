@@ -10,6 +10,7 @@
       "value": "This vessel collects blood from the subscapular area and merges with the cephalic vein to create the axillary vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

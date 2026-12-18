@@ -10,6 +10,7 @@
       "value": "The depressor septi nasi is a muscle that connects the movement of the nose and the lips.",
       "sourceId": "pmc_10714083",
       "locator": "Discussion",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "A well-developed depressor septi nasi muscle can cause the tip of the nose to appear sunken.",
       "sourceId": "pmc_10714083",
       "locator": "Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Paralyzing this muscle with botulinum toxin can lift the nose tip and lengthen the philtrum.",
       "sourceId": "pmc_10714083",
       "locator": "Discussion",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

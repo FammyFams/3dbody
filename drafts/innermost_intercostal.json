@@ -10,6 +10,7 @@
       "value": "These muscles are situated beneath the internal and external intercostal layers.",
       "sourceId": "openstax_ap_2e_ch11_4",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "They function as helpers to the internal intercostal muscles.",
       "sourceId": "openstax_ap_2e_ch11_4",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

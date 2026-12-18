@@ -10,6 +10,7 @@
       "value": "The vessels form connections with the left colic artery above and the superior hemorrhoidal artery below.",
       "sourceId": "gray_1918_5a_2_the_abdominal_aorta",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     }
   ],

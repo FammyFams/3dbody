@@ -34,6 +34,7 @@
       "value": "The abducens nerve provides the motor supply to the lateral rectus muscle, which moves the eye outward.",
       "sourceId": "openstax_ap_2e_ch14_1",
       "locator": "text",
+      "usefulness": 3,
       "check": "ok"
     }
   ],

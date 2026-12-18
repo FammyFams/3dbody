@@ -10,6 +10,7 @@
       "value": "The musculophrenic artery provides blood supply to the bottom section of the pericardium.",
       "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
       "locator": "text",
+      "usefulness": 1,
       "check": "ok"
     }
   ],

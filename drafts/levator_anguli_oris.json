@@ -10,6 +10,7 @@
       "value": "The Levator anguli oris originates from the canine fossa located under the infraorbital foramen.",
       "sourceId": "gray_1918_4d_the_muscles_of_the_mouth",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "This muscle attaches to the corner of the mouth where it mixes with several other muscles.",
       "sourceId": "gray_1918_4d_the_muscles_of_the_mouth",
       "locator": "text",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

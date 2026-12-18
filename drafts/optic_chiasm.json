@@ -10,6 +10,7 @@
       "value": "Tumors of the skull base can cause compression of the optic chiasm.",
       "sourceId": "pmc_13032787",
       "locator": "Introduction and background",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "The primary objective in treating these tumors is to protect and restore vision.",
       "sourceId": "pmc_13032787",
       "locator": "Introduction and background",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "The optic chiasm is an X-shaped anatomical structure created where the optic nerves cross each other.",
       "sourceId": "pmc_10668906",
       "locator": "A NATOMICAL S TRUCTURE OF THE O PTIC C HIASM",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -31,6 +34,7 @@
       "value": "This structure is positioned in front of the cerebral peduncles.",
       "sourceId": "pmc_10668906",
       "locator": "A NATOMICAL S TRUCTURE OF THE O PTIC C HIASM",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -38,6 +42,7 @@
       "value": "The optic nerves are situated in front of the chiasm, while the optic tracts are located behind it.",
       "sourceId": "pmc_10668906",
       "locator": "A NATOMICAL S TRUCTURE OF THE O PTIC C HIASM",
+      "usefulness": 2,
       "check": "ok"
     }
   ],

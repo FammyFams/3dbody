@@ -10,6 +10,7 @@
       "value": "This vessel typically starts from the anterior cerebral artery and travels along the cingulate sulcus.",
       "sourceId": "pmc_12431920",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     },
     {
@@ -17,6 +18,7 @@
       "value": "Damage to this artery during surgery can lead to serious neurological impairments.",
       "sourceId": "pmc_12431920",
       "locator": "Introduction",
+      "usefulness": 1,
       "check": "ok"
     },
     {
@@ -24,6 +26,7 @@
       "value": "Obstruction of the callosomarginal artery can result in intellectual deficits, sensory issues, and loss of movement.",
       "sourceId": "pmc_12431920",
       "locator": "Introduction",
+      "usefulness": 2,
       "check": "ok"
     }
   ],
