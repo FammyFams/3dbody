@@ -2,6 +2,1574 @@
   "note": "Geometry-derived capsule intersection suggestions ONLY. Do not publish directly; curate anatomically standard memberships in src/data/regions.json with textbook citations.",
   "generatedFrom": "Z-Anatomy baked glTF world geometry vs region-proxies.json capsules (+15 mm superficial margin)",
   "regions": {
+    "ankle_left": [
+      {
+        "structureId": "abductor_digiti_minimi_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 0.6438
+      },
+      {
+        "structureId": "abductor_hallucis_left",
+        "kind": "muscle",
+        "fractionInside": 0.6638
+      },
+      {
+        "structureId": "adductor_hallucis_left",
+        "kind": "muscle",
+        "fractionInside": 0.2438
+      },
+      {
+        "structureId": "anterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.2282
+      },
+      {
+        "structureId": "arcuate_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_fibular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_posterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_tendon_left",
+        "kind": "tendon",
+        "fractionInside": 0.2772
+      },
+      {
+        "structureId": "calcaneus_left",
+        "kind": "bone",
+        "fractionInside": 0.9678
+      },
+      {
+        "structureId": "cuboid_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.3991
+      },
+      {
+        "structureId": "deep_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.3309
+      },
+      {
+        "structureId": "dorsal_metatarsal_arteries_left",
+        "kind": "artery",
+        "fractionInside": 0.1614
+      },
+      {
+        "structureId": "dorsal_venous_arch_of_foot_left",
+        "kind": "vein",
+        "fractionInside": 0.847
+      },
+      {
+        "structureId": "dorsalis_pedis_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.7364
+      },
+      {
+        "structureId": "extensor_digitorum_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.4879
+      },
+      {
+        "structureId": "extensor_digitorum_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.1627
+      },
+      {
+        "structureId": "extensor_hallucis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5969
+      },
+      {
+        "structureId": "extensor_hallucis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.277
+      },
+      {
+        "structureId": "fibula_left",
+        "kind": "bone",
+        "fractionInside": 0.3514
+      },
+      {
+        "structureId": "fibular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.5546
+      },
+      {
+        "structureId": "fibular_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4702
+      },
+      {
+        "structureId": "fibularis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5604
+      },
+      {
+        "structureId": "fibularis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3295
+      },
+      {
+        "structureId": "fibularis_tertius_left",
+        "kind": "muscle",
+        "fractionInside": 0.7597
+      },
+      {
+        "structureId": "fifth_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.2761
+      },
+      {
+        "structureId": "flexor_digitorum_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.2832
+      },
+      {
+        "structureId": "flexor_digitorum_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3199
+      },
+      {
+        "structureId": "flexor_hallucis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.3176
+      },
+      {
+        "structureId": "flexor_hallucis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3621
+      },
+      {
+        "structureId": "fourth_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.2954
+      },
+      {
+        "structureId": "intermediate_cuneiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_left",
+        "kind": "nerve",
+        "fractionInside": 0.5713
+      },
+      {
+        "structureId": "lateral_cuneiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_tarsal_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lumbrical_muscles_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 0.3188
+      },
+      {
+        "structureId": "medial_cuneiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.8857
+      },
+      {
+        "structureId": "medial_dorsal_cutaneous_nerve_of_foot_left",
+        "kind": "nerve",
+        "fractionInside": 0.2764
+      },
+      {
+        "structureId": "medial_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.9
+      },
+      {
+        "structureId": "medial_plantar_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.6486
+      },
+      {
+        "structureId": "muscular_branches_of_deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "navicular_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_aponeurosis_left",
+        "kind": "tendon",
+        "fractionInside": 0.475
+      },
+      {
+        "structureId": "plantar_arch_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_metatarsal_arteries_left",
+        "kind": "artery",
+        "fractionInside": 0.1815
+      },
+      {
+        "structureId": "plantar_venous_arch_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.1898
+      },
+      {
+        "structureId": "posterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.5512
+      },
+      {
+        "structureId": "posterior_tibial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.5701
+      },
+      {
+        "structureId": "quadratus_plantae_left",
+        "kind": "muscle",
+        "fractionInside": 0.9169
+      },
+      {
+        "structureId": "second_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.4583
+      },
+      {
+        "structureId": "small_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.4329
+      },
+      {
+        "structureId": "superficial_branch_of_medial_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.2615
+      },
+      {
+        "structureId": "superficial_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.1654
+      },
+      {
+        "structureId": "sural_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2398
+      },
+      {
+        "structureId": "talus_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tendon_of_extensor_digitorum_longus_left",
+        "kind": "tendon",
+        "fractionInside": 0.3595
+      },
+      {
+        "structureId": "third_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 0.1982
+      },
+      {
+        "structureId": "tibia_left",
+        "kind": "bone",
+        "fractionInside": 0.2817
+      },
+      {
+        "structureId": "tibial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.3119
+      },
+      {
+        "structureId": "tibialis_anterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.212
+      },
+      {
+        "structureId": "tibialis_posterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.5648
+      }
+    ],
+    "ankle_right": [
+      {
+        "structureId": "abductor_digiti_minimi_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 0.6438
+      },
+      {
+        "structureId": "abductor_hallucis_right",
+        "kind": "muscle",
+        "fractionInside": 0.6638
+      },
+      {
+        "structureId": "adductor_hallucis_right",
+        "kind": "muscle",
+        "fractionInside": 0.2438
+      },
+      {
+        "structureId": "anterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.2282
+      },
+      {
+        "structureId": "arcuate_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_fibular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_posterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_tendon_right",
+        "kind": "tendon",
+        "fractionInside": 0.2772
+      },
+      {
+        "structureId": "calcaneus_right",
+        "kind": "bone",
+        "fractionInside": 0.9678
+      },
+      {
+        "structureId": "cuboid_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.3991
+      },
+      {
+        "structureId": "deep_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.3309
+      },
+      {
+        "structureId": "dorsal_metatarsal_arteries_right",
+        "kind": "artery",
+        "fractionInside": 0.1614
+      },
+      {
+        "structureId": "dorsal_venous_arch_of_foot_right",
+        "kind": "vein",
+        "fractionInside": 0.847
+      },
+      {
+        "structureId": "dorsalis_pedis_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.7364
+      },
+      {
+        "structureId": "extensor_digitorum_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.4879
+      },
+      {
+        "structureId": "extensor_digitorum_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.1627
+      },
+      {
+        "structureId": "extensor_hallucis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5969
+      },
+      {
+        "structureId": "extensor_hallucis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.277
+      },
+      {
+        "structureId": "fibula_right",
+        "kind": "bone",
+        "fractionInside": 0.3514
+      },
+      {
+        "structureId": "fibular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.5546
+      },
+      {
+        "structureId": "fibular_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4702
+      },
+      {
+        "structureId": "fibularis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5604
+      },
+      {
+        "structureId": "fibularis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3295
+      },
+      {
+        "structureId": "fibularis_tertius_right",
+        "kind": "muscle",
+        "fractionInside": 0.7597
+      },
+      {
+        "structureId": "fifth_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.2761
+      },
+      {
+        "structureId": "flexor_digitorum_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.2832
+      },
+      {
+        "structureId": "flexor_digitorum_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3199
+      },
+      {
+        "structureId": "flexor_hallucis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.3176
+      },
+      {
+        "structureId": "flexor_hallucis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3621
+      },
+      {
+        "structureId": "fourth_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.2954
+      },
+      {
+        "structureId": "intermediate_cuneiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
+        "kind": "nerve",
+        "fractionInside": 0.5713
+      },
+      {
+        "structureId": "lateral_cuneiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_tarsal_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lumbrical_muscles_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 0.3188
+      },
+      {
+        "structureId": "medial_cuneiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.8857
+      },
+      {
+        "structureId": "medial_dorsal_cutaneous_nerve_of_foot_right",
+        "kind": "nerve",
+        "fractionInside": 0.2764
+      },
+      {
+        "structureId": "medial_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.9
+      },
+      {
+        "structureId": "medial_plantar_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.6486
+      },
+      {
+        "structureId": "muscular_branches_of_deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "navicular_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_aponeurosis_right",
+        "kind": "tendon",
+        "fractionInside": 0.475
+      },
+      {
+        "structureId": "plantar_arch_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_metatarsal_arteries_right",
+        "kind": "artery",
+        "fractionInside": 0.1815
+      },
+      {
+        "structureId": "plantar_venous_arch_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.1898
+      },
+      {
+        "structureId": "posterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.5512
+      },
+      {
+        "structureId": "posterior_tibial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.5701
+      },
+      {
+        "structureId": "quadratus_plantae_right",
+        "kind": "muscle",
+        "fractionInside": 0.9169
+      },
+      {
+        "structureId": "second_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.4583
+      },
+      {
+        "structureId": "small_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.4329
+      },
+      {
+        "structureId": "superficial_branch_of_medial_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.2615
+      },
+      {
+        "structureId": "superficial_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.1654
+      },
+      {
+        "structureId": "sural_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2398
+      },
+      {
+        "structureId": "talus_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tendon_of_extensor_digitorum_longus_right",
+        "kind": "tendon",
+        "fractionInside": 0.3595
+      },
+      {
+        "structureId": "third_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 0.1982
+      },
+      {
+        "structureId": "tibia_right",
+        "kind": "bone",
+        "fractionInside": 0.2817
+      },
+      {
+        "structureId": "tibial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.3119
+      },
+      {
+        "structureId": "tibialis_anterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.212
+      },
+      {
+        "structureId": "tibialis_posterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.5648
+      }
+    ],
+    "foot_left": [
+      {
+        "structureId": "abductor_digiti_minimi_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "abductor_hallucis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "adductor_hallucis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "arcuate_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_fibular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_posterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_tendon_left",
+        "kind": "tendon",
+        "fractionInside": 0.1699
+      },
+      {
+        "structureId": "calcaneus_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "common_plantar_digital_arteries_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "common_plantar_digital_branches_of_lateral_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "common_plantar_digital_branches_of_medial_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cuboid_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4144
+      },
+      {
+        "structureId": "deep_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_arteries_of_foot_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_branches_of_deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_branches_of_superficial_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_veins_of_foot_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_interossei_muscles_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_metatarsal_arteries_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_metatarsal_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_venous_arch_of_foot_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsalis_pedis_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_digitorum_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_hallucis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_hallucis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2671
+      },
+      {
+        "structureId": "fibula_left",
+        "kind": "bone",
+        "fractionInside": 0.3048
+      },
+      {
+        "structureId": "fibular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.3487
+      },
+      {
+        "structureId": "fibular_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4275
+      },
+      {
+        "structureId": "fibularis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.3841
+      },
+      {
+        "structureId": "fibularis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3096
+      },
+      {
+        "structureId": "fibularis_tertius_left",
+        "kind": "muscle",
+        "fractionInside": 0.6331
+      },
+      {
+        "structureId": "fifth_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "first_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digiti_minimi_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digitorum_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digitorum_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.5889
+      },
+      {
+        "structureId": "flexor_hallucis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_hallucis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3974
+      },
+      {
+        "structureId": "fourth_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intercapitular_veins_of_foot_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intermediate_cuneiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_cuneiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_tarsal_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lumbrical_muscles_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_cuneiform_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_dorsal_cutaneous_nerve_of_foot_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "muscular_branches_of_deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "navicular_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "opponens_digiti_minimi_muscle_of_foot_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "perforating_branches_of_plantar_metatarsal_arteries_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_fourth_toe_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_great_toe_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_little_toe_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_second_toe_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_third_toe_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_aponeurosis_left",
+        "kind": "tendon",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_arch_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_digital_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_interossei_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_metatarsal_arteries_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_metatarsal_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_venous_arch_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.1503
+      },
+      {
+        "structureId": "posterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.4521
+      },
+      {
+        "structureId": "posterior_tibial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4913
+      },
+      {
+        "structureId": "proper_plantar_digital_arteries_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "proper_plantar_digital_branches_of_medial_plantar_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "quadratus_plantae_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "second_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sesamoid_bones_of_foot_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "small_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.3947
+      },
+      {
+        "structureId": "superficial_branch_of_medial_plantar_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_transverse_metatarsal_ligament_left",
+        "kind": "ligament",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sural_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6374
+      },
+      {
+        "structureId": "talus_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tendon_of_extensor_digitorum_longus_left",
+        "kind": "tendon",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_metatarsal_bone_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tibia_left",
+        "kind": "bone",
+        "fractionInside": 0.2344
+      },
+      {
+        "structureId": "tibial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2329
+      },
+      {
+        "structureId": "tibialis_anterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.2295
+      },
+      {
+        "structureId": "tibialis_posterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.5249
+      }
+    ],
+    "foot_right": [
+      {
+        "structureId": "abductor_digiti_minimi_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "abductor_hallucis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "adductor_hallucis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "arcuate_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_fibular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_branches_of_posterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "calcaneal_tendon_right",
+        "kind": "tendon",
+        "fractionInside": 0.1699
+      },
+      {
+        "structureId": "calcaneus_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "common_plantar_digital_arteries_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "common_plantar_digital_branches_of_lateral_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "common_plantar_digital_branches_of_medial_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cuboid_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4144
+      },
+      {
+        "structureId": "deep_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_arteries_of_foot_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_branches_of_deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_branches_of_superficial_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_digital_veins_of_foot_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_interossei_muscles_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_metatarsal_arteries_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_metatarsal_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsal_venous_arch_of_foot_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "dorsalis_pedis_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_digitorum_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_hallucis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "extensor_hallucis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2671
+      },
+      {
+        "structureId": "fibula_right",
+        "kind": "bone",
+        "fractionInside": 0.3048
+      },
+      {
+        "structureId": "fibular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.3487
+      },
+      {
+        "structureId": "fibular_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4275
+      },
+      {
+        "structureId": "fibularis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.3841
+      },
+      {
+        "structureId": "fibularis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3096
+      },
+      {
+        "structureId": "fibularis_tertius_right",
+        "kind": "muscle",
+        "fractionInside": 0.6331
+      },
+      {
+        "structureId": "fifth_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "first_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digiti_minimi_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digitorum_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_digitorum_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.5889
+      },
+      {
+        "structureId": "flexor_hallucis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "flexor_hallucis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3974
+      },
+      {
+        "structureId": "fourth_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intercapitular_veins_of_foot_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intermediate_cuneiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_cuneiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_plantar_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_tarsal_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lumbrical_muscles_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_cuneiform_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_dorsal_cutaneous_nerve_of_foot_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_plantar_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "muscular_branches_of_deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "navicular_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "opponens_digiti_minimi_muscle_of_foot_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "perforating_branches_of_plantar_metatarsal_arteries_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_fourth_toe_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_great_toe_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_little_toe_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_second_toe_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "phalanges_of_third_toe_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_aponeurosis_right",
+        "kind": "tendon",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_arch_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_digital_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_interossei_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_metatarsal_arteries_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_metatarsal_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantar_venous_arch_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.1503
+      },
+      {
+        "structureId": "posterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.4521
+      },
+      {
+        "structureId": "posterior_tibial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4913
+      },
+      {
+        "structureId": "proper_plantar_digital_arteries_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "proper_plantar_digital_branches_of_lateral_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "proper_plantar_digital_branches_of_medial_plantar_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "quadratus_plantae_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "second_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sesamoid_bones_of_foot_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "small_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.3947
+      },
+      {
+        "structureId": "superficial_branch_of_medial_plantar_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_transverse_metatarsal_ligament_right",
+        "kind": "ligament",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sural_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6374
+      },
+      {
+        "structureId": "talus_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tendon_of_extensor_digitorum_longus_right",
+        "kind": "tendon",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_metatarsal_bone_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tibia_right",
+        "kind": "bone",
+        "fractionInside": 0.2344
+      },
+      {
+        "structureId": "tibial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2329
+      },
+      {
+        "structureId": "tibialis_anterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.2295
+      },
+      {
+        "structureId": "tibialis_posterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.5249
+      }
+    ],
     "forearm_left": [
       {
         "structureId": "abductor_pollicis_longus_left",
@@ -1148,6 +2716,1882 @@
         "structureId": "ulnar_veins_right",
         "kind": "vein",
         "fractionInside": 0.4441
+      }
+    ],
+    "hip_left": [
+      {
+        "structureId": "adductor_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.7086
+      },
+      {
+        "structureId": "adductor_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.1845
+      },
+      {
+        "structureId": "adductor_magnus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3275
+      },
+      {
+        "structureId": "adductor_minimus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_branch_of_obturator_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.5068
+      },
+      {
+        "structureId": "anterior_cutaneous_branches_of_femoral_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.1803
+      },
+      {
+        "structureId": "anterior_root_of_posterior_femoral_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.8571
+      },
+      {
+        "structureId": "deep_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.4149
+      },
+      {
+        "structureId": "deep_femoral_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.4833
+      },
+      {
+        "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.443
+      },
+      {
+        "structureId": "femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.5799
+      },
+      {
+        "structureId": "femoral_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4579
+      },
+      {
+        "structureId": "femoral_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.5319
+      },
+      {
+        "structureId": "femur_left",
+        "kind": "bone",
+        "fractionInside": 0.4673
+      },
+      {
+        "structureId": "gluteus_maximus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7023
+      },
+      {
+        "structureId": "gluteus_medius_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "gluteus_minimus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "gracilis_left",
+        "kind": "muscle",
+        "fractionInside": 0.1533
+      },
+      {
+        "structureId": "iliacus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "iliotibial_tract_left",
+        "kind": "tendon",
+        "fractionInside": 0.6542
+      },
+      {
+        "structureId": "inferior_gemellus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_gluteal_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_gluteal_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_femoral_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4379
+      },
+      {
+        "structureId": "medial_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_circumflex_femoral_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "nerve_to_piriformis_muscle_left",
+        "kind": "nerve",
+        "fractionInside": 0.9355
+      },
+      {
+        "structureId": "nerve_to_quadratus_femoris_muscle_left",
+        "kind": "nerve",
+        "fractionInside": 0.9206
+      },
+      {
+        "structureId": "obturator_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "obturator_externus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "obturator_internus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "obturator_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.5782
+      },
+      {
+        "structureId": "pectineus_left",
+        "kind": "muscle",
+        "fractionInside": 0.8459
+      },
+      {
+        "structureId": "perforating_femoral_arteries_left",
+        "kind": "artery",
+        "fractionInside": 0.4494
+      },
+      {
+        "structureId": "piriformis_left",
+        "kind": "muscle",
+        "fractionInside": 0.9535
+      },
+      {
+        "structureId": "posterior_branch_of_obturator_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7959
+      },
+      {
+        "structureId": "posterior_femoral_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.8198
+      },
+      {
+        "structureId": "posterior_root_of_posterior_femoral_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6793
+      },
+      {
+        "structureId": "psoas_major_left",
+        "kind": "muscle",
+        "fractionInside": 0.4416
+      },
+      {
+        "structureId": "quadratus_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "rectus_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 0.3678
+      },
+      {
+        "structureId": "sartorius_left",
+        "kind": "muscle",
+        "fractionInside": 0.3047
+      },
+      {
+        "structureId": "sciatic_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7785
+      },
+      {
+        "structureId": "semitendinosus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2646
+      },
+      {
+        "structureId": "superior_gemellus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_gluteal_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_gluteal_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_gluteal_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tensor_fasciae_latae_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      }
+    ],
+    "hip_right": [
+      {
+        "structureId": "adductor_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.7086
+      },
+      {
+        "structureId": "adductor_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.1845
+      },
+      {
+        "structureId": "adductor_magnus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3275
+      },
+      {
+        "structureId": "adductor_minimus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "anterior_branch_of_obturator_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.5068
+      },
+      {
+        "structureId": "anterior_cutaneous_branches_of_femoral_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.1803
+      },
+      {
+        "structureId": "anterior_root_of_posterior_femoral_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.8571
+      },
+      {
+        "structureId": "deep_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.4149
+      },
+      {
+        "structureId": "deep_femoral_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.4833
+      },
+      {
+        "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.443
+      },
+      {
+        "structureId": "femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.5799
+      },
+      {
+        "structureId": "femoral_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4579
+      },
+      {
+        "structureId": "femoral_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.5319
+      },
+      {
+        "structureId": "femur_right",
+        "kind": "bone",
+        "fractionInside": 0.4673
+      },
+      {
+        "structureId": "gluteus_maximus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7023
+      },
+      {
+        "structureId": "gluteus_medius_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "gluteus_minimus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "gracilis_right",
+        "kind": "muscle",
+        "fractionInside": 0.1533
+      },
+      {
+        "structureId": "iliacus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "iliotibial_tract_right",
+        "kind": "tendon",
+        "fractionInside": 0.6542
+      },
+      {
+        "structureId": "inferior_gemellus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_gluteal_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_gluteal_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "lateral_femoral_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4379
+      },
+      {
+        "structureId": "medial_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_circumflex_femoral_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "nerve_to_piriformis_muscle_right",
+        "kind": "nerve",
+        "fractionInside": 0.9355
+      },
+      {
+        "structureId": "nerve_to_quadratus_femoris_muscle_right",
+        "kind": "nerve",
+        "fractionInside": 0.9206
+      },
+      {
+        "structureId": "obturator_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "obturator_externus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "obturator_internus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "obturator_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.5782
+      },
+      {
+        "structureId": "pectineus_right",
+        "kind": "muscle",
+        "fractionInside": 0.8459
+      },
+      {
+        "structureId": "perforating_femoral_arteries_right",
+        "kind": "artery",
+        "fractionInside": 0.4494
+      },
+      {
+        "structureId": "piriformis_right",
+        "kind": "muscle",
+        "fractionInside": 0.9535
+      },
+      {
+        "structureId": "posterior_branch_of_obturator_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7959
+      },
+      {
+        "structureId": "posterior_femoral_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.8198
+      },
+      {
+        "structureId": "posterior_root_of_posterior_femoral_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6793
+      },
+      {
+        "structureId": "psoas_major_right",
+        "kind": "muscle",
+        "fractionInside": 0.4416
+      },
+      {
+        "structureId": "quadratus_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "rectus_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 0.3678
+      },
+      {
+        "structureId": "sartorius_right",
+        "kind": "muscle",
+        "fractionInside": 0.3047
+      },
+      {
+        "structureId": "sciatic_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7785
+      },
+      {
+        "structureId": "semitendinosus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2646
+      },
+      {
+        "structureId": "superior_gemellus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_gluteal_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_gluteal_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_gluteal_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tensor_fasciae_latae_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      }
+    ],
+    "knee_left": [
+      {
+        "structureId": "adductor_magnus_left",
+        "kind": "muscle",
+        "fractionInside": 0.1614
+      },
+      {
+        "structureId": "anterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.3854
+      },
+      {
+        "structureId": "anterior_tibial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4385
+      },
+      {
+        "structureId": "biceps_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 0.3724
+      },
+      {
+        "structureId": "common_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2541
+      },
+      {
+        "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.154
+      },
+      {
+        "structureId": "extensor_digitorum_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3241
+      },
+      {
+        "structureId": "femur_left",
+        "kind": "bone",
+        "fractionInside": 0.4332
+      },
+      {
+        "structureId": "fibula_left",
+        "kind": "bone",
+        "fractionInside": 0.467
+      },
+      {
+        "structureId": "fibular_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.1634
+      },
+      {
+        "structureId": "fibularis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2339
+      },
+      {
+        "structureId": "gastrocnemius_left",
+        "kind": "muscle",
+        "fractionInside": 0.6011
+      },
+      {
+        "structureId": "genicular_veins_left",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "gracilis_left",
+        "kind": "muscle",
+        "fractionInside": 0.2272
+      },
+      {
+        "structureId": "great_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.3583
+      },
+      {
+        "structureId": "iliotibial_tract_left",
+        "kind": "tendon",
+        "fractionInside": 0.1718
+      },
+      {
+        "structureId": "inferior_lateral_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_medial_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "infrapatellar_branch_of_saphenous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_sural_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "middle_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "patella_left",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "patellar_anastomosis_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.5273
+      },
+      {
+        "structureId": "popliteal_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8788
+      },
+      {
+        "structureId": "popliteal_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.8491
+      },
+      {
+        "structureId": "popliteus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.1871
+      },
+      {
+        "structureId": "rectus_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 0.2837
+      },
+      {
+        "structureId": "saphenous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2464
+      },
+      {
+        "structureId": "sartorius_left",
+        "kind": "muscle",
+        "fractionInside": 0.2417
+      },
+      {
+        "structureId": "semimembranosus_left",
+        "kind": "muscle",
+        "fractionInside": 0.4289
+      },
+      {
+        "structureId": "semitendinosus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3374
+      },
+      {
+        "structureId": "small_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.2933
+      },
+      {
+        "structureId": "soleus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2761
+      },
+      {
+        "structureId": "superficial_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2308
+      },
+      {
+        "structureId": "superior_lateral_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_medial_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8509
+      },
+      {
+        "structureId": "sural_communicating_branch_of_common_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.9686
+      },
+      {
+        "structureId": "tibia_left",
+        "kind": "bone",
+        "fractionInside": 0.6215
+      },
+      {
+        "structureId": "tibial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4404
+      },
+      {
+        "structureId": "tibialis_anterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.2081
+      },
+      {
+        "structureId": "vastus_intermedius_left",
+        "kind": "muscle",
+        "fractionInside": 0.3182
+      },
+      {
+        "structureId": "vastus_lateralis_left",
+        "kind": "muscle",
+        "fractionInside": 0.2272
+      },
+      {
+        "structureId": "vastus_medialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.3345
+      }
+    ],
+    "knee_right": [
+      {
+        "structureId": "adductor_magnus_right",
+        "kind": "muscle",
+        "fractionInside": 0.1614
+      },
+      {
+        "structureId": "anterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.3854
+      },
+      {
+        "structureId": "anterior_tibial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4385
+      },
+      {
+        "structureId": "biceps_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 0.3724
+      },
+      {
+        "structureId": "common_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2541
+      },
+      {
+        "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.154
+      },
+      {
+        "structureId": "extensor_digitorum_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3241
+      },
+      {
+        "structureId": "femur_right",
+        "kind": "bone",
+        "fractionInside": 0.4332
+      },
+      {
+        "structureId": "fibula_right",
+        "kind": "bone",
+        "fractionInside": 0.467
+      },
+      {
+        "structureId": "fibular_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.1634
+      },
+      {
+        "structureId": "fibularis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2339
+      },
+      {
+        "structureId": "gastrocnemius_right",
+        "kind": "muscle",
+        "fractionInside": 0.6011
+      },
+      {
+        "structureId": "genicular_veins_right",
+        "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "gracilis_right",
+        "kind": "muscle",
+        "fractionInside": 0.2272
+      },
+      {
+        "structureId": "great_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.3583
+      },
+      {
+        "structureId": "iliotibial_tract_right",
+        "kind": "tendon",
+        "fractionInside": 0.1718
+      },
+      {
+        "structureId": "inferior_lateral_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "inferior_medial_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "infrapatellar_branch_of_saphenous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "medial_sural_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "middle_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "patella_right",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "patellar_anastomosis_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.5273
+      },
+      {
+        "structureId": "popliteal_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8788
+      },
+      {
+        "structureId": "popliteal_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.8491
+      },
+      {
+        "structureId": "popliteus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.1871
+      },
+      {
+        "structureId": "rectus_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 0.2837
+      },
+      {
+        "structureId": "saphenous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2464
+      },
+      {
+        "structureId": "sartorius_right",
+        "kind": "muscle",
+        "fractionInside": 0.2417
+      },
+      {
+        "structureId": "semimembranosus_right",
+        "kind": "muscle",
+        "fractionInside": 0.4289
+      },
+      {
+        "structureId": "semitendinosus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3374
+      },
+      {
+        "structureId": "small_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.2933
+      },
+      {
+        "structureId": "soleus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2761
+      },
+      {
+        "structureId": "superficial_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2308
+      },
+      {
+        "structureId": "superior_lateral_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_medial_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8509
+      },
+      {
+        "structureId": "sural_communicating_branch_of_common_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.9686
+      },
+      {
+        "structureId": "tibia_right",
+        "kind": "bone",
+        "fractionInside": 0.6215
+      },
+      {
+        "structureId": "tibial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4404
+      },
+      {
+        "structureId": "tibialis_anterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.2081
+      },
+      {
+        "structureId": "vastus_intermedius_right",
+        "kind": "muscle",
+        "fractionInside": 0.3182
+      },
+      {
+        "structureId": "vastus_lateralis_right",
+        "kind": "muscle",
+        "fractionInside": 0.2272
+      },
+      {
+        "structureId": "vastus_medialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.3345
+      }
+    ],
+    "leg_left": [
+      {
+        "structureId": "anterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8448
+      },
+      {
+        "structureId": "anterior_tibial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.9865
+      },
+      {
+        "structureId": "calcaneal_tendon_left",
+        "kind": "tendon",
+        "fractionInside": 0.816
+      },
+      {
+        "structureId": "common_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2389
+      },
+      {
+        "structureId": "deep_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.547
+      },
+      {
+        "structureId": "extensor_digitorum_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.8466
+      },
+      {
+        "structureId": "extensor_hallucis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.698
+      },
+      {
+        "structureId": "fibula_left",
+        "kind": "bone",
+        "fractionInside": 0.6486
+      },
+      {
+        "structureId": "fibular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.5992
+      },
+      {
+        "structureId": "fibular_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.5588
+      },
+      {
+        "structureId": "fibularis_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.5547
+      },
+      {
+        "structureId": "fibularis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.6814
+      },
+      {
+        "structureId": "fibularis_tertius_left",
+        "kind": "muscle",
+        "fractionInside": 0.2208
+      },
+      {
+        "structureId": "flexor_digitorum_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3821
+      },
+      {
+        "structureId": "flexor_hallucis_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.5798
+      },
+      {
+        "structureId": "gastrocnemius_left",
+        "kind": "muscle",
+        "fractionInside": 0.6078
+      },
+      {
+        "structureId": "great_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.4071
+      },
+      {
+        "structureId": "infrapatellar_branch_of_saphenous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.4887
+      },
+      {
+        "structureId": "popliteal_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.3225
+      },
+      {
+        "structureId": "popliteus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7171
+      },
+      {
+        "structureId": "posterior_tibial_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.5156
+      },
+      {
+        "structureId": "posterior_tibial_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4757
+      },
+      {
+        "structureId": "saphenous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6643
+      },
+      {
+        "structureId": "small_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.358
+      },
+      {
+        "structureId": "soleus_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.9173
+      },
+      {
+        "structureId": "sural_communicating_branch_of_common_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sural_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.3392
+      },
+      {
+        "structureId": "tibia_left",
+        "kind": "bone",
+        "fractionInside": 0.471
+      },
+      {
+        "structureId": "tibial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.4404
+      },
+      {
+        "structureId": "tibialis_anterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.757
+      },
+      {
+        "structureId": "tibialis_posterior_left",
+        "kind": "muscle",
+        "fractionInside": 0.4653
+      }
+    ],
+    "leg_right": [
+      {
+        "structureId": "anterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8448
+      },
+      {
+        "structureId": "anterior_tibial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.9856
+      },
+      {
+        "structureId": "calcaneal_tendon_right",
+        "kind": "tendon",
+        "fractionInside": 0.816
+      },
+      {
+        "structureId": "common_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.238
+      },
+      {
+        "structureId": "deep_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.547
+      },
+      {
+        "structureId": "extensor_digitorum_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.846
+      },
+      {
+        "structureId": "extensor_hallucis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.698
+      },
+      {
+        "structureId": "fibula_right",
+        "kind": "bone",
+        "fractionInside": 0.6486
+      },
+      {
+        "structureId": "fibular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.5985
+      },
+      {
+        "structureId": "fibular_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.5588
+      },
+      {
+        "structureId": "fibularis_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.5541
+      },
+      {
+        "structureId": "fibularis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.6814
+      },
+      {
+        "structureId": "fibularis_tertius_right",
+        "kind": "muscle",
+        "fractionInside": 0.2208
+      },
+      {
+        "structureId": "flexor_digitorum_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3821
+      },
+      {
+        "structureId": "flexor_hallucis_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.5798
+      },
+      {
+        "structureId": "gastrocnemius_right",
+        "kind": "muscle",
+        "fractionInside": 0.6073
+      },
+      {
+        "structureId": "great_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.4071
+      },
+      {
+        "structureId": "infrapatellar_branch_of_saphenous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.4878
+      },
+      {
+        "structureId": "popliteal_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.3203
+      },
+      {
+        "structureId": "popliteus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7171
+      },
+      {
+        "structureId": "posterior_tibial_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.5145
+      },
+      {
+        "structureId": "posterior_tibial_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4748
+      },
+      {
+        "structureId": "saphenous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6643
+      },
+      {
+        "structureId": "small_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.358
+      },
+      {
+        "structureId": "soleus_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superficial_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.9173
+      },
+      {
+        "structureId": "sural_communicating_branch_of_common_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "sural_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.3392
+      },
+      {
+        "structureId": "tibia_right",
+        "kind": "bone",
+        "fractionInside": 0.4634
+      },
+      {
+        "structureId": "tibial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.4404
+      },
+      {
+        "structureId": "tibialis_anterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.7565
+      },
+      {
+        "structureId": "tibialis_posterior_right",
+        "kind": "muscle",
+        "fractionInside": 0.4653
+      }
+    ],
+    "thigh_left": [
+      {
+        "structureId": "adductor_brevis_left",
+        "kind": "muscle",
+        "fractionInside": 0.8882
+      },
+      {
+        "structureId": "adductor_longus_left",
+        "kind": "muscle",
+        "fractionInside": 0.8485
+      },
+      {
+        "structureId": "adductor_magnus_left",
+        "kind": "muscle",
+        "fractionInside": 0.9891
+      },
+      {
+        "structureId": "adductor_minimus_left",
+        "kind": "muscle",
+        "fractionInside": 0.8824
+      },
+      {
+        "structureId": "anterior_branch_of_obturator_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6438
+      },
+      {
+        "structureId": "anterior_cutaneous_branches_of_femoral_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.9344
+      },
+      {
+        "structureId": "biceps_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 0.8955
+      },
+      {
+        "structureId": "common_fibular_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6824
+      },
+      {
+        "structureId": "deep_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8891
+      },
+      {
+        "structureId": "deep_femoral_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.8942
+      },
+      {
+        "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.6649
+      },
+      {
+        "structureId": "femoral_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.6993
+      },
+      {
+        "structureId": "femur_left",
+        "kind": "bone",
+        "fractionInside": 0.7535
+      },
+      {
+        "structureId": "gastrocnemius_left",
+        "kind": "muscle",
+        "fractionInside": 0.2575
+      },
+      {
+        "structureId": "genicular_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.5772
+      },
+      {
+        "structureId": "gluteus_maximus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2694
+      },
+      {
+        "structureId": "gracilis_left",
+        "kind": "muscle",
+        "fractionInside": 0.7639
+      },
+      {
+        "structureId": "great_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.286
+      },
+      {
+        "structureId": "iliacus_left",
+        "kind": "muscle",
+        "fractionInside": 0.2027
+      },
+      {
+        "structureId": "iliotibial_tract_left",
+        "kind": "tendon",
+        "fractionInside": 0.4471
+      },
+      {
+        "structureId": "inferior_gemellus_left",
+        "kind": "muscle",
+        "fractionInside": 0.1888
+      },
+      {
+        "structureId": "inferior_lateral_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8324
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.809
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.7004
+      },
+      {
+        "structureId": "lateral_femoral_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6564
+      },
+      {
+        "structureId": "medial_circumflex_femoral_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.7133
+      },
+      {
+        "structureId": "medial_circumflex_femoral_veins_left",
+        "kind": "vein",
+        "fractionInside": 0.4179
+      },
+      {
+        "structureId": "medial_sural_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.6923
+      },
+      {
+        "structureId": "middle_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "nerve_to_quadratus_femoris_muscle_left",
+        "kind": "nerve",
+        "fractionInside": 0.3599
+      },
+      {
+        "structureId": "obturator_externus_left",
+        "kind": "muscle",
+        "fractionInside": 0.7509
+      },
+      {
+        "structureId": "patella_left",
+        "kind": "bone",
+        "fractionInside": 0.6242
+      },
+      {
+        "structureId": "patellar_anastomosis_left",
+        "kind": "artery",
+        "fractionInside": 0.473
+      },
+      {
+        "structureId": "pectineus_left",
+        "kind": "muscle",
+        "fractionInside": 0.3982
+      },
+      {
+        "structureId": "perforating_femoral_arteries_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_left",
+        "kind": "muscle",
+        "fractionInside": 0.2825
+      },
+      {
+        "structureId": "popliteal_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.526
+      },
+      {
+        "structureId": "popliteal_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.7026
+      },
+      {
+        "structureId": "popliteus_left",
+        "kind": "muscle",
+        "fractionInside": 0.1561
+      },
+      {
+        "structureId": "posterior_branch_of_obturator_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.7143
+      },
+      {
+        "structureId": "posterior_femoral_cutaneous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2072
+      },
+      {
+        "structureId": "quadratus_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "rectus_femoris_left",
+        "kind": "muscle",
+        "fractionInside": 0.7182
+      },
+      {
+        "structureId": "saphenous_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2179
+      },
+      {
+        "structureId": "sartorius_left",
+        "kind": "muscle",
+        "fractionInside": 0.6483
+      },
+      {
+        "structureId": "sciatic_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2538
+      },
+      {
+        "structureId": "semimembranosus_left",
+        "kind": "muscle",
+        "fractionInside": 0.8939
+      },
+      {
+        "structureId": "semitendinosus_left",
+        "kind": "muscle",
+        "fractionInside": 0.805
+      },
+      {
+        "structureId": "small_saphenous_vein_left",
+        "kind": "vein",
+        "fractionInside": 0.1552
+      },
+      {
+        "structureId": "superior_lateral_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_medial_genicular_artery_left",
+        "kind": "artery",
+        "fractionInside": 0.8891
+      },
+      {
+        "structureId": "tibial_nerve_left",
+        "kind": "nerve",
+        "fractionInside": 0.2661
+      },
+      {
+        "structureId": "vastus_intermedius_left",
+        "kind": "muscle",
+        "fractionInside": 0.9225
+      },
+      {
+        "structureId": "vastus_lateralis_left",
+        "kind": "muscle",
+        "fractionInside": 0.9645
+      },
+      {
+        "structureId": "vastus_medialis_left",
+        "kind": "muscle",
+        "fractionInside": 0.9579
+      }
+    ],
+    "thigh_right": [
+      {
+        "structureId": "adductor_brevis_right",
+        "kind": "muscle",
+        "fractionInside": 0.8882
+      },
+      {
+        "structureId": "adductor_longus_right",
+        "kind": "muscle",
+        "fractionInside": 0.8485
+      },
+      {
+        "structureId": "adductor_magnus_right",
+        "kind": "muscle",
+        "fractionInside": 0.9891
+      },
+      {
+        "structureId": "adductor_minimus_right",
+        "kind": "muscle",
+        "fractionInside": 0.8824
+      },
+      {
+        "structureId": "anterior_branch_of_obturator_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6438
+      },
+      {
+        "structureId": "anterior_cutaneous_branches_of_femoral_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.9344
+      },
+      {
+        "structureId": "biceps_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 0.8955
+      },
+      {
+        "structureId": "common_fibular_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6824
+      },
+      {
+        "structureId": "deep_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8891
+      },
+      {
+        "structureId": "deep_femoral_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.8942
+      },
+      {
+        "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.6649
+      },
+      {
+        "structureId": "femoral_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.6993
+      },
+      {
+        "structureId": "femur_right",
+        "kind": "bone",
+        "fractionInside": 0.7535
+      },
+      {
+        "structureId": "gastrocnemius_right",
+        "kind": "muscle",
+        "fractionInside": 0.2575
+      },
+      {
+        "structureId": "genicular_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.5772
+      },
+      {
+        "structureId": "gluteus_maximus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2694
+      },
+      {
+        "structureId": "gracilis_right",
+        "kind": "muscle",
+        "fractionInside": 0.7639
+      },
+      {
+        "structureId": "great_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.286
+      },
+      {
+        "structureId": "iliacus_right",
+        "kind": "muscle",
+        "fractionInside": 0.2027
+      },
+      {
+        "structureId": "iliotibial_tract_right",
+        "kind": "tendon",
+        "fractionInside": 0.4471
+      },
+      {
+        "structureId": "inferior_gemellus_right",
+        "kind": "muscle",
+        "fractionInside": 0.1888
+      },
+      {
+        "structureId": "inferior_lateral_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8324
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.809
+      },
+      {
+        "structureId": "lateral_circumflex_femoral_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.7004
+      },
+      {
+        "structureId": "lateral_femoral_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6564
+      },
+      {
+        "structureId": "medial_circumflex_femoral_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.7133
+      },
+      {
+        "structureId": "medial_circumflex_femoral_veins_right",
+        "kind": "vein",
+        "fractionInside": 0.4179
+      },
+      {
+        "structureId": "medial_sural_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.6923
+      },
+      {
+        "structureId": "middle_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "nerve_to_quadratus_femoris_muscle_right",
+        "kind": "nerve",
+        "fractionInside": 0.3599
+      },
+      {
+        "structureId": "obturator_externus_right",
+        "kind": "muscle",
+        "fractionInside": 0.7509
+      },
+      {
+        "structureId": "patella_right",
+        "kind": "bone",
+        "fractionInside": 0.6242
+      },
+      {
+        "structureId": "patellar_anastomosis_right",
+        "kind": "artery",
+        "fractionInside": 0.473
+      },
+      {
+        "structureId": "pectineus_right",
+        "kind": "muscle",
+        "fractionInside": 0.3982
+      },
+      {
+        "structureId": "perforating_femoral_arteries_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "plantaris_right",
+        "kind": "muscle",
+        "fractionInside": 0.2825
+      },
+      {
+        "structureId": "popliteal_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.526
+      },
+      {
+        "structureId": "popliteal_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.7026
+      },
+      {
+        "structureId": "popliteus_right",
+        "kind": "muscle",
+        "fractionInside": 0.1561
+      },
+      {
+        "structureId": "posterior_branch_of_obturator_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.7143
+      },
+      {
+        "structureId": "posterior_femoral_cutaneous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2072
+      },
+      {
+        "structureId": "quadratus_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "rectus_femoris_right",
+        "kind": "muscle",
+        "fractionInside": 0.7182
+      },
+      {
+        "structureId": "saphenous_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2179
+      },
+      {
+        "structureId": "sartorius_right",
+        "kind": "muscle",
+        "fractionInside": 0.6483
+      },
+      {
+        "structureId": "sciatic_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2538
+      },
+      {
+        "structureId": "semimembranosus_right",
+        "kind": "muscle",
+        "fractionInside": 0.8939
+      },
+      {
+        "structureId": "semitendinosus_right",
+        "kind": "muscle",
+        "fractionInside": 0.805
+      },
+      {
+        "structureId": "small_saphenous_vein_right",
+        "kind": "vein",
+        "fractionInside": 0.1552
+      },
+      {
+        "structureId": "superior_lateral_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_medial_genicular_artery_right",
+        "kind": "artery",
+        "fractionInside": 0.8891
+      },
+      {
+        "structureId": "tibial_nerve_right",
+        "kind": "nerve",
+        "fractionInside": 0.2661
+      },
+      {
+        "structureId": "vastus_intermedius_right",
+        "kind": "muscle",
+        "fractionInside": 0.9225
+      },
+      {
+        "structureId": "vastus_lateralis_right",
+        "kind": "muscle",
+        "fractionInside": 0.9645
+      },
+      {
+        "structureId": "vastus_medialis_right",
+        "kind": "muscle",
+        "fractionInside": 0.9579
       }
     ],
     "upper_arm_left": [

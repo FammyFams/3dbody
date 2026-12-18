@@ -188,6 +188,35 @@ describe('3D model assets and mesh bindings verification', () => {
   });
 });
 
+describe('region click zones (src/data/region-proxies.json)', () => {
+  const zones = new Map(regionProxiesJson.regionProxies.map((p) => [p.regionId, p]));
+
+  it('covers every limb region on both sides, on the correct side, as mirror images', () => {
+    for (const region of ['upper_arm', 'forearm', 'hand', 'hip', 'thigh', 'knee', 'leg', 'ankle', 'foot']) {
+      const left = zones.get(`${region}_left`);
+      const right = zones.get(`${region}_right`);
+      expect(left && right, region).toBeTruthy();
+      if (!left || !right) continue;
+      expect(Math.min(left.a[0]!, left.b[0]!), `${region} left`).toBeGreaterThan(0);
+      expect(Math.max(right.a[0]!, right.b[0]!), `${region} right`).toBeLessThan(0);
+      expect(left.radius).toBeCloseTo(right.radius, 2);
+    }
+  });
+
+  it('stacks the leg zones from hip to foot', () => {
+    const height = (id: string) => {
+      const p = zones.get(id)!;
+      return (p.a[1]! + p.b[1]!) / 2;
+    };
+    const order = ['hip', 'thigh', 'knee', 'leg', 'ankle', 'foot'].map((r) => height(`${r}_right`));
+    expect(order).toEqual([...order].sort((a, b) => b - a));
+
+    // The lower leg's rounded end must not cover the ankle's centre, or clicks there pick the leg.
+    const leg = zones.get('leg_right')!;
+    expect(Math.min(leg.a[1]!, leg.b[1]!) - leg.radius).toBeGreaterThan(height('ankle_right'));
+  });
+});
+
 describe('multi-region asset pipeline config discovery and validation (scripts/assets/config.mjs)', () => {
   const validSystemIds = loadValidSystemIds(resolve(process.cwd(), 'src/data/systems.json'));
 
@@ -217,7 +246,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
 
     expect(ALLOWED_SIDES).toEqual(['left', 'right', 'midline']);
     expect(plan.configs.map((c) => [c.regionGroup, c.filePrefix, c.proxies])).toEqual([
-      ['lower_limb', 'lower-limb', 'none'],
+      ['lower_limb', 'lower-limb', 'lower_limb'],
       ['upper_limb', 'upper-limb', 'upper_limb'],
     ]);
     expect(plan.bundles.map((b) => b.assetId)).toEqual([
@@ -432,7 +461,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
               regionGroup: 'lower_limb',
               filePrefix: 'lower-limb',
               sides: ['left'],
-              proxies: 'lower_limb',
+              proxies: 'thorax',
               sourceRelease: baseRelease,
               structures: [makeStructure()],
             },
@@ -440,7 +469,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
         ],
         validSystemIds,
       ),
-    ).toThrow(/invalid proxies "lower_limb"/);
+    ).toThrow(/invalid proxies "thorax"/);
 
     expect(() =>
       validateAndPlanConfigs(

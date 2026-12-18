@@ -5,7 +5,7 @@
     "left",
     "right"
   ],
-  "proxies": "none",
+  "proxies": "lower_limb",
   "sourceRelease": {
     "repo": "Z-Anatomy/Unity-app_Z-Anatomy",
     "branch": "PC-Version",

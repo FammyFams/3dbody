@@ -656,8 +656,68 @@ function computeUpperLimbRegionProxies(config, bakedByStructureId) {
   return proxies;
 }
 
+/**
+ * Leg capsules follow the bones: hip, knee and ankle are short capsules around each joint, thigh and
+ * lower leg fill the space between them, and the foot follows its own long axis.
+ */
+function computeLowerLimbRegionProxies(config, bakedByStructureId) {
+  const proxies = [];
+  const lerp = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+  for (const side of config.sides.filter((s) => s === 'right' || s === 'left')) {
+    const pts = (...conceptIds) =>
+      conceptIds.flatMap((conceptId) => {
+        const parts = bakedByStructureId.get(`${conceptId}_${side}`);
+        if (!parts) throw new Error(`Lower limb click zones need "${conceptId}_${side}"`);
+        return parts.map((p) => p.positions);
+      });
+    const hip = centroidOfExtremeY(pts('femur'), 'max', 0.12);
+    const kneeTop = centroidOfExtremeY(pts('femur'), 'min', 0.1);
+    const kneeBottom = centroidOfExtremeY(pts('tibia'), 'max', 0.08);
+    const ankle = centroidOfExtremeY(pts('tibia', 'fibula'), 'min', 0.08);
+    const talus = principalAxis(pts('talus')).centroid;
+    const add = (region, a, b, radiusPoints, percentile, pad) =>
+      proxies.push({
+        regionId: `${region}_${side}`,
+        side,
+        kind: 'capsule',
+        a: a.map(round4),
+        b: b.map(round4),
+        radius: round4(enclosingRadius(radiusPoints, a, b, percentile, pad)),
+      });
+
+    add('hip', [hip[0], hip[1] + 0.06, hip[2]], lerp(hip, kneeTop, 0.1),
+      pts('gluteus_maximus', 'gluteus_medius', 'tensor_fasciae_latae'), 0.8, 0);
+    add('thigh', lerp(hip, kneeTop, 0.25), lerp(hip, kneeTop, 0.82),
+      pts('rectus_femoris', 'vastus_lateralis', 'vastus_medialis', 'biceps_femoris', 'semitendinosus', 'adductor_magnus'), 0.92, 0.005);
+    add('knee', lerp(hip, kneeTop, 0.95), lerp(kneeBottom, ankle, 0.06),
+      pts('femur', 'tibia', 'patella'), 0.95, 0.015);
+    // Ends well above the ankle: the capsule's round cap adds its radius below this point.
+    add('leg', lerp(kneeBottom, ankle, 0.22), lerp(kneeBottom, ankle, 0.64),
+      pts('gastrocnemius', 'soleus', 'tibialis_anterior', 'fibularis_longus'), 0.92, 0.005);
+    add('ankle', lerp(kneeBottom, ankle, 0.96), talus, pts('tibia', 'fibula', 'talus'), 0.95, 0.015);
+
+    const footPts = pts(
+      'calcaneus', 'cuboid_bone', 'navicular_bone',
+      'first_metatarsal_bone', 'third_metatarsal_bone', 'fifth_metatarsal_bone',
+      'phalanges_of_great_toe', 'phalanges_of_third_toe', 'phalanges_of_little_toe',
+    );
+    const { centroid, dir } = principalAxis(footPts);
+    let tMin = Infinity, tMax = -Infinity;
+    for (const arr of footPts) {
+      for (let i = 0; i < arr.length; i += 3) {
+        const t = (arr[i] - centroid[0]) * dir[0] + (arr[i + 1] - centroid[1]) * dir[1] + (arr[i + 2] - centroid[2]) * dir[2];
+        if (t < tMin) tMin = t;
+        if (t > tMax) tMax = t;
+      }
+    }
+    add('foot', centroid.map((v, i) => v + dir[i] * tMin), centroid.map((v, i) => v + dir[i] * tMax), footPts, 0.9, 0.005);
+  }
+  return proxies;
+}
+
 const PROXY_GENERATORS = {
   upper_limb: computeUpperLimbRegionProxies,
+  lower_limb: computeLowerLimbRegionProxies,
 };
 
 function computeAllRegionProxies(configs, bakedByStructureId) {

@@ -2,6 +2,17 @@ import type { GeometryMode, Vec3 } from '@/lib/anatomy/schema';
 import { MODEL_FRAME, VIEW_PRESET_DIRECTIONS, type CameraViewPreset } from './frame';
 
 /**
+ * Joint regions contain whole long bones (the knee lists the femur and tibia), so framing all their
+ * members would show the entire limb. They are framed by their click zone instead.
+ */
+export function isJointRegion(regionId: string): boolean {
+  return /^(?:shoulder|elbow|wrist|hip|knee|ankle)_(?:left|right)$/.test(regionId);
+}
+
+/** Extra room around a joint's click zone so the neighbouring structures stay in view. */
+export const JOINT_FOCUS_MARGIN = 1.35;
+
+/**
  * Returns true when selecting a structure should animate the camera to frame its mesh.
  * Text-only structures open details without camera motion.
  */

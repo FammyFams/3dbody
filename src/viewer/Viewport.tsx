@@ -20,6 +20,8 @@ import {
   computeFocusPose,
   easeOutCubic,
   FOCUS_TWEEN_DURATION_MS,
+  isJointRegion,
+  JOINT_FOCUS_MARGIN,
   shouldFocusStructureOnSelect,
   type CameraPose,
 } from './focus';
@@ -453,9 +455,11 @@ function AtlasScene({
     (regionId: Id): boolean => {
       const members = index.regions.getExpandedMembers(regionId);
       let sphere = registry.computeUnionSphereForStructures(members);
+      const proxy = regionProxies.find((p) => p.regionId === regionId);
+      const frameJoint = proxy !== undefined && isJointRegion(regionId);
 
-      if (!sphere) {
-        const proxy = regionProxies.find((p) => p.regionId === regionId);
+      // Joints always frame their click zone; other regions only when no member is loaded.
+      if (!sphere || frameJoint) {
         if (proxy) {
           const mid: Vec3 = [
             (proxy.a[0] + proxy.b[0]) * 0.5,
@@ -468,7 +472,10 @@ function AtlasScene({
               proxy.b[1] - proxy.a[1],
               proxy.b[2] - proxy.a[2],
             ) * 0.5;
-          sphere = { center: mid, radius: halfLen + proxy.radius };
+          sphere = {
+            center: mid,
+            radius: (halfLen + proxy.radius) * (frameJoint ? JOINT_FOCUS_MARGIN : 1),
+          };
         }
       }
 
