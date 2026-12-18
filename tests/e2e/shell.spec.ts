@@ -248,4 +248,67 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
 
     tracker.assertClean();
   });
+
+  test('search announces results and keeps the keyboard highlight in view', async ({
+    page,
+  }, testInfo) => {
+    test.skip(testInfo.project.name.includes('mobile'), 'Desktop toolbar search');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+
+    const toolbar = page.getByRole('banner');
+    const input = toolbar.getByRole('combobox', { name: 'Search anatomical structures' });
+    await input.fill('nerve');
+    await expect(toolbar.getByRole('status')).toHaveText('Showing the first 12 results');
+
+    for (let i = 1; i <= 12; i += 1) {
+      await input.press('ArrowDown');
+      const active = page.locator('[role="option"][aria-selected="true"]');
+      await expect(active).toHaveCount(1);
+      const fullyVisible = await active.evaluate((el) => {
+        const list = el.parentElement!.getBoundingClientRect();
+        const option = el.getBoundingClientRect();
+        return option.top >= list.top - 1 && option.bottom <= list.bottom + 1;
+      });
+      expect(fullyVisible, `option ${i} is scrolled into view`).toBe(true);
+    }
+
+    await input.fill('zzzz');
+    await expect(toolbar.getByRole('status')).toHaveText('No matching structures');
+
+    // The label already says what the button does; a pressed state would contradict it.
+    const themeButton = toolbar.getByRole('button', { name: /Switch to (dark|light) theme/ });
+    await expect(themeButton).not.toHaveAttribute('aria-pressed');
+    tracker.assertClean();
+  });
+
+  test('mobile drawer keeps focus off the page behind it and hands focus on when it closes', async ({
+    page,
+  }, testInfo) => {
+    test.skip(!testInfo.project.name.includes('mobile'), 'Mobile drawer');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+
+    const trigger = page.getByRole('banner').getByRole('button', { name: 'Systems' });
+    const drawer = page.locator('#atlas-nav-drawer');
+    const main = page.locator('#main-content');
+
+    await trigger.click();
+    await expect(drawer.getByRole('button', { name: 'Close atlas navigation' })).toBeFocused();
+    await expect(main).toHaveAttribute('inert');
+    await page.keyboard.press('Escape');
+    await expect(trigger).toBeFocused();
+    await expect(main).not.toHaveAttribute('inert');
+
+    await trigger.click();
+    await drawer.getByRole('group', { name: 'Camera views' }).getByRole('button').first().click();
+    await expect(trigger).toBeFocused();
+
+    await trigger.click();
+    await page.locator('#atlas-mobile-search-input').fill('radial artery');
+    await drawer.locator('[role="option"]').first().click();
+    await expect(page.locator('.sheet-toggle')).toBeFocused();
+    tracker.assertClean();
+  });
 });

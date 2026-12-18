@@ -104,6 +104,19 @@ export function SearchCombobox({
   const activeDescendantId =
     showPopup && activeResult ? `${listboxId}-opt-${activeResult.structureId}` : undefined;
 
+  // Keep the keyboard highlight visible: the list is shorter than a full set of results.
+  useEffect(() => {
+    if (activeDescendantId === undefined) return;
+    document.getElementById(activeDescendantId)?.scrollIntoView({ block: 'nearest' });
+  }, [activeDescendantId]);
+
+  let resultStatus = '';
+  if (showPopup) {
+    if (results.length === 0) resultStatus = 'No matching structures';
+    else if (results.length === MAX_RESULTS) resultStatus = `Showing the first ${MAX_RESULTS} results`;
+    else resultStatus = results.length === 1 ? '1 result' : `${results.length} results`;
+  }
+
   const handleKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
     if (event.key === 'ArrowDown') {
       event.preventDefault();
@@ -195,6 +208,9 @@ export function SearchCombobox({
         }}
         onKeyDown={handleKeyDown}
       />
+      <div className="sr-only" role="status">
+        {resultStatus}
+      </div>
 
       {showPopup ? (
         <ul

@@ -144,6 +144,7 @@ export function AtlasApp() {
 
   const shellRef = useRef<HTMLDivElement | null>(null);
   const drawerTriggerRef = useRef<HTMLButtonElement | null>(null);
+  const sheetToggleRef = useRef<HTMLButtonElement | null>(null);
   const drawerCloseRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
@@ -176,10 +177,7 @@ export function AtlasApp() {
   }, [fullscreenSupported]);
 
   // Keep mobile drawer and bottom sheet strictly mutually exclusive.
-  const closeDrawer = useCallback(() => {
-    setDrawerOpen(false);
-    drawerTriggerRef.current?.focus();
-  }, []);
+  const closeDrawer = useCallback(() => setDrawerOpen(false), []);
 
   const toggleDrawer = useCallback(() => {
     setDrawerOpen((open) => {
@@ -201,11 +199,17 @@ export function AtlasApp() {
     });
   }, []);
 
+  // Every way of closing the drawer makes the focused control inert, so hand focus on: to the
+  // details sheet if a selection opened it, otherwise back to the button that opened the drawer.
+  const drawerWasOpenRef = useRef(false);
   useEffect(() => {
     if (drawerOpen) {
       drawerCloseRef.current?.focus();
+    } else if (drawerWasOpenRef.current) {
+      (sheetOpen ? sheetToggleRef : drawerTriggerRef).current?.focus();
     }
-  }, [drawerOpen]);
+    drawerWasOpenRef.current = drawerOpen;
+  }, [drawerOpen, sheetOpen]);
 
   useEffect(() => {
     if (!drawerOpen && !sheetOpen) return;
@@ -551,7 +555,6 @@ export function AtlasApp() {
               <button
                 type="button"
                 className={isFullscreen ? 'toolbar-btn toolbar-btn--active' : 'toolbar-btn'}
-                aria-pressed={isFullscreen}
                 aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
                 onClick={handleToggleFullscreen}
               >
@@ -581,7 +584,6 @@ export function AtlasApp() {
             className="toolbar-btn"
             onClick={handleToggleTheme}
             aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
-            aria-pressed={theme === 'dark'}
           >
             {theme === 'dark' ? 'Light' : 'Dark'}
           </button>
@@ -608,7 +610,6 @@ export function AtlasApp() {
           aria-hidden={isMobile && !drawerOpen ? true : undefined}
           inert={isMobile && !drawerOpen ? true : undefined}
           role={isMobile && drawerOpen ? 'dialog' : undefined}
-          aria-modal={isMobile && drawerOpen ? true : undefined}
         >
           {isMobile ? (
             <>
@@ -705,7 +706,11 @@ export function AtlasApp() {
           </footer>
         </aside>
 
-        <main id="main-content" className="atlas-viewport-slot">
+        <main
+          id="main-content"
+          className="atlas-viewport-slot"
+          inert={isMobile && drawerOpen ? true : undefined}
+        >
           <Viewport
             index={bundle.index}
             atlasState={atlasState}
@@ -762,6 +767,7 @@ export function AtlasApp() {
           inert={isMobile && drawerOpen ? true : undefined}
         >
           <button
+            ref={sheetToggleRef}
             type="button"
             className="sheet-toggle"
             aria-expanded={sheetOpen}
