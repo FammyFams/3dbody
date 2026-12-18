@@ -13,6 +13,12 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'brain-gut-pelvis-facts',
+    date: '2026-12-18',
+    title: 'Cranial nerves, brain and gut arteries, and more',
+    text: 'First facts with sources for 24 structures, from the facial nerve to the pudendal nerve. Checked by AI only.',
+  },
+  {
     id: 'arm-plexus-facts',
     date: '2026-12-18',
     title: 'Brachial plexus, rotator cuff and nerve injuries',
