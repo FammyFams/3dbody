@@ -794,6 +794,7 @@ export function AtlasApp() {
             className="sheet-body"
             hidden={!sheetOpen}
           >
+            <h2 className="sr-only">Details and study</h2>
             <StudyModeTabs mode={studyMode} onChange={handleChangeStudyMode} idPrefix="mobile" />
             {studyMode === 'explore' ? (
             <DetailsPanel

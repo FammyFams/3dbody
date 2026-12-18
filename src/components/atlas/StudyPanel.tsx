@@ -215,7 +215,7 @@ function QuizView({ index, scopeIds, scopeLabel, onProgress, onFocus, onShowInAt
         </p>
         {mistakes.length > 0 ? (
           <>
-            <h4 className="details-section-heading">Review mistakes</h4>
+            <h3 className="details-section-heading">Review mistakes</h3>
             <ul className="study-mistakes">
               {mistakes.map((q) => (
                 <li key={q.key}>
@@ -351,7 +351,7 @@ function FlashcardsView({ index, scopeIds, scopeLabel, progress, onProgress, onF
             ) : null}
             {card.sections.map((section) => (
               <div key={section.heading} className="study-card-section">
-                <h5>{section.heading}</h5>
+                <h3>{section.heading}</h3>
                 <ul>
                   {section.items.map((item) => (
                     <li key={item.edgeId}>{item.text}</li>
