@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
- * Reproducible 3D asset build pipeline for 3D Body (M02).
+ * Reproducible 3D asset build pipeline for 3D Body (M02 / M20a).
  *
- * Converts pinned Z-Anatomy Unity FBX sources (in BODY_CACHE) into meshopt-compressed
- * glTF/GLB bundles in `public/models/`, computes bone-derived region capsules, verifies
- * post-compression node inventory & world bounding boxes (<= 0.5 mm error), and emits
- * deterministic metadata JSON files.
+ * Discovers all `scripts/assets/*.config.json` region configs, validates them against
+ * `src/data/systems.json`, converts pinned Z-Anatomy Unity FBX sources (in BODY_CACHE)
+ * into meshopt-compressed glTF/GLB bundles in `public/models/`, computes opted-in
+ * bone-derived region capsules, verifies post-compression node inventory & world
+ * bounding boxes (<= 0.5 mm error), and emits deterministic metadata JSON files.
  *
  * Usage:
  *   npm run assets:build
@@ -23,6 +24,8 @@ import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/exte
 import { meshopt, quantize } from '@gltf-transform/functions';
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
 
+import { loadAndValidateAssetConfigs } from './config.mjs';
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '../..');
@@ -31,14 +34,12 @@ const CACHE_DIR = process.env.BODY_CACHE
   ? path.resolve(process.env.BODY_CACHE)
   : path.resolve(REPO_ROOT, '../3dbody-cache');
 
-const CONFIG_PATH = path.join(__dirname, 'upper-limb.config.json');
 const MODELS_OUT_DIR = path.join(REPO_ROOT, 'public/models');
 const DATA_OUT_DIR = path.join(REPO_ROOT, 'src/data');
+const SYSTEMS_PATH = path.join(DATA_OUT_DIR, 'systems.json');
 
 const BBOX_TOLERANCE_M = 0.0005; // 0.5 mm
 const OVERVIEW_MAX_BYTES = 6 * 1024 * 1024;
-const BUNDLE_ORDER_SIDES = ['right', 'left'];
-const BUNDLE_ORDER_SYSTEMS = ['skeletal', 'muscular', 'nervous', 'arterial', 'venous'];
 
 const VERIFICATION_STAMP = {
   status: 'ai_source_checked',
@@ -521,9 +522,10 @@ function enclosingRadius(pointsList, a, b, percentile = 0.95, pad = 0.008) {
   return dists[idx] + pad;
 }
 
-function computeRegionProxies(bakedByStructureId) {
+function computeUpperLimbRegionProxies(config, bakedByStructureId) {
   const proxies = [];
-  for (const side of BUNDLE_ORDER_SIDES) {
+  const bilateralSides = config.sides.filter((s) => s === 'right' || s === 'left');
+  for (const side of bilateralSides) {
     const getPos = (conceptId) => {
       const parts = bakedByStructureId.get(`${conceptId}_${side}`);
       if (!parts) return [];
@@ -654,13 +656,41 @@ function computeRegionProxies(bakedByStructureId) {
   return proxies;
 }
 
-function computeRegionMembershipSuggestions(config, bakedByStructureId, proxies) {
+const PROXY_GENERATORS = {
+  upper_limb: computeUpperLimbRegionProxies,
+};
+
+function computeAllRegionProxies(configs, bakedByStructureId) {
+  const proxies = [];
+  const seenRegionIds = new Set();
+
+  for (const config of configs) {
+    if (!config.proxies || config.proxies === 'none') continue;
+    const generator = PROXY_GENERATORS[config.proxies];
+    if (!generator) {
+      throw new Error(`Unknown region proxy generator "${config.proxies}" in "${config.fileName}"`);
+    }
+    const generated = generator(config, bakedByStructureId);
+    for (const proxy of generated) {
+      if (seenRegionIds.has(proxy.regionId)) {
+        throw new Error(`Duplicate region proxy regionId "${proxy.regionId}"`);
+      }
+      seenRegionIds.add(proxy.regionId);
+      proxies.push(proxy);
+    }
+  }
+
+  proxies.sort((x, y) => x.regionId.localeCompare(y.regionId));
+  return proxies;
+}
+
+function computeRegionMembershipSuggestions(allStructures, bakedByStructureId, proxies) {
   const byRegion = {};
   for (const p of proxies) {
     byRegion[p.regionId] = [];
   }
 
-  for (const entry of config.structures) {
+  for (const entry of allStructures) {
     const parts = bakedByStructureId.get(entry.structureId);
     if (!parts) continue;
     let totalVerts = 0;
@@ -728,15 +758,17 @@ function removeStaleBundleFiles(prefix, keepFileName) {
   }
 }
 
+function buildZAnatomyRepoUrl(sourceRelease) {
+  return `https://github.com/${sourceRelease.repo}/tree/${sourceRelease.commit}/Z-Anatomy%20PC/Assets/Models/1.0%20Models`;
+}
+
 async function main() {
   await MeshoptEncoder.ready;
   await MeshoptDecoder.ready;
   await MeshoptSimplifier.ready;
 
-  const config = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
-  const sha = config.sourceRelease.commit;
-  const sourceId = config.sourceRelease.sourceId;
-  const repoUrl = `https://github.com/${config.sourceRelease.repo}/tree/${sha}/Z-Anatomy%20PC/Assets/Models/1.0%20Models`;
+  const { configs, bundles, allStructures, allAbsent, primarySourceRelease } =
+    loadAndValidateAssetConfigs(__dirname, SYSTEMS_PATH);
 
   fs.mkdirSync(MODELS_OUT_DIR, { recursive: true });
 
@@ -748,69 +780,63 @@ async function main() {
       'meshopt.decoder': MeshoptDecoder,
     });
 
-  // 1. Convert & load all required FBX source documents once
-  const fbxFilesNeeded = new Set([
-    ...config.structures.map((s) => s.source.file),
-    'SkeletalSystem100.fbx',
-    'Regions of human body100.fbx',
-  ]);
+  // 1. Convert & load all required FBX source documents once (keyed by commit::file)
+  const fbxPairsNeeded = new Map();
+  const addFbxNeeded = (sha, fbxName) => {
+    const key = `${sha}::${fbxName}`;
+    if (!fbxPairsNeeded.has(key)) {
+      fbxPairsNeeded.set(key, { sha, fbxName });
+    }
+  };
+  for (const entry of allStructures) {
+    addFbxNeeded(entry._sourceRelease.commit, entry.source.file);
+  }
+  addFbxNeeded(primarySourceRelease.commit, 'SkeletalSystem100.fbx');
+  addFbxNeeded(primarySourceRelease.commit, 'Regions of human body100.fbx');
 
   const sourceDocs = new Map();
-  const nodeIndexByFile = new Map();
+  const nodeIndexBySourceKey = new Map();
 
-  for (const fbxName of Array.from(fbxFilesNeeded).sort()) {
+  for (const key of Array.from(fbxPairsNeeded.keys()).sort()) {
+    const { sha, fbxName } = fbxPairsNeeded.get(key);
     const rawGlbPath = await ensureConvertedFbx(fbxName, sha);
     const doc = await rawIo.read(rawGlbPath);
-    sourceDocs.set(fbxName, doc);
+    sourceDocs.set(key, doc);
     const byName = new Map();
     for (const node of doc.getRoot().listNodes()) {
       if (node.getMesh()) {
         byName.set(node.getName(), node);
       }
     }
-    nodeIndexByFile.set(fbxName, byName);
+    nodeIndexBySourceKey.set(key, byName);
   }
 
-  // Validate all configured entries before emitting
-  const seenStructureIds = new Set();
-  for (const entry of config.structures) {
-    if (seenStructureIds.has(entry.structureId)) {
-      throw new Error(`Duplicate structureId in config: ${entry.structureId}`);
-    }
-    seenStructureIds.add(entry.structureId);
-    const fileMap = nodeIndexByFile.get(entry.source.file);
+  // Validate all configured FBX nodes exist before emitting
+  for (const entry of allStructures) {
+    const sourceKey = `${entry._sourceRelease.commit}::${entry.source.file}`;
+    const fileMap = nodeIndexBySourceKey.get(sourceKey);
     for (const nodeName of entry.source.nodes) {
       if (!fileMap?.has(nodeName)) {
-        throw new Error(`Configured node "${nodeName}" not found in "${entry.source.file}"`);
+        throw new Error(
+          `Configured node "${nodeName}" not found in "${entry.source.file}" (config "${entry._configFileName}")`,
+        );
       }
     }
   }
 
-  // 2. Group structures into the 10 upper-limb bundles (side x system)
-  const bundles = [];
-  for (const side of BUNDLE_ORDER_SIDES) {
-    for (const system of BUNDLE_ORDER_SYSTEMS) {
-      const entries = config.structures
-        .filter((s) => s.side === side && s.systems[0] === system)
-        .sort((a, b) => a.structureId.localeCompare(b.structureId));
-      bundles.push({
-        assetId: `upper_limb_${side}_${system}`,
-        filePrefix: `upper-limb-${side}-${system}`,
-        side,
-        system,
-        entries,
-      });
-    }
-  }
-
+  // 2. Build each planned region bundle (<filePrefix>-<side>-<system>)
   const manifestAssets = [];
   const meshBindings = [];
   const sizeReportBundles = [];
   const bakedByStructureId = new Map();
-  let totalUpperLimbBytes = 0;
+  const bytesByRegionGroup = new Map();
+  let totalRegionBytes = 0;
 
-  // 3. Build each upper-limb bundle
   for (const bundle of bundles) {
+    const sha = bundle.sourceRelease.commit;
+    const sourceId = bundle.sourceRelease.sourceId;
+    const repoUrl = buildZAnatomyRepoUrl(bundle.sourceRelease);
+
     const doc = new Document();
     doc.getRoot().getAsset().generator = '3dbody-assets-pipeline';
     const scene = doc.createScene(bundle.assetId);
@@ -822,7 +848,7 @@ async function main() {
     let simplifiedNodeCount = 0;
 
     for (const entry of bundle.entries) {
-      const fileMap = nodeIndexByFile.get(entry.source.file);
+      const fileMap = nodeIndexBySourceKey.get(`${sha}::${entry.source.file}`);
       const bakedParts = [];
 
       for (let partIndex = 0; partIndex < entry.source.nodes.length; partIndex++) {
@@ -899,7 +925,11 @@ async function main() {
 
     removeStaleBundleFiles(bundle.filePrefix, fileName);
     fs.writeFileSync(outPath, glbBytes);
-    totalUpperLimbBytes += glbBytes.byteLength;
+    totalRegionBytes += glbBytes.byteLength;
+    bytesByRegionGroup.set(
+      bundle.regionGroup,
+      (bytesByRegionGroup.get(bundle.regionGroup) ?? 0) + glbBytes.byteLength,
+    );
 
     // Decode written GLB and strictly assert node inventory + 0.5 mm bbox accuracy
     const decodedNodes = await decodeGlbInventory(outPath, compressedIo);
@@ -988,10 +1018,12 @@ async function main() {
     );
   }
 
-  // 4. Build whole-body overview.<hash8>.glb (simplified full skeleton + body surface silhouette)
+  // 3. Build shared whole-body overview.<hash8>.glb (simplified full skeleton + body surface silhouette)
   {
-    const skelMap = nodeIndexByFile.get('SkeletalSystem100.fbx');
-    const regMap = nodeIndexByFile.get('Regions of human body100.fbx');
+    const overviewSha = primarySourceRelease.commit;
+    const overviewRepoUrl = buildZAnatomyRepoUrl(primarySourceRelease);
+    const skelMap = nodeIndexBySourceKey.get(`${overviewSha}::SkeletalSystem100.fbx`);
+    const regMap = nodeIndexBySourceKey.get(`${overviewSha}::Regions of human body100.fbx`);
 
     const skelGeoms = [];
     let skelTrisBefore = 0;
@@ -1080,14 +1112,14 @@ async function main() {
       sha256,
       source: 'Z-Anatomy (derived from BodyParts3D)',
       author: 'Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science',
-      url: repoUrl,
-      version: sha,
+      url: overviewRepoUrl,
+      version: overviewSha,
       license: {
         id: 'CC-BY-SA-4.0',
         url: 'https://creativecommons.org/licenses/by-sa/4.0/',
         noticeUrl: 'models/LICENSE.md',
       },
-      attribution: `Z-Anatomy (CC BY-SA 4.0, commit ${sha.slice(0, 7)}), derived from ${BP3D_ATTRIBUTION_VERBATIM}`,
+      attribution: `Z-Anatomy (CC BY-SA 4.0, commit ${overviewSha.slice(0, 7)}), derived from ${BP3D_ATTRIBUTION_VERBATIM}`,
       modifications: [
         'Converted SkeletalSystem100.fbx and Regions of human body100.fbx to glTF/GLB via fbx2gltf (0.9.7-p1)',
         'Excluded callout leader lines (.j/.i/.t), bone attachment paint patches (.o*/.e*), hairs, and nails',
@@ -1123,15 +1155,15 @@ async function main() {
     );
   }
 
-  // 5. Compute bone-derived region capsules & membership suggestions
-  const regionProxies = computeRegionProxies(bakedByStructureId);
+  // 4. Compute opted-in bone-derived region capsules & membership suggestions
+  const regionProxies = computeAllRegionProxies(configs, bakedByStructureId);
   const membershipSuggestions = computeRegionMembershipSuggestions(
-    config,
+    allStructures,
     bakedByStructureId,
     regionProxies,
   );
 
-  // 6. Sort all generated collections deterministically and write JSON outputs
+  // 5. Sort all generated collections deterministically and write JSON outputs
   manifestAssets.sort((a, b) => a.id.localeCompare(b.id));
   meshBindings.sort((a, b) =>
     a.assetId.localeCompare(b.assetId) || a.nodeName.localeCompare(b.nodeName),
@@ -1154,9 +1186,9 @@ async function main() {
     'utf8',
   );
 
-  // Coverage report
+  // Coverage report (across all configs)
   const foundConcepts = new Map();
-  for (const s of config.structures) {
+  for (const s of allStructures) {
     if (!foundConcepts.has(s.conceptId)) {
       foundConcepts.set(s.conceptId, {
         conceptId: s.conceptId,
@@ -1172,17 +1204,17 @@ async function main() {
     };
   }
   const coverageReport = {
-    sourceRelease: config.sourceRelease,
+    sourceRelease: primarySourceRelease,
     summary: {
       foundConceptCount: foundConcepts.size,
-      foundStructureCount: config.structures.length,
-      absentConceptCount: config.absent.length,
-      absentStructureCount: config.absent.reduce((acc, a) => acc + a.sides.length, 0),
+      foundStructureCount: allStructures.length,
+      absentConceptCount: allAbsent.length,
+      absentStructureCount: allAbsent.reduce((acc, a) => acc + a.sides.length, 0),
     },
     found: Array.from(foundConcepts.values()).sort((a, b) =>
       a.conceptId.localeCompare(b.conceptId),
     ),
-    absent: [...config.absent].sort((a, b) => a.conceptId.localeCompare(b.conceptId)),
+    absent: [...allAbsent].sort((a, b) => a.conceptId.localeCompare(b.conceptId)),
   };
   fs.writeFileSync(
     path.join(__dirname, 'coverage-report.json'),
@@ -1190,31 +1222,65 @@ async function main() {
     'utf8',
   );
 
-  // Size report
+  // Size report (preserve exact schema for upper-limb-only builds; generalize for multi-region)
   const overviewBytes = sizeReportBundles.find((b) => b.assetId === 'overview')?.bytes ?? 0;
-  const sizeReport = {
-    sourceRelease: config.sourceRelease,
-    totals: {
-      upperLimbBytes: totalUpperLimbBytes,
-      upperLimbMegabytes: +(totalUpperLimbBytes / (1024 * 1024)).toFixed(3),
-      overviewBytes,
-      overviewMegabytes: +(overviewBytes / (1024 * 1024)).toFixed(3),
-      allModelsBytes: totalUpperLimbBytes + overviewBytes,
-      allModelsMegabytes: +((totalUpperLimbBytes + overviewBytes) / (1024 * 1024)).toFixed(3),
-    },
-    budgets: {
-      perUpperLimbBundlePreferredMaxMB: 5,
-      allUpperLimbMaxMB: 20,
-      overviewMaxMB: 6,
-      allBudgetsMet:
-        sizeReportBundles
-          .filter((b) => b.assetId !== 'overview')
-          .every((b) => b.bytes <= 5 * 1024 * 1024) &&
-        totalUpperLimbBytes <= 20 * 1024 * 1024 &&
-        overviewBytes <= 6 * 1024 * 1024,
-    },
-    bundles: sizeReportBundles,
-  };
+  const perBundleOk = sizeReportBundles
+    .filter((b) => b.assetId !== 'overview')
+    .every((b) => b.bytes <= 5 * 1024 * 1024);
+  const isUpperLimbOnly = configs.length === 1 && configs[0].regionGroup === 'upper_limb';
+
+  let sizeReport;
+  if (isUpperLimbOnly) {
+    const totalUpperLimbBytes = bytesByRegionGroup.get('upper_limb') ?? 0;
+    sizeReport = {
+      sourceRelease: primarySourceRelease,
+      totals: {
+        upperLimbBytes: totalUpperLimbBytes,
+        upperLimbMegabytes: +(totalUpperLimbBytes / (1024 * 1024)).toFixed(3),
+        overviewBytes,
+        overviewMegabytes: +(overviewBytes / (1024 * 1024)).toFixed(3),
+        allModelsBytes: totalUpperLimbBytes + overviewBytes,
+        allModelsMegabytes: +((totalUpperLimbBytes + overviewBytes) / (1024 * 1024)).toFixed(3),
+      },
+      budgets: {
+        perUpperLimbBundlePreferredMaxMB: 5,
+        allUpperLimbMaxMB: 20,
+        overviewMaxMB: 6,
+        allBudgetsMet:
+          perBundleOk &&
+          totalUpperLimbBytes <= 20 * 1024 * 1024 &&
+          overviewBytes <= 6 * 1024 * 1024,
+      },
+      bundles: sizeReportBundles,
+    };
+  } else {
+    const byRegionGroup = {};
+    for (const regionGroup of Array.from(bytesByRegionGroup.keys()).sort()) {
+      const bytes = bytesByRegionGroup.get(regionGroup) ?? 0;
+      byRegionGroup[regionGroup] = {
+        bytes,
+        megabytes: +(bytes / (1024 * 1024)).toFixed(3),
+      };
+    }
+    sizeReport = {
+      sourceRelease: primarySourceRelease,
+      totals: {
+        regionBundlesBytes: totalRegionBytes,
+        regionBundlesMegabytes: +(totalRegionBytes / (1024 * 1024)).toFixed(3),
+        overviewBytes,
+        overviewMegabytes: +(overviewBytes / (1024 * 1024)).toFixed(3),
+        allModelsBytes: totalRegionBytes + overviewBytes,
+        allModelsMegabytes: +((totalRegionBytes + overviewBytes) / (1024 * 1024)).toFixed(3),
+        byRegionGroup,
+      },
+      budgets: {
+        perBundlePreferredMaxMB: 5,
+        overviewMaxMB: 6,
+        allBudgetsMet: perBundleOk && overviewBytes <= 6 * 1024 * 1024,
+      },
+      bundles: sizeReportBundles,
+    };
+  }
   fs.writeFileSync(
     path.join(__dirname, 'size-report.json'),
     stableJson(sizeReport),
@@ -1228,7 +1294,7 @@ async function main() {
   );
 
   console.log(
-    `\n[done] Built ${manifestAssets.length} GLBs | upper-limb=${sizeReport.totals.upperLimbMegabytes} MB | overview=${sizeReport.totals.overviewMegabytes} MB | total=${sizeReport.totals.allModelsMegabytes} MB`,
+    `\n[done] Built ${manifestAssets.length} GLBs across ${configs.length} config(s) | regions=${+(totalRegionBytes / (1024 * 1024)).toFixed(3)} MB | overview=${sizeReport.totals.overviewMegabytes} MB | total=${sizeReport.totals.allModelsMegabytes} MB`,
   );
 }
 

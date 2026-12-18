@@ -1,4 +1,8 @@
 {
+  "regionGroup": "upper_limb",
+  "filePrefix": "upper-limb",
+  "sides": ["left", "right"],
+  "proxies": "upper_limb",
   "sourceRelease": {
     "repo": "Z-Anatomy/Unity-app_Z-Anatomy",
     "branch": "PC-Version",
