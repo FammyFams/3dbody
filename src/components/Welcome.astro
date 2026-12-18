@@ -12,10 +12,10 @@ const systems = [
 ---
 
 {/* Part of the static page, so it shows before the app's code arrives. The app and its 3D models load
-   behind it. Without JavaScript the dialog never opens. */}
+   in view behind it. Without JavaScript the dialog never opens. */}
 <dialog id="welcome" class="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-intro">
   <form method="dialog" class="welcome-card">
-    <img src={logoHref} alt="" width="56" height="56" />
+    <img src={logoHref} alt="" width="44" height="44" />
     <h2 id="welcome-title">3D Body</h2>
     <p id="welcome-intro" class="welcome-intro">
       Explore the human body in 3D. Choose a system, click any structure, and see what it connects to.
@@ -51,6 +51,10 @@ const systems = [
     }
     // A link to a region or structure should open it directly.
     if (seen || location.search !== '' || typeof dialog.showModal !== 'function') return;
+    // The card fills the dialog, so a click on the dialog itself is a click outside the pop-up.
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
     dialog.addEventListener('close', () => {
       try {
         sessionStorage.setItem(KEY, '1');
@@ -64,16 +68,16 @@ const systems = [
 
 <style>
   .welcome {
-    width: 100%;
-    max-width: none;
-    height: 100dvh;
-    max-height: none;
-    margin: 0;
-    padding: var(--space-4);
-    border: 0;
+    width: min(26rem, calc(100vw - 2 * var(--space-4)));
+    max-height: calc(100dvh - 2 * var(--space-4));
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
     overflow-y: auto;
-    background-color: var(--bg-app);
+    background-color: var(--bg-surface);
     color: var(--text-primary);
+    box-shadow: 0 16px 48px rgb(5 8 12 / 0.28);
     opacity: 0;
     transition:
       opacity 200ms ease-out,
@@ -82,34 +86,44 @@ const systems = [
   }
 
   .welcome[open] {
-    display: grid;
     opacity: 1;
   }
 
   .welcome::backdrop {
-    background: none;
+    background-color: rgb(15 20 26 / 0.28);
+  }
+
+  /* Beside the body on wide screens, so it can be seen loading */
+  @media (min-width: 1200px) {
+    .welcome {
+      margin-left: max(var(--space-8), calc(50vw - 36rem));
+    }
+  }
+
+  /* The pop-up reports loading itself; the viewer's own message would sit behind it. */
+  :global(body:has(#welcome[open]) .viewport-overlay--loading) {
+    visibility: hidden;
   }
 
   .welcome-card {
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 30rem;
-    margin: auto;
+    padding: var(--space-6);
     text-align: center;
   }
 
   h2 {
-    margin-top: var(--space-4);
-    font-size: var(--text-2xl);
+    margin-top: var(--space-3);
+    font-size: var(--text-xl);
     line-height: var(--leading-tight);
     letter-spacing: -0.02em;
   }
 
   .welcome-intro {
-    margin-top: var(--space-3);
-    font-size: var(--text-md);
-    line-height: var(--leading-relaxed);
+    margin-top: var(--space-2);
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
     color: var(--text-secondary);
   }
 
@@ -117,8 +131,8 @@ const systems = [
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: var(--space-2) var(--space-4);
-    margin-top: var(--space-5);
+    gap: var(--space-2) var(--space-3);
+    margin-top: var(--space-4);
     padding: 0;
     list-style: none;
     font-size: var(--text-sm);
@@ -138,8 +152,8 @@ const systems = [
   }
 
   .welcome-begin {
-    min-height: 48px;
-    margin-top: var(--space-8);
+    min-height: 44px;
+    margin-top: var(--space-5);
     padding: 0 var(--space-8);
     border: 0;
     border-radius: var(--radius-md);
@@ -169,7 +183,7 @@ const systems = [
   }
 
   .welcome-note {
-    margin-top: var(--space-8);
+    margin-top: var(--space-5);
     font-size: var(--text-xs);
     color: var(--text-muted);
   }
