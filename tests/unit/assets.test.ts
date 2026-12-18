@@ -192,7 +192,7 @@ describe('region click zones (src/data/region-proxies.json)', () => {
   const zones = new Map(regionProxiesJson.regionProxies.map((p) => [p.regionId, p]));
 
   it('covers every limb region on both sides, on the correct side, as mirror images', () => {
-    for (const region of ['upper_arm', 'forearm', 'hand', 'hip', 'thigh', 'knee', 'leg', 'ankle', 'foot']) {
+    for (const region of ['shoulder', 'upper_arm', 'elbow', 'forearm', 'wrist', 'hand', 'hip', 'thigh', 'knee', 'leg', 'ankle', 'foot']) {
       const left = zones.get(`${region}_left`);
       const right = zones.get(`${region}_right`);
       expect(left && right, region).toBeTruthy();
@@ -203,13 +203,29 @@ describe('region click zones (src/data/region-proxies.json)', () => {
     }
   });
 
-  it('stacks the leg zones from hip to foot', () => {
+  it('stacks the zones of each limb and keeps every joint clear of its neighbours', () => {
     const height = (id: string) => {
       const p = zones.get(id)!;
       return (p.a[1]! + p.b[1]!) / 2;
     };
-    const order = ['hip', 'thigh', 'knee', 'leg', 'ankle', 'foot'].map((r) => height(`${r}_right`));
-    expect(order).toEqual([...order].sort((a, b) => b - a));
+    const limbs = [
+      ['shoulder', 'upper_arm', 'elbow', 'forearm', 'wrist', 'hand'],
+      ['hip', 'thigh', 'knee', 'leg', 'ankle', 'foot'],
+    ];
+    for (const limb of limbs) {
+      const order = limb.map((r) => height(`${r}_right`));
+      expect(order).toEqual([...order].sort((a, b) => b - a));
+    }
+    // A segment's round cap must not cover an arm joint's centre, or clicks there miss the joint.
+    const reach = (id: string) => {
+      const p = zones.get(id)!;
+      return { top: Math.max(p.a[1]!, p.b[1]!) + p.radius, bottom: Math.min(p.a[1]!, p.b[1]!) - p.radius };
+    };
+    expect(reach('upper_arm_right').top).toBeLessThan(height('shoulder_right'));
+    expect(reach('upper_arm_right').bottom).toBeGreaterThan(height('elbow_right'));
+    expect(reach('forearm_right').top).toBeLessThan(height('elbow_right'));
+    expect(reach('forearm_right').bottom).toBeGreaterThan(height('wrist_right'));
+    expect(reach('hand_right').top).toBeLessThan(height('wrist_right'));
 
     // The lower leg's rounded end must not cover the ankle's centre, or clicks there pick the leg.
     const leg = zones.get('leg_right')!;

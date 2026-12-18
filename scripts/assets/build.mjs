@@ -650,6 +650,36 @@ function computeUpperLimbRegionProxies(config, bakedByStructureId) {
       b: handB.map(round4),
       radius: round4(handRadius),
     });
+
+    // 4. Joints. The segment capsules above are shortened so their round caps stop short of each
+    // joint; otherwise every click on the elbow or wrist would pick the neighbouring segment.
+    const lerp = (p, q, t) => p.map((v, i) => v + (q[i] - v) * t);
+    const topDown = (p, q) => (p[1] >= q[1] ? [p, q] : [q, p]);
+    const [armTop, armBottom] = topDown(upperA, upperB);
+    const [handTop, handTip] = topDown(handA, handB);
+    const shorten = (regionId, from, to) => {
+      const zone = proxies.find((p) => p.regionId === regionId);
+      zone.a = from.map(round4);
+      zone.b = to.map(round4);
+    };
+    shorten(`upper_arm_${side}`, lerp(armTop, armBottom, 0.36), lerp(armTop, armBottom, 0.7));
+    shorten(`forearm_${side}`, lerp(elbowPt, wristPt, 0.26), lerp(elbowPt, wristPt, 0.74));
+    shorten(`hand_${side}`, lerp(handTop, handTip, 0.48), handTip);
+
+    const addJoint = (region, a, b, radiusPoints, percentile, pad) =>
+      proxies.push({
+        regionId: `${region}_${side}`,
+        side,
+        kind: 'capsule',
+        a: a.map(round4),
+        b: b.map(round4),
+        radius: round4(enclosingRadius(radiusPoints, a, b, percentile, pad)),
+      });
+    const head = centroidOfExtremeY(humerusPts, 'max', 0.12);
+    addJoint('shoulder', [head[0], head[1] + 0.025, head[2]], [head[0], head[1] - 0.025, head[2]], getPos('deltoid'), 0.8, 0);
+    addJoint('elbow', lerp(armTop, armBottom, 0.95), lerp(elbowPt, wristPt, 0.06), [...humerusPts, ...radiusUlnaPts], 0.95, 0.015);
+    const carpalPts = ['scaphoid_bone', 'lunate_bone', 'capitate_bone', 'hamate_bone', 'trapezium_bone'].flatMap((c) => getPos(c));
+    addJoint('wrist', lerp(elbowPt, wristPt, 0.97), principalAxis(carpalPts).centroid, [...radiusUlnaPts, ...carpalPts], 0.95, 0.012);
   }
 
   proxies.sort((x, y) => x.regionId.localeCompare(y.regionId));

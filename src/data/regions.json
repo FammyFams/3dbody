@@ -539,6 +539,500 @@
       }
     },
     {
+      "id": "elbow_left",
+      "label": "Left Elbow",
+      "side": "left",
+      "parentId": "upper_limb_left",
+      "members": [
+        {
+          "value": "anconeus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "basilic_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_brachii_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "brachial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "brachial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "brachialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "brachioradialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "cephalic_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "humerus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Humerus)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "median_cubital_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "median_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "pronator_teres_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "radial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "radial_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "radial_recurrent_artery_left",
+          "sources": [
+            {
+              "sourceId": "pmc10514101_brachial_artery_review",
+              "locator": "Clinical significance of the BA (cubital anastomosis)"
+            }
+          ]
+        },
+        {
+          "value": "radial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "radius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Radius)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "supinator_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "triceps_brachii_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "ulna_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Ulna)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_recurrent_artery_left",
+          "sources": [
+            {
+              "sourceId": "pmc10514101_brachial_artery_review",
+              "locator": "Clinical significance of the BA (cubital anastomosis)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.2, 9.6, 11.5, 13.4, 20.5 (Elbow / Cubital Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "elbow_right",
+      "label": "Right Elbow",
+      "side": "right",
+      "parentId": "upper_limb_right",
+      "members": [
+        {
+          "value": "anconeus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "basilic_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_brachii_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "brachial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "brachial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "brachialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "brachioradialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "cephalic_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "humerus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Humerus)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "median_cubital_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "median_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "pronator_teres_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "radial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "radial_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "radial_recurrent_artery_right",
+          "sources": [
+            {
+              "sourceId": "pmc10514101_brachial_artery_review",
+              "locator": "Clinical significance of the BA (cubital anastomosis)"
+            }
+          ]
+        },
+        {
+          "value": "radial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "radius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Radius)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "supinator_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "triceps_brachii_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "ulna_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Ulna)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Elbow Joint)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_recurrent_artery_right",
+          "sources": [
+            {
+              "sourceId": "pmc10514101_brachial_artery_review",
+              "locator": "Clinical significance of the BA (cubital anastomosis)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.2, 9.6, 11.5, 13.4, 20.5 (Elbow / Cubital Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "foot_left",
       "label": "Left Foot",
       "side": "left",
@@ -5241,6 +5735,276 @@
       }
     },
     {
+      "id": "shoulder_left",
+      "label": "Left Shoulder",
+      "side": "left",
+      "parentId": "upper_limb_left",
+      "members": [
+        {
+          "value": "axillary_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_brachii_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "cephalic_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "clavicle_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.1 (The Pectoral Girdle — Clavicle)"
+            }
+          ]
+        },
+        {
+          "value": "coracobrachialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "deltoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "humerus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Humerus)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Shoulder Joint)"
+            }
+          ]
+        },
+        {
+          "value": "scapula_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.1 (The Pectoral Girdle — Scapula)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Shoulder Joint)"
+            }
+          ]
+        },
+        {
+          "value": "subclavian_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "triceps_brachii_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.1, 8.2, 9.6, 11.5, 13.4, 20.5 (Shoulder / Pectoral Girdle and Glenohumeral Joint)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "shoulder_right",
+      "label": "Right Shoulder",
+      "side": "right",
+      "parentId": "upper_limb_right",
+      "members": [
+        {
+          "value": "axillary_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "biceps_brachii_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        },
+        {
+          "value": "cephalic_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "clavicle_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.1 (The Pectoral Girdle — Clavicle)"
+            }
+          ]
+        },
+        {
+          "value": "coracobrachialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "deltoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Humerus, Figure 11.24)"
+            }
+          ]
+        },
+        {
+          "value": "humerus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Humerus)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Shoulder Joint)"
+            }
+          ]
+        },
+        {
+          "value": "scapula_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.1 (The Pectoral Girdle — Scapula)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 9.6 (Anatomy of Selected Synovial Joints — Shoulder Joint)"
+            }
+          ]
+        },
+        {
+          "value": "subclavian_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "triceps_brachii_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Forearm, Figure 11.26)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 8.1, 8.2, 9.6, 11.5, 13.4, 20.5 (Shoulder / Pectoral Girdle and Glenohumeral Joint)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "thigh_left",
       "label": "Left Thigh",
       "side": "left",
@@ -6483,6 +7247,628 @@
       "verification": {
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "wrist_left",
+      "label": "Left Wrist",
+      "side": "left",
+      "parentId": "upper_limb_left",
+      "members": [
+        {
+          "value": "abductor_pollicis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "capitate_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_carpi_radialis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_carpi_radialis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_carpi_ulnaris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digiti_minimi_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_indicis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_pollicis_brevis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_pollicis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_carpi_radialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_carpi_ulnaris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_profundus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_superficialis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_pollicis_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "hamate_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "lunate_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "median_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "palmaris_longus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "pisiform_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "radial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "radial_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "radius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Radius)"
+            }
+          ]
+        },
+        {
+          "value": "scaphoid_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_branch_of_radial_nerve_left",
+          "sources": [
+            {
+              "sourceId": "pmc_sbrn_morphologic_2009",
+              "locator": "RESULTS & DISCUSSION"
+            }
+          ]
+        },
+        {
+          "value": "trapezium_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "trapezoid_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "triquetrum_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "ulna_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Ulna)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "pmc_upper_limb_entrapment_2022",
+              "locator": "Overview of upper limb nerves and their entrapment syndromes"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 6.2, 8.2, 11.5, 20.5 (Wrist / Carpal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "wrist_right",
+      "label": "Right Wrist",
+      "side": "right",
+      "parentId": "upper_limb_right",
+      "members": [
+        {
+          "value": "abductor_pollicis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "capitate_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_carpi_radialis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_carpi_radialis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_carpi_ulnaris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digiti_minimi_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_digitorum_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_indicis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_pollicis_brevis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "extensor_pollicis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_carpi_radialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_carpi_ulnaris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_profundus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_digitorum_superficialis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "flexor_pollicis_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "hamate_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "lunate_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "median_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "palmaris_longus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Move the Wrist, Hand, and Fingers, Figure 11.27)"
+            }
+          ]
+        },
+        {
+          "value": "pisiform_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "radial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "radial_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        },
+        {
+          "value": "radius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Radius)"
+            }
+          ]
+        },
+        {
+          "value": "scaphoid_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_branch_of_radial_nerve_right",
+          "sources": [
+            {
+              "sourceId": "pmc_sbrn_morphologic_2009",
+              "locator": "RESULTS & DISCUSSION"
+            }
+          ]
+        },
+        {
+          "value": "trapezium_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "trapezoid_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "triquetrum_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Carpal Bones)"
+            }
+          ]
+        },
+        {
+          "value": "ulna_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 8.2 (Bones of the Upper Limb — Ulna)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Arteries Serving the Upper Limbs, Table 20.9)"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "pmc_upper_limb_entrapment_2022",
+              "locator": "Overview of upper limb nerves and their entrapment syndromes"
+            }
+          ]
+        },
+        {
+          "value": "ulnar_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins Draining the Upper Limbs, Table 20.14)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 6.2, 8.2, 11.5, 20.5 (Wrist / Carpal Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
       }
     }
