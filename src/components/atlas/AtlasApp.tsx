@@ -449,6 +449,7 @@ export function AtlasApp() {
     return 'Select a structure or region';
   }, [selectedId, regionId, bundle.index, studyMode, studyScopeLabel]);
 
+  const homeHref = assetUrl('');
   const browseHref = assetUrl('browse');
   const aboutHref = assetUrl('about');
   const creditsHref = assetUrl('credits');
@@ -489,7 +490,8 @@ export function AtlasApp() {
             <span>Systems</span>
           </button>
 
-          <div className="toolbar-brand">
+          {/* Loading the home page clears the region, selection, systems and camera at once. */}
+          <a className="toolbar-brand" href={homeHref}>
             <img
               className="toolbar-logo"
               src={logoHref}
@@ -498,7 +500,7 @@ export function AtlasApp() {
               height="20"
             />
             <h1 className="toolbar-title">3D Body</h1>
-          </div>
+          </a>
         </div>
 
         <div className="toolbar-group toolbar-group--center desktop-only">

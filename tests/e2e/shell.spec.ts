@@ -359,7 +359,7 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     for (const width of [1024, 1139, 1140, 1280]) {
       await page.setViewportSize({ width, height: 800 });
       const overlaps = await page.locator('.atlas-toolbar').evaluate((toolbar) => {
-        const controls = [...toolbar.querySelectorAll('h1, input, button, a')]
+        const controls = [...toolbar.querySelectorAll('input, button, a')]
           .map((el) => ({ name: el.textContent?.trim() || el.id, box: el.getBoundingClientRect() }))
           .filter(({ box }) => box.width > 0)
           .sort((a, b) => a.box.left - b.box.left);
@@ -411,5 +411,16 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
       expect(Math.abs(box.x + box.width / 2 - width / 2), `left to right at ${width}px`).toBeLessThanOrEqual(1);
       expect(Math.abs(box.y + box.height / 2 - 450), `top to bottom at ${width}px`).toBeLessThanOrEqual(1);
     }
+  });
+
+  test('the logo goes home to the default view', async ({ page }) => {
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/?region=forearm_right&systems=arterial&structure=radial_artery_right', { waitUntil: 'networkidle' });
+    await page.getByRole('banner').getByRole('link', { name: '3D Body', exact: true }).click();
+    await expect(page).not.toHaveURL(/region=|structure=|arterial/);
+    await waitForViewportReady(page);
+    await expect(page.getByRole('heading', { name: '3D Body', level: 1 })).toBeVisible();
+    await expect(page.locator('.details-structure-name')).toHaveCount(0);
+    tracker.assertClean();
   });
 });
