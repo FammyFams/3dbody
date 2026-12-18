@@ -13,6 +13,13 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'leg-muscle-facts',
+    date: '2026-12-18',
+    title: 'Leg muscle facts',
+    text: 'What 52 hip, leg and foot muscles do and where they attach, with sources. Checked by AI only.',
+    regionId: 'lower_limb_right',
+  },
+  {
     id: 'whole-body-start',
     date: '2026-12-18',
     title: 'The whole body from the start',

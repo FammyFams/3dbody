@@ -5,6 +5,7 @@ import {
   generateQuestionPool,
   generateQuiz,
   OPTION_COUNT,
+  UNSAFE_ATTACHMENTS,
   type QuizQuestion,
 } from '@/lib/study/quiz';
 import { createRng, shuffle } from '@/lib/study/random';
@@ -140,6 +141,26 @@ describe('quiz generation on the real atlas', () => {
       expect(ids).not.toContain('radial_nerve_right');
       expect(ids).not.toContain('deep_branch_of_radial_nerve_right');
     }
+  });
+
+  it('never marks a disputed or indirect attachment as a wrong answer', () => {
+    for (const [muscle, bones] of Object.entries(UNSAFE_ATTACHMENTS)) {
+      expect(index.conceptsById.get(muscle)?.description.kind, muscle).toBe('muscle');
+      for (const bone of bones) expect(index.conceptsById.get(bone)?.description.kind, bone).toBe('bone');
+    }
+    const concept = (id: string) => index.structuresById.get(id)!.conceptId;
+    let asked = 0;
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['origin', 'insertion'] })) {
+        const unsafe = UNSAFE_ATTACHMENTS[concept(q.subjectId)];
+        if (!unsafe) continue;
+        asked += 1;
+        for (const option of q.options) {
+          if (!q.correctIds.includes(option.structureId)) expect(unsafe, q.key).not.toContain(concept(option.structureId));
+        }
+      }
+    }
+    expect(asked).toBeGreaterThan(0);
   });
 
   it('pronator teres is innervated by the median nerve', () => {

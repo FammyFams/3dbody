@@ -91,12 +91,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A superficial intrinsic muscle along the lateral plantar border of the foot, sitting in the first plantar layer. Besides its calcaneal origin, fibers arise from the plantar aponeurosis and the intermuscular septum separating it from flexor digitorum brevis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "First Layer — Abductor digiti quinti [21]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — First layer"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.4 — The Abductor Digiti Minimi Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Abducts the fifth toe away from the fourth toe and assists in flexing its proximal phalanx.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — First layer"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Compression or traction of the nerve branch supplying a two-headed abductor digiti minimi near a calcaneal spur can contribute to subcalcaneal heel pain.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.4 — The Abductor Digiti Minimi Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A fusiform slip called abductor ossis metatarsi quinti may separate from the muscle to attach onto the fifth metatarsal tuberosity, and an independent accessory belly or a two-headed configuration can also occur.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "First Layer — Abductor digiti quinti Variations [22]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.4 — The Abductor Digiti Minimi Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -124,12 +184,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A superficial intrinsic muscle running along the foot's medial plantar border in the first layer, superficial to the plantar neurovascular origins. Besides its calcaneal attachment, it arises from the flexor retinaculum, plantar aponeurosis, and neighboring septum; distally its tendon joins the medial flexor hallucis brevis tendon and reinforces the medial sesamoid complex.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "First Layer — Abductor hallucis [16]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — First layer"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.5 — Ligaments and Joint Capsule"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Abducts the great toe away from the second toe and helps flex its proximal phalanx.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — First layer"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Frequently harvested as a local or pedicled muscle flap to reconstruct soft-tissue defects over the medial foot, ankle, and first metatarsophalangeal region.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Surgical Considerations — Foot Reconstruction Using Muscle Flaps"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.2 — The Abductor Hallucis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Rare accessory abductor hallucis bellies can traverse the tarsal tunnel and compress the posterior tibial nerve, and an occasional tendinous slip may reach the proximal phalanx of the second toe.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "First Layer — Abductor hallucis Variations [17]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.2 — The Abductor Hallucis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -341,12 +465,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A triangular medial thigh muscle positioned deep to pectineus and adductor longus and superficial to adductor magnus. Its proximal tendon contains an intramuscular tendinous component and often fuses proximally with gracilis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Adductor brevis [25]"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.5 — Adductor Brevis Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts the thigh at the hip joint and assists with hip flexion.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Actions [30]"
+              },
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Figure 11.30 — Adductors"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Atrophy of adductor brevis on magnetic resonance imaging can serve as an indicator of obturator nerve entrapment syndrome, and the muscle is vulnerable to athletic groin strains.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.5 — Adductor Brevis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The muscle belly may divide partially or completely into two or three separate parts, or fuse with adductor magnus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Variations [28]"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.5 — Adductor Brevis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -374,12 +562,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A two-headed third-layer plantar muscle consisting of a large oblique head and a narrow transverse head. Beyond its metatarsal origin, oblique fibers arise from the fibularis longus sheath, whereas transverse fibers arise from the plantar ligaments across the third through fifth metatarsophalangeal joints and the deep transverse metatarsal ligament before both heads converge laterally on the hallux and lateral sesamoid.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Adductor hallucis [36]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Third layer"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.3 — The Adductor Hallucis Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts the great toe toward the second toe, assists hallux flexion via its oblique head, and helps support the transverse metatarsal arch via its transverse head.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Third layer"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Lateral traction from the adductor hallucis tendon contributes to hallux valgus deformity, and surgical release of a conjoined insertion with flexor hallucis brevis risks secondary hallux varus.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.3 — The Adductor Hallucis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Both heads vary considerably in form and distal attachment width, including slips to the second toe proximal phalanx, occasional attachment to the first metatarsal as an opponens hallucis, or a conjoined cord-like insertion with flexor hallucis brevis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Adductor hallucis Variations [37]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.3 — The Adductor Hallucis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -407,12 +655,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A triangular, superficial adductor muscle of the medial thigh that forms the medial boundary of the femoral triangle and the upper floor of the adductor canal.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Adductor longus [24]"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Adductor canal"
+              },
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts the thigh and assists hip flexion.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Actions [30]"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Gluteal Region Muscles That Move the Femur"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Adductor longus is the muscle most frequently injured in athletic groin strains, and its anterior border serves as a landmark for safe medial hip arthroscopy portals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Surgical Considerations — Hip Arthroscopy & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.4 — Adductor Longus"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Reported variants include duplication, accessory heads arising near the pubic tubercle, fusion with pectineus or adductor magnus, and distal extension reaching the knee.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Variations [28]"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.4 — Adductor Longus"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -440,12 +752,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A massive triangular muscle occupying the posterior aspect of the medial thigh, divided into a pubofemoral adductor part and an ischiocondylar hamstring part. Tendinous arches along its aponeurotic femoral attachment form four small openings for profunda femoris perforating vessels and a large distal adductor hiatus transmitting femoral vessels into the popliteal space.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Adductor magnus [26]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts the thigh and dynamically stabilizes the hip; pubofemoral fibers aid hip flexion, while ischiocondylar fibers powerfully extend the hip.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Structure and Function & Other Issues"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Gluteal Region Muscles That Move the Femur"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Isolated tears of either the pubofemoral or ischiocondylar portion occur in athletes, and an intact ischiocondylar tendon at the ischial tuberosity can mimic a partial semimembranosus tendon on MRI during evaluation of complete proximal hamstring avulsions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The superior pubofemoral fibers frequently separate as a distinct adductor minimus, the muscle may fuse with quadratus femoris, and rare distal muscular slips from the linea aspera can compress the proximal popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Variations [28]"
+              },
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.3 — Adductor Magnus"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -464,12 +836,61 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The small, horizontal, anterosuperior component of the pubofemoral portion of adductor magnus, situated inferior to quadratus femoris and often described as a separate muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Structure and Function & Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Adductor magnus [26] & Variations [28]"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.3 — Adductor Magnus"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts the thigh and contributes to hip stabilization and flexion as the proximal part of the pubofemoral adductor portion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Structure and Function & Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Actions [30]"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An anatomical study identified adductor minimus as a distinct muscle in roughly half of adult cadavers and all fetal specimens; when it is absent or fused, quadratus femoris tends to extend further inferiorly into its space.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Variations [28]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -2475,12 +2896,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The lateral hamstring muscle of the posterior thigh, composed of a biarticular long head and a monoarticular short head whose distal tendon forms the superolateral border of the popliteal fossa. The long head also attaches to the sacrotuberous ligament, the short head also arises from the lateral intermuscular septum, and the distal tendon splits around the fibular collateral ligament with an expansion to the crural fascia.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Biceps femoris [63]"
+              },
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Both heads flex the knee and laterally rotate the flexed leg; the long head also extends the hip joint.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Muscles — Biceps Femoris Long Head & Short Head"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Actions [70]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Biceps femoris is the most frequently strained hamstring muscle, particularly at the proximal musculotendinous junction during eccentric deceleration in high-speed running.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The short head may be absent or fail to fuse with the long head, the long head and semitendinosus may originate separately rather than from a conjoint tendon, and supernumerary third heads or slips to gastrocnemius have been documented.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Biceps femoris Variations [64]"
+              },
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -5940,12 +6429,42 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Four bipenniform intrinsic muscles occupying the four intermetatarsal spaces in the deepest layer of the foot, arranged around the longitudinal axis of the second toe. Each muscle arises by two heads from adjacent metatarsal shafts and inserts into the proximal phalanx base and dorsal extensor expansion of toes 2 to 4.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Fourth Layer — Interossei dorsales [41–42]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Dorsal Intrinsic Muscles — Dorsal interossei"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Abduct toes 2 to 4 relative to the midline of the second toe, flex the metatarsophalangeal joints, and assist extension at the interphalangeal joints via the extensor expansions.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Dorsal Intrinsic Muscles — Dorsal interossei"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6644,12 +7163,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A thin dorsal intrinsic muscle of the foot that arises from the dorsolateral calcaneus, talocalcaneal ligament, and inferior extensor retinaculum. Excluding its medialmost belly (modeled separately as extensor hallucis brevis), its three tendons insert into the lateral sides of the extensor digitorum longus tendons and extensor expansions for the second, third, and fourth toes rather than directly onto bone.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Extensor digitorum brevis [1]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Dorsal Intrinsic Muscles — Extensor digitorum brevis"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.1 — Tendons and Muscles of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Assists extensor digitorum longus in extending the second, third, and fourth toes and helps stabilize the forefoot during weight-bearing.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [4]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Dorsal Intrinsic Muscles — Extensor digitorum brevis"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its tendons are used in surgical reconstruction for Freiberg disease of the lesser metatarsal heads, and muscle thickness on ultrasound helps evaluate suspected deep fibular neuropathy.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.1.1 — Extensor Digitorum Brevis Muscle"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.1 — Tendons and Muscles of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The number of bellies and tendons ranges from two to five, including occasional extra slips to the fifth toe or supernumerary heads that lie over the deep fibular nerve and may mimic soft-tissue masses on ultrasound.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Extensor digitorum brevis Variations [2]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.1.1 — Extensor Digitorum Brevis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6677,12 +7260,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A broad pennate muscle in the lateral part of the anterior leg compartment that also arises from the upper interosseous membrane, crural fascia, and adjacent intermuscular septa. Distally it passes beneath the extensor retinacula and splits into four tendons that form dorsal extensor expansions over the lateral four toes.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Extensor digitorum longus [12]"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.1 — Tendons and Muscles of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the lateral four toes and assists dorsiflexion of the foot at the ankle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Extrinsic Muscles — From the anterior leg compartment"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Actions [16]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Resides within the anterior leg compartment, the most frequent site of acute compartment syndrome, and is compromised in deep fibular nerve injury producing foot drop.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Introduction & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Individual digital tendons may be doubled or send accessory slips to metatarsals, adjacent extensors, or the great toe, and intertendinous connections frequently occur with fibularis tertius.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Extensor digitorum longus Variations [13]"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_common_fibular_anatomy_2026",
+                "locator": "Results"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6710,12 +7361,68 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A dorsal intrinsic foot muscle often regarded as the largest, medialmost division of extensor digitorum brevis. Alongside its calcaneal origin, it arises from the talocalcaneal ligament and inferior extensor retinaculum and courses obliquely across the dorsalis pedis artery to reach the hallux.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Extensor digitorum brevis [1]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.1.2 — Extensor Hallucis Brevis Muscle"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.1 — Tendons and Muscles of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the hallux at its metatarsophalangeal joint by pulling on the first proximal phalanx.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [4]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Dorsal Intrinsic Muscles — Extensor hallucis brevis"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The extensor hallucis brevis tendon is frequently used in tendon transfer procedures for traumatic hallux varus, drop toe deformity, and reconstructive grafting.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.1.2 — Extensor Hallucis Brevis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The tendon may fuse with an accessory extensor primi internodii hallucis slip from extensor hallucis longus or receive parallel accessory tendons, which can complicate surgical tendon transfer.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.1.2 — Extensor Hallucis Brevis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -6743,12 +7450,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A slender, deep muscle of the anterior leg compartment situated between tibialis anterior and extensor digitorum longus. Besides its fibular shaft origin, it arises from the interosseous membrane and crosses anterior to the anterior tibial and dorsalis pedis vessels near the ankle.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Extensor hallucis longus [10]"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the great toe and assists dorsiflexion of the ankle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Extrinsic Muscles — From the anterior leg compartment"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Actions [16]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because the dorsalis pedis artery courses deep to and lateral to its tendon on the dorsum of the foot, extensor hallucis longus is a key surface landmark for locating the pedal pulse and assessing deep fibular nerve function.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May unite at its origin with extensor digitorum longus or give off an accessory slip (extensor primi internodii hallucis or extensor ossis metatarsi hallucis) to the proximal phalanx or first metatarsal.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Extensor hallucis longus Variations [11]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.1.2 — Extensor Hallucis Brevis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -7760,12 +8535,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The shorter, deeper muscle of the lateral leg compartment, arising from the lower fibula and adjacent intermuscular septa. Its tendon travels anterior to the fibularis longus tendon behind the lateral malleolus and passes superior to the fibular trochlea of the calcaneus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "3. The Lateral Crural Muscles — Peronæus brevis [48]"
+              },
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Everts the foot and ankle and assists ankle plantarflexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Extrinsic Muscles — From the lateral leg compartment"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "3. The Lateral Crural Muscles — Actions [55]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Fibularis brevis is more frequently torn than fibularis longus in lateral ankle instability, and proximal traction at its fifth metatarsal attachment contributes to zone 1 avulsion and zone 2 Jones fracture mechanics.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Clinical Significance — Muscular Injury"
+              },
+              {
+                "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+                "locator": "Abstract & Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "About 30% of tendons exhibit a secondary accessory band onto the fifth metatarsal or fibularis tertius, and accessory muscles such as fibularis quartus or fibularis digiti quinti commonly arise from fibularis brevis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Physiologic Variants — FBM Insertion Variations, Fibularis Digit Quanti & Fibularis Quartus"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "3. The Lateral Crural Muscles — Variations [52–53]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -7793,12 +8632,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The longer, more superficial muscle of the lateral leg compartment, arising from the upper fibula, crural fascia, and intermuscular septa, with a proximal gap transmitting the common fibular nerve. Its long tendon runs behind the lateral malleolus, inferior to the fibular trochlea, and through the cuboid groove obliquely across the sole of the foot.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "3. The Lateral Crural Muscles — Peronæus longus [47]"
+              },
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Nerves & Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Everts and assists plantarflexion of the foot and ankle, supports the transverse and lateral arches, and helps depress the first metatarsal.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Extrinsic Muscles — From the lateral leg compartment"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "3. The Lateral Crural Muscles — Actions [55]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Inversion ankle sprains or direct trauma can tear the musculotendinous junction and precipitate acute lateral compartment syndrome, while overuse contributes to chronic exertional compartment syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A sesamoid fibrocartilage or os peroneum frequently develops in the tendon at the cuboid, distal slips may attach to lesser metatarsal bases or the first dorsal interosseous, and rare double bellies occur.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "3. The Lateral Crural Muscles — Peronæus longus [47] & Variations [50]"
+              },
+              {
+                "sourceId": "statpearls_leg_lateral_compartment",
+                "locator": "Muscles & Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -7826,12 +8725,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A small muscle of the distal anterior leg compartment that arises from the lower fibula, interosseous membrane, and anterior intermuscular septum and is closely associated with extensor digitorum longus as a fifth tendinous slip.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Peronæus tertius [14]"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.1 — Tendons and Muscles of the Dorsal Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Assists dorsiflexion of the ankle and everts the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Extrinsic Muscles — From the anterior leg compartment"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Actions [16]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because its distal footprint spans the junction of fifth metatarsal zones 1 and 2, tendon pull may influence traction forces involved in Jones fractures.",
+            "sources": [
+              {
+                "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+                "locator": "Abstract & Discussion"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Fibularis tertius is congenitally absent in roughly 10% to 15% of feet and shows substantial variation in belly size and intertendinous connections with extensor digitorum longus.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.1 — Tendons and Muscles of the Dorsal Foot"
+              },
+              {
+                "sourceId": "pmc_common_fibular_anatomy_2026",
+                "locator": "Abstract & Results"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8265,12 +9232,61 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A small intrinsic muscle in the third plantar layer beneath the fifth metatarsal. In addition to the fifth metatarsal base, fibers arise from the fibularis longus tendon sheath and the long plantar ligament.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Flexor digiti quinti brevis [39]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Third layer"
+              },
+              {
+                "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+                "locator": "Results — Classification by Attachment Type"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the proximal phalanx of the fifth toe at the metatarsophalangeal joint.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Third layer"
+              },
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Deeper fibers occasionally separate and attach onto the lateral border of the distal fifth metatarsal shaft, forming opponens digiti minimi of the foot.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Flexor digiti quinti brevis [39]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.4 — Lateral Plantar Muscles"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8298,12 +9314,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The central muscle of the first plantar layer lying directly deep to the central plantar aponeurosis, from which it also arises alongside adjacent intermuscular septa. Each of its four tendons splits at the proximal phalanx to let the corresponding flexor digitorum longus tendon pass through before attaching to the middle phalanx.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "First Layer — Flexor digitorum brevis [18]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — First layer"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 — Tendons and Muscles of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the lateral four toes at the proximal interphalangeal and metatarsophalangeal joints and contributes to plantar arch support.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — First layer"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 — Tendons and Muscles of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Commonly transferred as a musculocutaneous flap for heel pad reconstruction, and intertendinous links with flexor digitorum longus are relevant during percutaneous tenotomy for claw toes.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.1 — The Flexor Digitorum Brevis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Absence of the fifth-toe slip or belly is common across cadaveric series; less often the fourth slip is missing or replaced by accessory fibers from flexor digitorum longus or quadratus plantae.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "First Layer — Flexor digitorum brevis Variations [19]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.1 — The Flexor Digitorum Brevis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8331,12 +9411,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A deep posterior calf muscle positioned medially along the tibia that also takes fibers from the fascia covering tibialis posterior. Its tendon courses behind the medial malleolus via the tarsal tunnel, crosses beneath the flexor hallucis longus tendon in the sole where quadratus plantae attaches, and splits into four slips passing through the bifurcated flexor digitorum brevis tendons.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Flexor digitorum longus [39]"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Muscles & Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 — Tendons and Muscles of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the lateral four toes at the metatarsophalangeal and interphalangeal joints, assists ankle plantarflexion, and helps support the longitudinal arches of the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [43]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Traverses the tarsal tunnel alongside the tibial nerve and is frequently harvested as a tendon graft to treat posterior tibial tendon dysfunction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.2 — Quadratus Plantae"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An accessory flexor digitorum longus muscle occurs in roughly 15% of individuals, arising from the fibula, tibia, or deep fascia to join the long flexor tendon or quadratus plantae.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Muscles — Deep Posterior Muscles"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Flexor digitorum longus Variations [40]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8535,12 +9679,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A third-layer medial plantar muscle that also draws fibers from the tibialis posterior tendon and medial intermuscular septum before splitting into medial and lateral heads around the flexor hallucis longus tendon. Medial and lateral sesamoid bones are embedded within its two tendons at the plantar first metatarsophalangeal joint.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Flexor hallucis brevis [34]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.4 — The Flexor Hallucis Brevis Muscle"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 & Section 3.4"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the hallux at its metatarsophalangeal joint via medial and lateral slips onto the first proximal phalanx.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Third layer"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 — Tendons and Muscles of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Harvested as a local or distally based reversed medial hemi-flap to cover small forefoot soft-tissue defects and diabetic ulcerations over the first ray.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Surgical Considerations — Foot Reconstruction Using Muscle Flaps"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.4 — The Flexor Hallucis Brevis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The cuboid origin may be absent, additional fibers can arise from the calcaneus or long plantar ligament, and rare slips may reach the second toe proximal phalanx or medial cuneiform.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Flexor hallucis brevis Variations [35]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.2.4 — The Flexor Hallucis Brevis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8568,12 +9776,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A deep posterior leg muscle on the fibular side of the calf that also arises from the lower interosseous membrane and adjacent septa and fascia. Its tendon passes through the tarsal tunnel beneath the sustentaculum tali, sends a fibrous slip to flexor digitorum longus, and runs between the two heads of flexor hallucis brevis and the sesamoids.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Flexor hallucis longus [37]"
+              },
+              {
+                "sourceId": "statpearls_flexor_hallucis_longus",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 — Tendons and Muscles of the Plantar Foot"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the great toe across its metatarsophalangeal and interphalangeal joints, assists ankle plantarflexion and foot inversion, and supports the medial longitudinal arch.",
+            "sources": [
+              {
+                "sourceId": "statpearls_flexor_hallucis_longus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [43]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Overuse in ballet dancers causes stenosing tenosynovitis and trigger hallux (hallux saltans), while the tendon is widely used for tendon transfer in irreparable chronic calcaneal tendon ruptures.",
+            "sources": [
+              {
+                "sourceId": "statpearls_flexor_hallucis_longus",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Other Issues — Flexor Hallucis Longus Transfer & Overuse Injuries"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Tendinous interconnections between flexor hallucis longus and flexor digitorum longus vary, and a rare accessory muscle called peroneocalcaneus internus may arise from the posterior fibula to insert on the calcaneus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Flexor hallucis longus Variations [38]"
+              },
+              {
+                "sourceId": "statpearls_flexor_hallucis_longus",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -8931,12 +10207,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A superficial, two-joint calf muscle arising via medial and lateral heads from the distal femur and knee capsule, forming the inferior margins of the popliteal fossa. Distally its aponeurosis joins the soleus aponeurosis to form the calcaneal (Achilles) tendon.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Gastrocnemius [20]"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Muscles — Superficial Posterior Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Plantarflexes the foot at the ankle, contributes to hindfoot inversion, and assists knee flexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [28]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Medial head tears cause tennis leg, shortening produces equinus deformity distinguished from soleus tightness by the Silfverskiold test, and its medial bursa can distend as a Baker cyst; the medial head is also commonly used as a reconstructive flap.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Surgical Considerations — Gastrocnemius Tears"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A sesamoid bone (fabella) sits within the lateral head origin in 10% to 30% of people; accessory heads such as gastrocnemius tertius or anomalous lateral head origins can compress the popliteal vessels, and the lateral head may be absent.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Structure and Function & Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Gastrocnemius Variations [21]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9195,12 +10539,64 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The largest and most superficial gluteal muscle, forming the bulk of the buttock. Beyond its pelvic, sacral, and coccygeal origins, it arises from the sacrotuberous ligament, lumbar fascia, and gluteal aponeurosis; its deep lower fibers attach to the femur while its upper and superficial fibers insert into the iliotibial tract.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Glutæus maximus [42]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends and externally rotates the thigh at the hip, stabilizes the pelvis and trunk in upright posture, and tensions the iliotibial tract to steady the knee; its lower fibers also assist thigh adduction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Inferior gluteal nerve injury from posterior hip dislocation or misplaced buttock injections weakens hip extension during stair climbing or rising from sitting; the muscle is split in posterior hip approaches and used in myocutaneous flaps for sacral or ischial ulcers.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The extent of insertion along the iliotibial tract versus the gluteal tuberosity varies substantially among individuals, altering its biomechanical moment arm.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_maximus",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9228,12 +10624,64 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A broad, fan-shaped gluteal muscle lying between gluteus maximus and gluteus minimus, covered posteriorly by gluteus maximus and anteriorly by the gluteal aponeurosis, from which additional fibers arise.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Glutæus medius [44]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Abducts the thigh and stabilizes the pelvis during single-limb stance; its anterior fibers medially rotate the thigh whereas its posterior fibers assist lateral rotation when the knee is extended.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Tendinopathy or tearing of gluteus medius causes greater trochanteric pain syndrome, and weakness or superior gluteal nerve injury produces a positive Trendelenburg sign and lurching gait.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_medius",
+                "locator": "Introduction, Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its posterior margin may partially fuse with piriformis or send muscle fibers directly into the piriformis tendon.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Glutæus medius Variations [45]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9261,12 +10709,68 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The smallest and deepest of the three gluteal muscles, situated directly beneath gluteus medius; its distal tendon also sends a fibrous expansion into the hip joint capsule.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_minimus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Glutæus minimus [46]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Abducts the hip, stabilizes the pelvis on the weight-bearing limb during gait, and medially rotates the thigh via its anterior fibers.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_minimus",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Gluteus minimus tendinopathy contributes to greater trochanteric pain syndrome, weakness or superior gluteal nerve injury produces a Trendelenburg gait, and heterotopic ossification can follow total hip arthroplasty.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gluteus_minimus",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The muscle may divide into anterior and posterior parts or send accessory slips to piriformis, superior gemellus, or vastus lateralis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Glutæus minimus Variations [47]"
+              },
+              {
+                "sourceId": "statpearls_gluteus_minimus",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9294,12 +10798,84 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A thin, flattened, superficial strap muscle running vertically along the medial thigh to cross both hip and knee joints. Its distal tendon inserts at the pes anserinus alongside sartorius and semitendinosus, with lower fibers extending into the deep crural fascia.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Gracilis [22]"
+              },
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.1 — Gracilis Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adducts the hip, bends the knee, and aids internal tibial rotation when the knee is flexed.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Actions [30]"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Thigh Muscles That Move the Femur, Tibia, and Fibula"
+              },
+              {
+                "sourceId": "statpearls_sartorius",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its tendon is commonly harvested with semitendinosus for anterior cruciate ligament autografts, overuse contributes to pes anserine bursitis, and the muscle serves as a versatile free or pedicled flap for facial reanimation and soft-tissue reconstruction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_sartorius",
+                "locator": "Clinical Significance — Chronic Overuse Injuries"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.1 — Gracilis Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Accessory gracilis tendons or varied layering at the pes anserinus occur, upper fibers may connect with fascia lata, an occasional slip merges with medial gastrocnemius, and a two-headed origin has been reported.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.1 — Gracilis Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -9775,12 +11351,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A triangular inner hip muscle lining the iliac fossa that also takes fibers from the iliolumbar and anterior sacroiliac ligaments and anterior hip capsule. Its fibers course beneath the inguinal ligament to merge laterally into the psoas major tendon as part of the iliopsoas complex.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_region",
+                "locator": "The Iliacus [15]"
+              },
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Structure and Function — Anatomy"
+              },
+              {
+                "sourceId": "statpearls_psoas_major",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the thigh at the hip with psoas major, assists hip external rotation and pelvic stabilization, and tilts the pelvis forward when the femur is fixed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Structure and Function — Function"
+              },
+              {
+                "sourceId": "gray_1918_iliac_region",
+                "locator": "Actions [18]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Iliacus hematoma from anticoagulation, trauma, or surgery can compress the femoral nerve and cause quadriceps weakness; iliopsoas tendon friction also contributes to internal snapping hip syndrome and post-arthroplasty tendon impingement.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "A detached lateral slip called iliacus minor (iliocapsularis) frequently arises from the anterior inferior iliac spine or iliolumbar ligament, a supernumerary belly may arise from the iliac crest, and the femoral nerve can pierce the muscle.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_region",
+                "locator": "The Iliacus Variations [16]"
+              },
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -10204,12 +11840,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A small, triangular deep gluteal muscle situated between obturator internus above and quadratus femoris below. Its fibers blend with the inferior border of the obturator internus tendon to form part of the conjoined triceps coxae tendon.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Gemellus inferior [56]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Externally rotates the extended thigh, stabilizes the femoral head within the acetabulum, and assists abduction when the hip is flexed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "With superior gemellus and obturator internus, it guides surgeons in shielding the medial circumflex femoral artery during posterior hip exposures and can contribute to sciatic nerve entrapment in gemelli-obturator syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Introduction, Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Congenital absence of inferior gemellus or both gemelli occurs rarely.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Gemellus inferior [56]"
+              },
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -13779,12 +15475,61 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Four small intrinsic muscles in the second plantar layer that originate exclusively from the tendons of flexor digitorum longus rather than bone (the first from the medial side of the second-toe tendon, and the remaining three from adjacent tendon pairs). Each passes medially around toes 2 to 5 to insert into the medial proximal phalanx base and dorsal extensor expansion.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Second Layer — Lumbricales [28]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Second layer"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.3 — Lumbrical Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flex the metatarsophalangeal joints and extend the interphalangeal joints of the lateral four toes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Second layer"
+              },
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "One or more lumbricals may be absent, the third or fourth may double or split into dual distal tendons, and origins may variably involve flexor hallucis longus, flexor hallucis brevis, or tibialis posterior tendons.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Second Layer — Lumbricales Variations [29]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.3 — Lumbrical Muscles"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16578,12 +18323,53 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A flat, triangular deep muscle covering the outer anterior pelvic wall, arising from the bony margins of the obturator foramen as well as the outer surface of the obturator membrane. Its tendon passes posteriorly beneath the femoral neck and lower hip capsule, acting like an inferior sling.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Obturator externus [58]"
+              },
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Externally rotates the thigh in neutral or flexed hip positions, assists adduction of the flexed hip, and reinforces the inferior hip joint.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Shields the deep branch of the medial circumflex femoral artery during hip dislocation, while enlargement of the adjacent obturator externus bursa can indicate intra-articular hip pathology.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Structure and Function & Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -16611,12 +18397,64 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A deep triangular pelvic muscle positioned partly inside the lesser pelvis and partly behind the hip. Beyond the obturator foramen's bony margins, it takes fibers from the inner obturator membrane and obturator fascia, bends sharply around the ischium through the lesser sciatic foramen, and joins the gemelli.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Obturator internus [53]"
+              },
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Externally rotates the extended thigh, abducts the flexed thigh, and stabilizes the femoral head in the acetabulum during weight-bearing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Can be injured in posterior hip dislocation or athletic kicks, participates in sciatic nerve compression in gemelli-obturator syndrome, and is detached and repaired during posterior total hip arthroplasty to lower postoperative dislocation rates.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In about 10% of cases, the obturator internus tendon merges with the piriformis tendon before reaching the greater trochanter.",
+            "sources": [
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -17112,12 +18950,61 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "An inconsistent deep slip of the lateral plantar compartment that separates from flexor digiti minimi brevis—with proximal continuity from the long plantar ligament and fibularis longus sheath—to attach along the distal fifth metatarsal's lateral shaft rather than onto a toe phalanx.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Flexor digiti quinti brevis [39]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.4 — Lateral Plantar Muscles"
+              },
+              {
+                "sourceId": "pmc_fifth_metatarsal_attachments_2020",
+                "locator": "Results — Classification by Attachment Type"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Works with the other lateral plantar muscles in movements of the fifth toe and draws the fifth metatarsal downward and medially as a deep portion of flexor digiti minimi brevis.",
+            "sources": [
+              {
+                "sourceId": "pmc_forefoot_ultrasound_2022",
+                "locator": "Section 3.2.2 — Tendons and Muscles of the Plantar Foot"
+              },
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer [39] & Actions [45]"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Frequently absent as a discrete belly, appearing instead as deep fibers of flexor digiti minimi brevis or showing intermuscular connections with abductor digiti minimi.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Third Layer — Flexor digiti quinti brevis [39]"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.4 — Lateral Plantar Muscles"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -17628,12 +19515,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A flat, four-sided muscle spanning the boundary of the anterior and medial thigh compartments and forming the femoral triangle floor.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Pectineus"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Pectineus [23]"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.2 — Pectineus Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes and adducts the thigh at the hip and assists medial hip rotation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Pectineus"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Muscles — Hip Flexors"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Actions [30]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Forms an anatomical landmark for medial hip approaches and runs medial to the iliopsoas tendon along the course of the deep branch of the medial circumflex femoral artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Surgical Considerations — Surgical Approaches to the Hip"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May split into superficial and deep layers (occasionally forming a pectineal hiatus traversed by the deep femoral artery), attach into the hip capsule, or blend with adductor longus or adductor brevis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Variations [28]"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 4.2 — Pectineus Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18112,12 +20067,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A flat, pear-shaped muscle lying deep to gluteus maximus that originates inside the pelvis from the anterior sacrum (with minor fibers from the greater sciatic foramen margin and sacrotuberous ligament) and exits through the greater sciatic foramen. It is the key deep gluteal landmark separating the superior gluteal neurovascular bundle above from the inferior gluteal vessels and sciatic nerve below.",
+            "sources": [
+              {
+                "sourceId": "statpearls_piriformis_muscle",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Piriformis [50]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Laterally rotates the extended thigh, assists abduction when the hip is flexed, and helps stabilize the hip joint.",
+            "sources": [
+              {
+                "sourceId": "statpearls_piriformis_muscle",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Sciatic nerve irritation adjacent to piriformis is linked to piriformis syndrome, a subtype of deep gluteal syndrome, and the muscle serves as a key landmark for locating the sciatic nerve during posterior hip arthroplasty.",
+            "sources": [
+              {
+                "sourceId": "statpearls_piriformis_muscle",
+                "locator": "Introduction & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The sciatic nerve usually passes below piriformis, but one of its divisions, often the common fibular, may pass through or above it; the muscle may also fuse with gluteus medius, gluteus minimus, superior gemellus, or obturator internus, or be absent.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Piriformis Variations [51]"
+              },
+              {
+                "sourceId": "statpearls_piriformis_muscle",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_obturator_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18303,12 +20322,42 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "Three intrinsic muscles occupying the fourth plantar layer beneath metatarsals 3 to 5. Unlike the two-headed dorsal interossei, each plantar interosseous arises from a single metatarsal and inserts into the medial side of the corresponding proximal phalanx and dorsal extensor expansion.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Fourth Layer — Interossei plantares [43]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Fourth layer"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Adduct toes 3 to 5 toward the axis of the second toe, flex their metatarsophalangeal joints, and assist interphalangeal joint extension.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Fourth layer"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18435,12 +20484,84 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A small muscle of the superficial posterior leg compartment with a short fusiform belly situated between gastrocnemius and soleus and a long, slender tendon descending along the medial side of the calcaneal tendon. A few proximal fibers also arise from the oblique popliteal ligament.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Plantaris [26]"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Muscles — Superficial Posterior Muscles"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Muscles That Move the Feet and Toes"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Provides minor assistance to ankle plantarflexion and knee flexion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [28]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its long slender tendon is commonly harvested for tendon and ligament reconstruction or calcaneal tendon reinforcement, typically stays intact during calcaneal tendon rupture, and can mimic gastrocnemius tears when injured.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Muscles & Surgical Considerations — Gastrocnemius Tears"
+              },
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Structure and Function & Surgical Considerations"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Muscles That Move the Feet and Toes"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Absent in roughly 7% to 10% of individuals, occasionally doubled, and its distal tendon may blend into the crural fascia or flexor retinaculum instead of reaching the calcaneus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Muscles That Move the Feet and Toes"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Plantaris [26]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18567,12 +20688,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A flat, triangular muscle forming the lower floor of the popliteal fossa and the only posterior leg muscle acting exclusively on the knee joint. Alongside its femoral origin, it has attachments to the lateral meniscus, oblique popliteal ligament, and fibular head via the popliteofibular ligament.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteus",
+                "locator": "Introduction, Structure and Function & Embryology"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Popliteus [35]"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function & Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Unlocks the extended knee to begin flexion—rotating the femur laterally over a planted tibia, or rotating the tibia medially when the foot is free—pulls the lateral meniscus posteriorly during flexion, and stabilizes the posterolateral knee.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteus",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [43]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Frequently damaged in posterolateral corner knee injuries (assessed with the dial test), can develop tendinopathy with downhill running, and may impinge on prosthetic femoral components after total knee arthroplasty.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteus",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An accessory sesamoid bone (cyamella) may lie within the popliteus tendon and mimic a lateral meniscal tear; rare adjacent variants include popliteus minor and peroneotibialis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteus",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Popliteus Variations [36]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20379,12 +22564,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A long, fusiform retroperitoneal muscle running along the lumbar spine and pelvic brim, arising from the vertebrae and adjacent intervertebral discs with tendinous arches spanning the lumbar vessels. It passes deep to the inguinal ligament and merges with iliacus into the iliopsoas tendon, separated from the anterior hip capsule by the iliopectineal bursa.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_iliac_region",
+                "locator": "The Psoas major [13]"
+              },
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Structure and Function — Anatomy"
+              },
+              {
+                "sourceId": "statpearls_psoas_major",
+                "locator": "Introduction & Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes the thigh at the hip with iliacus, assists hip external rotation and femoral head stabilization, and bends or stabilizes the lumbar spine when the lower limb is fixed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Structure and Function — Function"
+              },
+              {
+                "sourceId": "statpearls_psoas_major",
+                "locator": "Function"
+              },
+              {
+                "sourceId": "gray_1918_iliac_region",
+                "locator": "Actions [18]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Retroperitoneal psoas abscesses or hematomas can mimic intra-abdominal pathology and compress the lumbar plexus or femoral nerve; psoas cross-sectional area on CT is also used as a marker of sarcopenia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_psoas_major",
+                "locator": "Surgical Considerations, Clinical Significance & Other Issues"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The iliopsoas tendon may be bifid or trifid, accessory psoas bellies can split the femoral nerve, the psoas tendon may remain separate from iliacus, and lumbar plexus branches occasionally pierce the muscle belly.",
+            "sources": [
+              {
+                "sourceId": "statpearls_iliopsoas_muscle",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20601,12 +22850,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A flat, quadrilateral short external rotator in the deep gluteal region situated between inferior gemellus above and the upper margin of adductor magnus below, crossing the ischiofemoral space.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Quadratus femoris [57]"
+              },
+              {
+                "sourceId": "pmc_quadratus_femoris_2025",
+                "locator": "Abstract & Section 1 — Introduction"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Externally rotates the thigh at the hip, assists hip adduction, and helps stabilize the hip joint.",
+            "sources": [
+              {
+                "sourceId": "pmc_quadratus_femoris_2025",
+                "locator": "Section 1 — Introduction"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Narrowing of the ischiofemoral space causes ischiofemoral impingement with deep buttock pain and sciatic nerve irritation; surgically, the deep branch of the medial circumflex femoral artery passes deep to quadratus femoris and between it and inferior gemellus.",
+            "sources": [
+              {
+                "sourceId": "pmc_quadratus_femoris_2025",
+                "locator": "Section 1 — Introduction"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Quadratus femoris is occasionally absent, may fuse with adductor magnus, or may extend further inferiorly when adductor minimus is absent.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "2. The Medial Femoral Muscles — Variations [28] & 3. The Muscles of the Gluteal Region — Quadratus femoris [57]"
+              },
+              {
+                "sourceId": "statpearls_adductor_magnus",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -20667,12 +22976,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A second-layer central plantar muscle (also called flexor digitorum accessorius) arising by medial and lateral heads from the calcaneus and long plantar ligament. It has no bony insertion, attaching instead directly onto the tendon of flexor digitorum longus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Second Layer — Quadratus plantæ [26]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Second layer"
+              },
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.2 — Quadratus Plantae"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Assists flexor digitorum longus in flexing the lateral four toes and redirects the oblique line of pull of the long flexor tendons straight posteriorly.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Actions [45]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Plantar Intrinsic Muscles — Second layer"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Vulnerable to injury after calcaneal fractures, and anomalous tendinous slips to flexor digitorum longus or flexor hallucis longus can complicate tendon graft harvesting.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.2 — Quadratus Plantae"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May consist of one, two, or three heads (57% two-headed, 34% one-headed, and 9% three-headed in one series), may rarely be absent, and varies in the number of digital flexor tendons it joins.",
+            "sources": [
+              {
+                "sourceId": "pmc_intrinsic_foot_muscles_2024",
+                "locator": "Section 3.3.2 — Quadratus Plantae"
+              },
+              {
+                "sourceId": "gray_1918_foot",
+                "locator": "Second Layer — Quadratus plantæ Variations [27]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21209,12 +23578,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The central, superficial, biarticular head of the quadriceps femoris in the anterior thigh, arising via a straight tendon from the anterior inferior iliac spine and a reflected tendon above the acetabulum (with minor fibers to the anterior hip capsule). It joins the quadriceps tendon onto the patella, whose force continues through the patellar ligament to the tibial tuberosity.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Rectus femoris [7] & Quadriceps [12]"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the leg at the knee with the vastus muscles and flexes the thigh at the hip.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Actions [15]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Prone to partial or complete tears during sudden eccentric deceleration in sport, and forms the deep muscular border beside gluteus medius in the direct anterior approach to total hip arthroplasty.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Surgical Considerations — Total Hip Arthroplasty & Reconstruction"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The acetabular reflected head may be absent, accessory slips can pass from the acetabulum into vastus lateralis, and the muscle may occasionally divide into two distinct bellies.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Physiologic Variants — Rectus Femoris"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -21845,12 +24274,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The longest muscle in the human body, a narrow ribbon-like superficial muscle running obliquely across the anterior thigh from lateral to medial over the quadriceps and adductor canal. It forms the lateral boundary of the femoral triangle and inserts at the pes anserinus alongside gracilis and semitendinosus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sartorius",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Sartorius [4]"
+              },
+              {
+                "sourceId": "statpearls_medial_thigh_muscles",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Flexes, abducts, and laterally rotates the thigh at the hip, and flexes and medially rotates the leg at the knee to produce a cross-legged position.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sartorius",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Actions [15]"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Thigh Muscles That Move the Femur, Tibia, and Fibula"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Sudden contraction in adolescent athletes can cause anterior superior iliac spine apophyseal avulsion, chronic overuse contributes to pes anserine bursitis, and the internervous plane between sartorius and tensor fasciae latae defines the direct anterior hip approach.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sartorius",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Sartorius may be split into two parts, arise from additional slips on the inguinal ligament or pubis, insert partially into fascia lata or the knee capsule, or rarely be absent.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Sartorius Variations [5]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22457,12 +24950,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A posteromedial hamstring muscle named for its flat, membranous proximal tendon, forming the superomedial border of the popliteal fossa alongside semitendinosus. Beyond its medial tibial condyle insertion, its distal tendon sends fibrous expansions into the oblique popliteal ligament toward the lateral femoral condyle and into the fascia over popliteus.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Semimembranosus [66]"
+              },
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 5.2 — Semimembranosus Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the hip, flexes the knee, and medially rotates the tibia when the knee is flexed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Muscles — Semimembranosus"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Actions [70]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Overstretching during combined hip flexion and knee extension produces type 2 hamstring strains affecting the proximal semimembranosus tendon, which typically require longer recovery than biceps femoris strains; its bursa communicates with the medial gastrocnemius bursa in Baker cyst formation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May be reduced, split, doubled, or rarely congenitally absent (which affects hamstring graft selection for ACL reconstruction), and an accessory belly may cross the popliteal fossa to medial gastrocnemius.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Semimembranosus Variations [67]"
+              },
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 5.2 — Semimembranosus Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -22556,12 +25117,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A posteromedial hamstring muscle characterized by a mid-belly tendinous intersection and a long, cord-like distal tendon that joins sartorius and gracilis at the pes anserinus. Proximally it shares a conjoint tendon and aponeurosis with the long head of biceps femoris.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Semitendinosus [65]"
+              },
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Muscles — Semitendinosus"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 5.1 — Semitendinosus Muscle"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the hip, flexes the knee, and medially rotates the tibia when the knee is flexed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Muscles — Semitendinosus"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "4. The Posterior Femoral Muscles — Actions [70]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Widely harvested (alone or with gracilis) as a tendon autograft for anterior cruciate ligament reconstruction, and involved in pes anserine bursitis and hamstring strains.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hamstring_muscle",
+                "locator": "Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_sartorius",
+                "locator": "Clinical Significance — Chronic Overuse Injuries"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 5.1 — Semitendinosus Muscle"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "May originate separately from the long head of biceps femoris at the ischial tuberosity, and its distal pes anserinus insertion frequently exhibits accessory bands to the deep crural fascia, tibia, or soleus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_thigh_muscles",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "pmc_thigh_muscle_variants_2025",
+                "locator": "Section 5.1 — Semitendinosus Muscle"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -23084,12 +25713,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A broad, flat, monoarticular calf muscle lying immediately deep to gastrocnemius in the superficial posterior leg compartment. In addition to its tibial and fibular origins, fibers arise from a tendinous arch bridging the two bones over the popliteal vessels and tibial nerve; its aponeurosis unites with gastrocnemius to form the calcaneal (Achilles) tendon.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Soleus [22]"
+              },
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Muscles — Superficial Posterior Muscles"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Plantarflexes the ankle regardless of knee angle, supports hindfoot inversion, and steadies the leg over the foot during standing and walking.",
+            "sources": [
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Structure and Function & Muscles"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [28]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Rich in aerobic muscle fibers for sustained posture and walking, soleus contributes to the calf muscle pump aiding venous return; contracture is distinguished from gastrocnemius shortening via the Silfverskiold test.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastrocnemius",
+                "locator": "Muscles & Surgical Considerations — Gastrocnemius Shortening"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "An accessory soleus muscle occurs in 0.7% to 5.5% of the population anterior or anteromedial to the calcaneal tendon, where it may mimic a soft-tissue mass or cause exertional pain and neurovascular compression.",
+            "sources": [
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Physiologic Variants — Accessory Soleus Muscle"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Soleus Variations [23]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -24655,12 +27352,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The smaller of the two triangular gemelli in the deep gluteal region, positioned between piriformis above and obturator internus below. Its fibers merge with the upper border of the obturator internus tendon as part of the conjoined triceps coxae tendon.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Gemellus superior [55]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Externally rotates the extended thigh, stabilizes the femoral head in the acetabulum, and assists hip abduction when the thigh is flexed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Serves with obturator internus and inferior gemellus as a landmark for preserving the deep branch of the medial circumflex femoral artery in posterior hip surgery and can be implicated in sciatic nerve compression in gemelli-obturator syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Introduction, Surgical Considerations & Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hip",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Superior gemellus may be congenitally absent or duplicated, and occasionally sends fibers to piriformis.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Piriformis Variations [51] & Gemellus superior [55]"
+              },
+              {
+                "sourceId": "statpearls_gemelli_muscles",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -26086,12 +28843,68 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A squarish muscle of the proximal anterolateral thigh enclosed between the superficial and deep fascial layers of the iliotibial tract. It inserts directly into the iliotibial tract rather than onto bone; distally, the iliotibial tract attaches to Gerdy tubercle on the lateral condyle of the tibia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Tensor fasciæ latæ [49]"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Gluteal Region Muscles That Move the Femur"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Tensions the iliotibial tract to stabilize the pelvis and extended knee during standing and gait, assists hip abduction, medial rotation, and flexion, and aids lateral rotation and flexion of the flexed knee via the iliotibial tract.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Introduction & Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Through the iliotibial tract it is implicated in iliotibial band syndrome and external snapping hip syndrome; surgically, it borders both the direct anterior (with sartorius) and anterolateral (with gluteus medius) approaches to the hip.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Surgical Considerations & Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Belly length varies considerably; although it usually ends proximal to the greater trochanter, it extends distally to the greater trochanter in roughly one-third of patients.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tensor_fasciae_latae",
+                "locator": "Introduction & Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -26661,12 +29474,80 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The largest and most medial muscle of the anterior leg compartment, situated against the lateral aspect of the tibia. Alongside its tibial origin, it arises from the anterior interosseous membrane, deep crural fascia, and adjacent intermuscular septum, passing beneath the extensor retinacula to reach the medial border of the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_anterior",
+                "locator": "Introduction & Structure and Function — Anatomy"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Tibialis anterior [8]"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Produces strong ankle dorsiflexion (essential for foot clearance in swing phase), inverts the foot at the subtalar and midtarsal joints, and supports the medial longitudinal arch.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_anterior",
+                "locator": "Structure and Function — Function"
+              },
+              {
+                "sourceId": "statpearls_leg_anterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Actions [16]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Paralysis from deep fibular nerve injury causes foot drop with a steppage gait; overuse is associated with anterior tibial stress syndrome (shin splints), tibialis anterior tendinitis, and anterior compartment syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_anterior",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Surgical Considerations — Foot Drop"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The distal tendon may split into two equal or unequal bands or insert solely onto either the medial cuneiform or first metatarsal; rare slips reach the talus, first metatarsal head, or proximal phalanx of the hallux.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_anterior",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "1. The Anterior Crural Muscles — Tibialis anterior Variations [9]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -26694,12 +29575,68 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "A deeply situated calf muscle flanked by flexor digitorum longus medially and flexor hallucis longus laterally, taking wide origin from the posterior interosseous membrane plus tibia and fibula. Distally its tendon courses behind the medial malleolus via the tarsal tunnel, glides under the spring (plantar calcaneonavicular) ligament, and fans into main, plantar, and recurrent midfoot slips.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_posterior",
+                "locator": "Introduction & Structure and Function — Structure"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Tibialis posterior [41]"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Inverts and adducts the midfoot, assists ankle plantarflexion, and serves as the principal dynamic stabilizer of the medial longitudinal arch.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_posterior",
+                "locator": "Structure and Function — Function"
+              },
+              {
+                "sourceId": "statpearls_leg_posterior_compartment",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_leg",
+                "locator": "2. The Posterior Crural Muscles — Actions [43]"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Posterior tibial tendon insufficiency is the leading cause of adult-acquired flatfoot deformity (pes planus with hindfoot valgus), and the tendon travels alongside the tibial nerve within the tarsal tunnel.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_posterior",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The distal tendon may divide into distinct main, plantar, and recurrent bands or present as a single broad fan-shaped insertion across the same plantar tarsal and metatarsal sites.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tibialis_posterior",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -28025,12 +30962,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The deep central vastus muscle of the quadriceps femoris lying beneath rectus femoris between vastus lateralis and vastus medialis, also attaching to the lower lateral intermuscular septum. Its superficial aponeurosis forms the deep lamina of the quadriceps tendon attaching to the patella (continuing via the patellar ligament to the tibial tuberosity), and distal deep fibers form articularis genu.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Vastus intermedius [11–13]"
+              },
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Anatomy"
+              },
+              {
+                "sourceId": "openstax_ap_2e_ch11_6",
+                "locator": "Thigh Muscles That Move the Femur, Tibia, and Fibula"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the leg at the knee joint as part of the quadriceps femoris and helps stabilize the patella.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Participates in quadriceps tendon ruptures above the superior patellar pole and has been used as a reconstructive muscle flap.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Surgical Considerations — Quadriceps Tendon Ruptures & Muscle Flap"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Its femoral origin varies in width and may fuse with vastus lateralis or vastus medialis; an additional belly between vastus lateralis and vastus intermedius, the tensor of vastus intermedius, merges into its aponeurosis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Anatomy & Physiologic Variants"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Vastus medialis and intermedius [9]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -28058,12 +31055,72 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The largest of the four quadriceps femoris muscles, occupying the lateral compartment of the anterior thigh and also taking fibers from the lateral intermuscular septum and gluteus maximus tendon. Its aponeurosis joins the quadriceps tendon and lateral patellar retinaculum at the patella, continuing indirectly via the patellar ligament to the tibial tuberosity.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Vastus lateralis [8] & Quadriceps [12]"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris"
+              },
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Anatomy"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the leg at the knee joint and helps stabilize the patella, generating greater force as knee flexion increases.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Split or elevated subperiosteally during the lateral surgical approach for femoral fracture fixation, and harvested as a muscle flap to compensate for gluteus medius deficiency.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Surgical Considerations — Muscle Flap"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Cadaveric series show relatively constant origin and insertion anatomy, though the muscle may contribute fibers to the tensor of vastus intermedius.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Physiologic Variants — Tensor of the Vastus Intermedius & Vastus Lateralis"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -28091,12 +31148,76 @@
         ]
       },
       "description": {
-        "kind": "muscle"
+        "kind": "muscle",
+        "summary": [
+          {
+            "value": "The medial head of the quadriceps femoris, forming the lateral wall of the adductor canal and also taking fibers from the medial intermuscular septum and adductor longus and magnus tendons. Its aponeurosis blends into the vastus intermedius aponeurosis, quadriceps tendon, and medial patellar retinaculum at the patella, continuing via the patellar ligament to the tibial tuberosity.",
+            "sources": [
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Vastus medialis [10] & Quadriceps [12]"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris & Adductor canal"
+              },
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Anatomy"
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "value": "Extends the leg at the knee and stabilizes patellar tracking medially, counteracting the lateral pull of vastus lateralis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Actions [15]"
+              },
+              {
+                "sourceId": "statpearls_anterior_thigh_muscles",
+                "locator": "Structure and Function — Quadriceps femoris"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Its distal oblique fibers (vastus medialis obliquus) are split in the midvastus approach or lifted in the subvastus approach for total knee arthroplasty to spare the quadriceps tendon.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Surgical Considerations — Surgical Approaches in Total Knee Arthroplasty"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "Frequently subdivided functionally into vastus medialis longus and vastus medialis obliquus based on fiber angle, and often blends proximally with vastus intermedius.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadriceps",
+                "locator": "Physiologic Variants — Vastus Medialis"
+              },
+              {
+                "sourceId": "gray_1918_thigh",
+                "locator": "1. The Anterior Femoral Muscles — Vastus medialis and intermedius [9]"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-5",
-        "checkedOn": "2026-12-17"
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-18"
       }
     },
     {

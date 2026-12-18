@@ -11,6 +11,8 @@
  * - Edges whose note qualifies the fact (partial, variable, indirect…) are never used as the answer.
  * - A muscle with no innervation in the data is never a wrong answer to "which muscle does N
  *   innervate": unlisted means unknown, and N might truly supply it.
+ * - Attachments that sources dispute, or that are indirect or variable, are never wrong answers
+ *   (see `UNSAFE_ATTACHMENTS`).
  * - Arterial-supply questions are not generated: supply data is known to be incomplete, so an
  *   unlisted artery might truly supply the structure and must not be presented as wrong.
  */
@@ -85,6 +87,31 @@ const TEMPLATES: readonly Template[] = [
   { kind: 'continues_as', subjectKind: 'artery', edgeType: 'continues_as', direction: 'out', answerKind: 'artery', prompt: (s) => `${s} continues as which artery?` },
   { kind: 'drains_into', subjectKind: 'vein', edgeType: 'drains_into', direction: 'out', answerKind: 'vein', prompt: (s) => `Into which vein does ${s} drain?` },
 ];
+
+/**
+ * Bones that some sources list for a muscle although the data does not: sources disagree, the link is
+ * indirect (the quadriceps reaches the tibia through the patellar ligament) or it is a known variant.
+ * Offering one as a wrong answer could mark a defensible answer as false.
+ */
+export const UNSAFE_ATTACHMENTS: Readonly<Record<Id, readonly Id[]>> = {
+  abductor_digiti_minimi_of_foot: ['fifth_metatarsal_bone'],
+  adductor_hallucis: ['first_metatarsal_bone', 'fifth_metatarsal_bone', 'phalanges_of_second_toe'],
+  fibularis_longus: ['tibia', 'second_metatarsal_bone', 'third_metatarsal_bone', 'fourth_metatarsal_bone', 'fifth_metatarsal_bone'],
+  fibularis_tertius: ['fourth_metatarsal_bone'],
+  flexor_digitorum_longus: ['fibula'],
+  flexor_hallucis_brevis: ['calcaneus', 'medial_cuneiform_bone', 'phalanges_of_second_toe', 'sesamoid_bones_of_foot'],
+  abductor_hallucis: ['phalanges_of_second_toe', 'sesamoid_bones_of_foot'],
+  gluteus_maximus: ['tibia'],
+  piriformis: ['hip_bone'],
+  popliteus: ['fibula'],
+  rectus_femoris: ['tibia'],
+  semimembranosus: ['femur'],
+  tibialis_anterior: ['fibula', 'talus', 'phalanges_of_great_toe'],
+  tibialis_posterior: ['fifth_metatarsal_bone', 'first_metatarsal_bone'],
+  vastus_intermedius: ['tibia'],
+  vastus_lateralis: ['tibia'],
+  vastus_medialis: ['tibia'],
+};
 
 interface Adjacency {
   readonly edges: readonly Relationship[];
@@ -175,7 +202,11 @@ function buildFromTemplate(
   if (edges.length === 0) return null;
   const answerOf = (rel: Relationship) => (template.direction === 'out' ? rel.to : rel.from);
   const correct = new Set(edges.map(answerOf));
-  const answerEdges = edges.filter((rel) => !(rel.note && QUALIFIER.test(rel.note)));
+  const side = sideOf(index, subjectId);
+  // The wrong answers share the subject's side, so an unpaired bone (e.g. the sacrum) would stand out.
+  const answerEdges = edges.filter(
+    (rel) => !(rel.note && QUALIFIER.test(rel.note)) && sideOf(index, answerOf(rel)) === side,
+  );
   if (answerEdges.length === 0) return null;
   const answerEdge = shuffle(answerEdges, rng)[0] as Relationship;
   const answerId = answerOf(answerEdge);
@@ -191,7 +222,10 @@ function buildFromTemplate(
     const known = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.to));
     for (const s of index.structures) if (!known.has(s.id)) excluded.add(s.id);
   }
-  const side = sideOf(index, subjectId);
+  if (template.kind === 'origin' || template.kind === 'insertion') {
+    const unsafe = UNSAFE_ATTACHMENTS[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
+    for (const s of index.structures) if (unsafe.includes(s.conceptId)) excluded.add(s.id);
+  }
   const pool = sortedIds(
     index.structures
       .filter((s) => s.side === side && !excluded.has(s.id) && kindOf(index, s.id) === template.answerKind)

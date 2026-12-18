@@ -53,6 +53,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "gray_1918_foot",
+      "title": "Anatomy of the Human Body — 8e The Muscles and Fasciæ of the Foot",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/8e-the-muscles-and-fasci-of-the-foot/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_forearm",
       "title": "Anatomy of the Human Body — 7e The Muscles and Fasciæ of the Forearm",
       "author": "Henry Gray, revised by W. H. Lewis",
@@ -61,12 +69,36 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "gray_1918_iliac_region",
+      "title": "Anatomy of the Human Body — 8a The Muscles and Fasciæ of the Iliac Region",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/8-the-muscles-and-fasci-of-the-lower-extremity-a-the-muscles-and-fasci-of-the-iliac-region/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "gray_1918_leg",
+      "title": "Anatomy of the Human Body — 8c The Muscles and Fasciæ of the Leg",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/8c-the-muscles-and-fasci-of-the-leg/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "gray_1918_metacarpus",
       "title": "Anatomy of the Human Body — 6b.2 The Metacarpus",
       "author": "Henry Gray, revised by W. H. Lewis",
       "version": "20th edition (1918)",
       "url": "https://anatomie.cosminpopa.ro/en/6b-2-the-metacarpus/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "gray_1918_thigh",
+      "title": "Anatomy of the Human Body — 8b The Muscles and Fasciæ of the Thigh",
+      "author": "Henry Gray, revised by W. H. Lewis",
+      "version": "20th edition (1918)",
+      "url": "https://anatomie.cosminpopa.ro/en/8b-the-muscles-and-fasci-of-the-thigh/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "herrera_ortiz_scaphoid_2021",
@@ -112,6 +144,15 @@
       "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
       "isbn": "978-1-711494-06-7",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "openstax_ap_2e_ch11_6",
+      "title": "Anatomy and Physiology 2e — Section 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+      "author": "J. Gordon Betts, Kelly A. Young, James A. Wise, Eddie Johnson, Brandon Poe, Dean H. Kruse, Oksana Korol, Jody E. Johnson, Mark Womble, Peter DeSaix",
+      "version": "2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+      "isbn": "978-1-711494-06-7",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc10116174_subclavian_scalene",
@@ -555,6 +596,15 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "pmc_fifth_metatarsal_attachments_2020",
+      "title": "Anatomic Characteristics of Tissues Attached to the Fifth Metatarsal Bone",
+      "author": "Fumiya Kaneko, Mutsuaki Edama, Masahiko Ikezu, Kanta Matsuzawa, Ryo Hirabayashi, Ikuo Kageyama",
+      "version": "Orthopaedic Journal of Sports Medicine 8 (2020, PMC7503013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503013/",
+      "doi": "10.1177/2325967120947725",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_foot_ankle_entrapment_2025",
       "title": "Overview of nerve entrapment syndromes in the foot and ankle",
       "author": "Milos Bojovic, Sanja Dimitrijevic, Bruno C. R. Olory, Cristiano Eirale, Omar AlSeyrafi, Abdulrahman Abdulla AlBaker, Branislav Krivokapic, Danilo Jeremic, Pieter DHooghe",
@@ -580,6 +630,24 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630952/",
       "accessedOn": "2026-12-17",
       "doi": "10.1590/0100-3984.2021.0031"
+    },
+    {
+      "id": "pmc_forefoot_ultrasound_2022",
+      "title": "High-Resolution Ultrasound of the Forefoot and Common Pathologies",
+      "author": "Xiangmei Chen, Guangjin Zhou, Heng Xue, Run Wang, Stephen Bird, Desheng Sun, Ligang Cui",
+      "version": "Diagnostics 12 (2022, PMC9322853)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322853/",
+      "doi": "10.3390/diagnostics12071541",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_intrinsic_foot_muscles_2024",
+      "title": "A Literature Review of the Morphological Variability in the Intrinsic Muscles of the Foot: Traps Awaiting Clinicians during Ultrasound",
+      "author": "Marta Pośnik, Nicol Zielinska, Bartosz Gonera, Łukasz Olewnik, Mariola Głowacka, Krystian Maślanka, Kacper Ruzik",
+      "version": "Journal of Clinical Medicine 13 (2024, PMC11313258)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11313258/",
+      "doi": "10.3390/jcm13154286",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_labc_neuropathy_2022",
@@ -779,6 +847,15 @@
       "doi": "10.5402/2013/501813"
     },
     {
+      "id": "pmc_quadratus_femoris_2025",
+      "title": "Safety and Anatomical Accuracy of Dry Needling of the Quadratus Femoris Muscle: A Cadaveric Study",
+      "author": "Mónica Sánchez-Montoya, Jaime Almazán-Polo, Néstor V. Hernández, Camille Cotteret, Fabien Guerineau, Diego G. Monreal-Redondo, Ángel González-de-la-Flor",
+      "version": "Healthcare 13 (2025, PMC12346365)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346365/",
+      "doi": "10.3390/healthcare13151828",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "pmc_radial_entrapment_2021",
       "title": "Etiology Diagnosis and Management of Radial Nerve Entrapment",
       "author": "Vij N, Kiernan H, Miller-Gutierrez S, Agusala V, Kaye AD, Imani F, Zaman B, Varrassi G, Viswanath O, Urits I",
@@ -885,6 +962,15 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10997020/",
       "doi": "10.1259/bjr.20220336",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "pmc_thigh_muscle_variants_2025",
+      "title": "Morphological Variability of the Thigh Muscle Traps in an Ultrasound That Awaits Clinicians",
+      "author": "Marta Pośnik, Nicol Zielinska, Adrian Okoń, Andrzej Węgiel, Mariola Głowacka, Łukasz Olewnik",
+      "version": "Journal of Clinical Medicine 14 (2025, PMC11765969)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11765969/",
+      "doi": "10.3390/jcm14020464",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "pmc_tibial_distal_branches_2012",
@@ -1067,6 +1153,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_flexor_hallucis_longus",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Flexor Hallucis Longus Muscle",
+      "author": "Christopher J. Murdock; Akul Munjal; Kofi Agyeman",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539776/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_foot_muscles",
       "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Muscles",
       "author": "Ryan K. Card; Bruno Bordoni",
@@ -1121,6 +1215,14 @@
       "version": "Updated 2023-07-31",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK544512/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_gastrocnemius",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Gastrocnemius Muscle",
+      "author": "Bruno Bordoni; Matthew A. Varacallo",
+      "version": "Updated 2026-04-11",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532946/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_gemelli_muscles",
@@ -1227,6 +1329,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_hip",
+      "title": "Anatomy, Bony Pelvis and Lower Limb, Hip",
+      "author": "Roland Glenister; Sandeep Sharma",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526019/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_iliopsoas_muscle",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle",
       "author": "Bruno Bordoni; Matthew A. Varacallo",
@@ -1283,6 +1393,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_medial_thigh_muscles",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Thigh Muscles",
+      "author": "Jordan L. Ramage; Matthew A. Varacallo",
+      "version": "Updated 2023-08-21",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534775/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_obturator_muscles",
       "title": "Anatomy, Abdomen and Pelvis, Obturator Muscles",
       "author": "Maddy R. Larson; Weston Ryan",
@@ -1305,6 +1423,14 @@
       "version": "Updated 2026-10-25",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519497/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_popliteus",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteus Muscle",
+      "author": "Scott Hyland; Matthew A. Varacallo",
+      "version": "Updated 2023-06-05",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK526084/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_posterior_tarsal_tunnel",
@@ -1339,12 +1465,36 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_psoas_major",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Psoas Major",
+      "author": "Marco A. Siccardi; Muhammad Ali Tariq; Cristina Valle",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535418/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_quadriceps",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Quadriceps Muscle",
+      "author": "Bruno Bordoni; Matthew A. Varacallo",
+      "version": "Updated 2023-05-08",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513334/",
+      "accessedOn": "2026-12-18"
+    },
+    {
       "id": "statpearls_saphenous_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Saphenous Nerve, Artery, and Vein",
       "author": "Kevin Mathew; Matthew A. Varacallo",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK541045/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_sartorius",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle",
+      "author": "Benjamin B. Walters; Matthew A. Varacallo",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532889/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_scapula",
@@ -1417,6 +1567,22 @@
       "version": "Updated 2026-09-14",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK537028/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_tibialis_anterior",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Tibialis Anterior Muscles",
+      "author": "Pallavi Juneja; John B. Hubbard",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513304/",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_tibialis_posterior",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Tibialis Posterior Muscle",
+      "author": "Nicholas M. Corcoran; Matthew A. Varacallo",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539913/",
+      "accessedOn": "2026-12-18"
     },
     {
       "id": "statpearls_ulnar_artery",
