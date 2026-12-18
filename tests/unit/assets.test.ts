@@ -14,6 +14,12 @@ import {
   type DecodedMeshNode,
   type GeometryInventory,
 } from '@/lib/anatomy/index';
+import {
+  ALLOWED_SIDES,
+  loadAndValidateAssetConfigs,
+  loadValidSystemIds,
+  validateAndPlanConfigs,
+} from '../../scripts/assets/config.mjs';
 
 import sourcesJson from '@/data/sources.json';
 import conceptsJson from '@/data/concepts.json';
@@ -178,5 +184,279 @@ describe('3D model assets and mesh bindings verification', () => {
       'BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International',
     );
     expect(text).toContain('MIT License');
+  });
+});
+
+describe('multi-region asset pipeline config discovery and validation (scripts/assets/config.mjs)', () => {
+  const validSystemIds = loadValidSystemIds(resolve(process.cwd(), 'src/data/systems.json'));
+
+  const baseRelease = {
+    repo: 'Z-Anatomy/Unity-app_Z-Anatomy',
+    commit: '24cd3fb4873e546f5c569e80361fcd47de8a2936',
+    sourceId: 'z_anatomy_unity_24cd3fb',
+  };
+
+  function makeStructure(overrides: Record<string, unknown> = {}) {
+    return {
+      structureId: 'test_bone_left',
+      conceptId: 'test_bone',
+      side: 'left',
+      kind: 'bone',
+      systems: ['skeletal'],
+      source: { file: 'SkeletalSystem100.fbx', nodes: ['Test bone.l'] },
+      ...overrides,
+    };
+  }
+
+  it('discovers and validates scripts/assets/*.config.json and plans all 10 upper-limb bundles', () => {
+    const plan = loadAndValidateAssetConfigs(
+      resolve(process.cwd(), 'scripts/assets'),
+      resolve(process.cwd(), 'src/data/systems.json'),
+    );
+
+    expect(ALLOWED_SIDES).toEqual(['left', 'right', 'midline']);
+    expect(plan.configs.map((c) => c.regionGroup)).toEqual(['upper_limb']);
+    expect(plan.configs[0]?.filePrefix).toBe('upper-limb');
+    expect(plan.configs[0]?.proxies).toBe('upper_limb');
+    expect(plan.bundles).toHaveLength(10);
+    expect(plan.bundles.map((b) => b.assetId)).toEqual([
+      'upper_limb_left_arterial',
+      'upper_limb_left_muscular',
+      'upper_limb_left_nervous',
+      'upper_limb_left_skeletal',
+      'upper_limb_left_venous',
+      'upper_limb_right_arterial',
+      'upper_limb_right_muscular',
+      'upper_limb_right_nervous',
+      'upper_limb_right_skeletal',
+      'upper_limb_right_venous',
+    ]);
+  });
+
+  it('plans multi-region configs including midline structures and proxy opt-out deterministically', () => {
+    const plan = validateAndPlanConfigs(
+      [
+        {
+          fileName: 'upper-limb.config.json',
+          config: {
+            regionGroup: 'upper_limb',
+            filePrefix: 'upper-limb',
+            sides: ['left', 'right'],
+            proxies: 'upper_limb',
+            sourceRelease: baseRelease,
+            structures: [
+              makeStructure({ structureId: 'humerus_left', conceptId: 'humerus', side: 'left' }),
+              makeStructure({ structureId: 'humerus_right', conceptId: 'humerus', side: 'right' }),
+            ],
+          },
+        },
+        {
+          fileName: 'thorax.config.json',
+          config: {
+            regionGroup: 'thorax',
+            filePrefix: 'thorax',
+            sides: ['left', 'right', 'midline'],
+            sourceRelease: baseRelease,
+            structures: [
+              makeStructure({
+                structureId: 'sternum_midline',
+                conceptId: 'sternum',
+                side: 'midline',
+                systems: ['skeletal'],
+                source: { file: 'SkeletalSystem100.fbx', nodes: ['Sternum'] },
+              }),
+              makeStructure({
+                structureId: 'aorta_midline',
+                conceptId: 'aorta',
+                side: 'midline',
+                kind: 'artery',
+                systems: ['arterial'],
+                source: { file: 'CardioVascular41.fbx', nodes: ['Aorta'] },
+              }),
+            ],
+          },
+        },
+      ],
+      validSystemIds,
+    );
+
+    expect(plan.configs.map((c) => [c.regionGroup, c.proxies])).toEqual([
+      ['thorax', 'none'],
+      ['upper_limb', 'upper_limb'],
+    ]);
+    expect(plan.bundles.map((b) => [b.assetId, b.filePrefix])).toEqual([
+      ['thorax_midline_arterial', 'thorax-midline-arterial'],
+      ['thorax_midline_skeletal', 'thorax-midline-skeletal'],
+      ['upper_limb_left_skeletal', 'upper-limb-left-skeletal'],
+      ['upper_limb_right_skeletal', 'upper-limb-right-skeletal'],
+    ]);
+  });
+
+  it('rejects duplicate structureIds across configs', () => {
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'a.config.json',
+            config: {
+              regionGroup: 'region_a',
+              filePrefix: 'region-a',
+              sides: ['left'],
+              sourceRelease: baseRelease,
+              structures: [makeStructure({ structureId: 'shared_bone_left' })],
+            },
+          },
+          {
+            fileName: 'b.config.json',
+            config: {
+              regionGroup: 'region_b',
+              filePrefix: 'region-b',
+              sides: ['left'],
+              sourceRelease: baseRelease,
+              structures: [makeStructure({ structureId: 'shared_bone_left' })],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/Duplicate structureId "shared_bone_left"/);
+  });
+
+  it('rejects sides outside the allowed set or undeclared in config.sides', () => {
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'bad-side.config.json',
+            config: {
+              regionGroup: 'bad_side',
+              filePrefix: 'bad-side',
+              sides: ['left', 'unpaired'],
+              sourceRelease: baseRelease,
+              structures: [makeStructure()],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/invalid side "unpaired"/);
+
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'undeclared-side.config.json',
+            config: {
+              regionGroup: 'upper_limb',
+              filePrefix: 'upper-limb',
+              sides: ['left', 'right'],
+              sourceRelease: baseRelease,
+              structures: [makeStructure({ structureId: 'sternum_midline', side: 'midline' })],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/not in config\.sides/);
+  });
+
+  it('rejects systems missing from src/data/systems.json and structures excluded from bundles', () => {
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'bad-sys.config.json',
+            config: {
+              regionGroup: 'thorax',
+              filePrefix: 'thorax',
+              sides: ['midline'],
+              sourceRelease: baseRelease,
+              structures: [
+                makeStructure({
+                  structureId: 'mystery_midline',
+                  side: 'midline',
+                  systems: ['nonexistent_system'],
+                }),
+              ],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/unknown system "nonexistent_system"/);
+
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'excluded-sys.config.json',
+            config: {
+              regionGroup: 'thorax',
+              filePrefix: 'thorax',
+              sides: ['midline'],
+              systems: ['skeletal'],
+              sourceRelease: baseRelease,
+              structures: [
+                makeStructure({
+                  structureId: 'aorta_midline',
+                  side: 'midline',
+                  systems: ['arterial'],
+                }),
+              ],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/not listed in config\.systems/);
+  });
+
+  it('rejects invalid proxy modes and duplicate regionGroup/filePrefix', () => {
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'bad-proxy.config.json',
+            config: {
+              regionGroup: 'lower_limb',
+              filePrefix: 'lower-limb',
+              sides: ['left'],
+              proxies: 'lower_limb',
+              sourceRelease: baseRelease,
+              structures: [makeStructure()],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/invalid proxies "lower_limb"/);
+
+    expect(() =>
+      validateAndPlanConfigs(
+        [
+          {
+            fileName: 'a.config.json',
+            config: {
+              regionGroup: 'dup_region',
+              filePrefix: 'dup-a',
+              sides: ['left'],
+              sourceRelease: baseRelease,
+              structures: [makeStructure({ structureId: 'bone_a_left' })],
+            },
+          },
+          {
+            fileName: 'b.config.json',
+            config: {
+              regionGroup: 'dup_region',
+              filePrefix: 'dup-b',
+              sides: ['left'],
+              sourceRelease: baseRelease,
+              structures: [makeStructure({ structureId: 'bone_b_left' })],
+            },
+          },
+        ],
+        validSystemIds,
+      ),
+    ).toThrow(/Duplicate regionGroup "dup_region"/);
   });
 });
