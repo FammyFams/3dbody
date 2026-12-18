@@ -20,10 +20,14 @@ import {
   computeFocusPose,
   easeOutCubic,
   FOCUS_TWEEN_DURATION_MS,
-  isFramedByZone,
+  framingZoneIds,
+  mergeSpheres,
+  MIN_HEAD_FOCUS_RADIUS,
+  regionViewEye,
   ZONE_FOCUS_MARGIN,
   shouldFocusStructureOnSelect,
   type CameraPose,
+  type FocusSphere,
   zoneSphere,
 } from './focus';
 import { DEFAULT_CAMERA_POSITION, MODEL_FRAME, type CameraViewPreset } from './frame';
@@ -431,10 +435,11 @@ function AtlasScene({
         return false;
       }
 
+      const inHead = index.regions.getExpandedMembers('head').has(structureId);
       const m = getFocusMetrics();
       const pose = computeFocusPose(
         sphere.center,
-        sphere.radius,
+        inHead ? Math.max(sphere.radius, MIN_HEAD_FOCUS_RADIUS) : sphere.radius,
         m.eye,
         m.target,
         m.fov,
@@ -455,16 +460,17 @@ function AtlasScene({
   const focusRegionNow = useCallback(
     (regionId: Id): boolean => {
       const members = index.regions.getExpandedMembers(regionId);
-      let sphere = registry.computeUnionSphereForStructures(members);
-      const proxy = regionProxies.find((p) => p.regionId === regionId);
-      const frameZone = proxy !== undefined && isFramedByZone(regionId);
+      const zonesOf = (ids: readonly string[]) =>
+        regionProxies.filter((p) => ids.includes(p.regionId)).map(zoneSphere);
+      const framing = zonesOf(framingZoneIds(regionId));
 
-      // Joints and the neck always frame their click zone; other regions only when no member is loaded.
-      if (!sphere || frameZone) {
-        if (proxy) {
-          const zone = zoneSphere(proxy);
-          sphere = { center: zone.center, radius: zone.radius * (frameZone ? ZONE_FOCUS_MARGIN : 1) };
-        }
+      // Joints, the head and the neck frame click zones; other regions only when no member is loaded.
+      let sphere: FocusSphere | null;
+      if (framing.length > 0) {
+        const zone = framing.reduce(mergeSpheres);
+        sphere = { center: zone.center, radius: zone.radius * ZONE_FOCUS_MARGIN };
+      } else {
+        sphere = registry.computeUnionSphereForStructures(members) ?? zonesOf([regionId])[0] ?? null;
       }
 
       if (!sphere) {
@@ -475,7 +481,7 @@ function AtlasScene({
       const pose = computeFocusPose(
         sphere.center,
         sphere.radius,
-        m.eye,
+        regionViewEye(regionId, m.eye, m.target),
         m.target,
         m.fov,
         m.aspect,

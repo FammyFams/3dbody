@@ -10,8 +10,13 @@ export function isFramedByZone(regionId: string): boolean {
   return /^(?:neck|(?:shoulder|elbow|wrist|hip|knee|ankle)_(?:left|right))$/.test(regionId);
 }
 
+export interface FocusSphere {
+  readonly center: Vec3;
+  readonly radius: number;
+}
+
 /** Sphere that encloses a region's click zone. */
-export function zoneSphere(zone: RegionProxy): { center: Vec3; radius: number } {
+export function zoneSphere(zone: RegionProxy): FocusSphere {
   if (zone.kind === 'ellipsoid') {
     return { center: zone.center, radius: Math.max(...zone.radii) };
   }
@@ -21,6 +26,44 @@ export function zoneSphere(zone: RegionProxy): { center: Vec3; radius: number } 
     radius: Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) * 0.5 + zone.radius,
   };
 }
+
+/** Click zones that frame a region instead of its members; empty when its members frame it. */
+export function framingZoneIds(regionId: string): readonly string[] {
+  if (regionId === 'head_and_neck') return ['head', 'neck'];
+  return isFramedByZone(regionId) ? [regionId] : [];
+}
+
+/** Smallest sphere around both spheres. */
+export function mergeSpheres(a: FocusSphere, b: FocusSphere): FocusSphere {
+  const offset = sub(b.center, a.center);
+  const gap = length(offset);
+  if (gap + b.radius <= a.radius) return a;
+  if (gap + a.radius <= b.radius) return b;
+  const radius = (gap + a.radius + b.radius) / 2;
+  return { center: add(a.center, scale(offset, (radius - a.radius) / gap)), radius };
+}
+
+/** Sides that some regions have to be seen from: elsewhere, the trunk hides them. */
+const REGION_VIEW_DIRECTIONS: Readonly<Record<string, Vec3>> = {
+  back: MODEL_FRAME.posterior,
+  thorax: MODEL_FRAME.anterior,
+  abdomen: MODEL_FRAME.anterior,
+};
+
+/** Keeps the current viewing angle unless it shows the region from the wrong side. */
+export function regionViewEye(regionId: string, eye: Vec3, target: Vec3): Vec3 {
+  const wanted = REGION_VIEW_DIRECTIONS[regionId];
+  if (!wanted) return eye;
+  const axis = normalize(sub(eye, target), MODEL_FRAME.anterior);
+  const facing = axis[0] * wanted[0] + axis[1] * wanted[1] + axis[2] * wanted[2];
+  return facing > 0.3 ? eye : add(target, wanted);
+}
+
+/**
+ * Smallest sphere to frame around a structure in the head. Fitting the view to a tiny nerve there would
+ * put the camera inside the skull.
+ */
+export const MIN_HEAD_FOCUS_RADIUS = 0.05;
 
 /** Extra room around the click zone so the neighbouring structures stay in view. */
 export const ZONE_FOCUS_MARGIN = 1.35;

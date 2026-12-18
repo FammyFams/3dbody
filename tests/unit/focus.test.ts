@@ -4,7 +4,10 @@ import {
   computeFitDistance,
   computeFocusPose,
   FOCUS_PADDING_FACTOR,
+  framingZoneIds,
   isFramedByZone,
+  mergeSpheres,
+  regionViewEye,
   shouldFocusStructureOnSelect,
 } from '@/viewer/focus';
 import { MODEL_FRAME } from '@/viewer/frame';
@@ -108,5 +111,27 @@ describe('focus distance math and camera presets (src/viewer/focus.ts & frame.ts
     for (const id of ['thigh_right', 'foot_left', 'lower_limb_right', 'forearm_right', 'knee', 'knee_right_extra', 'neck_left', 'head', 'thorax']) {
       expect(isFramedByZone(id), id).toBe(false);
     }
+  });
+
+  it('frames the head and neck by both of their click zones', () => {
+    expect(framingZoneIds('head_and_neck')).toEqual(['head', 'neck']);
+    expect(framingZoneIds('knee_left')).toEqual(['knee_left']);
+    expect(framingZoneIds('thorax')).toEqual([]);
+
+    const merged = mergeSpheres({ center: [0, 0, 0], radius: 1 }, { center: [0, 3, 0], radius: 2 });
+    expect(merged.radius).toBeCloseTo(3);
+    expect(merged.center[1]).toBeCloseTo(2);
+    const big = { center: [0, 0, 0] as const, radius: 5 };
+    expect(mergeSpheres(big, { center: [1, 0, 0], radius: 1 })).toBe(big);
+  });
+
+  it('turns to the visible side of the back, thorax and abdomen but keeps a usable angle', () => {
+    const target = [0, 1, 0] as const;
+    const front = [0, 1, 2] as const;
+    const behind = [0.5, 1, -2] as const;
+    expect(regionViewEye('back', front, target)).toEqual([0, 1, -1]);
+    expect(regionViewEye('back', behind, target)).toBe(behind);
+    expect(regionViewEye('thorax', behind, target)).toEqual([0, 1, 1]);
+    expect(regionViewEye('knee_left', behind, target)).toBe(behind);
   });
 });
