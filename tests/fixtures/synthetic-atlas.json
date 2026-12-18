@@ -894,6 +894,7 @@
         "id": "test_bundle_right",
         "path": "models/test_bundle_right.glb",
         "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "bytes": 1024,
         "source": "Synthetic Asset Dataset",
         "author": "Synthetic Modeler",
         "url": "https://example.invalid/synthetic-assets",

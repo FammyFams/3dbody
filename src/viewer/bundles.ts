@@ -29,22 +29,8 @@ export const DEFAULT_UNSCOPED_REGION_IDS: readonly Id[] = [
  */
 export const DEFAULT_MOUNTED_BUNDLE_BYTE_CAP = 8 * 1024 * 1024;
 
-/**
- * Fallback per-bundle byte estimate used when a manifest entry does not yet
- * include an explicit `bytes` field.
- */
-export const FALLBACK_BUNDLE_BYTES = 512 * 1024;
-
 const ALL_EDGE_TYPES = EDGE_TYPES as unknown as Many<EdgeType>;
 const EMPTY_ID_SET: ReadonlySet<Id> = new Set<Id>();
-
-/**
- * Manifest entry optionally carrying its compressed byte length (`bytes`),
- * supported for future manifest metadata and synthetic tests.
- */
-export type SizedAssetManifestEntry = AssetManifestEntry & {
-  readonly bytes?: number;
-};
 
 export type BundleRequestState = Pick<
   AtlasState,
@@ -57,7 +43,7 @@ export interface RequestedBundlesOptions {
 }
 
 export interface MountedBundleCacheEntry {
-  readonly entry: SizedAssetManifestEntry;
+  readonly entry: AssetManifestEntry;
   /** Monotonic recency counter (higher = more recently requested). */
   readonly lastUsedAt: number;
 }
@@ -69,8 +55,8 @@ export interface MountedBundleCache {
 
 export interface ReconcileMountedBundlesResult {
   readonly cache: MountedBundleCache;
-  readonly mountedEntries: readonly SizedAssetManifestEntry[];
-  readonly evictedEntries: readonly SizedAssetManifestEntry[];
+  readonly mountedEntries: readonly AssetManifestEntry[];
+  readonly evictedEntries: readonly AssetManifestEntry[];
   readonly totalBytes: number;
 }
 
@@ -192,17 +178,6 @@ function classifyAssetEntry(
 }
 
 /**
- * Returns the byte cost of a manifest entry, falling back to `FALLBACK_BUNDLE_BYTES`
- * when the manifest entry does not specify a finite non-negative `bytes` value.
- */
-export function getAssetEntryBytes(entry: SizedAssetManifestEntry): number {
-  if (typeof entry.bytes === 'number' && Number.isFinite(entry.bytes) && entry.bytes >= 0) {
-    return entry.bytes;
-  }
-  return FALLBACK_BUNDLE_BYTES;
-}
-
-/**
  * Determines whether a manifest asset entry should be requested for the current atlas state.
  *
  * Rules:
@@ -239,11 +214,11 @@ export function getRequestedAssetEntries(
   state: BundleRequestState,
   index: AtlasIndex,
   options?: RequestedBundlesOptions,
-): readonly SizedAssetManifestEntry[] {
+): readonly AssetManifestEntry[] {
   const defaultRegionIds = options?.defaultRegionIds ?? DEFAULT_UNSCOPED_REGION_IDS;
   const scope = buildBundleRequestScope(state, index, defaultRegionIds);
 
-  const ranked: { readonly entry: SizedAssetManifestEntry; readonly priority: number }[] = [];
+  const ranked: { readonly entry: AssetManifestEntry; readonly priority: number }[] = [];
   for (const entry of index.manifest.assets) {
     const classification = classifyAssetEntry(entry, scope, index);
     if (classification.requested) {
@@ -275,7 +250,7 @@ export function createMountedBundleCache(): MountedBundleCache {
  */
 export function reconcileMountedBundles(
   cache: MountedBundleCache,
-  requestedEntries: readonly SizedAssetManifestEntry[],
+  requestedEntries: readonly AssetManifestEntry[],
   byteCap: number = DEFAULT_MOUNTED_BUNDLE_BYTE_CAP,
 ): ReconcileMountedBundlesResult {
   const safeCap =
@@ -290,14 +265,14 @@ export function reconcileMountedBundles(
     if (requestedIds.has(entry.id)) continue;
     requestedIds.add(entry.id);
     activeItems.push({ entry, lastUsedAt: nextTick });
-    totalBytes += getAssetEntryBytes(entry);
+    totalBytes += entry.bytes;
   }
 
   const inactiveItems: MountedBundleCacheEntry[] = [];
   for (const item of cache.entries) {
     if (requestedIds.has(item.entry.id)) continue;
     inactiveItems.push(item);
-    totalBytes += getAssetEntryBytes(item.entry);
+    totalBytes += item.entry.bytes;
   }
 
   // Most recently used first; oldest entries sit at the tail for eviction.
@@ -306,11 +281,11 @@ export function reconcileMountedBundles(
     return compareAscii(a.entry.id, b.entry.id);
   });
 
-  const evictedEntries: SizedAssetManifestEntry[] = [];
+  const evictedEntries: AssetManifestEntry[] = [];
   while (inactiveItems.length > 0 && totalBytes > safeCap) {
     const evicted = inactiveItems.pop();
     if (!evicted) break;
-    totalBytes -= getAssetEntryBytes(evicted.entry);
+    totalBytes -= evicted.entry.bytes;
     evictedEntries.push(evicted.entry);
   }
 

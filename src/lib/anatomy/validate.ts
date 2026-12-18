@@ -98,6 +98,7 @@ const ASSET_ENTRY_KEYS = new Set([
   'id',
   'path',
   'sha256',
+  'bytes',
   'source',
   'author',
   'url',
@@ -1740,6 +1741,14 @@ export function validateAtlas(data: unknown): ValidationIssue[] {
           recordId,
           field: 'sha256',
           reason: 'Asset sha256 must be a 64-character hex digest',
+        });
+      }
+      if (!Number.isInteger(rec['bytes']) || (rec['bytes'] as number) <= 0) {
+        issues.push({
+          file: 'assets-manifest.json',
+          recordId,
+          field: 'bytes',
+          reason: 'Asset bytes must be a positive integer',
         });
       }
       for (const reqField of ['source', 'author', 'url', 'version', 'attribution'] as const) {

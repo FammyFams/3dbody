@@ -83,6 +83,7 @@ describe('3D model assets and mesh bindings verification', () => {
       const bytes = readFileSync(absPath);
       const sha256 = crypto.createHash('sha256').update(bytes).digest('hex');
       expect(sha256).toBe(asset.sha256);
+      expect(bytes.byteLength, `${asset.id} size`).toBe(asset.bytes);
 
       const doc = await io.readBinary(new Uint8Array(bytes));
       const nodes: DecodedMeshNode[] = [];

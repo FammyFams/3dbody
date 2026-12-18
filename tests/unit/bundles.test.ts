@@ -8,15 +8,12 @@ import { createAtlasStore } from '@/state/atlas';
 import {
   createMountedBundleCache,
   DEFAULT_UNSCOPED_REGION_IDS,
-  FALLBACK_BUNDLE_BYTES,
-  getAssetEntryBytes,
   getRequestedAssetEntries,
   isAssetEntryRequested,
   OVERVIEW_ASSET_ID,
   reconcileLoadedAsset,
   reconcileMountedBundles,
   shouldRenderSkeletonContext,
-  type SizedAssetManifestEntry,
 } from '@/viewer/bundles';
 import syntheticAtlasJson from '../fixtures/synthetic-atlas.json';
 
@@ -41,12 +38,13 @@ const SRC = [{ sourceId: 'test_source_primary', locator: 'Synthetic 1' }] as con
 function makeAsset(
   id: string,
   structureIds: readonly string[] = [],
-  bytes?: number,
-): SizedAssetManifestEntry {
-  const entry: SizedAssetManifestEntry = {
+  bytes = 1024,
+): AssetManifestEntry {
+  const entry: AssetManifestEntry = {
     id,
     path: `models/${id}.deadbeef.glb`,
     sha256: '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef',
+    bytes,
     source: 'Synthetic Dataset',
     author: 'Synthetic Author',
     url: 'https://example.invalid/dataset',
@@ -60,7 +58,6 @@ function makeAsset(
     modifications: ['Synthetic bundle for testing'],
     structureIds,
     verification: VERIFIED,
-    ...(bytes !== undefined ? { bytes } : {}),
   };
   return entry;
 }
@@ -665,10 +662,6 @@ describe('region-scoped bundle loading and LRU byte cap (three-region synthetic 
     res = reconcileMountedBundles(cache, getRequestedAssetEntries(store.getState(), index), tinyCap);
     expect(res.mountedEntries.map((e) => e.id)).toEqual(['bundle_a_nervous', 'overview']);
     expect(res.evictedEntries.map((e) => e.id)).toEqual(['bundle_b_nervous']);
-
-    // 6. Manifest entries without explicit bytes use FALLBACK_BUNDLE_BYTES
-    expect(getAssetEntryBytes(makeAsset('unsized_bundle', []))).toBe(FALLBACK_BUNDLE_BYTES);
-    expect(getAssetEntryBytes(makeAsset('sized_bundle', [], 123_456))).toBe(123_456);
   });
 
   it('matches the expected requested asset IDs on the real published manifest', () => {

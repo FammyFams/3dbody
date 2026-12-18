@@ -194,6 +194,8 @@ export interface AssetManifestEntry {
   readonly id: Id;
   readonly path: string;
   readonly sha256: string;
+  /** Size of the GLB file, used to cap how many bundles stay in memory. */
+  readonly bytes: number;
   readonly source: string;
   readonly author: string;
   readonly url: string;
