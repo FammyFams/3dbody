@@ -257,6 +257,22 @@
       "radius": 0.0641
     },
     {
+      "regionId": "neck",
+      "side": "midline",
+      "kind": "capsule",
+      "a": [
+        0,
+        1.5055,
+        0.0036
+      ],
+      "b": [
+        0,
+        1.4577,
+        -0.0108
+      ],
+      "radius": 0.0522
+    },
+    {
       "regionId": "shoulder_left",
       "side": "left",
       "kind": "capsule",

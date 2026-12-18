@@ -4304,6 +4304,98 @@
         "fractionInside": 0.4653
       }
     ],
+    "neck": [
+      {
+        "structureId": "atlas_c1_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "axis_c2_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "cricoid_cartilage_midline",
+        "kind": "other",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "hyoid_bone_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "mandible_midline",
+        "kind": "bone",
+        "fractionInside": 0.7029
+      },
+      {
+        "structureId": "occipital_bone_midline",
+        "kind": "bone",
+        "fractionInside": 0.1947
+      },
+      {
+        "structureId": "occipital_sinus_midline",
+        "kind": "vein",
+        "fractionInside": 0.4887
+      },
+      {
+        "structureId": "thyroid_cartilage_midline",
+        "kind": "other",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "transverse_arytenoid_midline",
+        "kind": "muscle",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c3_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c4_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c5_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c6_midline",
+        "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "vertebra_c7_midline",
+        "kind": "bone",
+        "fractionInside": 0.9824
+      },
+      {
+        "structureId": "vertebra_t1_midline",
+        "kind": "bone",
+        "fractionInside": 0.9515
+      },
+      {
+        "structureId": "vertebra_t2_midline",
+        "kind": "bone",
+        "fractionInside": 0.8925
+      },
+      {
+        "structureId": "vertebra_t3_midline",
+        "kind": "bone",
+        "fractionInside": 0.2695
+      },
+      {
+        "structureId": "vomer_midline",
+        "kind": "bone",
+        "fractionInside": 0.2086
+      }
+    ],
     "shoulder_left": [
       {
         "structureId": "axillary_artery_left",
@@ -4379,6 +4471,11 @@
         "structureId": "medial_brachial_cutaneous_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.6354
+      },
+      {
+        "structureId": "omohyoid_left",
+        "kind": "muscle",
+        "fractionInside": 0.214
       },
       {
         "structureId": "pectoralis_major_left",
@@ -4501,6 +4598,11 @@
         "structureId": "medial_brachial_cutaneous_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.6354
+      },
+      {
+        "structureId": "omohyoid_right",
+        "kind": "muscle",
+        "fractionInside": 0.214
       },
       {
         "structureId": "pectoralis_major_right",

@@ -4,7 +4,7 @@ import {
   computeFitDistance,
   computeFocusPose,
   FOCUS_PADDING_FACTOR,
-  isJointRegion,
+  isFramedByZone,
   shouldFocusStructureOnSelect,
 } from '@/viewer/focus';
 import { MODEL_FRAME } from '@/viewer/frame';
@@ -101,12 +101,12 @@ describe('focus distance math and camera presets (src/viewer/focus.ts & frame.ts
     expect(shouldFocusStructureOnSelect(undefined)).toBe(false);
   });
 
-  it('frames only paired joint regions by their click zone', () => {
-    for (const id of ['knee_right', 'knee_left', 'hip_left', 'ankle_right', 'shoulder_left', 'elbow_right', 'wrist_left']) {
-      expect(isJointRegion(id), id).toBe(true);
+  it('frames only joints and the neck by their click zone', () => {
+    for (const id of ['knee_right', 'knee_left', 'hip_left', 'ankle_right', 'shoulder_left', 'elbow_right', 'wrist_left', 'neck']) {
+      expect(isFramedByZone(id), id).toBe(true);
     }
-    for (const id of ['thigh_right', 'foot_left', 'lower_limb_right', 'forearm_right', 'knee', 'knee_right_extra']) {
-      expect(isJointRegion(id), id).toBe(false);
+    for (const id of ['thigh_right', 'foot_left', 'lower_limb_right', 'forearm_right', 'knee', 'knee_right_extra', 'neck_left', 'head', 'thorax']) {
+      expect(isFramedByZone(id), id).toBe(false);
     }
   });
 });

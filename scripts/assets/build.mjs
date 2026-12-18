@@ -745,9 +745,37 @@ function computeLowerLimbRegionProxies(config, bakedByStructureId) {
   return proxies;
 }
 
+/** The neck is close to a cylinder around the cervical spine; the head is not, so it gets no zone. */
+function computeHeadNeckRegionProxies(config, bakedByStructureId) {
+  const pts = (...ids) =>
+    ids.flatMap((id) => {
+      const parts = bakedByStructureId.get(id);
+      if (!parts) throw new Error(`Neck click zone needs "${id}"`);
+      return parts.map((p) => p.positions);
+    });
+  // Halfway between the spine and the larynx, so the zone covers the front of the neck as well.
+  const middle = (a, b) => a.map((v, i) => (v + b[i]) / 2);
+  const top = middle(principalAxis(pts('vertebra_c3_midline')).centroid, principalAxis(pts('hyoid_bone_midline')).centroid);
+  const bottom = middle(principalAxis(pts('vertebra_c7_midline')).centroid, principalAxis(pts('cricoid_cartilage_midline')).centroid);
+  top[0] = 0;
+  bottom[0] = 0;
+  const around = pts('sternocleidomastoid_left', 'sternocleidomastoid_right', 'vertebra_c5_midline', 'thyroid_cartilage_midline');
+  return [
+    {
+      regionId: 'neck',
+      side: 'midline',
+      kind: 'capsule',
+      a: top.map(round4),
+      b: bottom.map(round4),
+      radius: round4(enclosingRadius(around, top, bottom, 0.95, 0.005)),
+    },
+  ];
+}
+
 const PROXY_GENERATORS = {
   upper_limb: computeUpperLimbRegionProxies,
   lower_limb: computeLowerLimbRegionProxies,
+  head_neck: computeHeadNeckRegionProxies,
 };
 
 function computeAllRegionProxies(configs, bakedByStructureId) {

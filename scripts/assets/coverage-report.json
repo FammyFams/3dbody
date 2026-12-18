@@ -10,8 +10,8 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 452,
-    "foundStructureCount": 834,
+    "foundConceptCount": 701,
+    "foundStructureCount": 1302,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
@@ -28,6 +28,28 @@
           "structureId": "abdominal_aorta_unpaired",
           "nodes": [
             "Abdominal aorta"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "abducens_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "abducens_nerve_left",
+          "nodes": [
+            "Abducens nerve (VI).l"
+          ]
+        },
+        "right": {
+          "structureId": "abducens_nerve_right",
+          "nodes": [
+            "Abducens nerve (VI).r"
           ]
         }
       }
@@ -99,6 +121,28 @@
       }
     },
     {
+      "conceptId": "accessory_branch_of_middle_meningeal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "accessory_branch_of_middle_meningeal_artery_left",
+          "nodes": [
+            "Accessory branch of middle meningeal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "accessory_branch_of_middle_meningeal_artery_right",
+          "nodes": [
+            "Accessory branch of middle meningeal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "accessory_hemi_azygos_vein",
       "kind": "vein",
       "systems": [
@@ -110,6 +154,28 @@
           "structureId": "accessory_hemi_azygos_vein_unpaired",
           "nodes": [
             "Accessory hemi-azygos vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "accessory_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "accessory_nerve_left",
+          "nodes": [
+            "Accessory nerve (XI).l"
+          ]
+        },
+        "right": {
+          "structureId": "accessory_nerve_right",
+          "nodes": [
+            "Accessory nerve (XI).r"
           ]
         }
       }
@@ -249,6 +315,50 @@
       }
     },
     {
+      "conceptId": "angular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "angular_artery_left",
+          "nodes": [
+            "Angular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "angular_artery_right",
+          "nodes": [
+            "Angular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "angular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "angular_vein_left",
+          "nodes": [
+            "Angular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "angular_vein_right",
+          "nodes": [
+            "Angular vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_branch_of_obturator_nerve",
       "kind": "nerve",
       "systems": [
@@ -293,6 +403,66 @@
       }
     },
     {
+      "conceptId": "anterior_cells_of_ethmoid_bone",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_cells_of_ethmoid_bone_left",
+          "nodes": [
+            "Anterior cells of ethmoid bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_cells_of_ethmoid_bone_right",
+          "nodes": [
+            "Anterior cells of ethmoid bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_cerebral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_cerebral_artery_left",
+          "nodes": [
+            "Anterior cerebral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_cerebral_artery_right",
+          "nodes": [
+            "Anterior cerebral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_communicating_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "anterior_communicating_artery_midline",
+          "nodes": [
+            "Anterior communicating artery"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_cutaneous_branches_of_femoral_nerve",
       "kind": "nerve",
       "systems": [
@@ -310,6 +480,28 @@
           "structureId": "anterior_cutaneous_branches_of_femoral_nerve_right",
           "nodes": [
             "Anterior cutaneous branches of femoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_deep_temporal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_deep_temporal_artery_left",
+          "nodes": [
+            "Anterior deep temporal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_deep_temporal_artery_right",
+          "nodes": [
+            "Anterior deep temporal artery.r"
           ]
         }
       }
@@ -337,6 +529,94 @@
       }
     },
     {
+      "conceptId": "anterior_division_of_mandibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_division_of_mandibular_nerve_left",
+          "nodes": [
+            "Anterior division of mandibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_division_of_mandibular_nerve_right",
+          "nodes": [
+            "Anterior division of mandibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_division_of_retromandibular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_division_of_retromandibular_vein_left",
+          "nodes": [
+            "Anterior division of retromandibular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_division_of_retromandibular_vein_right",
+          "nodes": [
+            "Anterior division of retromandibular vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_ethmoidal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_ethmoidal_artery_left",
+          "nodes": [
+            "Anterior ethmoidal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_ethmoidal_artery_right",
+          "nodes": [
+            "Anterior ethmoidal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_inferior_cerebellar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_inferior_cerebellar_artery_left",
+          "nodes": [
+            "Anterior inferior cerebellar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_inferior_cerebellar_artery_right",
+          "nodes": [
+            "Anterior inferior cerebellar artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_inferior_pancreaticoduodenal_artery",
       "kind": "artery",
       "systems": [
@@ -348,6 +628,22 @@
           "structureId": "anterior_inferior_pancreaticoduodenal_artery_unpaired",
           "nodes": [
             "Anterior inferior pancreaticoduodenal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_intercavernous_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "anterior_intercavernous_sinus_midline",
+          "nodes": [
+            "Anterior intercavernous sinus"
           ]
         }
       }
@@ -370,6 +666,28 @@
           "structureId": "anterior_interosseous_nerve_left",
           "nodes": [
             "Anterior interosseous nerve of forearm.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_jugular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_jugular_vein_left",
+          "nodes": [
+            "Anterior jugular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_jugular_vein_right",
+          "nodes": [
+            "Anterior jugular vein.r"
           ]
         }
       }
@@ -414,6 +732,50 @@
           "structureId": "anterior_root_of_spinal_nerve_right",
           "nodes": [
             "Anterior root of spinal nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_septal_branches_of_anterior_ethmoidal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_septal_branches_of_anterior_ethmoidal_artery_left",
+          "nodes": [
+            "Anterior septal branches of anterior ethmoidal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_septal_branches_of_anterior_ethmoidal_artery_right",
+          "nodes": [
+            "Anterior septal branches of anterior ethmoidal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_spinal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_spinal_artery_left",
+          "nodes": [
+            "Anterior spinal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_spinal_artery_right",
+          "nodes": [
+            "Anterior spinal artery.r"
           ]
         }
       }
@@ -517,6 +879,116 @@
       }
     },
     {
+      "conceptId": "artery_of_central_sulcus",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "artery_of_central_sulcus_left",
+          "nodes": [
+            "Artery of central sulcus.l"
+          ]
+        },
+        "right": {
+          "structureId": "artery_of_central_sulcus_right",
+          "nodes": [
+            "Artery of central sulcus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "artery_of_precentral_sulcus",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "artery_of_precentral_sulcus_left",
+          "nodes": [
+            "Artery of precentral sulcus.l"
+          ]
+        },
+        "right": {
+          "structureId": "artery_of_precentral_sulcus_right",
+          "nodes": [
+            "Artery of precentral sulcus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "artery_of_pterygoid_canal",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "artery_of_pterygoid_canal_left",
+          "nodes": [
+            "Artery of pterygoid canal.l"
+          ]
+        },
+        "right": {
+          "structureId": "artery_of_pterygoid_canal_right",
+          "nodes": [
+            "Artery of pterygoid canal.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ary_epiglottic_part_of_oblique_arytenoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ary_epiglottic_part_of_oblique_arytenoid_left",
+          "nodes": [
+            "Ary-epiglottic part of oblique arytenoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "ary_epiglottic_part_of_oblique_arytenoid_right",
+          "nodes": [
+            "Ary-epiglottic part of oblique arytenoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "arytenoid_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "arytenoid_cartilage_left",
+          "nodes": [
+            "Arytenoid cartilage.l"
+          ]
+        },
+        "right": {
+          "structureId": "arytenoid_cartilage_right",
+          "nodes": [
+            "Arytenoid cartilage.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "ascending_aorta",
       "kind": "artery",
       "systems": [
@@ -528,6 +1000,44 @@
           "structureId": "ascending_aorta_unpaired",
           "nodes": [
             "Ascending aorta"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ascending_pharyngeal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ascending_pharyngeal_artery_left",
+          "nodes": [
+            "Ascending pharyngeal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "ascending_pharyngeal_artery_right",
+          "nodes": [
+            "Ascending pharyngeal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "atlas_c1",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "atlas_c1_midline",
+          "nodes": [
+            "Atlas (C1)"
           ]
         }
       }
@@ -599,6 +1109,22 @@
       }
     },
     {
+      "conceptId": "axis_c2",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "axis_c2_midline",
+          "nodes": [
+            "Axis (C2)"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "azygos_vein",
       "kind": "vein",
       "systems": [
@@ -610,6 +1136,38 @@
           "structureId": "azygos_vein_unpaired",
           "nodes": [
             "Azygos vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "basilar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "basilar_artery_midline",
+          "nodes": [
+            "Basilar artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "basilar_venous_plexus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "basilar_venous_plexus_midline",
+          "nodes": [
+            "Basilar venous plexus"
           ]
         }
       }
@@ -827,6 +1385,72 @@
       }
     },
     {
+      "conceptId": "buccal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "buccal_artery_left",
+          "nodes": [
+            "Buccal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "buccal_artery_right",
+          "nodes": [
+            "Buccal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "buccal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "buccal_nerve_left",
+          "nodes": [
+            "Buccal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "buccal_nerve_right",
+          "nodes": [
+            "Buccal nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "bucinator",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "bucinator_left",
+          "nodes": [
+            "Bucinator.l"
+          ]
+        },
+        "right": {
+          "structureId": "bucinator_right",
+          "nodes": [
+            "Bucinator.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "calcaneal_branches_of_fibular_artery",
       "kind": "artery",
       "systems": [
@@ -915,6 +1539,28 @@
       }
     },
     {
+      "conceptId": "callosomarginal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "callosomarginal_artery_left",
+          "nodes": [
+            "Callosomarginal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "callosomarginal_artery_right",
+          "nodes": [
+            "Callosomarginal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "capitate_bone",
       "kind": "bone",
       "systems": [
@@ -953,6 +1599,50 @@
       }
     },
     {
+      "conceptId": "cavernous_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "cavernous_sinus_left",
+          "nodes": [
+            "Cavernous sinus.l"
+          ]
+        },
+        "right": {
+          "structureId": "cavernous_sinus_right",
+          "nodes": [
+            "Cavernous sinus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "central_retinal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "central_retinal_artery_left",
+          "nodes": [
+            "Central retinal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "central_retinal_artery_right",
+          "nodes": [
+            "Central retinal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "cephalic_vein",
       "kind": "vein",
       "systems": [
@@ -970,6 +1660,28 @@
           "structureId": "cephalic_vein_left",
           "nodes": [
             "Cephalic vein.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "chorda_tympani",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "chorda_tympani_left",
+          "nodes": [
+            "Chorda tympani.l"
+          ]
+        },
+        "right": {
+          "structureId": "chorda_tympani_right",
+          "nodes": [
+            "Chorda tympani.r"
           ]
         }
       }
@@ -1046,6 +1758,50 @@
           "structureId": "coeliac_trunk_unpaired",
           "nodes": [
             "Coeliac trunk"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_carotid_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_carotid_artery_left",
+          "nodes": [
+            "Left common carotid artery"
+          ]
+        },
+        "right": {
+          "structureId": "common_carotid_artery_right",
+          "nodes": [
+            "Right common carotid artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_facial_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_facial_vein_left",
+          "nodes": [
+            "Common facial vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_facial_vein_right",
+          "nodes": [
+            "Common facial vein.r"
           ]
         }
       }
@@ -1221,6 +1977,28 @@
       }
     },
     {
+      "conceptId": "common_tendinous_ring",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_tendinous_ring_left",
+          "nodes": [
+            "Common tendinous ring.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_tendinous_ring_right",
+          "nodes": [
+            "Common tendinous ring.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "coracobrachialis",
       "kind": "muscle",
       "systems": [
@@ -1238,6 +2016,50 @@
           "structureId": "coracobrachialis_left",
           "nodes": [
             "Coracobrachialis muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "corniculate_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "corniculate_cartilage_left",
+          "nodes": [
+            "Corniculate cartilage.l"
+          ]
+        },
+        "right": {
+          "structureId": "corniculate_cartilage_right",
+          "nodes": [
+            "Corniculate cartilage.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "corrugator_supercilii",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "corrugator_supercilii_left",
+          "nodes": [
+            "Corrugator supercilii.l"
+          ]
+        },
+        "right": {
+          "structureId": "corrugator_supercilii_right",
+          "nodes": [
+            "Corrugator supercilii.r"
           ]
         }
       }
@@ -1463,6 +2285,68 @@
       }
     },
     {
+      "conceptId": "costocervical_trunk",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "costocervical_trunk_left",
+          "nodes": [
+            "Costocervical trunk.l"
+          ]
+        },
+        "right": {
+          "structureId": "costocervical_trunk_right",
+          "nodes": [
+            "Costocervical trunk.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "cricoid_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "cricoid_cartilage_midline",
+          "nodes": [
+            "Cricoid cartilage"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "cricothyroid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "cricothyroid_left",
+          "nodes": [
+            "Straight part of cricothyroid muscle.l",
+            "Oblique part of cricothyroid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "cricothyroid_right",
+          "nodes": [
+            "Straight part of cricothyroid muscle.r",
+            "Oblique part of cricothyroid muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "cuboid_bone",
       "kind": "bone",
       "systems": [
@@ -1546,6 +2430,50 @@
           "structureId": "deep_branch_of_radial_nerve_left",
           "nodes": [
             "Deep branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_branch_of_transverse_cervical_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_branch_of_transverse_cervical_artery_left",
+          "nodes": [
+            "(Deep branch of transverse cervical artery).l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_branch_of_transverse_cervical_artery_right",
+          "nodes": [
+            "(Deep branch of transverse cervical artery).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_cervical_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_cervical_artery_left",
+          "nodes": [
+            "Deep cervical artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_cervical_artery_right",
+          "nodes": [
+            "Deep cervical artery.r"
           ]
         }
       }
@@ -1725,6 +2653,72 @@
       }
     },
     {
+      "conceptId": "depressor_anguli_oris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "depressor_anguli_oris_left",
+          "nodes": [
+            "Depressor anguli oris.l"
+          ]
+        },
+        "right": {
+          "structureId": "depressor_anguli_oris_right",
+          "nodes": [
+            "Depressor anguli oris.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "depressor_labii_inferioris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "depressor_labii_inferioris_left",
+          "nodes": [
+            "Depressor labii inferioris.l"
+          ]
+        },
+        "right": {
+          "structureId": "depressor_labii_inferioris_right",
+          "nodes": [
+            "Depressor labii inferioris.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "depressor_septi_nasi",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "depressor_septi_nasi_left",
+          "nodes": [
+            "Depressor septi nasi.l"
+          ]
+        },
+        "right": {
+          "structureId": "depressor_septi_nasi_right",
+          "nodes": [
+            "Depressor septi nasi.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "descending_branch_of_lateral_circumflex_femoral_artery",
       "kind": "artery",
       "systems": [
@@ -1747,6 +2741,28 @@
       }
     },
     {
+      "conceptId": "descending_palatine_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "descending_palatine_artery_left",
+          "nodes": [
+            "Descending palatine artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "descending_palatine_artery_right",
+          "nodes": [
+            "Descending palatine artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "diaphragm",
       "kind": "muscle",
       "systems": [
@@ -1758,6 +2774,30 @@
           "structureId": "diaphragm_midline",
           "nodes": [
             "Diaphragm"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "digastric",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "digastric_left",
+          "nodes": [
+            "Anterior belly of digastric muscle.l",
+            "Posterior belly of digastric muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "digastric_right",
+          "nodes": [
+            "Anterior belly of digastric muscle.r",
+            "Posterior belly of digastric muscle.r"
           ]
         }
       }
@@ -2022,6 +3062,44 @@
           "structureId": "eleventh_rib_right",
           "nodes": [
             "Eleventh rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "epicranial_aponeurosis",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "epicranial_aponeurosis_left",
+          "nodes": [
+            "Epicranial aponeurosis.l"
+          ]
+        },
+        "right": {
+          "structureId": "epicranial_aponeurosis_right",
+          "nodes": [
+            "Epicranial aponeurosis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ethmoid_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "ethmoid_bone_midline",
+          "nodes": [
+            "Ethmoid bone"
           ]
         }
       }
@@ -2337,6 +3415,28 @@
       }
     },
     {
+      "conceptId": "external_carotid_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_carotid_artery_left",
+          "nodes": [
+            "External carotid artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_carotid_artery_right",
+          "nodes": [
+            "External carotid artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "external_iliac_artery",
       "kind": "artery",
       "systems": [
@@ -2403,6 +3503,28 @@
       }
     },
     {
+      "conceptId": "external_jugular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_jugular_vein_left",
+          "nodes": [
+            "External jugular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_jugular_vein_right",
+          "nodes": [
+            "External jugular vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "external_pudendal_veins",
       "kind": "vein",
       "systems": [
@@ -2420,6 +3542,72 @@
           "structureId": "external_pudendal_veins_right",
           "nodes": [
             "External pudendal veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "facial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "facial_artery_left",
+          "nodes": [
+            "Facial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "facial_artery_right",
+          "nodes": [
+            "Facial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "facial_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "facial_nerve_left",
+          "nodes": [
+            "Facial nerve (VII).l"
+          ]
+        },
+        "right": {
+          "structureId": "facial_nerve_right",
+          "nodes": [
+            "Facial nerve (VII).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "facial_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "facial_vein_left",
+          "nodes": [
+            "Facial vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "facial_vein_right",
+          "nodes": [
+            "Facial vein.r"
           ]
         }
       }
@@ -3113,6 +4301,88 @@
       }
     },
     {
+      "conceptId": "frontal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "frontal_bone_midline",
+          "nodes": [
+            "Frontal bone"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "frontal_branch_of_superficial_temporal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "frontal_branch_of_superficial_temporal_artery_left",
+          "nodes": [
+            "Frontal branch of superficial temporal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "frontal_branch_of_superficial_temporal_artery_right",
+          "nodes": [
+            "Frontal branch of superficial temporal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "frontal_branches_of_callosomarginal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "frontal_branches_of_callosomarginal_artery_left",
+          "nodes": [
+            "Frontal branches of callosomarginal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "frontal_branches_of_callosomarginal_artery_right",
+          "nodes": [
+            "Frontal branches of callosomarginal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "frontalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "frontalis_left",
+          "nodes": [
+            "Frontalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "frontalis_right",
+          "nodes": [
+            "Frontalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "gastrocnemius",
       "kind": "muscle",
       "systems": [
@@ -3175,6 +4445,50 @@
       }
     },
     {
+      "conceptId": "genioglossus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "genioglossus_left",
+          "nodes": [
+            "Genioglossus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "genioglossus_right",
+          "nodes": [
+            "Genioglossus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "geniohyoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "geniohyoid_left",
+          "nodes": [
+            "Geniohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "geniohyoid_right",
+          "nodes": [
+            "Geniohyoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "genital_branch_of_genitofemoral_nerve",
       "kind": "nerve",
       "systems": [
@@ -3214,6 +4528,28 @@
           "structureId": "genitofemoral_nerve_right",
           "nodes": [
             "Genitofemoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "glossopharyngeal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "glossopharyngeal_nerve_left",
+          "nodes": [
+            "Glossopharyngeal nerve (IX).l"
+          ]
+        },
+        "right": {
+          "structureId": "glossopharyngeal_nerve_right",
+          "nodes": [
+            "Glossopharyngeal nerve (IX).r"
           ]
         }
       }
@@ -3329,6 +4665,28 @@
       }
     },
     {
+      "conceptId": "greater_palatine_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "greater_palatine_artery_left",
+          "nodes": [
+            "Greater palatine artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "greater_palatine_artery_right",
+          "nodes": [
+            "Greater palatine artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "hamate_bone",
       "kind": "bone",
       "systems": [
@@ -3438,6 +4796,66 @@
           "structureId": "humerus_left",
           "nodes": [
             "Humerus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hyoglossus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "hyoglossus_left",
+          "nodes": [
+            "Hyoglossus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "hyoglossus_right",
+          "nodes": [
+            "Hyoglossus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hyoid_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "hyoid_bone_midline",
+          "nodes": [
+            "Hyoid bone"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hypoglossal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "hypoglossal_nerve_left",
+          "nodes": [
+            "Hypoglossal nerve (XII).l"
+          ]
+        },
+        "right": {
+          "structureId": "hypoglossal_nerve_right",
+          "nodes": [
+            "Hypoglossal nerve (XII).r"
           ]
         }
       }
@@ -3663,6 +5081,50 @@
       }
     },
     {
+      "conceptId": "inferior_alveolar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_alveolar_artery_left",
+          "nodes": [
+            "Inferior alveolar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_alveolar_artery_right",
+          "nodes": [
+            "Inferior alveolar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_alveolar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_alveolar_nerve_left",
+          "nodes": [
+            "Inferior alveolar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_alveolar_nerve_right",
+          "nodes": [
+            "Inferior alveolar nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_epigastric_artery",
       "kind": "artery",
       "systems": [
@@ -3773,6 +5235,50 @@
       }
     },
     {
+      "conceptId": "inferior_labial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_labial_artery_left",
+          "nodes": [
+            "Inferior labial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_labial_artery_right",
+          "nodes": [
+            "Inferior labial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_labial_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_labial_veins_left",
+          "nodes": [
+            "Inferior labial veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_labial_veins_right",
+          "nodes": [
+            "Inferior labial veins.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_lateral_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -3849,6 +5355,72 @@
       }
     },
     {
+      "conceptId": "inferior_nasal_concha_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_nasal_concha_bone_left",
+          "nodes": [
+            "Inferior nasal concha bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_nasal_concha_bone_right",
+          "nodes": [
+            "Inferior nasal concha bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_oblique",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_oblique_left",
+          "nodes": [
+            "Inferior oblique muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_oblique_right",
+          "nodes": [
+            "Inferior oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_ophthalmic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_ophthalmic_vein_left",
+          "nodes": [
+            "Inferior ophthalmic vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_ophthalmic_vein_right",
+          "nodes": [
+            "Inferior ophthalmic vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_pancreaticoduodenal_artery",
       "kind": "artery",
       "systems": [
@@ -3860,6 +5432,50 @@
           "structureId": "inferior_pancreaticoduodenal_artery_unpaired",
           "nodes": [
             "Inferior pancreaticoduodenal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_petrosal_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_petrosal_sinus_left",
+          "nodes": [
+            "Inferior petrosal sinus.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_petrosal_sinus_right",
+          "nodes": [
+            "Inferior petrosal sinus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_pharyngeal_constrictor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_pharyngeal_constrictor_left",
+          "nodes": [
+            "Inferior pharyngeal constrictor.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_pharyngeal_constrictor_right",
+          "nodes": [
+            "Inferior pharyngeal constrictor.r"
           ]
         }
       }
@@ -3903,6 +5519,44 @@
       }
     },
     {
+      "conceptId": "inferior_rectus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_rectus_left",
+          "nodes": [
+            "Inferior rectus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_rectus_right",
+          "nodes": [
+            "Inferior rectus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_sagittal_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "inferior_sagittal_sinus_midline",
+          "nodes": [
+            "Inferior sagittal sinus"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_suprarenal_artery",
       "kind": "artery",
       "systems": [
@@ -3925,6 +5579,28 @@
       }
     },
     {
+      "conceptId": "inferior_thyroid_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_thyroid_artery_left",
+          "nodes": [
+            "Inferior thyroid artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_thyroid_artery_right",
+          "nodes": [
+            "Inferior thyroid artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_vena_cava",
       "kind": "vein",
       "systems": [
@@ -3937,6 +5613,28 @@
           "nodes": [
             "Inferior vena cava (abdominal part)",
             "Inferior vena cava (thoracic part)"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "infra_orbital_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "infra_orbital_artery_left",
+          "nodes": [
+            "Infra-orbital artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "infra_orbital_artery_right",
+          "nodes": [
+            "Infra-orbital artery.r"
           ]
         }
       }
@@ -4003,6 +5701,28 @@
           "structureId": "innermost_intercostal_right",
           "nodes": [
             "Innermost intercostal muscles.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "insular_branches_of_middle_cerebral_artery_m2",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "insular_branches_of_middle_cerebral_artery_m2_left",
+          "nodes": [
+            "Insular branches of middle cerebral artery (M2-segment).l"
+          ]
+        },
+        "right": {
+          "structureId": "insular_branches_of_middle_cerebral_artery_m2_right",
+          "nodes": [
+            "Insular branches of middle cerebral artery (M2).r"
           ]
         }
       }
@@ -4096,6 +5816,28 @@
       }
     },
     {
+      "conceptId": "intermediate_tendon_of_digastric_muscle",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "intermediate_tendon_of_digastric_muscle_left",
+          "nodes": [
+            "Intermediate tendon of digastric muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "intermediate_tendon_of_digastric_muscle_right",
+          "nodes": [
+            "Intermediate tendon of digastric muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "internal_abdominal_oblique",
       "kind": "muscle",
       "systems": [
@@ -4113,6 +5855,28 @@
           "structureId": "internal_abdominal_oblique_right",
           "nodes": [
             "Internal abdominal oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_carotid_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_carotid_artery_left",
+          "nodes": [
+            "Internal carotid artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_carotid_artery_right",
+          "nodes": [
+            "Internal carotid artery.r"
           ]
         }
       }
@@ -4179,6 +5943,28 @@
           "structureId": "internal_intercostal_right",
           "nodes": [
             "Internal intercostal muscles.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_jugular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "internal_jugular_vein_left",
+          "nodes": [
+            "Internal jugular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "internal_jugular_vein_right",
+          "nodes": [
+            "Internal jugular vein.r"
           ]
         }
       }
@@ -4298,6 +6084,50 @@
       }
     },
     {
+      "conceptId": "lacrimal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lacrimal_artery_left",
+          "nodes": [
+            "Lacrimal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lacrimal_artery_right",
+          "nodes": [
+            "Lacrimal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lacrimal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lacrimal_bone_left",
+          "nodes": [
+            "Lacrimal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "lacrimal_bone_right",
+          "nodes": [
+            "Lacrimal bone.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_antebrachial_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -4364,6 +6194,28 @@
       }
     },
     {
+      "conceptId": "lateral_crico_arytenoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_crico_arytenoid_left",
+          "nodes": [
+            "Lateral crico-arytenoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_crico_arytenoid_right",
+          "nodes": [
+            "Lateral crico-arytenoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_cuneiform_bone",
       "kind": "bone",
       "systems": [
@@ -4408,6 +6260,28 @@
       }
     },
     {
+      "conceptId": "lateral_frontobasal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_frontobasal_artery_left",
+          "nodes": [
+            "Lateral frontobasal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_frontobasal_artery_right",
+          "nodes": [
+            "Lateral frontobasal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_intertransversarii_lumborum",
       "kind": "muscle",
       "systems": [
@@ -4427,6 +6301,28 @@
           "nodes": [
             "Dorsal parts of lateral intertransversarii lumborum muscles.r",
             "Ventral parts of lateral intertransversarii lumborum muscles.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_occipital_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_occipital_artery_left",
+          "nodes": [
+            "Lateral occipital artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_occipital_artery_right",
+          "nodes": [
+            "Lateral occipital artery.r"
           ]
         }
       }
@@ -4493,6 +6389,96 @@
           "structureId": "lateral_plantar_veins_right",
           "nodes": [
             "Lateral plantar veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_pontine_branches_of_basilar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_pontine_branches_of_basilar_artery_left",
+          "nodes": [
+            "Lateral pontine branches of basilar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_pontine_branches_of_basilar_artery_right",
+          "nodes": [
+            "Lateral pontine branches of basilar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_process_of_nasal_septal_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_process_of_nasal_septal_cartilage_left",
+          "nodes": [
+            "Lateral process of nasal septal cartilage.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_process_of_nasal_septal_cartilage_right",
+          "nodes": [
+            "Lateral process of nasal septal cartilage.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_pterygoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_pterygoid_left",
+          "nodes": [
+            "Superior head of lateral pterygoid muscle.l",
+            "Inferior head of lateral pterygoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_pterygoid_right",
+          "nodes": [
+            "Superior head of lateral pterygoid muscle.r",
+            "Inferior head of lateral pterygoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_rectus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_rectus_left",
+          "nodes": [
+            "Lateral rectus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_rectus_right",
+          "nodes": [
+            "Lateral rectus muscle.r"
           ]
         }
       }
@@ -4658,6 +6644,94 @@
       }
     },
     {
+      "conceptId": "levator_anguli_oris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levator_anguli_oris_left",
+          "nodes": [
+            "Levator anguli oris.l"
+          ]
+        },
+        "right": {
+          "structureId": "levator_anguli_oris_right",
+          "nodes": [
+            "Levator anguli oris.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "levator_labii_superioris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levator_labii_superioris_left",
+          "nodes": [
+            "Levator labii superioris.l"
+          ]
+        },
+        "right": {
+          "structureId": "levator_labii_superioris_right",
+          "nodes": [
+            "Levator labii superioris.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "levator_nasolabialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levator_nasolabialis_left",
+          "nodes": [
+            "Levator nasolabialis.l"
+          ]
+        },
+        "right": {
+          "structureId": "levator_nasolabialis_right",
+          "nodes": [
+            "Levator nasolabialis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "levator_palpebrae_superioris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "levator_palpebrae_superioris_left",
+          "nodes": [
+            "Levator palpebrae superioris.l"
+          ]
+        },
+        "right": {
+          "structureId": "levator_palpebrae_superioris_right",
+          "nodes": [
+            "Levator palpebrae superioris.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "levator_scapulae",
       "kind": "muscle",
       "systems": [
@@ -4740,6 +6814,72 @@
       }
     },
     {
+      "conceptId": "lingual_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lingual_nerve_left",
+          "nodes": [
+            "Lingual nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "lingual_nerve_right",
+          "nodes": [
+            "Lingual nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lingual_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lingual_vein_left",
+          "nodes": [
+            "Lingual vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "lingual_vein_right",
+          "nodes": [
+            "Lingual vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "long_posterior_ciliary_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "long_posterior_ciliary_arteries_left",
+          "nodes": [
+            "Long posterior ciliary arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "long_posterior_ciliary_arteries_right",
+          "nodes": [
+            "Long posterior ciliary arteries.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "longissimus",
       "kind": "muscle",
       "systems": [
@@ -4761,6 +6901,204 @@
             "Longissimus capitis muscle.r",
             "Longissimus colli muscle.r",
             "Longissimus thoracis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "longus_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "longus_capitis_left",
+          "nodes": [
+            "Longus capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "longus_capitis_right",
+          "nodes": [
+            "Longus capitis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "longus_colli",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "longus_colli_left",
+          "nodes": [
+            "Longus colli muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "longus_colli_right",
+          "nodes": [
+            "Longus colli muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_canine",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_canine_left",
+          "nodes": [
+            "Lower canine.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_canine_right",
+          "nodes": [
+            "Lower canine.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_first_molar_tooth",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_first_molar_tooth_left",
+          "nodes": [
+            "Lower first molar tooth.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_first_molar_tooth_right",
+          "nodes": [
+            "Lower first molar tooth.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_first_premolar",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_first_premolar_left",
+          "nodes": [
+            "Lower first premolar.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_first_premolar_right",
+          "nodes": [
+            "Lower first premolar.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_lateral_incisor",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_lateral_incisor_left",
+          "nodes": [
+            "Lower lateral incisor.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_lateral_incisor_right",
+          "nodes": [
+            "Lower lateral incisor.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_medial_incisor",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_medial_incisor_left",
+          "nodes": [
+            "Lower medial incisor.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_medial_incisor_right",
+          "nodes": [
+            "Lower medial incisor.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_second_molar_tooth",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_second_molar_tooth_left",
+          "nodes": [
+            "Lower second molar tooth.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_second_molar_tooth_right",
+          "nodes": [
+            "Lower second molar tooth.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lower_second_premolar",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lower_second_premolar_left",
+          "nodes": [
+            "Lower second premolar.l"
+          ]
+        },
+        "right": {
+          "structureId": "lower_second_premolar_right",
+          "nodes": [
+            "Lower second premolar.r"
           ]
         }
       }
@@ -4876,6 +7214,44 @@
       }
     },
     {
+      "conceptId": "major_alar_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "major_alar_cartilage_left",
+          "nodes": [
+            "Major alar cartilage.l"
+          ]
+        },
+        "right": {
+          "structureId": "major_alar_cartilage_right",
+          "nodes": [
+            "Major alar cartilage.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "mandible",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "mandible_midline",
+          "nodes": [
+            "Mandible"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "manubrium_of_sternum",
       "kind": "bone",
       "systems": [
@@ -4903,6 +7279,118 @@
           "structureId": "marginal_artery_unpaired",
           "nodes": [
             "Marginal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "masseter",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "masseter_left",
+          "nodes": [
+            "Superficial part of masseter.l",
+            "Deep part of masseter.l"
+          ]
+        },
+        "right": {
+          "structureId": "masseter_right",
+          "nodes": [
+            "Superficial part of masseter.r",
+            "Deep part of masseter.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "maxilla",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "maxilla_left",
+          "nodes": [
+            "Maxilla.l"
+          ]
+        },
+        "right": {
+          "structureId": "maxilla_right",
+          "nodes": [
+            "Maxilla.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "maxillary_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "maxillary_artery_left",
+          "nodes": [
+            "Maxillary artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "maxillary_artery_right",
+          "nodes": [
+            "Maxillary artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "maxillary_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "maxillary_nerve_left",
+          "nodes": [
+            "Maxillary nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "maxillary_nerve_right",
+          "nodes": [
+            "Maxillary nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "maxillary_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "maxillary_veins_left",
+          "nodes": [
+            "Maxillary veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "maxillary_veins_right",
+          "nodes": [
+            "Maxillary veins.r"
           ]
         }
       }
@@ -5044,6 +7532,28 @@
       }
     },
     {
+      "conceptId": "medial_occipital_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_occipital_artery_left",
+          "nodes": [
+            "Medial occipital artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_occipital_artery_right",
+          "nodes": [
+            "Medial occipital artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "medial_plantar_artery",
       "kind": "artery",
       "systems": [
@@ -5105,6 +7615,72 @@
           "structureId": "medial_plantar_veins_right",
           "nodes": [
             "Medial plantar veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_pontine_branches_of_basilar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_pontine_branches_of_basilar_artery_left",
+          "nodes": [
+            "Medial pontine branches of basilar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_pontine_branches_of_basilar_artery_right",
+          "nodes": [
+            "Medial pontine branches of basilar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_pterygoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_pterygoid_left",
+          "nodes": [
+            "Medial pterygoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_pterygoid_right",
+          "nodes": [
+            "Medial pterygoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_rectus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_rectus_left",
+          "nodes": [
+            "Medial rectus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_rectus_right",
+          "nodes": [
+            "Medial rectus muscle.r"
           ]
         }
       }
@@ -5214,6 +7790,160 @@
       }
     },
     {
+      "conceptId": "meningeal_branch_of_maxillary_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "meningeal_branch_of_maxillary_nerve_left",
+          "nodes": [
+            "Meningeal branch of maxillary nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "meningeal_branch_of_maxillary_nerve_right",
+          "nodes": [
+            "Meningeal branch of maxillary nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "mental_branch_of_inferior_alveolar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "mental_branch_of_inferior_alveolar_artery_left",
+          "nodes": [
+            "Mental branch of inferior alveolar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "mental_branch_of_inferior_alveolar_artery_right",
+          "nodes": [
+            "Mental branch of inferior alveolar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "mental_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "mental_nerve_left",
+          "nodes": [
+            "Mental nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "mental_nerve_right",
+          "nodes": [
+            "Mental nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "mentalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "mentalis_left",
+          "nodes": [
+            "Mentalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "mentalis_right",
+          "nodes": [
+            "Mentalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_cells_of_ethmoid_bone",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "middle_cells_of_ethmoid_bone_left",
+          "nodes": [
+            "Middle cells of ethmoid bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "middle_cells_of_ethmoid_bone_right",
+          "nodes": [
+            "Middle cells of ethmoid bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_cerebral_artery_m1_segment",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "middle_cerebral_artery_m1_segment_left",
+          "nodes": [
+            "Middle cerebral artery (M1-segment).l"
+          ]
+        },
+        "right": {
+          "structureId": "middle_cerebral_artery_m1_segment_right",
+          "nodes": [
+            "Middle cerebral artery (M1-segment).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_cerebral_artery_m3_segment",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "middle_cerebral_artery_m3_segment_left",
+          "nodes": [
+            "Middle cerebral artery (M3 segment).l"
+          ]
+        },
+        "right": {
+          "structureId": "middle_cerebral_artery_m3_segment_right",
+          "nodes": [
+            "Middle cerebral artery (M3-segment).r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "middle_colic_artery",
       "kind": "artery",
       "systems": [
@@ -5263,6 +7993,72 @@
           "structureId": "middle_genicular_artery_right",
           "nodes": [
             "Middle genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_meningeal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "middle_meningeal_artery_left",
+          "nodes": [
+            "Middle meningeal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "middle_meningeal_artery_right",
+          "nodes": [
+            "Middle meningeal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_pharyngeal_constrictor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "middle_pharyngeal_constrictor_left",
+          "nodes": [
+            "Middle pharyngeal constrictor.l"
+          ]
+        },
+        "right": {
+          "structureId": "middle_pharyngeal_constrictor_right",
+          "nodes": [
+            "Middle pharyngeal constrictor.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "motor_root_of_trigeminal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "motor_root_of_trigeminal_nerve_left",
+          "nodes": [
+            "Motor root of trigeminal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "motor_root_of_trigeminal_nerve_right",
+          "nodes": [
+            "Motor root of trigeminal nerve.r"
           ]
         }
       }
@@ -5382,6 +8178,110 @@
       }
     },
     {
+      "conceptId": "mylohyoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "mylohyoid_left",
+          "nodes": [
+            "Mylohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "mylohyoid_right",
+          "nodes": [
+            "Mylohyoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "mylohyoid_branch_of_inferior_alveolar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "mylohyoid_branch_of_inferior_alveolar_artery_left",
+          "nodes": [
+            "Mylohyoid branch of inferior alveolar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "mylohyoid_branch_of_inferior_alveolar_artery_right",
+          "nodes": [
+            "Mylohyoid branch of inferior alveolar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nasal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "nasal_bone_left",
+          "nodes": [
+            "Nasal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "nasal_bone_right",
+          "nodes": [
+            "Nasal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nasal_septal_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "nasal_septal_cartilage_midline",
+          "nodes": [
+            "Nasal septal cartilage"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nasalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "nasalis_left",
+          "nodes": [
+            "Nasalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "nasalis_right",
+          "nodes": [
+            "Nasalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "navicular_bone",
       "kind": "bone",
       "systems": [
@@ -5399,6 +8299,28 @@
           "structureId": "navicular_bone_right",
           "nodes": [
             "Navicular bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nerve_to_mylohyoid_muscle",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "nerve_to_mylohyoid_muscle_left",
+          "nodes": [
+            "Nerve to mylohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "nerve_to_mylohyoid_muscle_right",
+          "nodes": [
+            "Nerve to mylohyoid muscle.r"
           ]
         }
       }
@@ -5602,6 +8524,214 @@
       }
     },
     {
+      "conceptId": "occipital_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "occipital_artery_left",
+          "nodes": [
+            "Occipital artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "occipital_artery_right",
+          "nodes": [
+            "Occipital artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "occipital_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "occipital_bone_midline",
+          "nodes": [
+            "Occipital bone"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "occipital_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "occipital_sinus_midline",
+          "nodes": [
+            "Occipital sinus"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "occipital_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "occipital_vein_left",
+          "nodes": [
+            "Occipital vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "occipital_vein_right",
+          "nodes": [
+            "Occipital vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "occipitalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "occipitalis_left",
+          "nodes": [
+            "Occipitalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "occipitalis_right",
+          "nodes": [
+            "Occipitalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "oculomotor_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "oculomotor_nerve_left",
+          "nodes": [
+            "Oculomotor nerve (III).l"
+          ]
+        },
+        "right": {
+          "structureId": "oculomotor_nerve_right",
+          "nodes": [
+            "Oculomotor nerve (III).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "olfactory_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "olfactory_nerve_left",
+          "nodes": [
+            "Olfactory nerve (I).l"
+          ]
+        },
+        "right": {
+          "structureId": "olfactory_nerve_right",
+          "nodes": [
+            "Olfactory nerve (I).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "omohyoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "omohyoid_left",
+          "nodes": [
+            "Omohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "omohyoid_right",
+          "nodes": [
+            "Omohyoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ophthalmic_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ophthalmic_artery_left",
+          "nodes": [
+            "Ophthalmic artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "ophthalmic_artery_right",
+          "nodes": [
+            "Ophthalmic artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "ophthalmic_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ophthalmic_nerve_left",
+          "nodes": [
+            "Ophthalmic nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "ophthalmic_nerve_right",
+          "nodes": [
+            "Ophthalmic nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "opponens_digiti_minimi_muscle_of_foot",
       "kind": "muscle",
       "systems": [
@@ -5624,6 +8754,179 @@
       }
     },
     {
+      "conceptId": "optic_chiasm",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "optic_chiasm_midline",
+          "nodes": [
+            "Optic chiasm.l",
+            "Optic chiasm.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "optic_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "optic_nerve_left",
+          "nodes": [
+            "Optic nerve (II).l"
+          ]
+        },
+        "right": {
+          "structureId": "optic_nerve_right",
+          "nodes": [
+            "Optic nerve (II).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "optic_tract",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "optic_tract_left",
+          "nodes": [
+            "Optic tract.l"
+          ]
+        },
+        "right": {
+          "structureId": "optic_tract_right",
+          "nodes": [
+            "Optic tract.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "orbicularis_oculi",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "orbicularis_oculi_left",
+          "nodes": [
+            "Orbital part of orbicularis oculi.l",
+            "Palpebral part of orbicularis oculi.l"
+          ]
+        },
+        "right": {
+          "structureId": "orbicularis_oculi_right",
+          "nodes": [
+            "Orbital part of orbicularis oculi.r",
+            "Palpebral part of orbicularis oculi.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "orbicularis_oris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "orbicularis_oris_left",
+          "nodes": [
+            "Orbicularis oris muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "orbicularis_oris_right",
+          "nodes": [
+            "Orbicularis oris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "orbitofrontal_branches_of_anterior_cerebral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "orbitofrontal_branches_of_anterior_cerebral_artery_left",
+          "nodes": [
+            "Orbitofrontal branches of anterior cerebral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "orbitofrontal_branches_of_anterior_cerebral_artery_right",
+          "nodes": [
+            "Orbitofrontal branches of anterior cerebral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "palatine_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "palatine_bone_left",
+          "nodes": [
+            "Palatine bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "palatine_bone_right",
+          "nodes": [
+            "Palatine bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "palatopharyngeus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "palatopharyngeus_left",
+          "nodes": [
+            "Palatopharyngeus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "palatopharyngeus_right",
+          "nodes": [
+            "Palatopharyngeus muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "palmaris_longus",
       "kind": "muscle",
       "systems": [
@@ -5641,6 +8944,72 @@
           "structureId": "palmaris_longus_left",
           "nodes": [
             "Palmaris longus muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parietal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "parietal_bone_left",
+          "nodes": [
+            "Parietal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "parietal_bone_right",
+          "nodes": [
+            "Parietal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parietal_branches_of_middle_cerebral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "parietal_branches_of_middle_cerebral_artery_left",
+          "nodes": [
+            "Parietal branches of middle cerebral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "parietal_branches_of_middle_cerebral_artery_right",
+          "nodes": [
+            "Parietal branches of middle cerebral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parieto_occipital_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "parieto_occipital_artery_left",
+          "nodes": [
+            "Parieto-occipital artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "parieto_occipital_artery_right",
+          "nodes": [
+            "Parieto-occipital artery.r"
           ]
         }
       }
@@ -5799,6 +9168,28 @@
           "structureId": "perforating_femoral_arteries_right",
           "nodes": [
             "Perforating femoral arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pericallosal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pericallosal_artery_left",
+          "nodes": [
+            "Pericallosal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "pericallosal_artery_right",
+          "nodes": [
+            "Pericallosal artery.r"
           ]
         }
       }
@@ -6280,6 +9671,28 @@
       }
     },
     {
+      "conceptId": "platysma",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "platysma_left",
+          "nodes": [
+            "Platysma.l"
+          ]
+        },
+        "right": {
+          "structureId": "platysma_right",
+          "nodes": [
+            "Platysma.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "popliteal_artery",
       "kind": "artery",
       "systems": [
@@ -6346,6 +9759,28 @@
       }
     },
     {
+      "conceptId": "postcentral_arterial_branch",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "postcentral_arterial_branch_left",
+          "nodes": [
+            "Postcentral arterial branch.l"
+          ]
+        },
+        "right": {
+          "structureId": "postcentral_arterial_branch_right",
+          "nodes": [
+            "Postcentral arterial branch.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_antebrachial_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -6363,6 +9798,28 @@
           "structureId": "posterior_antebrachial_cutaneous_nerve_left",
           "nodes": [
             "Posterior antebrachial cutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_auricular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_auricular_vein_left",
+          "nodes": [
+            "Posterior auricular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_auricular_vein_right",
+          "nodes": [
+            "Posterior auricular vein.r"
           ]
         }
       }
@@ -6412,6 +9869,72 @@
       }
     },
     {
+      "conceptId": "posterior_cells_of_ethmoid_bone",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_cells_of_ethmoid_bone_left",
+          "nodes": [
+            "Posterior cells of ethmoid bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_cells_of_ethmoid_bone_right",
+          "nodes": [
+            "Posterior cells of ethmoid bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_cerebral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_cerebral_artery_left",
+          "nodes": [
+            "Posterior cerebral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_cerebral_artery_right",
+          "nodes": [
+            "Posterior cerebral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_communicating_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_communicating_artery_left",
+          "nodes": [
+            "Posterior communicating artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_communicating_artery_right",
+          "nodes": [
+            "Posterior communicating artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_cord_of_brachial_plexus",
       "kind": "nerve",
       "systems": [
@@ -6429,6 +9952,50 @@
           "structureId": "posterior_cord_of_brachial_plexus_left",
           "nodes": [
             "Posterior cord of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_crico_arytenoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_crico_arytenoid_left",
+          "nodes": [
+            "Posterior crico-arytenoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_crico_arytenoid_right",
+          "nodes": [
+            "Posterior crico-arytenoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_deep_temporal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_deep_temporal_artery_left",
+          "nodes": [
+            "Posterior deep temporal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_deep_temporal_artery_right",
+          "nodes": [
+            "Posterior deep temporal artery.r"
           ]
         }
       }
@@ -6456,6 +10023,72 @@
       }
     },
     {
+      "conceptId": "posterior_division_of_mandibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_division_of_mandibular_nerve_left",
+          "nodes": [
+            "Posterior division of mandibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_division_of_mandibular_nerve_right",
+          "nodes": [
+            "Posterior division of mandibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_division_of_retromandibular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_division_of_retromandibular_vein_left",
+          "nodes": [
+            "Posterior division of retromandibular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_division_of_retromandibular_vein_right",
+          "nodes": [
+            "Posterior division of retromandibular vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_ethmoidal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_ethmoidal_artery_left",
+          "nodes": [
+            "Posterior ethmoidal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_ethmoidal_artery_right",
+          "nodes": [
+            "Posterior ethmoidal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_femoral_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -6473,6 +10106,44 @@
           "structureId": "posterior_femoral_cutaneous_nerve_right",
           "nodes": [
             "Posterior femoral cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_inferior_cerebellar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_inferior_cerebellar_artery_left",
+          "nodes": [
+            "Posterior inferior cerebellar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_inferior_cerebellar_artery_right",
+          "nodes": [
+            "Posterior inferior cerebellar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_intercavernous_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "posterior_intercavernous_sinus_midline",
+          "nodes": [
+            "Posterior intercavernous sinus"
           ]
         }
       }
@@ -6544,6 +10215,50 @@
       }
     },
     {
+      "conceptId": "posterior_lateral_nasal_branches_of_sphenopalatine_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_lateral_nasal_branches_of_sphenopalatine_artery_left",
+          "nodes": [
+            "Posterior lateral nasal branches of sphenopalatine artery..l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_lateral_nasal_branches_of_sphenopalatine_artery_right",
+          "nodes": [
+            "Posterior lateral nasal branches of sphenopalatine artery..r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_parietal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_parietal_artery_left",
+          "nodes": [
+            "Posterior parietal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_parietal_artery_right",
+          "nodes": [
+            "Posterior parietal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_root_of_posterior_femoral_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -6588,6 +10303,50 @@
       }
     },
     {
+      "conceptId": "posterior_septal_branches_of_sphenopalatine_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_septal_branches_of_sphenopalatine_artery_left",
+          "nodes": [
+            "Posterior septal branches of sphenopalatine artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_septal_branches_of_sphenopalatine_artery_right",
+          "nodes": [
+            "Posterior septal branches of sphenopalatine artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_superior_alveolar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_superior_alveolar_artery_left",
+          "nodes": [
+            "Posterior superior alveolar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_superior_alveolar_artery_right",
+          "nodes": [
+            "Posterior superior alveolar artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_tibial_artery",
       "kind": "artery",
       "systems": [
@@ -6627,6 +10386,50 @@
           "structureId": "posterior_tibial_veins_right",
           "nodes": [
             "Posterior tibial veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "prefrontal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "prefrontal_artery_left",
+          "nodes": [
+            "Prefrontal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "prefrontal_artery_right",
+          "nodes": [
+            "Prefrontal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "procerus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "procerus_left",
+          "nodes": [
+            "Procerus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "procerus_right",
+          "nodes": [
+            "Procerus muscle.r"
           ]
         }
       }
@@ -7085,6 +10888,28 @@
       }
     },
     {
+      "conceptId": "rectus_anterior_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rectus_anterior_capitis_left",
+          "nodes": [
+            "Rectus anterior capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rectus_anterior_capitis_right",
+          "nodes": [
+            "Rectus anterior capitis muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "rectus_femoris",
       "kind": "muscle",
       "systems": [
@@ -7102,6 +10927,28 @@
           "structureId": "rectus_femoris_right",
           "nodes": [
             "Rectus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rectus_lateralis_capitis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rectus_lateralis_capitis_left",
+          "nodes": [
+            "Rectus lateralis capitis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rectus_lateralis_capitis_right",
+          "nodes": [
+            "Rectus lateralis capitis muscle.r"
           ]
         }
       }
@@ -7190,6 +11037,28 @@
           "structureId": "renal_vein_right",
           "nodes": [
             "Right renal vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "retromandibular_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "retromandibular_vein_left",
+          "nodes": [
+            "Retromandibular vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "retromandibular_vein_right",
+          "nodes": [
+            "Retromandibular vein.r"
           ]
         }
       }
@@ -7287,6 +11156,28 @@
       }
     },
     {
+      "conceptId": "risorius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "risorius_left",
+          "nodes": [
+            "Risorius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "risorius_right",
+          "nodes": [
+            "Risorius muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "rotatores",
       "kind": "muscle",
       "systems": [
@@ -7364,6 +11255,72 @@
           "structureId": "sartorius_right",
           "nodes": [
             "Sartorius muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "scalenus_anterior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "scalenus_anterior_left",
+          "nodes": [
+            "Scalenus anterior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "scalenus_anterior_right",
+          "nodes": [
+            "Scalenus anterior muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "scalenus_medius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "scalenus_medius_left",
+          "nodes": [
+            "Scalenus medius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "scalenus_medius_right",
+          "nodes": [
+            "Scalenus medius muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "scalenus_posterior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "scalenus_posterior_left",
+          "nodes": [
+            "Scalenus posterior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "scalenus_posterior_right",
+          "nodes": [
+            "Scalenus posterior muscle.r"
           ]
         }
       }
@@ -7611,6 +11568,50 @@
       }
     },
     {
+      "conceptId": "sensory_root_of_trigeminal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sensory_root_of_trigeminal_nerve_left",
+          "nodes": [
+            "Sensory root of trigeminal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "sensory_root_of_trigeminal_nerve_right",
+          "nodes": [
+            "Sensory root of trigeminal nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "septal_branches_of_posterior_ethmoidal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "septal_branches_of_posterior_ethmoidal_artery_left",
+          "nodes": [
+            "Septal branches of posterior ethmoidal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "septal_branches_of_posterior_ethmoidal_artery_right",
+          "nodes": [
+            "Septal branches of posterior ethmoidal artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "serratus_anterior",
       "kind": "muscle",
       "systems": [
@@ -7721,6 +11722,28 @@
       }
     },
     {
+      "conceptId": "short_posterior_ciliary_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "short_posterior_ciliary_arteries_left",
+          "nodes": [
+            "Short posterior ciliary arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "short_posterior_ciliary_arteries_right",
+          "nodes": [
+            "Short posterior ciliary arteries.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "sigmoid_arteries",
       "kind": "artery",
       "systems": [
@@ -7737,6 +11760,28 @@
       }
     },
     {
+      "conceptId": "sigmoid_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sigmoid_sinus_left",
+          "nodes": [
+            "Sigmoid sinus.l"
+          ]
+        },
+        "right": {
+          "structureId": "sigmoid_sinus_right",
+          "nodes": [
+            "Sigmoid sinus.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "sigmoid_veins",
       "kind": "vein",
       "systems": [
@@ -7748,6 +11793,38 @@
           "structureId": "sigmoid_veins_unpaired",
           "nodes": [
             "Sigmoid veins"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sinus_of_frontal_bone",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "sinus_of_frontal_bone_midline",
+          "nodes": [
+            "Sinus of frontal bone"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sinus_of_sphenoid_bone",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "sinus_of_sphenoid_bone_midline",
+          "nodes": [
+            "Sinus of sphenoid bone"
           ]
         }
       }
@@ -7814,6 +11891,22 @@
           "structureId": "soleus_right",
           "nodes": [
             "Soleus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sphenoid_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "sphenoid_bone_midline",
+          "nodes": [
+            "Sphenoid bone"
           ]
         }
       }
@@ -7965,6 +12058,132 @@
       }
     },
     {
+      "conceptId": "sternocleidomastoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sternocleidomastoid_left",
+          "nodes": [
+            "Sternocleidomastoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "sternocleidomastoid_right",
+          "nodes": [
+            "Sternocleidomastoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sternohyoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sternohyoid_left",
+          "nodes": [
+            "Sternohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "sternohyoid_right",
+          "nodes": [
+            "Sternohyoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sternothyroid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sternothyroid_left",
+          "nodes": [
+            "Sternothyroid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "sternothyroid_right",
+          "nodes": [
+            "Sternothyroid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "straight_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "straight_sinus_midline",
+          "nodes": [
+            "Straight sinus"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "stylohyoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "stylohyoid_left",
+          "nodes": [
+            "Stylohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "stylohyoid_right",
+          "nodes": [
+            "Stylohyoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "stylopharyngeus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "stylopharyngeus_left",
+          "nodes": [
+            "Stylopharyngeus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "stylopharyngeus_right",
+          "nodes": [
+            "Stylopharyngeus muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "subclavian_artery",
       "kind": "artery",
       "systems": [
@@ -8053,6 +12272,50 @@
       }
     },
     {
+      "conceptId": "submental_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "submental_artery_left",
+          "nodes": [
+            "Submental artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "submental_artery_right",
+          "nodes": [
+            "Submental artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "submental_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "submental_vein_left",
+          "nodes": [
+            "Submental vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "submental_vein_right",
+          "nodes": [
+            "Submental vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superficial_branch_of_medial_plantar_artery",
       "kind": "artery",
       "systems": [
@@ -8092,6 +12355,28 @@
           "structureId": "superficial_branch_of_radial_nerve_left",
           "nodes": [
             "Superficial branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_branch_of_transverse_cervical_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_branch_of_transverse_cervical_artery_left",
+          "nodes": [
+            "(Superficial branch of transverse cervical artery).l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_branch_of_transverse_cervical_artery_right",
+          "nodes": [
+            "(Superficial branch of transverse cervical artery).r"
           ]
         }
       }
@@ -8223,6 +12508,50 @@
       }
     },
     {
+      "conceptId": "superficial_temporal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_temporal_artery_left",
+          "nodes": [
+            "Superficial temporal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_temporal_artery_right",
+          "nodes": [
+            "Superficial temporal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_temporal_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_temporal_veins_left",
+          "nodes": [
+            "Superficial temporal veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_temporal_veins_right",
+          "nodes": [
+            "Superficial temporal veins.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superficial_transverse_metatarsal_ligament",
       "kind": "ligament",
       "systems": [
@@ -8256,6 +12585,28 @@
           "structureId": "superior_anorectal_artery_unpaired",
           "nodes": [
             "Superior anorectal artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_cerebellar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_cerebellar_artery_left",
+          "nodes": [
+            "Superior cerebellar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_cerebellar_artery_right",
+          "nodes": [
+            "Superior cerebellar artery.r"
           ]
         }
       }
@@ -8415,6 +12766,50 @@
       }
     },
     {
+      "conceptId": "superior_labial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_labial_artery_left",
+          "nodes": [
+            "Superior labial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_labial_artery_right",
+          "nodes": [
+            "Superior labial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_labial_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_labial_vein_left",
+          "nodes": [
+            "Superior labial vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_labial_vein_right",
+          "nodes": [
+            "Superior labial vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_lateral_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -8491,6 +12886,94 @@
       }
     },
     {
+      "conceptId": "superior_oblique",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_oblique_left",
+          "nodes": [
+            "Superior oblique muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_oblique_right",
+          "nodes": [
+            "Superior oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_ophthalmic_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_ophthalmic_vein_left",
+          "nodes": [
+            "Superior ophthalmic vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_ophthalmic_vein_right",
+          "nodes": [
+            "Superior ophthalmic vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_petrosal_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_petrosal_sinus_left",
+          "nodes": [
+            "Superior petrosal sinus.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_petrosal_sinus_right",
+          "nodes": [
+            "Superior petrosal sinus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_pharyngeal_constrictor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_pharyngeal_constrictor_left",
+          "nodes": [
+            "Superior pharyngeal constrictor.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_pharyngeal_constrictor_right",
+          "nodes": [
+            "Superior pharyngeal constrictor.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_phrenic_arteries",
       "kind": "artery",
       "systems": [
@@ -8545,6 +13028,66 @@
       }
     },
     {
+      "conceptId": "superior_rectus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_rectus_left",
+          "nodes": [
+            "Superior rectus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_rectus_right",
+          "nodes": [
+            "Superior rectus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_sagittal_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "superior_sagittal_sinus_midline",
+          "nodes": [
+            "Superior sagittal sinus"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_thyroid_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_thyroid_vein_left",
+          "nodes": [
+            "Superior thyroid vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_thyroid_vein_right",
+          "nodes": [
+            "Superior thyroid vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_vena_cava",
       "kind": "vein",
       "systems": [
@@ -8578,6 +13121,50 @@
           "structureId": "supinator_left",
           "nodes": [
             "Supinator.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supra_orbital_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "supra_orbital_artery_left",
+          "nodes": [
+            "Supra-orbital artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "supra_orbital_artery_right",
+          "nodes": [
+            "Supra-orbital artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supratrochlear_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "supratrochlear_artery_left",
+          "nodes": [
+            "Supratrochlear artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "supratrochlear_artery_right",
+          "nodes": [
+            "Supratrochlear artery.r"
           ]
         }
       }
@@ -8690,6 +13277,94 @@
           "structureId": "talus_right",
           "nodes": [
             "Talus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "temporal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "temporal_bone_left",
+          "nodes": [
+            "Temporal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "temporal_bone_right",
+          "nodes": [
+            "Temporal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "temporal_branches_of_middle_cerebral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "temporal_branches_of_middle_cerebral_artery_left",
+          "nodes": [
+            "Temporal branches of middle cerebral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "temporal_branches_of_middle_cerebral_artery_right",
+          "nodes": [
+            "Temporal branches of middle cerebral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "temporalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "temporalis_left",
+          "nodes": [
+            "Temporalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "temporalis_right",
+          "nodes": [
+            "Temporalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "temporoparietalis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "temporoparietalis_left",
+          "nodes": [
+            "Temporoparietalis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "temporoparietalis_right",
+          "nodes": [
+            "Temporoparietalis muscle.r"
           ]
         }
       }
@@ -8909,6 +13584,90 @@
       }
     },
     {
+      "conceptId": "thyro_arytenoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "thyro_arytenoid_left",
+          "nodes": [
+            "External part of thyro-arytenoid muscle.l",
+            "Thyro-epiglottic part of thyro-arytenoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "thyro_arytenoid_right",
+          "nodes": [
+            "External part of thyro-arytenoid muscle.r",
+            "Thyro-epiglottic part of thyro-arytenoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thyrocervical_trunk",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "thyrocervical_trunk_left",
+          "nodes": [
+            "Thyrocervical trunk.l"
+          ]
+        },
+        "right": {
+          "structureId": "thyrocervical_trunk_right",
+          "nodes": [
+            "Thyrocervical trunk.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thyrohyoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "thyrohyoid_left",
+          "nodes": [
+            "Thyrohyoid muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "thyrohyoid_right",
+          "nodes": [
+            "Thyrohyoid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thyroid_cartilage",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "thyroid_cartilage_midline",
+          "nodes": [
+            "Thyroid cartilage"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "tibia",
       "kind": "bone",
       "systems": [
@@ -8992,6 +13751,88 @@
           "structureId": "tibialis_posterior_right",
           "nodes": [
             "Tibialis posterior muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "transverse_arytenoid",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "transverse_arytenoid_midline",
+          "nodes": [
+            "Transverse arytenoid muscle"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "transverse_cervical_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "transverse_cervical_artery_left",
+          "nodes": [
+            "Transverse cervical artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "transverse_cervical_artery_right",
+          "nodes": [
+            "Transverse cervical artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "transverse_facial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "transverse_facial_artery_left",
+          "nodes": [
+            "Transverse facial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "transverse_facial_artery_right",
+          "nodes": [
+            "Transverse facial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "transverse_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "transverse_sinus_left",
+          "nodes": [
+            "Transverse sinus.l"
+          ]
+        },
+        "right": {
+          "structureId": "transverse_sinus_right",
+          "nodes": [
+            "Transverse sinus.r"
           ]
         }
       }
@@ -9137,6 +13978,28 @@
       }
     },
     {
+      "conceptId": "trigeminal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "trigeminal_nerve_left",
+          "nodes": [
+            "Trigeminal nerve (V).l"
+          ]
+        },
+        "right": {
+          "structureId": "trigeminal_nerve_right",
+          "nodes": [
+            "Trigeminal nerve (V).r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "triquetrum_bone",
       "kind": "bone",
       "systems": [
@@ -9154,6 +14017,50 @@
           "structureId": "triquetrum_bone_left",
           "nodes": [
             "Triquetrum bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "trochlea_of_superior_oblique_muscle",
+      "kind": "other",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "trochlea_of_superior_oblique_muscle_left",
+          "nodes": [
+            "Trochlea of superior oblique muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "trochlea_of_superior_oblique_muscle_right",
+          "nodes": [
+            "Trochlea of superior oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "trochlear_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "trochlear_nerve_left",
+          "nodes": [
+            "Trochlear nerve (IV).l"
+          ]
+        },
+        "right": {
+          "structureId": "trochlear_nerve_right",
+          "nodes": [
+            "Trochlear nerve (IV).r"
           ]
         }
       }
@@ -9291,6 +14198,182 @@
       }
     },
     {
+      "conceptId": "upper_canine",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_canine_left",
+          "nodes": [
+            "Upper canine.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_canine_right",
+          "nodes": [
+            "Upper canine.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "upper_first_molar_tooth",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_first_molar_tooth_left",
+          "nodes": [
+            "Upper first molar tooth.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_first_molar_tooth_right",
+          "nodes": [
+            "Upper first molar tooth.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "upper_first_premolar",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_first_premolar_left",
+          "nodes": [
+            "Upper first premolar.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_first_premolar_right",
+          "nodes": [
+            "Upper first premolar.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "upper_lateral_incisor",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_lateral_incisor_left",
+          "nodes": [
+            "Upper lateral incisor.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_lateral_incisor_right",
+          "nodes": [
+            "Upper lateral incisor.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "upper_medial_incisor",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_medial_incisor_left",
+          "nodes": [
+            "Upper medial incisor.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_medial_incisor_right",
+          "nodes": [
+            "Upper medial incisor.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "upper_second_molar_tooth",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_second_molar_tooth_left",
+          "nodes": [
+            "Upper second molar tooth.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_second_molar_tooth_right",
+          "nodes": [
+            "Upper second molar tooth.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "upper_second_premolar",
+      "kind": "other",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "upper_second_premolar_left",
+          "nodes": [
+            "Upper second premolar.l"
+          ]
+        },
+        "right": {
+          "structureId": "upper_second_premolar_right",
+          "nodes": [
+            "Upper second premolar.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vagus_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vagus_nerve_left",
+          "nodes": [
+            "Vagus nerve (X).l"
+          ]
+        },
+        "right": {
+          "structureId": "vagus_nerve_right",
+          "nodes": [
+            "Vagus nerve (X).r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "vastus_intermedius",
       "kind": "muscle",
       "systems": [
@@ -9352,6 +14435,86 @@
           "structureId": "vastus_medialis_right",
           "nodes": [
             "Vastus medialis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_c3",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_c3_midline",
+          "nodes": [
+            "Vertebra C3"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_c4",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_c4_midline",
+          "nodes": [
+            "Vertebra C4"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_c5",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_c5_midline",
+          "nodes": [
+            "Vertebra C5"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_c6",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_c6_midline",
+          "nodes": [
+            "Vertebra C6"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebra_c7",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vertebra_c7_midline",
+          "nodes": [
+            "Vertebra C7"
           ]
         }
       }
@@ -9629,6 +14792,88 @@
       }
     },
     {
+      "conceptId": "vertebral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vertebral_artery_left",
+          "nodes": [
+            "Vertebral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "vertebral_artery_right",
+          "nodes": [
+            "Vertebral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vertebral_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vertebral_vein_left",
+          "nodes": [
+            "Vertebral vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "vertebral_vein_right",
+          "nodes": [
+            "Vertebral vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vestibulocochlear_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vestibulocochlear_nerve_left",
+          "nodes": [
+            "Vestibulocochlear nerve (VIII).l"
+          ]
+        },
+        "right": {
+          "structureId": "vestibulocochlear_nerve_right",
+          "nodes": [
+            "Vestibulocochlear nerve (VIII).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vomer",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "vomer_midline",
+          "nodes": [
+            "Vomer"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "xiphoid_process",
       "kind": "bone",
       "systems": [
@@ -9640,6 +14885,72 @@
           "structureId": "xiphoid_process_midline",
           "nodes": [
             "Xiphoid process"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "zygomatic_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "zygomatic_bone_left",
+          "nodes": [
+            "Zygomatic bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "zygomatic_bone_right",
+          "nodes": [
+            "Zygomatic bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "zygomaticus_major",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "zygomaticus_major_left",
+          "nodes": [
+            "Zygomaticus major muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "zygomaticus_major_right",
+          "nodes": [
+            "Zygomaticus major muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "zygomaticus_minor",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "zygomaticus_minor_left",
+          "nodes": [
+            "Zygomaticus minor muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "zygomaticus_minor_right",
+          "nodes": [
+            "Zygomaticus minor muscle.r"
           ]
         }
       }

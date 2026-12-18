@@ -10,12 +10,12 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "totals": {
-    "regionBundlesBytes": 19835916,
-    "regionBundlesMegabytes": 18.917,
+    "regionBundlesBytes": 30553704,
+    "regionBundlesMegabytes": 29.138,
     "overviewBytes": 1247584,
     "overviewMegabytes": 1.19,
-    "allModelsBytes": 21083500,
-    "allModelsMegabytes": 20.107,
+    "allModelsBytes": 31801288,
+    "allModelsMegabytes": 30.328,
     "byRegionGroup": {
       "abdomen": {
         "bytes": 2992340,
@@ -24,6 +24,10 @@
       "back": {
         "bytes": 2248940,
         "megabytes": 2.145
+      },
+      "head_neck": {
+        "bytes": 10717788,
+        "megabytes": 10.221
       },
       "lower_limb": {
         "bytes": 6383520,
@@ -252,6 +256,186 @@
       "trianglesAfter": 14352,
       "simplifiedNodeCount": 0,
       "maxBboxErrorMm": 0.0115
+    },
+    {
+      "assetId": "head_neck_left_arterial",
+      "path": "models/head-neck-left-arterial.c0b34a49.glb",
+      "bytes": 1896324,
+      "megabytes": 1.808,
+      "structureCount": 75,
+      "nodeCount": 75,
+      "trianglesBefore": 262552,
+      "trianglesAfter": 262552,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0052
+    },
+    {
+      "assetId": "head_neck_left_muscular",
+      "path": "models/head-neck-left-muscular.ac0b5b45.glb",
+      "bytes": 1067140,
+      "megabytes": 1.018,
+      "structureCount": 63,
+      "nodeCount": 69,
+      "trianglesBefore": 168393,
+      "trianglesAfter": 142585,
+      "simplifiedNodeCount": 12,
+      "maxBboxErrorMm": 0.0797
+    },
+    {
+      "assetId": "head_neck_left_nervous",
+      "path": "models/head-neck-left-nervous.ab1901cd.glb",
+      "bytes": 1259132,
+      "megabytes": 1.201,
+      "structureCount": 26,
+      "nodeCount": 26,
+      "trianglesBefore": 195520,
+      "trianglesAfter": 195520,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0052
+    },
+    {
+      "assetId": "head_neck_left_skeletal",
+      "path": "models/head-neck-left-skeletal.3c08f3ed.glb",
+      "bytes": 443396,
+      "megabytes": 0.423,
+      "structureCount": 29,
+      "nodeCount": 29,
+      "trianglesBefore": 60871,
+      "trianglesAfter": 52957,
+      "simplifiedNodeCount": 3,
+      "maxBboxErrorMm": 0.0035
+    },
+    {
+      "assetId": "head_neck_left_venous",
+      "path": "models/head-neck-left-venous.8571af65.glb",
+      "bytes": 222072,
+      "megabytes": 0.212,
+      "structureCount": 26,
+      "nodeCount": 26,
+      "trianglesBefore": 26285,
+      "trianglesAfter": 26285,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0041
+    },
+    {
+      "assetId": "head_neck_midline_arterial",
+      "path": "models/head-neck-midline-arterial.730b2ed0.glb",
+      "bytes": 6544,
+      "megabytes": 0.006,
+      "structureCount": 2,
+      "nodeCount": 2,
+      "trianglesBefore": 396,
+      "trianglesAfter": 396,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0006
+    },
+    {
+      "assetId": "head_neck_midline_muscular",
+      "path": "models/head-neck-midline-muscular.f84e666b.glb",
+      "bytes": 14440,
+      "megabytes": 0.014,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 1822,
+      "trianglesAfter": 1822,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0004
+    },
+    {
+      "assetId": "head_neck_midline_nervous",
+      "path": "models/head-neck-midline-nervous.3d9d50a3.glb",
+      "bytes": 15888,
+      "megabytes": 0.015,
+      "structureCount": 1,
+      "nodeCount": 2,
+      "trianglesBefore": 1780,
+      "trianglesAfter": 1780,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0001
+    },
+    {
+      "assetId": "head_neck_midline_skeletal",
+      "path": "models/head-neck-midline-skeletal.6dace865.glb",
+      "bytes": 518828,
+      "megabytes": 0.495,
+      "structureCount": 19,
+      "nodeCount": 19,
+      "trianglesBefore": 78259,
+      "trianglesAfter": 61733,
+      "simplifiedNodeCount": 5,
+      "maxBboxErrorMm": 0.0558
+    },
+    {
+      "assetId": "head_neck_midline_venous",
+      "path": "models/head-neck-midline-venous.984ed46f.glb",
+      "bytes": 196348,
+      "megabytes": 0.187,
+      "structureCount": 7,
+      "nodeCount": 7,
+      "trianglesBefore": 29292,
+      "trianglesAfter": 29292,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0048
+    },
+    {
+      "assetId": "head_neck_right_arterial",
+      "path": "models/head-neck-right-arterial.59370123.glb",
+      "bytes": 1891776,
+      "megabytes": 1.804,
+      "structureCount": 75,
+      "nodeCount": 75,
+      "trianglesBefore": 262434,
+      "trianglesAfter": 262434,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0052
+    },
+    {
+      "assetId": "head_neck_right_muscular",
+      "path": "models/head-neck-right-muscular.d0b34edf.glb",
+      "bytes": 1067644,
+      "megabytes": 1.018,
+      "structureCount": 63,
+      "nodeCount": 69,
+      "trianglesBefore": 168393,
+      "trianglesAfter": 142693,
+      "simplifiedNodeCount": 12,
+      "maxBboxErrorMm": 0.0797
+    },
+    {
+      "assetId": "head_neck_right_nervous",
+      "path": "models/head-neck-right-nervous.409a96ea.glb",
+      "bytes": 1454220,
+      "megabytes": 1.387,
+      "structureCount": 26,
+      "nodeCount": 26,
+      "trianglesBefore": 226904,
+      "trianglesAfter": 226904,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0091
+    },
+    {
+      "assetId": "head_neck_right_skeletal",
+      "path": "models/head-neck-right-skeletal.e4c2318d.glb",
+      "bytes": 442044,
+      "megabytes": 0.422,
+      "structureCount": 29,
+      "nodeCount": 29,
+      "trianglesBefore": 60765,
+      "trianglesAfter": 52931,
+      "simplifiedNodeCount": 3,
+      "maxBboxErrorMm": 0.0056
+    },
+    {
+      "assetId": "head_neck_right_venous",
+      "path": "models/head-neck-right-venous.79d2a441.glb",
+      "bytes": 221992,
+      "megabytes": 0.212,
+      "structureCount": 26,
+      "nodeCount": 26,
+      "trianglesBefore": 26285,
+      "trianglesAfter": 26285,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0041
     },
     {
       "assetId": "lower_limb_left_arterial",

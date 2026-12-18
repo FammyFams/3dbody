@@ -163,23 +163,30 @@ describe('3D model assets and mesh bindings verification', () => {
     expect(radiusR!.min[0]).toBeLessThan(ulnaR!.min[0]);
     expect(radiusL!.max[0]).toBeGreaterThan(ulnaL!.max[0]);
 
-    // Every right-side mesh sits on -X and every left-side mesh on +X. Only trunk vessels may cross
-    // the midline (the left renal vein and left brachiocephalic vein do), and even their centre must
-    // be on their own side.
+    // Every right-side mesh sits on -X and every left-side mesh on +X. Only trunk, head
+    // and neck vessels may cross the midline (the left renal vein does), and even their centre must be
+    // on their own side. The right vagus nerve is the one exception: below the diaphragm it runs on as
+    // the posterior vagal trunk, over to the stomach on the left.
     const systemsOf = new Map(data.structures.map((s) => [s.id, s.systems]));
     for (const binding of data.bindings) {
       const b = boundsByNodeName.get(binding.nodeName);
       expect(b, `Missing bounds for ${binding.nodeName}`).toBeDefined();
-      const isTrunkVessel =
-        /^(?:thorax|abdomen|pelvis)_/.test(binding.assetId) &&
+      if (binding.structureId === 'vagus_nerve_right') {
+        expect(b!.min[0], 'the right vagus nerve starts on the right').toBeLessThan(-0.02);
+        continue;
+      }
+      // The sagittal suture zigzags across the midline.
+      const tolerance = binding.structureId.startsWith('parietal_bone_') ? 0.01 : 0.005;
+      const mayCross =
+        /^(?:thorax|abdomen|pelvis|head_neck)_/.test(binding.assetId) &&
         (systemsOf.get(binding.structureId) ?? []).some((s) => s === 'arterial' || s === 'venous');
-      if (isTrunkVessel && (binding.side === 'left' || binding.side === 'right')) {
+      if (mayCross && (binding.side === 'left' || binding.side === 'right')) {
         const centre = (b!.min[0] + b!.max[0]) / 2;
         expect(centre * (binding.side === 'left' ? 1 : -1), `${binding.nodeName} centre`).toBeGreaterThan(0);
       } else if (binding.side === 'right') {
-        expect(b!.max[0], `${binding.nodeName} should sit at X <= 0`).toBeLessThanOrEqual(0.005);
+        expect(b!.max[0], `${binding.nodeName} should sit at X <= 0`).toBeLessThanOrEqual(tolerance);
       } else if (binding.side === 'left') {
-        expect(b!.min[0], `${binding.nodeName} should sit at X >= 0`).toBeGreaterThanOrEqual(-0.005);
+        expect(b!.min[0], `${binding.nodeName} should sit at X >= 0`).toBeGreaterThanOrEqual(-tolerance);
       }
     }
   }, 30000);
@@ -210,6 +217,14 @@ describe('region click zones (src/data/region-proxies.json)', () => {
       expect(Math.max(right.a[0]!, right.b[0]!), `${region} right`).toBeLessThan(0);
       expect(left.radius).toBeCloseTo(right.radius, 2);
     }
+  });
+
+  it('gives the neck a zone between the head and the shoulders', () => {
+    const neck = zones.get('neck')!;
+    expect(neck.side).toBe('midline');
+    expect(Math.min(neck.a[1]!, neck.b[1]!)).toBeGreaterThan(1.42);
+    expect(Math.max(neck.a[1]!, neck.b[1]!)).toBeLessThan(1.55);
+    expect(neck.radius).toBeLessThan(0.08);
   });
 
   it('stacks the zones of each limb and keeps every joint clear of its neighbours', () => {
@@ -273,6 +288,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
     expect(plan.configs.map((c) => [c.regionGroup, c.filePrefix, c.proxies])).toEqual([
       ['abdomen', 'abdomen', 'none'],
       ['back', 'back', 'none'],
+      ['head_neck', 'head-neck', 'head_neck'],
       ['lower_limb', 'lower-limb', 'lower_limb'],
       ['pelvis', 'pelvis', 'none'],
       ['thorax', 'thorax', 'none'],

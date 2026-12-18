@@ -5028,6 +5028,3573 @@
       }
     },
     {
+      "id": "head",
+      "label": "Head",
+      "side": "midline",
+      "parentId": "head_and_neck",
+      "members": [
+        {
+          "value": "abducens_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "abducens_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "accessory_branch_of_middle_meningeal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Accessory branch of middle meningeal artery.l (position in the model, height 1.57–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "accessory_branch_of_middle_meningeal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Accessory branch of middle meningeal artery.r (position in the model, height 1.57–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "accessory_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "accessory_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "angular_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Angular artery.l (position in the model, height 1.55–1.67 m)"
+            }
+          ]
+        },
+        {
+          "value": "angular_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Angular artery.r (position in the model, height 1.55–1.67 m)"
+            }
+          ]
+        },
+        {
+          "value": "angular_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Angular vein.l (position in the model, height 1.55–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "angular_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Angular vein.r (position in the model, height 1.55–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_cells_of_ethmoid_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_cells_of_ethmoid_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_cerebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_cerebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_communicating_artery_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_deep_temporal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior deep temporal artery.l (position in the model, height 1.57–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_deep_temporal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior deep temporal artery.r (position in the model, height 1.57–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_mandibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior division of mandibular nerve.l (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_mandibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Anterior division of mandibular nerve.r (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_retromandibular_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior division of retromandibular vein.l (position in the model, height 1.53–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_division_of_retromandibular_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior division of retromandibular vein.r (position in the model, height 1.53–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_ethmoidal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior ethmoidal artery.l (position in the model, height 1.59–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_ethmoidal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior ethmoidal artery.r (position in the model, height 1.59–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_inferior_cerebellar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior inferior cerebellar artery.l (position in the model, height 1.58–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_inferior_cerebellar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior inferior cerebellar artery.r (position in the model, height 1.58–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_intercavernous_sinus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior intercavernous sinus (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_septal_branches_of_anterior_ethmoidal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior septal branches of anterior ethmoidal artery.l (position in the model, height 1.57–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_septal_branches_of_anterior_ethmoidal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior septal branches of anterior ethmoidal artery.r (position in the model, height 1.57–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_spinal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior spinal artery.l (position in the model, height 1.54–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_spinal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior spinal artery.r (position in the model, height 1.54–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "artery_of_central_sulcus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Artery of central sulcus.l (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "artery_of_central_sulcus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Artery of central sulcus.r (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "artery_of_precentral_sulcus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Artery of precentral sulcus.l (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "artery_of_precentral_sulcus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Artery of precentral sulcus.r (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "artery_of_pterygoid_canal_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Artery of pterygoid canal.l (position in the model, height 1.57–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "artery_of_pterygoid_canal_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Artery of pterygoid canal.r (position in the model, height 1.57–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "ascending_pharyngeal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Ascending pharyngeal artery.l (position in the model, height 1.52–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "ascending_pharyngeal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Ascending pharyngeal artery.r (position in the model, height 1.52–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "basilar_artery_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "basilar_venous_plexus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Basilar venous plexus (position in the model, height 1.59–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "buccal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Buccal artery.l (position in the model, height 1.54–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "buccal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Buccal artery.r (position in the model, height 1.54–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "buccal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Buccal nerve.l (position in the model, height 1.53–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "buccal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Buccal nerve.r (position in the model, height 1.53–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "bucinator_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "bucinator_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "callosomarginal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Callosomarginal artery.l (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "callosomarginal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Callosomarginal artery.r (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "cavernous_sinus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "cavernous_sinus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "central_retinal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Central retinal artery.l (position in the model, height 1.58–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "central_retinal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Central retinal artery.r (position in the model, height 1.58–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "chorda_tympani_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Chorda tympani.l (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "chorda_tympani_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Chorda tympani.r (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_facial_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Common facial vein.l (position in the model, height 1.52–1.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_facial_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Common facial vein.r (position in the model, height 1.52–1.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "common_tendinous_ring_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "common_tendinous_ring_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "corrugator_supercilii_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "corrugator_supercilii_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "depressor_anguli_oris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "depressor_anguli_oris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "depressor_labii_inferioris_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Depressor labii inferioris.l (position in the model, height 1.50–1.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "depressor_labii_inferioris_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Depressor labii inferioris.r (position in the model, height 1.50–1.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "depressor_septi_nasi_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Depressor septi nasi.l (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "depressor_septi_nasi_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Depressor septi nasi.r (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "descending_palatine_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Descending palatine artery.l (position in the model, height 1.55–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "descending_palatine_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Descending palatine artery.r (position in the model, height 1.55–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "epicranial_aponeurosis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "epicranial_aponeurosis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "ethmoid_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "external_carotid_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "external_carotid_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "facial_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "facial_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "facial_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "facial_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "facial_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "facial_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "frontal_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "frontal_branch_of_superficial_temporal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Frontal branch of superficial temporal artery.l (position in the model, height 1.62–1.65 m)"
+            }
+          ]
+        },
+        {
+          "value": "frontal_branch_of_superficial_temporal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Frontal branch of superficial temporal artery.r (position in the model, height 1.62–1.65 m)"
+            }
+          ]
+        },
+        {
+          "value": "frontal_branches_of_callosomarginal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Frontal branches of callosomarginal artery.l (position in the model, height 1.66–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "frontal_branches_of_callosomarginal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Frontal branches of callosomarginal artery.r (position in the model, height 1.66–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "frontalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "frontalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "genioglossus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "genioglossus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "glossopharyngeal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "glossopharyngeal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "greater_palatine_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Greater palatine artery.l (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "greater_palatine_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Greater palatine artery.r (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "hyoglossus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "hyoglossus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "hypoglossal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "hypoglossal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_alveolar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior alveolar artery.l (position in the model, height 1.51–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_alveolar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior alveolar artery.r (position in the model, height 1.51–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_alveolar_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Inferior alveolar nerve.l (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_alveolar_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Inferior alveolar nerve.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_labial_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior labial artery.l (position in the model, height 1.51–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_labial_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior labial artery.r (position in the model, height 1.51–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_labial_veins_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior labial veins.l (position in the model, height 1.50–1.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_labial_veins_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior labial veins.r (position in the model, height 1.50–1.53 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_nasal_concha_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_nasal_concha_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_oblique_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_oblique_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_ophthalmic_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior ophthalmic vein.l (position in the model, height 1.58–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_ophthalmic_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior ophthalmic vein.r (position in the model, height 1.58–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_petrosal_sinus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_petrosal_sinus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_rectus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_rectus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_sagittal_sinus_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "infra_orbital_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Infra-orbital artery.l (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "infra_orbital_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Infra-orbital artery.r (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "insular_branches_of_middle_cerebral_artery_m2_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Insular branches of middle cerebral artery (M2-segment).l (position in the model, height 1.62–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "insular_branches_of_middle_cerebral_artery_m2_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Insular branches of middle cerebral artery (M2).r (position in the model, height 1.62–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "internal_carotid_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "internal_carotid_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "lacrimal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lacrimal artery.l (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "lacrimal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lacrimal artery.r (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "lacrimal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "lacrimal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_frontobasal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral frontobasal artery.l (position in the model, height 1.62–1.66 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_frontobasal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral frontobasal artery.r (position in the model, height 1.62–1.66 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_occipital_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral occipital artery.l (position in the model, height 1.59–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_occipital_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral occipital artery.r (position in the model, height 1.59–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_pontine_branches_of_basilar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral pontine branches of basilar artery.l (position in the model, height 1.58–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_pontine_branches_of_basilar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lateral pontine branches of basilar artery.r (position in the model, height 1.58–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_process_of_nasal_septal_cartilage_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "SkeletalSystem100.fbx: Lateral process of nasal septal cartilage.l (position in the model, height 1.55–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_process_of_nasal_septal_cartilage_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "SkeletalSystem100.fbx: Lateral process of nasal septal cartilage.r (position in the model, height 1.55–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_pterygoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_pterygoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_rectus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_rectus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "levator_anguli_oris_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levator anguli oris.l (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "levator_anguli_oris_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levator anguli oris.r (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "levator_labii_superioris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "levator_labii_superioris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "levator_nasolabialis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levator nasolabialis.l (position in the model, height 1.56–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "levator_nasolabialis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Levator nasolabialis.r (position in the model, height 1.56–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "levator_palpebrae_superioris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "levator_palpebrae_superioris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "lingual_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lingual nerve.l (position in the model, height 1.52–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "lingual_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Lingual nerve.r (position in the model, height 1.52–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "lingual_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lingual vein.l (position in the model, height 1.53–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "lingual_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Lingual vein.r (position in the model, height 1.53–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "long_posterior_ciliary_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Long posterior ciliary arteries.l (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "long_posterior_ciliary_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Long posterior ciliary arteries.r (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus capitis muscle.l (position in the model, height 1.46–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus capitis muscle.r (position in the model, height 1.46–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_colli_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus colli muscle.l (position in the model, height 1.39–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_colli_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus colli muscle.r (position in the model, height 1.39–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "lower_canine_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_canine_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_first_molar_tooth_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_first_molar_tooth_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_first_premolar_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_first_premolar_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_lateral_incisor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_lateral_incisor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_medial_incisor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_medial_incisor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_second_molar_tooth_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_second_molar_tooth_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_second_premolar_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "lower_second_premolar_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "major_alar_cartilage_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — The Nose and its Adjacent Structures)"
+            }
+          ]
+        },
+        {
+          "value": "major_alar_cartilage_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — The Nose and its Adjacent Structures)"
+            }
+          ]
+        },
+        {
+          "value": "mandible_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "masseter_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "masseter_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "maxilla_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "maxilla_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "maxillary_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "maxillary_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "maxillary_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Maxillary nerve.l (position in the model, height 1.54–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "maxillary_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Maxillary nerve.r (position in the model, height 1.54–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "maxillary_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "maxillary_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "medial_occipital_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Medial occipital artery.l (position in the model, height 1.61–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_occipital_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Medial occipital artery.r (position in the model, height 1.61–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_pontine_branches_of_basilar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Medial pontine branches of basilar artery.l (position in the model, height 1.59–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_pontine_branches_of_basilar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Medial pontine branches of basilar artery.r (position in the model, height 1.59–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "medial_pterygoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "medial_pterygoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "medial_rectus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "medial_rectus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "meningeal_branch_of_maxillary_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Meningeal branch of maxillary nerve.l (position in the model, height 1.56–1.66 m)"
+            }
+          ]
+        },
+        {
+          "value": "meningeal_branch_of_maxillary_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Meningeal branch of maxillary nerve.r (position in the model, height 1.56–1.66 m)"
+            }
+          ]
+        },
+        {
+          "value": "mental_branch_of_inferior_alveolar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Mental branch of inferior alveolar artery.l (position in the model, height 1.51–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "mental_branch_of_inferior_alveolar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Mental branch of inferior alveolar artery.r (position in the model, height 1.51–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "mental_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Mental nerve.l (position in the model, height 1.50–1.52 m)"
+            }
+          ]
+        },
+        {
+          "value": "mental_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Mental nerve.r (position in the model, height 1.50–1.52 m)"
+            }
+          ]
+        },
+        {
+          "value": "mentalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "mentalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cells_of_ethmoid_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cells_of_ethmoid_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cerebral_artery_m1_segment_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cerebral_artery_m1_segment_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cerebral_artery_m3_segment_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cerebral_artery_m3_segment_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "middle_meningeal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle meningeal artery.l (position in the model, height 1.57–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_meningeal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle meningeal artery.r (position in the model, height 1.57–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_pharyngeal_constrictor_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Middle pharyngeal constrictor.l (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_pharyngeal_constrictor_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Middle pharyngeal constrictor.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "motor_root_of_trigeminal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Motor root of trigeminal nerve.l (position in the model, height 1.59–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "motor_root_of_trigeminal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Motor root of trigeminal nerve.r (position in the model, height 1.59–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "mylohyoid_branch_of_inferior_alveolar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Mylohyoid branch of inferior alveolar artery.l (position in the model, height 1.53–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "mylohyoid_branch_of_inferior_alveolar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Mylohyoid branch of inferior alveolar artery.r (position in the model, height 1.53–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "mylohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Mandible)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "mylohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Mandible)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "nasal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "nasal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "nasal_septal_cartilage_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — The Nasal Septum and Nasal Conchae)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — The Nose and its Adjacent Structures)"
+            }
+          ]
+        },
+        {
+          "value": "nasalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "nasalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "nerve_to_mylohyoid_muscle_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Nerve to mylohyoid muscle.l (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "nerve_to_mylohyoid_muscle_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Nerve to mylohyoid muscle.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_sinus_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Occipital vein.l (position in the model, height 1.54–1.64 m)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Occipital vein.r (position in the model, height 1.54–1.64 m)"
+            }
+          ]
+        },
+        {
+          "value": "occipitalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "occipitalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "oculomotor_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "oculomotor_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "olfactory_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "olfactory_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "ophthalmic_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "ophthalmic_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "ophthalmic_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Ophthalmic nerve.l (position in the model, height 1.60–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "ophthalmic_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Ophthalmic nerve.r (position in the model, height 1.60–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "optic_chiasm_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 14.2 (Central Processing — Sensory Pathways, Figure 14.22)"
+            }
+          ]
+        },
+        {
+          "value": "optic_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "optic_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "optic_tract_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 14.2 (Central Processing — Sensory Pathways, Figure 14.22)"
+            }
+          ]
+        },
+        {
+          "value": "optic_tract_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 14.2 (Central Processing — Sensory Pathways, Figure 14.22)"
+            }
+          ]
+        },
+        {
+          "value": "orbicularis_oculi_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "orbicularis_oculi_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "orbicularis_oris_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "orbicularis_oris_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "orbitofrontal_branches_of_anterior_cerebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Orbitofrontal branches of anterior cerebral artery.l (position in the model, height 1.61–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "orbitofrontal_branches_of_anterior_cerebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Orbitofrontal branches of anterior cerebral artery.r (position in the model, height 1.61–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "palatine_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "palatine_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "palatopharyngeus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.l (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "palatopharyngeus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.r (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "parietal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "parietal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "parietal_branches_of_middle_cerebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Parietal branches of middle cerebral artery.l (position in the model, height 1.64–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "parietal_branches_of_middle_cerebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Parietal branches of middle cerebral artery.r (position in the model, height 1.64–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "parieto_occipital_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Parieto-occipital artery.l (position in the model, height 1.61–1.66 m)"
+            }
+          ]
+        },
+        {
+          "value": "parieto_occipital_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Parieto-occipital artery.r (position in the model, height 1.61–1.66 m)"
+            }
+          ]
+        },
+        {
+          "value": "pericallosal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Pericallosal artery.l (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "pericallosal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Pericallosal artery.r (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "platysma_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Platysma.l (position in the model, height 1.40–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "platysma_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Platysma.r (position in the model, height 1.40–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "postcentral_arterial_branch_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Postcentral arterial branch.l (position in the model, height 1.63–1.69 m)"
+            }
+          ]
+        },
+        {
+          "value": "postcentral_arterial_branch_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Postcentral arterial branch.r (position in the model, height 1.63–1.69 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_auricular_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior auricular vein.l (position in the model, height 1.56–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_auricular_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior auricular vein.r (position in the model, height 1.56–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_cells_of_ethmoid_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_cells_of_ethmoid_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_cerebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_cerebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_communicating_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_communicating_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_deep_temporal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior deep temporal artery.l (position in the model, height 1.57–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_deep_temporal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior deep temporal artery.r (position in the model, height 1.57–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_mandibular_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior division of mandibular nerve.l (position in the model, height 1.55–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_mandibular_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Posterior division of mandibular nerve.r (position in the model, height 1.55–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_retromandibular_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior division of retromandibular vein.l (position in the model, height 1.54–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_division_of_retromandibular_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior division of retromandibular vein.r (position in the model, height 1.54–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_ethmoidal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior ethmoidal artery.l (position in the model, height 1.59–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_ethmoidal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior ethmoidal artery.r (position in the model, height 1.59–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_inferior_cerebellar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior inferior cerebellar artery.l (position in the model, height 1.56–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_inferior_cerebellar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior inferior cerebellar artery.r (position in the model, height 1.56–1.59 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_intercavernous_sinus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior intercavernous sinus (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_lateral_nasal_branches_of_sphenopalatine_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior lateral nasal branches of sphenopalatine artery..l (position in the model, height 1.56–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_lateral_nasal_branches_of_sphenopalatine_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior lateral nasal branches of sphenopalatine artery..r (position in the model, height 1.56–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_parietal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior parietal artery.l (position in the model, height 1.63–1.67 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_parietal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior parietal artery.r (position in the model, height 1.63–1.67 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_septal_branches_of_sphenopalatine_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior septal branches of sphenopalatine artery.l (position in the model, height 1.54–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_septal_branches_of_sphenopalatine_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior septal branches of sphenopalatine artery.r (position in the model, height 1.54–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_superior_alveolar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior superior alveolar artery.l (position in the model, height 1.56–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_superior_alveolar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Posterior superior alveolar artery.r (position in the model, height 1.56–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "prefrontal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Prefrontal artery.l (position in the model, height 1.63–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "prefrontal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Prefrontal artery.r (position in the model, height 1.63–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "procerus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Procerus muscle.l (position in the model, height 1.59–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "procerus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Procerus muscle.r (position in the model, height 1.59–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_anterior_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus anterior capitis muscle.l (position in the model, height 1.55–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_anterior_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus anterior capitis muscle.r (position in the model, height 1.55–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_lateralis_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus lateralis capitis muscle.l (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "rectus_lateralis_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Rectus lateralis capitis muscle.r (position in the model, height 1.54–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "retromandibular_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Retromandibular vein.l (position in the model, height 1.55–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "retromandibular_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Retromandibular vein.r (position in the model, height 1.55–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "risorius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "risorius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "sensory_root_of_trigeminal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sensory root of trigeminal nerve.l (position in the model, height 1.54–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "sensory_root_of_trigeminal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "NervousSystem100.fbx: Sensory root of trigeminal nerve.r (position in the model, height 1.54–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "septal_branches_of_posterior_ethmoidal_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Septal branches of posterior ethmoidal artery.l (position in the model, height 1.57–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "septal_branches_of_posterior_ethmoidal_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Septal branches of posterior ethmoidal artery.r (position in the model, height 1.57–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "short_posterior_ciliary_arteries_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Short posterior ciliary arteries.l (position in the model, height 1.60–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "short_posterior_ciliary_arteries_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Short posterior ciliary arteries.r (position in the model, height 1.60–1.60 m)"
+            }
+          ]
+        },
+        {
+          "value": "sigmoid_sinus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "sigmoid_sinus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "sinus_of_frontal_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "sinus_of_sphenoid_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Paranasal Sinuses)"
+            }
+          ]
+        },
+        {
+          "value": "sphenoid_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "straight_sinus_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "stylopharyngeus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Stylopharyngeus muscle.l (position in the model, height 1.49–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "stylopharyngeus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Stylopharyngeus muscle.r (position in the model, height 1.49–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "submental_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Submental artery.l (position in the model, height 1.50–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "submental_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Submental artery.r (position in the model, height 1.50–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "submental_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Submental vein.l (position in the model, height 1.50–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "submental_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Submental vein.r (position in the model, height 1.50–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_temporal_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_temporal_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_temporal_veins_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_temporal_veins_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "superior_cerebellar_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior cerebellar artery.l (position in the model, height 1.58–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_cerebellar_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior cerebellar artery.r (position in the model, height 1.58–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_labial_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior labial artery.l (position in the model, height 1.54–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_labial_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior labial artery.r (position in the model, height 1.54–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_labial_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior labial vein.l (position in the model, height 1.54–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_labial_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior labial vein.r (position in the model, height 1.54–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_oblique_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "superior_oblique_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "superior_ophthalmic_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior ophthalmic vein.l (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_ophthalmic_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior ophthalmic vein.r (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_petrosal_sinus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "superior_petrosal_sinus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "superior_pharyngeal_constrictor_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Superior pharyngeal constrictor.l (position in the model, height 1.52–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_pharyngeal_constrictor_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Superior pharyngeal constrictor.r (position in the model, height 1.52–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_rectus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "superior_rectus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "superior_sagittal_sinus_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "supra_orbital_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Supra-orbital artery.l (position in the model, height 1.60–1.65 m)"
+            }
+          ]
+        },
+        {
+          "value": "supra_orbital_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Supra-orbital artery.r (position in the model, height 1.60–1.65 m)"
+            }
+          ]
+        },
+        {
+          "value": "supratrochlear_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Supratrochlear artery.l (position in the model, height 1.60–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "supratrochlear_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Supratrochlear artery.r (position in the model, height 1.60–1.62 m)"
+            }
+          ]
+        },
+        {
+          "value": "temporal_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "temporal_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "temporal_branches_of_middle_cerebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Temporal branches of middle cerebral artery.l (position in the model, height 1.59–1.64 m)"
+            }
+          ]
+        },
+        {
+          "value": "temporal_branches_of_middle_cerebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Temporal branches of middle cerebral artery.r (position in the model, height 1.59–1.64 m)"
+            }
+          ]
+        },
+        {
+          "value": "temporalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "temporalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Lower Jaw, Table 11.4)"
+            }
+          ]
+        },
+        {
+          "value": "temporoparietalis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Temporoparietalis muscle.l (position in the model, height 1.57–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "temporoparietalis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Temporoparietalis muscle.r (position in the model, height 1.57–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_facial_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Transverse facial artery.l (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_facial_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Transverse facial artery.r (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_sinus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_sinus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "trigeminal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "trigeminal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "trochlea_of_superior_oblique_muscle_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 14.1 (Sensory Perception — Vision)"
+            }
+          ]
+        },
+        {
+          "value": "trochlea_of_superior_oblique_muscle_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 14.1 (Sensory Perception — Vision)"
+            }
+          ]
+        },
+        {
+          "value": "trochlear_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "trochlear_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "upper_canine_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_canine_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_first_molar_tooth_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_first_molar_tooth_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_first_premolar_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_first_premolar_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_lateral_incisor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_lateral_incisor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_medial_incisor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_medial_incisor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_second_molar_tooth_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_second_molar_tooth_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_second_premolar_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "upper_second_premolar_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Teeth)"
+            }
+          ]
+        },
+        {
+          "value": "vagus_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "vagus_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "vertebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "vestibulocochlear_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "vestibulocochlear_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "vomer_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "zygomatic_bone_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "zygomatic_bone_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Facial Bones of the Skull)"
+            }
+          ]
+        },
+        {
+          "value": "zygomaticus_major_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "zygomaticus_major_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Create Facial Expression, Figure 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "zygomaticus_minor_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Zygomaticus minor muscle.l (position in the model, height 1.55–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "zygomaticus_minor_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Zygomaticus minor muscle.r (position in the model, height 1.55–1.58 m)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.2, 9.6, 11.3, 13.4, 14.1–14.2, 20.5, 22.1, 23.3 (Head / Cranial and Facial Region)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "head_and_neck",
+      "label": "Head and Neck",
+      "side": "midline",
+      "members": [],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.2–7.3, 9.6, 11.3, 13.4, 14.1–14.2, 20.5, 22.1, 23.3 (Head and Neck)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "hip_left",
       "label": "Left Hip",
       "side": "left",
@@ -7221,6 +10788,1122 @@
         {
           "sourceId": "openstax_ap_2e",
           "locator": "Sections 1.6, 8.3–8.4, 9.6, 11.6, 13.4, 20.5 (Lower Limb)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-5",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "side": "midline",
+      "parentId": "head_and_neck",
+      "members": [
+        {
+          "value": "accessory_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "accessory_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_jugular_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior jugular vein.l (position in the model, height 1.42–1.46 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_jugular_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior jugular vein.r (position in the model, height 1.42–1.46 m)"
+            }
+          ]
+        },
+        {
+          "value": "ary_epiglottic_part_of_oblique_arytenoid_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Ary-epiglottic part of oblique arytenoid muscle.l (position in the model, height 1.48–1.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "ary_epiglottic_part_of_oblique_arytenoid_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Ary-epiglottic part of oblique arytenoid muscle.r (position in the model, height 1.48–1.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "arytenoid_cartilage_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "arytenoid_cartilage_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "atlas_c1_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "axis_c2_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "common_carotid_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "common_carotid_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "corniculate_cartilage_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "corniculate_cartilage_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "costocervical_trunk_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Costocervical trunk.l (position in the model, height 1.42–1.42 m)"
+            }
+          ]
+        },
+        {
+          "value": "costocervical_trunk_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Costocervical trunk.r (position in the model, height 1.42–1.42 m)"
+            }
+          ]
+        },
+        {
+          "value": "cricoid_cartilage_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "cricothyroid_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Straight part of cricothyroid muscle.l, Oblique part of cricothyroid muscle.l (position in the model, height 1.46–1.47 m)"
+            }
+          ]
+        },
+        {
+          "value": "cricothyroid_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Straight part of cricothyroid muscle.r, Oblique part of cricothyroid muscle.r (position in the model, height 1.46–1.47 m)"
+            }
+          ]
+        },
+        {
+          "value": "deep_branch_of_transverse_cervical_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: (Deep branch of transverse cervical artery).l (position in the model, height 1.26–1.44 m)"
+            }
+          ]
+        },
+        {
+          "value": "deep_branch_of_transverse_cervical_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: (Deep branch of transverse cervical artery).r (position in the model, height 1.26–1.44 m)"
+            }
+          ]
+        },
+        {
+          "value": "deep_cervical_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep cervical artery.l (position in the model, height 1.42–1.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "deep_cervical_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Deep cervical artery.r (position in the model, height 1.42–1.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "digastric_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "digastric_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "external_carotid_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "external_carotid_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "external_jugular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "external_jugular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "geniohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "geniohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "glossopharyngeal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "glossopharyngeal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "hyoglossus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "hyoglossus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "hyoid_bone_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.2 (The Skull — Hyoid Bone)"
+            }
+          ]
+        },
+        {
+          "value": "hypoglossal_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "hypoglossal_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "iliocostalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "iliocostalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_pharyngeal_constrictor_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Pharynx and Passage of Food through the Esophagus)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_pharyngeal_constrictor_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 23.3 (The Mouth, Pharynx, and Esophagus — The Pharynx and Passage of Food through the Esophagus)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_thyroid_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior thyroid artery.l (position in the model, height 1.43–1.47 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_thyroid_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Inferior thyroid artery.r (position in the model, height 1.43–1.47 m)"
+            }
+          ]
+        },
+        {
+          "value": "intermediate_tendon_of_digastric_muscle_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "intermediate_tendon_of_digastric_muscle_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "internal_carotid_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "internal_carotid_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "internal_jugular_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "internal_jugular_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Veins of the Head and Neck, Table 20.12)"
+            }
+          ]
+        },
+        {
+          "value": "interspinales_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "interspinales_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_crico_arytenoid_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Lateral crico-arytenoid muscle.l (position in the model, height 1.47–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_crico_arytenoid_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Lateral crico-arytenoid muscle.r (position in the model, height 1.47–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "longissimus_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "longissimus_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "longus_capitis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus capitis muscle.l (position in the model, height 1.46–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_capitis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus capitis muscle.r (position in the model, height 1.46–1.57 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_colli_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus colli muscle.l (position in the model, height 1.39–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "longus_colli_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Longus colli muscle.r (position in the model, height 1.39–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "mylohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "mylohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "omohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "omohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "palatopharyngeus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.l (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "palatopharyngeus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.r (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "platysma_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Platysma.l (position in the model, height 1.40–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "platysma_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Platysma.r (position in the model, height 1.40–1.54 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_crico_arytenoid_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Posterior crico-arytenoid muscle.l (position in the model, height 1.47–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_crico_arytenoid_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Posterior crico-arytenoid muscle.r (position in the model, height 1.47–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "scalenus_anterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "scalenus_anterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "scalenus_medius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "scalenus_medius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "scalenus_posterior_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "scalenus_posterior_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "semispinalis_colli_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "semispinalis_colli_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "spinalis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "spinalis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_capitis_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_capitis_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_colli_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "splenius_colli_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Posterior Neck and the Back)"
+            }
+          ]
+        },
+        {
+          "value": "sternocleidomastoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Head, Table 11.5)"
+            }
+          ]
+        },
+        {
+          "value": "sternocleidomastoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Head, Table 11.5)"
+            }
+          ]
+        },
+        {
+          "value": "sternohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "sternohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "sternothyroid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "sternothyroid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "stylohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "stylohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "submental_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Submental vein.l (position in the model, height 1.50–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "submental_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Submental vein.r (position in the model, height 1.50–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_branch_of_transverse_cervical_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: (Superficial branch of transverse cervical artery).l (position in the model, height 1.29–1.42 m)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_branch_of_transverse_cervical_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: (Superficial branch of transverse cervical artery).r (position in the model, height 1.29–1.42 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_thyroid_vein_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior thyroid vein.l (position in the model, height 1.46–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_thyroid_vein_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Superior thyroid vein.r (position in the model, height 1.46–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "thyro_arytenoid_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: External part of thyro-arytenoid muscle.l, Thyro-epiglottic part of thyro-arytenoid muscle.l (position in the model, height 1.47–1.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "thyro_arytenoid_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: External part of thyro-arytenoid muscle.r, Thyro-epiglottic part of thyro-arytenoid muscle.r (position in the model, height 1.47–1.50 m)"
+            }
+          ]
+        },
+        {
+          "value": "thyrocervical_trunk_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "thyrocervical_trunk_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "thyrohyoid_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "thyrohyoid_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "thyroid_cartilage_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_arytenoid_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "MuscularSystem100.fbx: Transverse arytenoid muscle (position in the model, height 1.47–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_cervical_artery_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Transverse cervical artery.l (position in the model, height 1.43–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "transverse_cervical_artery_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Transverse cervical artery.r (position in the model, height 1.43–1.48 m)"
+            }
+          ]
+        },
+        {
+          "value": "trapezius_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "trapezius_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 11.5 (Muscles of the Pectoral Girdle and Upper Limbs — Muscles That Position the Pectoral Girdle, Table 11.8)"
+            }
+          ]
+        },
+        {
+          "value": "vagus_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "vagus_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_c3_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_c4_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_c5_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_c6_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebra_c7_midline",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 7.3 (The Vertebral Column — Cervical Vertebrae)"
+            }
+          ]
+        },
+        {
+          "value": "vertebral_artery_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebral_artery_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Aortic Arch Branches, Table 20.6)"
+            }
+          ]
+        },
+        {
+          "value": "vertebral_vein_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        },
+        {
+          "value": "vertebral_vein_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 20.5 (Circulatory Pathways — Venous Drainage of the Brain, Table 20.13)"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "openstax_ap_2e",
+          "locator": "Sections 1.6, 7.2–7.3, 9.6, 11.3, 11.5, 13.4, 20.5, 22.1, 23.3 (Neck / Cervical Region)"
         }
       ],
       "verification": {
@@ -10195,6 +14878,32 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "vagus_nerve_left",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 15.1 (Divisions of the Autonomic Nervous System — Parasympathetic Division of the Autonomic Nervous System)"
+            }
+          ]
+        },
+        {
+          "value": "vagus_nerve_right",
+          "sources": [
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 13.4 (The Peripheral Nervous System — Cranial Nerves, Table 13.3)"
+            },
+            {
+              "sourceId": "openstax_ap_2e",
+              "locator": "Section 15.1 (Divisions of the Autonomic Nervous System — Parasympathetic Division of the Autonomic Nervous System)"
             }
           ]
         },
