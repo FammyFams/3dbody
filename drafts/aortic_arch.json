@@ -9,37 +9,44 @@
       "field": "course",
       "value": "The left aortic arch develops from the regression of the right aortic arch and other associated structures.",
       "sourceId": "pmc_11278178",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Surgeons may perform extensive hemiarch replacement to stop the progression of the disease.",
       "sourceId": "pmc_13838487",
-      "locator": "ATAAD recommendation for surgical therapy of the ascending aorta, with or without the prox"
+      "locator": "ATAAD recommendation for surgical therapy of the ascending aorta, with or without the prox",
+      "check": "filler",
+      "why": "The fact describes a surgical technique/indication, not anatomy or pathology."
     },
     {
       "field": "summary",
       "value": "The aortic arch is a curved vessel that links the ascending aorta with the descending aorta.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Three primary vessels branch out from the aortic arch.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The aortic arch is a curved section of the aorta that follows the ascending aorta.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Three primary vessels, including the brachiocephalic and left common carotid arteries, branch from this part of the aorta.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

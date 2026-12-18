@@ -9,31 +9,36 @@
       "field": "summary",
       "value": "The external anal sphincter is a striated muscle located within the pelvic floor.",
       "sourceId": "pmc_10233789",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle receives its nerve supply from Onuf’s nucleus through the pudendal nerve.",
       "sourceId": "pmc_10233789",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The external anal sphincter is the primary structure responsible for maintaining anal continence.",
       "sourceId": "pmc_9131832",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The external anal sphincter is a skeletal muscle that allows for voluntary control of the anal canal.",
       "sourceId": "openstax_ap_2e_ch23_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The brain determines whether to voluntarily open this sphincter to allow for defecation.",
       "sourceId": "openstax_ap_2e_ch23_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

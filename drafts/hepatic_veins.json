@@ -9,55 +9,66 @@
       "field": "summary",
       "value": "The hepatic veins are valve-free, thin-walled vessels that carry blood from the liver's central vein to the inferior vena cava.",
       "sourceId": "pmc_6198311",
-      "locator": "APPLIED ANATOMY: LIVER LOBES, SECTORS AND HEPATIC VEINS"
+      "locator": "APPLIED ANATOMY: LIVER LOBES, SECTORS AND HEPATIC VEINS",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The three primary hepatic veins are intersegmental and divide the liver into four distinct sectors.",
       "sourceId": "pmc_6198311",
-      "locator": "APPLIED ANATOMY: LIVER LOBES, SECTORS AND HEPATIC VEINS"
+      "locator": "APPLIED ANATOMY: LIVER LOBES, SECTORS AND HEPATIC VEINS",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Obstruction of venous drainage from a liver segment can lead to postoperative issues, requiring separate anastomosis to maintain flow.",
       "sourceId": "pmc_6198311",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The hepatic veins originate within the liver tissue at the ends of the hepatic artery and portal vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The upper group of these veins typically contains three large vessels that empty into the inferior vena cava.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These veins lack valves and are positioned in direct contact with the liver's tissue.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Blood from these veins flows directly into the right atrium instead of entering the superior vena cava.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "superior vena cava: The quote describes the exception to the SVC's drainage pattern."
     },
     {
       "field": "summary",
       "value": "The liver receives blood from both the hepatic artery and the portal vein.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "liver: The quote describes the liver's blood supply, not the hepatic veins."
     },
     {
       "field": "course",
       "value": "Blood leaves the liver through three specific veins to enter the inferior vena cava.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

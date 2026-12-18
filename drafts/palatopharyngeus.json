@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The palatopharyngeus is a muscle that serves both the pharynx and the soft palate.",
       "sourceId": "pmc_4772565",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle is supplied by the pharyngeal plexus, which originates from the vagus and accessory nerves.",
       "sourceId": "pmc_4772565",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "During contraction, the muscle moves the soft palate backward and narrows the pharyngeal space.",
       "sourceId": "pmc_4772565",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,7 +9,8 @@
       "field": "clinical",
       "value": "Previous surgery in this area can cause scar tissue and tissue disruption, which may result in an ineffective nerve block.",
       "sourceId": "pmc_6642770",
-      "locator": "4. Complications"
+      "locator": "4. Complications",
+      "check": "ok"
     }
   ],
   "sources": [

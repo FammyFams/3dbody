@@ -9,37 +9,43 @@
       "field": "summary",
       "value": "These vessels provide blood to the vertebrae, joints, ligaments, discs, and various muscles and fasciae.",
       "sourceId": "pmc_4392946",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The arteries travel posterolaterally over the upper four lumbar vertebrae and enter the abdominal wall muscles.",
       "sourceId": "pmc_4392946",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Blockage of these arteries due to atheromatous lesions can lead to low back pain and disc degeneration.",
       "sourceId": "pmc_4392946",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The lumbar arteries travel through spaces between the vertebral bodies.",
       "sourceId": "gray_1918_iliac_region",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These vessels pass underneath the tendinous arches of the psoas major muscle.",
       "sourceId": "gray_1918_iliac_region",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These arteries provide blood to the spinal cord, the abdominal wall, and the lumbar area.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

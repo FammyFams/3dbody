@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The inferior thyroid artery provides blood to the lower and side parts of the thyroid gland and nearby muscles.",
       "sourceId": "pmc_12345916",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This artery usually originates as a branch from the thyrocervical trunk.",
       "sourceId": "pmc_12345916",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior thyroid artery originates from the thyrocervical trunk to provide blood to the thyroid gland.",
       "sourceId": "pmc_7524559",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

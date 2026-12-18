@@ -9,49 +9,57 @@
       "field": "summary",
       "value": "The ascending aorta is the least frequent site for thrombi because of its high wall stress and rapid blood flow.",
       "sourceId": "pmc_12027960",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Thrombi located in the ascending aorta are classified as Type I and pose a high risk of causing cerebral embolism.",
       "sourceId": "pmc_12027960",
-      "locator": "4. Discussion"
+      "locator": "4. Discussion",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The ascending aorta can undergo pathological dilation, which is defined as a diameter of 40 mm or greater.",
       "sourceId": "pmc_12023879",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A diameter of 45 mm or more in the ascending aorta increases the risk of a rupture or acute type A dissection.",
       "sourceId": "pmc_12023879",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The ascending aorta is the first part of the aorta, which travels upward from the left ventricle.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel gives rise to the coronary arteries, which are the first branches to exit the aorta.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The ascending aorta moves upward for about 5 cm before reaching the sternal angle.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel is one of three main sections of the aorta, alongside the arch and the descending portion.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

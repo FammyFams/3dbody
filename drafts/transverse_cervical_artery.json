@@ -9,25 +9,29 @@
       "field": "summary",
       "value": "The transverse cervical artery provides the primary blood supply to the upper and middle portions of the trapezius muscle.",
       "sourceId": "pmc_13316291",
-      "locator": "Course of the TCA"
+      "locator": "Course of the TCA",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Historical failures in trapezius flap procedures may result from relying only on the transverse cervical artery while ignoring its associated venous system.",
       "sourceId": "pmc_13316291",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The transverse cervical artery is a neck vessel that originates from the thyrocervical trunk.",
       "sourceId": "pmc_9856184",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vessel travels outward past the sternocleidomastoid and scapulohyoid muscles before entering the trapezius muscle.",
       "sourceId": "pmc_9856184",
-      "locator": "Anatomical studies"
+      "locator": "Anatomical studies",
+      "check": "ok"
     }
   ],
   "sources": [

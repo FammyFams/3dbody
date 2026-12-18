@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "The zygomaticus major is a muscle that moves the corners of the mouth.",
       "sourceId": "pmc_9333313",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle is responsible for creating non-genuine smiles.",
       "sourceId": "pmc_9333313",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

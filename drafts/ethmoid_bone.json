@@ -9,7 +9,8 @@
       "field": "summary",
       "value": "This bone contributes to the upper part of the nasal septum and the medial wall of the orbit.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

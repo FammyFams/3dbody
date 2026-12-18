@@ -9,43 +9,50 @@
       "field": "clinical",
       "value": "A pelvic hematoma resulting from a vein injury can physically press against the vessel.",
       "sourceId": "pmc_12961166",
-      "locator": "Contrast‑enhanced CT demonstrating left external iliac vein injury."
+      "locator": "Contrast‑enhanced CT demonstrating left external iliac vein injury.",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The external iliac vein is the vessel that continues upward from the femoral vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vein travels along the lesser pelvis's edge and joins the hypogastric vein to create the common iliac vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel collects blood from the pubic, inferior epigastric, and deep iliac circumflex veins.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vein is positioned medially to the artery on the left side, while it moves behind the artery on the right.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The external iliac vein is a major vessel that carries blood from the lower limb toward the common iliac vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The external and internal iliac veins merge at the lower part of the sacroiliac joint.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

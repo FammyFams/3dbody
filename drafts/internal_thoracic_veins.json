@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The internal thoracic veins are small vessels that drain the diaphragm, the mediastinum, and various parts of the thoracic and abdominal walls.",
       "sourceId": "pmc_7538324",
-      "locator": "Text"
+      "locator": "Text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These vessels, also known as internal mammary veins, remove blood from the front of the chest.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The blood collected by these veins travels into the brachiocephalic vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

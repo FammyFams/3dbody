@@ -9,25 +9,23 @@
       "field": "summary",
       "value": "The posterior communicating artery is a branch of the posterior cerebral artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel contributes to the posterior section of the arterial circle.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "The posterior communicating artery is a vessel that branches off from the posterior cerebral artery.",
-      "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This artery provides blood supply to the brain stem and the posterior part of the cerebrum.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "posterior cerebral artery: The quote refers to the posterior cerebral artery, not the PComm."
     }
   ],
   "sources": [

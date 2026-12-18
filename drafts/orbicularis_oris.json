@@ -9,13 +9,15 @@
       "field": "clinical",
       "value": "Muscle weakness in the orbicularis oris contributes to difficulties with sucking, oral sealing, and jaw stability.",
       "sourceId": "pmc_8658604",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The orbicularis oris is a muscle located beneath the lips that controls the movement of substances entering or leaving the oral cavity.",
       "sourceId": "openstax_ap_2e_ch23_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

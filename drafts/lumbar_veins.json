@@ -9,25 +9,29 @@
       "field": "summary",
       "value": "These vessels are a group of veins that remove blood from the spinal cord and the lower abdominal wall.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Other lumbar veins empty their contents straight into the inferior vena cava.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "There are four lumbar veins on each side that collect blood from the abdominal walls, loins, and muscles.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These vessels travel forward past the vertebral bodies under the Psoas major to reach the inferior vena cava.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

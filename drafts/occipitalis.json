@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The occipitalis is a thin, four-sided muscle found on the back and side of the skull.",
       "sourceId": "pmc_10310057",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The muscle sits above the transverse sinus and the transverse sigmoid junction.",
       "sourceId": "pmc_10310057",
-      "locator": "Left: Posterolateral view of the left skull with the outline of the occipitalis (blue box)"
+      "locator": "Left: Posterolateral view of the left skull with the outline of the occipitalis (blue box)",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle forms one of the two bellies of the occipitofrontalis muscle.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

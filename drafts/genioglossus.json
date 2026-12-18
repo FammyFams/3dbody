@@ -9,31 +9,36 @@
       "field": "summary",
       "value": "The genioglossus is a muscle that helps move the tongue by controlling its elevation, depression, retraction, and protrusion.",
       "sourceId": "pmc_6007201",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle is considered the most researched dilator of the upper airway.",
       "sourceId": "pmc_6007201",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The genioglossus is thought to be essential for keeping the upper airway open during sleep.",
       "sourceId": "pmc_6007201",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The genioglossus is an extrinsic muscle of the tongue that is attached to the mandible.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle functions to push the tongue downward and protrude it from the oral cavity.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

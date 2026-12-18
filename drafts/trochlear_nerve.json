@@ -9,49 +9,57 @@
       "field": "summary",
       "value": "The trochlear nerve provides motor innervation to the superior oblique muscle on the opposite side of the body.",
       "sourceId": "pmc_12691472",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This nerve is unique because it completely crosses over and exits from the dorsal side of the brain.",
       "sourceId": "pmc_12691472",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage to this nerve causes the eye to turn upward and outward, leading to vertical double vision.",
       "sourceId": "pmc_12691472",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage to this nerve can result in double vision and headaches.",
       "sourceId": "pmc_12482753",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The nerve is easily damaged during surgery because of its long path and small size.",
       "sourceId": "pmc_12482753",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The trochlear nerve is a cranial nerve that manages specific eye movements.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It functions by governing a distinct extraocular muscle.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The trochlear nerve provides the motor supply to the superior oblique muscle.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

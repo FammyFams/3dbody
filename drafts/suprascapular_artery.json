@@ -9,31 +9,36 @@
       "field": "summary",
       "value": "The suprascapular artery is responsible for providing blood to the muscles of the rotator cuff.",
       "sourceId": "pmc_12811919",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel typically originates as the first branch of the thyrocervical trunk and travels through the posterior cervical triangle.",
       "sourceId": "pmc_12811919",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The artery moves toward the scapula, passing over the superior border and above the superior transverse scapular ligament.",
       "sourceId": "pmc_12811919",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Anatomical variations in this artery can lead to shoulder pain, suprascapular neuropathy, or difficulties during surgery.",
       "sourceId": "pmc_12811919",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vessel moves laterally in front of the phrenic nerve and the anterior scalene muscle before crossing the subclavian artery.",
       "sourceId": "pmc_3624714",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

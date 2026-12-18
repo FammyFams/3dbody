@@ -9,7 +9,8 @@
       "field": "action",
       "value": "These muscles assist in breathing in by lifting the rib cage to increase thoracic volume.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

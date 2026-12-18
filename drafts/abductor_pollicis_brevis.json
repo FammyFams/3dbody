@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "The muscle may have an extra tendon inserted into it as a developmental variation.",
       "sourceId": "gray_1918_forearm",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The abductor pollicis brevis is a muscle located within the thenar eminence.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

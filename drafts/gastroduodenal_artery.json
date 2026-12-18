@@ -9,25 +9,29 @@
       "field": "clinical",
       "value": "Blocking this artery can cause visceral ischemia because it may disrupt essential collateral blood flow.",
       "sourceId": "pmc_11925042",
-      "locator": "GDA management approaches and prognosis"
+      "locator": "GDA management approaches and prognosis",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Injuries or abnormalities of this vessel can present as abdominal pain, bleeding, or nearby structural blockages.",
       "sourceId": "pmc_11925042",
-      "locator": "Conclusions"
+      "locator": "Conclusions",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Pancreatitis is the primary condition associated with aneurysms in this artery.",
       "sourceId": "pmc_3637616",
-      "locator": "Epidemiology"
+      "locator": "Epidemiology",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Stenosis of the celiac artery or the superior mesenteric artery can lead to the development of an aneurysm in this vessel.",
       "sourceId": "pmc_3637616",
-      "locator": "Pathophysiology"
+      "locator": "Pathophysiology",
+      "check": "ok"
     }
   ],
   "sources": [

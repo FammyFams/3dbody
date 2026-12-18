@@ -9,55 +9,65 @@
       "field": "summary",
       "value": "The sternocleidomastoid is a muscle flap used to reconstruct various head and neck areas.",
       "sourceId": "pmc_9985697",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The flap is utilized to replace soft tissues lost during procedures like parotidectomy.",
       "sourceId": "pmc_9985697",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The sternocleidomastoid muscle is a common location for parathyroid autotransplantation.",
       "sourceId": "pmc_13437453",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Grafts placed in the sternocleidomastoid are harder to assess after surgery because of their location in the neck.",
       "sourceId": "pmc_13437453",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Removing hyperplastic parathyroid tissue from the sternocleidomastoid muscle requires general anesthesia.",
       "sourceId": "pmc_13437453",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "check": "filler",
+      "why": "The fact describes a surgical requirement, not anatomy or function."
     },
     {
       "field": "summary",
       "value": "The sternocleidomastoid is the primary muscle responsible for rotating and laterally flexing the head.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "When both muscles contract simultaneously, they function to flex the head.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle creates the anterior and posterior triangles of the neck when seen from a lateral view.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This neck muscle originates from the sternum and clavicle while attaching to the temporal bone's mastoid process.",
       "sourceId": "openstax_ap_2e_ch11_2",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

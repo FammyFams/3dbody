@@ -9,37 +9,43 @@
       "field": "summary",
       "value": "The inferior mesenteric vein typically drains into the splenic vein, though it can also connect to the superior mesenteric vein.",
       "sourceId": "pmc_3809879",
-      "locator": "Anatomical overview"
+      "locator": "Anatomical overview",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vein is situated near the ligament of Treitz and travels beneath the pancreas's lower edge.",
       "sourceId": "pmc_3809879",
-      "locator": "Anatomical overview"
+      "locator": "Anatomical overview",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Tying off the inferior mesenteric vein without considering collateral vessels can cause ischemia or congestion in the left colon.",
       "sourceId": "pmc_3809879",
-      "locator": "Anatomical overview"
+      "locator": "Anatomical overview",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior mesenteric vein is a vessel that flows into the portal vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The superior hemorrhoidal vein serves as the starting point for the inferior mesenteric vein.",
       "sourceId": "gray_1918_lower_limb_veins",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vein provides drainage for the rectum and the lower portion of the large intestine.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

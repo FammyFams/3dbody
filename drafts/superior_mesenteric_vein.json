@@ -9,25 +9,30 @@
       "field": "summary",
       "value": "The superior mesenteric vein can develop a blood clot, which may lead to issues with the viability of the small intestine.",
       "sourceId": "pmc_3015484",
-      "locator": "CASE REPORT"
+      "locator": "CASE REPORT",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Surgeons may need to remove the superior mesenteric vein along with the pancreas to ensure all cancer is cleared.",
       "sourceId": "pmc_5464812",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The superior mesenteric vein joins with the splenic vein to form the hepatic portal vein at the L2 level.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "hepatic portal vein: The quote describes the formation of the hepatic portal vein."
     },
     {
       "field": "course",
       "value": "The veins of the small intestine flow alongside the arteries to enter this vein.",
       "sourceId": "openstax_ap_2e_ch23_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

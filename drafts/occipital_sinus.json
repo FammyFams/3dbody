@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The occipital sinus is a small dural venous structure located along the internal occipital crest.",
       "sourceId": "pmc_11755198",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The size of the occipital sinus typically decreases during the second half of pregnancy and continues to shrink with age.",
       "sourceId": "pmc_11755198",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel carries blood to both the transverse sinuses and the vertebral veins.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

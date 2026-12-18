@@ -9,37 +9,43 @@
       "field": "summary",
       "value": "The external carotid artery provides blood supply to certain spinal dural arteriovenous fistulae at the craniocervical junction.",
       "sourceId": "pmc_9560705",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Specific branches of the external carotid artery, such as the occipital and posterior auricular arteries, can serve as arterial feeders.",
       "sourceId": "pmc_9560705",
-      "locator": "Pathogenesis of SDAVF's"
+      "locator": "Pathogenesis of SDAVF's",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Fistulae originating from the external carotid artery are linked to a decreased likelihood of experiencing a hemorrhagic event.",
       "sourceId": "pmc_9560705",
-      "locator": "Clinical presentation"
+      "locator": "Clinical presentation",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The external carotid artery originates from the common carotid artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This vessel provides blood to various regions including the neck, face, and larynx.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The artery stays near the surface and produces several head arteries.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

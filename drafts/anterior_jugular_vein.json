@@ -9,25 +9,29 @@
       "field": "summary",
       "value": "The anterior jugular veins are formed by the merging of various superficial veins in the suprahyoid area.",
       "sourceId": "pmc_5793692",
-      "locator": "DISCUSSION"
+      "locator": "DISCUSSION",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These veins travel down the neck between the midline and the front edge of the sternocleidomastoid muscle.",
       "sourceId": "pmc_5793692",
-      "locator": "DISCUSSION"
+      "locator": "DISCUSSION",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "At the lower neck level, these vessels move under the sternocleidomastoid muscle to connect with the external jugular or subclavian veins.",
       "sourceId": "pmc_5793692",
-      "locator": "DISCUSSION"
+      "locator": "DISCUSSION",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damaging these vessels during neck surgery can cause bleeding and lead to the development of a hematoma.",
       "sourceId": "pmc_5793692",
-      "locator": "DISCUSSION"
+      "locator": "DISCUSSION",
+      "check": "ok"
     }
   ],
   "sources": [

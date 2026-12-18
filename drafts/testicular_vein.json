@@ -9,25 +9,30 @@
       "field": "summary",
       "value": "The testicular vein is a vessel that drains the testes via the pampiniform plexus.",
       "sourceId": "pmc_3340977",
-      "locator": "DISCUSSION"
+      "locator": "DISCUSSION",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "When the testicular vein crosses the ureter, it can compress the tube and cause urine flow obstruction.",
       "sourceId": "pmc_3340977",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "other structure",
+      "why": "ureter: The quote describes the ureter being compressed by the vein."
     },
     {
       "field": "summary",
       "value": "The testicular vein originates in the scrotum and constitutes a component of the spermatic cord.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The right testicular vein connects to the inferior vena cava, while the left one joins the left renal vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

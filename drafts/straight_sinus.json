@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The straight sinus is a large vein that collects blood from the brain.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel receives the majority of the blood coming from the great cerebral vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Blood travels from the straight sinus into either the left or right transverse sinus.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

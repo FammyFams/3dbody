@@ -9,7 +9,8 @@
       "field": "summary",
       "value": "The splenius capitis is a muscle that helps rotate and tilt the head toward the side and backward.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

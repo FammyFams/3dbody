@@ -9,43 +9,51 @@
       "field": "clinical",
       "value": "The lingual part of the mandible has a concavity that can lead to lingual cortex perforation if the implant is poorly positioned.",
       "sourceId": "pmc_11763380",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "External fixation of the mandible helps restore the bone's normal shape and function.",
       "sourceId": "pmc_12072882",
-      "locator": "3.4. Outcome and Fracture Union Duration"
+      "locator": "3.4. Outcome and Fracture Union Duration",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The mandible is the lower jaw and represents the only bone in the skull that can move.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The infratemporal fossa contains muscles that function to move the mandible during chewing.",
       "sourceId": "openstax_ap_2e_ch7_2",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "temporal fossa: The quote describes both the temporal and infratemporal fossae."
     },
     {
       "field": "summary",
       "value": "The mandible connects to the temporal bone at the temporomandibular joint, which contains an articular disc.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The mandible is anchored to the skull by an extrinsic ligament that connects to the lingula on the ramus.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Opening the mouth involves the mandible moving forward and hinging downward from the fossa to the tubercle.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,7 +9,8 @@
       "field": "clinical",
       "value": "Accidental cutting of the submental artery during the surgical dissection of the flap must be avoided.",
       "sourceId": "pmc_11528617",
-      "locator": "Procedure"
+      "locator": "Procedure",
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,31 +9,36 @@
       "field": "summary",
       "value": "The cauda equina is a collection of lumbosacral nerve roots that extend downward from the conus medullaris.",
       "sourceId": "pmc_13265969",
-      "locator": "Review"
+      "locator": "Review",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "These nerve roots travel through the lumbar cistern and exit the dural sac to provide innervation to the pelvic organs, perineum, and lower limbs.",
       "sourceId": "pmc_13265969",
-      "locator": "Review"
+      "locator": "Review",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Blood for these nerve roots comes mainly from the lateral sacral and lumbar arteries, along with the anterior spinal artery.",
       "sourceId": "pmc_13265969",
-      "locator": "Review"
+      "locator": "Review",
+      "check": "ok"
     },
     {
       "field": "sensory",
       "value": "These nerves are responsible for lower limb sensation and the control of bladder and bowel functions.",
       "sourceId": "pmc_12085014",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The cauda equina is a long collection of nerves that looks like a horse's tail.",
       "sourceId": "openstax_ap_2e_ch13_2",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

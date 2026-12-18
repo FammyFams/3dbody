@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The buccinator muscle starts at the pterygomandibular raphe and joins the orbicularis oris muscle.",
       "sourceId": "pmc_3800381",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The muscle is bounded by the maxillary vestibule above and the mandibular vestibule and external oblique ridges below.",
       "sourceId": "pmc_3800381",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The facial nerve provides motor supply while the buccal nerve provides sensory input to the muscle.",
       "sourceId": "pmc_3800381",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     }
   ],
   "sources": [

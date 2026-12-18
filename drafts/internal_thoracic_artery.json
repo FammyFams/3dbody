@@ -9,43 +9,50 @@
       "field": "summary",
       "value": "The internal thoracic artery provides blood to the chest wall and splits into the superior epigastric and musculophrenic arteries.",
       "sourceId": "pmc_12856504",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The internal thoracic arteries are frequently utilized as conduits for coronary artery bypass grafting.",
       "sourceId": "pmc_8711206",
-      "locator": "Background"
+      "locator": "Background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These arteries possess specific molecular properties that make them better than other grafts at preventing atherosclerosis.",
       "sourceId": "pmc_8711206",
-      "locator": "Background"
+      "locator": "Background",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Harvesting the artery in a pedicled manner can impair blood flow to the sternum and cause wound complications.",
       "sourceId": "pmc_8711206",
-      "locator": "Skeletonized versus pedicled ITAs harvesting"
+      "locator": "Skeletonized versus pedicled ITAs harvesting",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Skeletonizing the artery during harvest can increase the graft's length, caliber, and flow capacity.",
       "sourceId": "pmc_8711206",
-      "locator": "Skeletonized versus pedicled ITAs harvesting"
+      "locator": "Skeletonized versus pedicled ITAs harvesting",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The internal thoracic artery is also known as the mammary artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It provides blood to the anterior chest wall, the heart's pericardium, and the thymus.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

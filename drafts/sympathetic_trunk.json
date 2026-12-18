@@ -9,31 +9,36 @@
       "field": "summary",
       "value": "The left lumbar sympathetic trunk is situated in front of the psoas major muscle.",
       "sourceId": "pmc_10102305",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The lumbar sympathetic trunk is linked to the ventral ramus of lumbar spinal nerves through gray and white rami communicantes.",
       "sourceId": "pmc_8105255",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This structure typically travels along the medial edge of the psoas muscle.",
       "sourceId": "pmc_8105255",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The sympathetic trunk sends out filaments that pass through the gaps between the lumbar vertebrae.",
       "sourceId": "gray_1918_iliac_region",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "Filaments from the sympathetic trunk travel underneath the tendinous arches of the psoas major muscle.",
       "sourceId": "gray_1918_iliac_region",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

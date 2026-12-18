@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The thyrohyoid muscle functions to lift the thyroid cartilage of the larynx.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The thyrohyoid muscle reduces the space between the hyoid bone and the thyroid cartilage.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The origin of this muscle is the thyroid cartilage.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

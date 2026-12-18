@@ -9,31 +9,38 @@
       "field": "summary",
       "value": "The left brachiocephalic artery can be isolated, meaning it lacks a connection to the aortic arch.",
       "sourceId": "pmc_6521656",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "other structure",
+      "why": "left brachiocephalic artery: The quote describes the left brachiocephalic artery, not the trunk."
     },
     {
       "field": "clinical",
       "value": "This condition can cause heart failure because blood may flow from the left brachiocephalic artery into the pulmonary artery.",
       "sourceId": "pmc_6521656",
-      "locator": "CLINICAL IMPORTANCE OF ISOLATION OF THE LEFT BRACHIOCEPHALIC ARTERY"
+      "locator": "CLINICAL IMPORTANCE OF ISOLATION OF THE LEFT BRACHIOCEPHALIC ARTERY",
+      "check": "other structure",
+      "why": "Left brachiocephalic artery: The fact describes the left brachiocephalic artery, not the trunk."
     },
     {
       "field": "clinical",
       "value": "Patients may experience left arm claudication because the flow to the left subclavian artery is reduced.",
       "sourceId": "pmc_6521656",
-      "locator": "CLINICAL IMPORTANCE OF ISOLATION OF THE LEFT BRACHIOCEPHALIC ARTERY"
+      "locator": "CLINICAL IMPORTANCE OF ISOLATION OF THE LEFT BRACHIOCEPHALIC ARTERY",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This artery splits into the right common carotid and the right subclavian arteries.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It provides blood flow to the upper limb, head, neck, and the thoracic wall.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

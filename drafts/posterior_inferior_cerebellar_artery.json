@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "This artery provides circulation to the choroid plexus and the lower portions of the cerebellar hemispheres.",
       "sourceId": "pmc_7646108",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The PICA originates from the vertebral artery at a distance of about 16 to 17 mm below the junction where the basilar artery forms.",
       "sourceId": "pmc_7646108",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

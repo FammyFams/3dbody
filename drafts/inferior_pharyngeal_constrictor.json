@@ -9,7 +9,9 @@
       "field": "summary",
       "value": "The inferior pharyngeal constrictor is a muscle that forms the upper esophageal sphincter.",
       "sourceId": "openstax_ap_2e_ch23_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "upper esophageal sphincter: Quote says it is continuous with, not that it forms, the sphincter."
     }
   ],
   "sources": []

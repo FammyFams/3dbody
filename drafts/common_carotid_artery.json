@@ -9,25 +9,22 @@
       "field": "course",
       "value": "The point where the common carotid artery divides into two branches varies significantly between individuals.",
       "sourceId": "pmc_4098602",
-      "locator": "Discussion"
+      "locator": "Discussion",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A patient presented with a significant narrowing of the distal common carotid artery which was found to have an unusual branch.",
       "sourceId": "pmc_4098602",
-      "locator": "Case history"
+      "locator": "Case history",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The left common carotid artery originates from the aortic arch, while the right version stems from the brachiocephalic artery.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
-    },
-    {
-      "field": "course",
-      "value": "The left common carotid artery originates from the aortic arch, while the right version stems from the brachiocephalic artery.",
-      "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

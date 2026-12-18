@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The geniohyoid muscle functions to move the hyoid bone forward and upward.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle is involved in lowering the mandible.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The geniohyoid is a muscle that moves the hyoid bone forward and upward.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

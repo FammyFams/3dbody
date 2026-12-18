@@ -9,7 +9,8 @@
       "field": "summary",
       "value": "This group consists of three specific muscles located in the head, cervical, and thoracic regions.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

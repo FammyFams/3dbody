@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The levator labii superioris alaeque nasi is a muscle situated in the groove between the cheek and the nose.",
       "sourceId": "pmc_8887774",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle begins at the maxilla's frontal process and attaches to the nose's wing and the upper lip's outer side.",
       "sourceId": "pmc_8887774",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "The primary function of this muscle is to lift the outer portion of the upper lip and the nasal wing.",
       "sourceId": "pmc_8887774",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

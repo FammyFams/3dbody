@@ -9,55 +9,43 @@
       "field": "clinical",
       "value": "Obstruction of the central venous outflow leads to symptoms of congestion in the head and neck.",
       "sourceId": "pmc_13098589",
-      "locator": "Text"
+      "locator": "Text",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A tear in the superior vena cava can lead to a risk of pericardiac tamponade.",
       "sourceId": "pmc_13098589",
-      "locator": "Stents used for SVC obstruction"
+      "locator": "Stents used for SVC obstruction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The superior vena cava is responsible for draining the majority of the body's blood located above the diaphragm.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The superior vena cava is formed by the union of the two brachiocephalic veins.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The azygos vein enters the superior vena cava near the second thoracic vertebra.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The superior vena cava is a major systemic vein that empties into the right atrium.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
-    },
-    {
-      "field": "course",
-      "value": "This vessel is formed by the union of the two brachiocephalic veins.",
-      "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "It collects blood from the majority of the body's regions located above the diaphragm.",
-      "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
-    },
-    {
-      "field": "course",
-      "value": "The azygos vein joins the superior vena cava near the second thoracic vertebra.",
-      "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

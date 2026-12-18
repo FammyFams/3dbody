@@ -9,43 +9,50 @@
       "field": "summary",
       "value": "The glossopharyngeal nerve is a mixed nerve that carries motor, sensory, and autonomic fibers.",
       "sourceId": "pmc_6108977",
-      "locator": "Origin in the brain stem"
+      "locator": "Origin in the brain stem",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The glossopharyngeal nerve consists of motor, sensory, and parasympathetic fibers.",
       "sourceId": "pmc_9942470",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     },
     {
       "field": "sensory",
       "value": "It transmits information from chemoreceptors and baroreceptors near the carotid artery and aortic arch.",
       "sourceId": "pmc_9942470",
-      "locator": "Anatomy"
+      "locator": "Anatomy",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The glossopharyngeal nerve manages salivary secretion, taste perception, and muscles of the upper throat and mouth.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "sensory",
       "value": "This nerve contains fibers that trigger the process of salivation.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The glossopharyngeal nerve includes fibers that connect to autonomic ganglia.",
       "sourceId": "openstax_ap_2e_ch13_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Sensory neurons that detect chemicals in saliva are part of the glossopharyngeal nerve.",
       "sourceId": "openstax_ap_2e_ch14_1",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

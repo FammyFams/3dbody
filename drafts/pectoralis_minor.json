@@ -9,43 +9,43 @@
       "field": "summary",
       "value": "The brachial plexus and the axillary artery pass deep to the pectoralis minor muscle.",
       "sourceId": "pmc_10426640",
-      "locator": "Thoracic outlet anatomy and biomechanics"
+      "locator": "Thoracic outlet anatomy and biomechanics",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pectoralis minor is a rectangular chest muscle situated behind and deep to the pectoralis major.",
       "sourceId": "pmc_10617980",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle forms a portion of the anterior wall of the axilla.",
       "sourceId": "pmc_10617980",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "It serves as an anatomical landmark for the brachial plexus cords, axillary arteries, and medial pectoral nerves.",
       "sourceId": "pmc_10617980",
-      "locator": "Introduction and background"
+      "locator": "Introduction and background",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pectoralis minor is a muscle located on the anterior thorax.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle rotates the shoulder forward and helps with breathing.",
       "sourceId": "openstax_ap_2e",
-      "locator": "text"
-    },
-    {
-      "field": "summary",
-      "value": "The pectoralis minor is a muscle located on the anterior thorax.",
-      "sourceId": "openstax_ap_2e_ch11_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

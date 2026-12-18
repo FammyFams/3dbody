@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "The iliococcygeus is one of the two skeletal muscles that make up the large levator ani.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle helps manage abdominal pressure to assist with childbirth and bowel movements.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

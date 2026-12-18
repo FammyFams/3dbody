@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "This vein collects blood from the left intercostal veins and the esophageal veins.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The ascending lumbar veins on the left side empty into the hemiazygos vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

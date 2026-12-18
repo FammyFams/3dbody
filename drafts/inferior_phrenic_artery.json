@@ -9,25 +9,30 @@
       "field": "summary",
       "value": "The inferior phrenic artery is a branch of the celiac artery.",
       "sourceId": "pmc_4657199",
-      "locator": "Case presentation"
+      "locator": "Case presentation",
+      "check": "other structure",
+      "why": "celiac artery: Quote describes the celiac artery, not the inferior phrenic artery's origin."
     },
     {
       "field": "clinical",
       "value": "Injury to the inferior phrenic artery can result in a massive hemothorax.",
       "sourceId": "pmc_4657199",
-      "locator": "Conclusions"
+      "locator": "Conclusions",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The inferior phrenic arteries are paired vessels that originate from the abdominal aorta.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These arteries provide the blood supply to the lower part of the diaphragm.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

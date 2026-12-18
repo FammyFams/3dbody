@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The common hepatic artery in this patient originated from the superior mesenteric artery.",
       "sourceId": "pmc_9327273",
-      "locator": "Case presentation"
+      "locator": "Case presentation",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vessel branches into the right and left hepatic arteries before it reaches the liver.",
       "sourceId": "pmc_9327273",
-      "locator": "Discussion and conclusions"
+      "locator": "Discussion and conclusions",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Cutting the common hepatic artery to restore blood flow could stop the blood supply to the pancreatic head.",
       "sourceId": "pmc_9327273",
-      "locator": "Discussion and conclusions"
+      "locator": "Discussion and conclusions",
+      "check": "ok"
     }
   ],
   "sources": [

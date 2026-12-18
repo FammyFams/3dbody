@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The pubococcygeus is one of two skeletal muscles that make up the levator ani.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "It counteracts abdominal pressure to facilitate the processes of childbirth and defecation.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pubococcygeus helps form the sphincters located at the anus and the urethra.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

@@ -9,19 +9,22 @@
       "field": "summary",
       "value": "The external iliac artery can experience chronic total occlusion, which may lead to the reconstitution of the common femoral artery through pelvic collateral circulation.",
       "sourceId": "pmc_13826896",
-      "locator": "Case Presentation"
+      "locator": "Case Presentation",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Patients with an external iliac artery occlusion may experience pain even when they are not moving.",
       "sourceId": "pmc_3529708",
-      "locator": "Material and Methods"
+      "locator": "Material and Methods",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "It transitions into the femoral artery once it passes through the body wall.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

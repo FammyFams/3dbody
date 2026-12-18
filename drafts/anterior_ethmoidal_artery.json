@@ -9,37 +9,43 @@
       "field": "summary",
       "value": "The anterior ethmoidal artery originates from the ophthalmic artery.",
       "sourceId": "pmc_10971245",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel travels through the anterior ethmoidal foramen and canal to reach the anterior cranial fossa.",
       "sourceId": "pmc_10971245",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "Extracranial branches provide blood to the nasal cavity, septum, frontal sinus, and anterior ethmoidal cells.",
       "sourceId": "pmc_10971245",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Accidental damage to this artery can happen during surgery when removing the ethmoid lamellae.",
       "sourceId": "pmc_10971245",
-      "locator": "4. Discussion"
+      "locator": "4. Discussion",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The anterior ethmoidal artery provides branches that form a mucosal flap involving the nasal floor and septum.",
       "sourceId": "pmc_13669966",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This flap is moved using a base or pedicle located at its superior end.",
       "sourceId": "pmc_13669966",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,49 +9,58 @@
       "field": "summary",
       "value": "The superior sagittal sinus is divided into three distinct sections: anterior, middle, and posterior.",
       "sourceId": "pmc_13295164",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Damage to different parts of the superior sagittal sinus creates unique difficulties for surgeons.",
       "sourceId": "pmc_13295164",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "filler",
+      "why": "The fact is a vague statement about surgical difficulty."
     },
     {
       "field": "summary",
       "value": "The superior sagittal sinus is a large vein situated in the midline between the dura mater's layers inside the falx cerebri.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This structure collects the majority of the blood drained from the top of the cerebrum.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The superior sagittal sinus is the largest sinus and receives blood from most veins on the cerebrum's upper surface.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This structure serves as the primary site for cerebrospinal fluid reabsorption through the arachnoid granulations.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "It is positioned in the midline between the dura mater's meningeal and periosteal layers inside the falx cerebri.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The sagittal sinus drains into the transverse sinuses located near the lambdoid suture.",
       "sourceId": "openstax_ap_2e_20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

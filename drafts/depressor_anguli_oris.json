@@ -9,25 +9,29 @@
       "field": "summary",
       "value": "This muscle is located within the outermost layer of the muscles surrounding the mouth.",
       "sourceId": "pmc_10319486",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Excessive activity of this muscle on both sides can pull the corners of the mouth downward and outward.",
       "sourceId": "pmc_10319486",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "When only one side of the muscle contracts, it can lead to an uneven mouth shape.",
       "sourceId": "pmc_10319486",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Incorrectly placed injections into this muscle or nearby areas may lead to unwanted facial movements.",
       "sourceId": "pmc_10319486",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

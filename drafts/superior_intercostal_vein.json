@@ -9,13 +9,16 @@
       "field": "summary",
       "value": "The superior intercostal vein serves as a pathway for blood traveling from the hemiazygos vein to the brachiocephalic vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The hemiazygos vein connects to the brachiocephalic vein through the superior intercostal vein.",
       "sourceId": "openstax_ap_2e_ch20_5",
-      "locator": "text"
+      "locator": "text",
+      "check": "other structure",
+      "why": "hemiazygos vein: The quote describes the drainage pathway of the hemiazygos vein."
     }
   ],
   "sources": []

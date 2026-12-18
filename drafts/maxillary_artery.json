@@ -9,13 +9,15 @@
       "field": "course",
       "value": "The lateral type of this artery follows a superficial path toward the lateral pterygoid muscle.",
       "sourceId": "pmc_12190534",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "A pseudoaneurysm of the maxillary artery can lead to complications such as central retinal artery occlusion via emboli.",
       "sourceId": "pmc_12190534",
-      "locator": "1. Introduction"
+      "locator": "1. Introduction",
+      "check": "ok"
     }
   ],
   "sources": [

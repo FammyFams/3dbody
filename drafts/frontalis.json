@@ -9,43 +9,50 @@
       "field": "summary",
       "value": "The frontalis muscle is a thin, four-sided muscle that is attached to the superficial fascia without any bony connections.",
       "sourceId": "pmc_11668188",
-      "locator": "Anatomy and related surgical aspects"
+      "locator": "Anatomy and related surgical aspects",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle is the sole structure responsible for lifting the eyebrow and influences the appearance and function of the forehead and eyelid.",
       "sourceId": "pmc_11668188",
-      "locator": "Anatomy and related surgical aspects"
+      "locator": "Anatomy and related surgical aspects",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The frontalis muscle fibers connect to the eyebrow and blend with several other muscles including the procerus, corrugator supercilii, and orbicularis oculi.",
       "sourceId": "pmc_11668188",
-      "locator": "Anatomy and related surgical aspects"
+      "locator": "Anatomy and related surgical aspects",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The frontalis muscle is situated within the galea aponeurotica at its top and thins out near the temporal ridge.",
       "sourceId": "pmc_11668188",
-      "locator": "Anatomy and related surgical aspects"
+      "locator": "Anatomy and related surgical aspects",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "Weakening the frontalis muscle can reveal a hidden eyelid ptosis that was previously being compensated for by involuntary muscle activity.",
       "sourceId": "pmc_10638666",
-      "locator": "Eyelid and Eyebrow Ptosis Assessment"
+      "locator": "Eyelid and Eyebrow Ptosis Assessment",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The lateral portion of the eyebrow has less support from the frontalis muscle than the medial area, making it more prone to sagging.",
       "sourceId": "pmc_10638666",
-      "locator": "Eyelid and Eyebrow Ptosis Assessment"
+      "locator": "Eyelid and Eyebrow Ptosis Assessment",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The position of the eyebrow is determined by the balance of forces between the frontalis and the depressor complex.",
       "sourceId": "pmc_10638666",
-      "locator": "PRETREATMENT ASSESSMENT"
+      "locator": "PRETREATMENT ASSESSMENT",
+      "check": "ok"
     }
   ],
   "sources": [

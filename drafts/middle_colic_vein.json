@@ -9,25 +9,29 @@
       "field": "summary",
       "value": "The middle colic vein typically empties into the superior mesenteric vein while draining the transverse colon.",
       "sourceId": "pmc_6101511",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "This vessel follows the same anatomical path as the middle colic artery.",
       "sourceId": "pmc_6101511",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "The vein is located near the lower edge of the pancreas.",
       "sourceId": "pmc_6101511",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "In some cases, the middle colic vein may drain into the splenic vein instead of its usual destination.",
       "sourceId": "pmc_6101511",
-      "locator": "CASE REPORT"
+      "locator": "CASE REPORT",
+      "check": "ok"
     }
   ],
   "sources": [

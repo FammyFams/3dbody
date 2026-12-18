@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "The sternothyroid muscle functions to lower the thyroid cartilage, which helps produce various vocal tones.",
       "sourceId": "openstax_ap_2e_ch11_3",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "action",
       "value": "This muscle lowers the hyoid bone, thyroid cartilage, and larynx to produce various vocal pitches.",
       "sourceId": "openstax_ap_2e_ch11_3_figures",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

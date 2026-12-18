@@ -9,13 +9,15 @@
       "field": "course",
       "value": "The vessel travels medially over the adductor longus and pectineus muscles.",
       "sourceId": "gray_1918_femoral_artery",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "course",
       "value": "It is situated beneath the fascia lata and enters the thigh through its medial portion.",
       "sourceId": "gray_1918_femoral_artery",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": []

@@ -9,13 +9,15 @@
       "field": "summary",
       "value": "This muscle is positioned horizontally around the abdomen, resembling the front of a belt.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "These abdominal muscles provide protection for internal organs in regions lacking bone.",
       "sourceId": "openstax_ap_2e_ch11_4",
-      "locator": "text"
+      "locator": "text",
+      "check": "ok"
     }
   ],
   "sources": [

@@ -9,37 +9,43 @@
       "field": "summary",
       "value": "This muscle originates from the pubis and inserts into the linea alba.",
       "sourceId": "pmc_7337215",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "The absence of this muscle does not result in any obvious functional impairment.",
       "sourceId": "pmc_7337215",
-      "locator": "INTRODUCTION"
+      "locator": "INTRODUCTION",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pyramidalis is a pair of muscles located between the rectus abdominis and the rectus sheath.",
       "sourceId": "pmc_5698379",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "This muscle is the unique abdominal structure situated in front of the pubic symphysis and pubic bones.",
       "sourceId": "pmc_5698379",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "summary",
       "value": "The pyramidalis muscle maintains a direct anatomical link with the adductor longus muscle.",
       "sourceId": "pmc_5698379",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     },
     {
       "field": "clinical",
       "value": "In adductor longus avulsions, the pyramidalis muscle stays attached to the adductor longus, which prevents the muscle from retracting laterally or caudally.",
       "sourceId": "pmc_5698379",
-      "locator": "Introduction"
+      "locator": "Introduction",
+      "check": "ok"
     }
   ],
   "sources": [
