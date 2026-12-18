@@ -10,12 +10,56 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 81,
-    "foundStructureCount": 162,
+    "foundConceptCount": 251,
+    "foundStructureCount": 502,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
   "found": [
+    {
+      "conceptId": "abductor_digiti_minimi_of_foot",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "abductor_digiti_minimi_of_foot_left",
+          "nodes": [
+            "Abductor digiti minimi of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "abductor_digiti_minimi_of_foot_right",
+          "nodes": [
+            "Abductor digiti minimi of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "abductor_hallucis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "abductor_hallucis_left",
+          "nodes": [
+            "Abductor hallucis.l"
+          ]
+        },
+        "right": {
+          "structureId": "abductor_hallucis_right",
+          "nodes": [
+            "Abductor hallucis.r"
+          ]
+        }
+      }
+    },
     {
       "conceptId": "abductor_pollicis_longus",
       "kind": "muscle",
@@ -34,6 +78,118 @@
           "structureId": "abductor_pollicis_longus_left",
           "nodes": [
             "Abductor pollicis longus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adductor_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "adductor_brevis_left",
+          "nodes": [
+            "Adductor brevis.l"
+          ]
+        },
+        "right": {
+          "structureId": "adductor_brevis_right",
+          "nodes": [
+            "Adductor brevis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adductor_hallucis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "adductor_hallucis_left",
+          "nodes": [
+            "Oblique head of adductor hallucis.l",
+            "Transverse head of adductor hallucis.l"
+          ]
+        },
+        "right": {
+          "structureId": "adductor_hallucis_right",
+          "nodes": [
+            "Oblique head of adductor hallucis.r",
+            "Transverse head of adductor hallucis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adductor_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "adductor_longus_left",
+          "nodes": [
+            "Adductor longus.l"
+          ]
+        },
+        "right": {
+          "structureId": "adductor_longus_right",
+          "nodes": [
+            "Adductor longus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adductor_magnus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "adductor_magnus_left",
+          "nodes": [
+            "Adductor magnus.l"
+          ]
+        },
+        "right": {
+          "structureId": "adductor_magnus_right",
+          "nodes": [
+            "Adductor magnus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adductor_minimus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "adductor_minimus_left",
+          "nodes": [
+            "(Adductor minimus).l"
+          ]
+        },
+        "right": {
+          "structureId": "adductor_minimus_right",
+          "nodes": [
+            "(Adductor minimus).r"
           ]
         }
       }
@@ -61,6 +217,50 @@
       }
     },
     {
+      "conceptId": "anterior_branch_of_obturator_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_branch_of_obturator_nerve_left",
+          "nodes": [
+            "Anterior branch of obturator nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_branch_of_obturator_nerve_right",
+          "nodes": [
+            "Anterior branch of obturator nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_cutaneous_branches_of_femoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_cutaneous_branches_of_femoral_nerve_left",
+          "nodes": [
+            "Anterior cutaneous branches of femoral nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_cutaneous_branches_of_femoral_nerve_right",
+          "nodes": [
+            "Anterior cutaneous branches of femoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_interosseous_nerve",
       "kind": "nerve",
       "systems": [
@@ -78,6 +278,94 @@
           "structureId": "anterior_interosseous_nerve_left",
           "nodes": [
             "Anterior interosseous nerve of forearm.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_root_of_posterior_femoral_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_root_of_posterior_femoral_cutaneous_nerve_left",
+          "nodes": [
+            "Anterior root of posterior femoral cutaneous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_root_of_posterior_femoral_cutaneous_nerve_right",
+          "nodes": [
+            "Anterior root of posterior femoral cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_tibial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_tibial_artery_left",
+          "nodes": [
+            "Anterior tibial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_tibial_artery_right",
+          "nodes": [
+            "Anterior tibial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_tibial_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "anterior_tibial_veins_left",
+          "nodes": [
+            "Anterior tibial veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_tibial_veins_right",
+          "nodes": [
+            "Anterior tibial veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "arcuate_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "arcuate_artery_left",
+          "nodes": [
+            "Arcuate artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "arcuate_artery_right",
+          "nodes": [
+            "Arcuate artery.r"
           ]
         }
       }
@@ -195,6 +483,30 @@
       }
     },
     {
+      "conceptId": "biceps_femoris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "biceps_femoris_left",
+          "nodes": [
+            "Long head of biceps femoris.l",
+            "Short head of biceps femoris.l"
+          ]
+        },
+        "right": {
+          "structureId": "biceps_femoris_right",
+          "nodes": [
+            "Long head of biceps femoris.r",
+            "Short head of biceps femoris.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "brachial_artery",
       "kind": "artery",
       "systems": [
@@ -283,6 +595,94 @@
       }
     },
     {
+      "conceptId": "calcaneal_branches_of_fibular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "calcaneal_branches_of_fibular_artery_left",
+          "nodes": [
+            "Calcaneal branches of fibular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "calcaneal_branches_of_fibular_artery_right",
+          "nodes": [
+            "Calcaneal branches of fibular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "calcaneal_branches_of_posterior_tibial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "calcaneal_branches_of_posterior_tibial_artery_left",
+          "nodes": [
+            "Calcaneal branches of posterior tibial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "calcaneal_branches_of_posterior_tibial_artery_right",
+          "nodes": [
+            "Calcaneal branches of posterior tibial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "calcaneal_tendon",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "calcaneal_tendon_left",
+          "nodes": [
+            "Calcaneal tendon.l"
+          ]
+        },
+        "right": {
+          "structureId": "calcaneal_tendon_right",
+          "nodes": [
+            "Calcaneal tendon.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "calcaneus",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "calcaneus_left",
+          "nodes": [
+            "Calcaneus.l"
+          ]
+        },
+        "right": {
+          "structureId": "calcaneus_right",
+          "nodes": [
+            "Calcaneus.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "capitate_bone",
       "kind": "bone",
       "systems": [
@@ -349,6 +749,28 @@
       }
     },
     {
+      "conceptId": "common_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_fibular_nerve_left",
+          "nodes": [
+            "Common fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_fibular_nerve_right",
+          "nodes": [
+            "Common fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "common_interosseous_artery",
       "kind": "artery",
       "systems": [
@@ -371,6 +793,72 @@
       }
     },
     {
+      "conceptId": "common_plantar_digital_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_plantar_digital_arteries_left",
+          "nodes": [
+            "Common plantar digital arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_plantar_digital_arteries_right",
+          "nodes": [
+            "Common plantar digital arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_plantar_digital_branches_of_lateral_plantar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_plantar_digital_branches_of_lateral_plantar_nerve_left",
+          "nodes": [
+            "Common plantar digital branches of lateral plantar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_plantar_digital_branches_of_lateral_plantar_nerve_right",
+          "nodes": [
+            "Common plantar digital branches of lateral plantar nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "common_plantar_digital_branches_of_medial_plantar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "common_plantar_digital_branches_of_medial_plantar_nerve_left",
+          "nodes": [
+            "Common plantar digital branches of medial plantar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "common_plantar_digital_branches_of_medial_plantar_nerve_right",
+          "nodes": [
+            "Common plantar digital branches of medial plantar nerve"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "coracobrachialis",
       "kind": "muscle",
       "systems": [
@@ -388,6 +876,28 @@
           "structureId": "coracobrachialis_left",
           "nodes": [
             "Coracobrachialis muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "cuboid_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "cuboid_bone_left",
+          "nodes": [
+            "Cuboid bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "cuboid_bone_right",
+          "nodes": [
+            "Cuboid bone.r"
           ]
         }
       }
@@ -437,6 +947,72 @@
       }
     },
     {
+      "conceptId": "deep_femoral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_femoral_artery_left",
+          "nodes": [
+            "Deep femoral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_femoral_artery_right",
+          "nodes": [
+            "Deep femoral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_femoral_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_femoral_vein_left",
+          "nodes": [
+            "Deep femoral vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_femoral_vein_right",
+          "nodes": [
+            "Deep femoral vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_fibular_nerve_left",
+          "nodes": [
+            "Deep fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_fibular_nerve_right",
+          "nodes": [
+            "Deep fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "deep_palmar_arch",
       "kind": "artery",
       "systems": [
@@ -454,6 +1030,28 @@
           "structureId": "deep_palmar_arch_left",
           "nodes": [
             "Deep palmar arch.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "deep_plantar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_plantar_artery_left",
+          "nodes": [
+            "Deep plantar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_plantar_artery_right",
+          "nodes": [
+            "Deep plantar artery.r"
           ]
         }
       }
@@ -480,6 +1078,226 @@
             "Acromial part of deltoid muscle.l",
             "Clavicular part of deltoid muscle.l",
             "Scapular spinal part of deltoid muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "descending_branch_of_lateral_circumflex_femoral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_left",
+          "nodes": [
+            "Descending branch of lateral circumflex femoral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "descending_branch_of_lateral_circumflex_femoral_artery_right",
+          "nodes": [
+            "Descending branch of lateral circumflex femoral artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_digital_arteries_of_foot",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_digital_arteries_of_foot_left",
+          "nodes": [
+            "Dorsal digital arteries of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_digital_arteries_of_foot_right",
+          "nodes": [
+            "Dorsal digital arteries of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_digital_branches_of_deep_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_digital_branches_of_deep_fibular_nerve_left",
+          "nodes": [
+            "Dorsal digital branches of deep fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_digital_branches_of_deep_fibular_nerve_right",
+          "nodes": [
+            "Dorsal digital branches of deep fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_digital_branches_of_superficial_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_digital_branches_of_superficial_fibular_nerve_left",
+          "nodes": [
+            "Dorsal digital branches of superficial fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_digital_branches_of_superficial_fibular_nerve_right",
+          "nodes": [
+            "Dorsal digital branches of superficial fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_digital_veins_of_foot",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_digital_veins_of_foot_left",
+          "nodes": [
+            "Dorsal digital veins of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_digital_veins_of_foot_right",
+          "nodes": [
+            "Dorsal digital veins of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_interossei_muscles_of_foot",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_interossei_muscles_of_foot_left",
+          "nodes": [
+            "Dorsal interossei muscles of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_interossei_muscles_of_foot_right",
+          "nodes": [
+            "Dorsal interossei muscles of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_metatarsal_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_metatarsal_arteries_left",
+          "nodes": [
+            "Dorsal metatarsal arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_metatarsal_arteries_right",
+          "nodes": [
+            "Dorsal metatarsal arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_metatarsal_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_metatarsal_veins_left",
+          "nodes": [
+            "Dorsal metatarsal veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_metatarsal_veins_right",
+          "nodes": [
+            "Dorsal metatarsal veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsal_venous_arch_of_foot",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsal_venous_arch_of_foot_left",
+          "nodes": [
+            "Dorsal venous arch of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsal_venous_arch_of_foot_right",
+          "nodes": [
+            "Dorsal venous arch of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "dorsalis_pedis_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "dorsalis_pedis_artery_left",
+          "nodes": [
+            "Dorsalis pedis artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "dorsalis_pedis_artery_right",
+          "nodes": [
+            "Dorsalis pedis artery.r"
           ]
         }
       }
@@ -597,6 +1415,94 @@
       }
     },
     {
+      "conceptId": "extensor_digitorum_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "extensor_digitorum_brevis_left",
+          "nodes": [
+            "Extensor digitorum brevis.l"
+          ]
+        },
+        "right": {
+          "structureId": "extensor_digitorum_brevis_right",
+          "nodes": [
+            "Extensor digitorum brevis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_digitorum_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "extensor_digitorum_longus_left",
+          "nodes": [
+            "Extensor digitorum longus.l"
+          ]
+        },
+        "right": {
+          "structureId": "extensor_digitorum_longus_right",
+          "nodes": [
+            "Extensor digitorum longus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_hallucis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "extensor_hallucis_brevis_left",
+          "nodes": [
+            "Extensor hallucis brevis.l"
+          ]
+        },
+        "right": {
+          "structureId": "extensor_hallucis_brevis_right",
+          "nodes": [
+            "Extensor hallucis brevis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "extensor_hallucis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "extensor_hallucis_longus_left",
+          "nodes": [
+            "Extensor hallucis longus.l"
+          ]
+        },
+        "right": {
+          "structureId": "extensor_hallucis_longus_right",
+          "nodes": [
+            "Extensor hallucis longus.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "extensor_indicis",
       "kind": "muscle",
       "systems": [
@@ -663,6 +1569,226 @@
       }
     },
     {
+      "conceptId": "femoral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "femoral_artery_left",
+          "nodes": [
+            "Femoral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "femoral_artery_right",
+          "nodes": [
+            "Femoral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "femoral_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "femoral_nerve_left",
+          "nodes": [
+            "Femoral nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "femoral_nerve_right",
+          "nodes": [
+            "Femoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "femoral_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "femoral_vein_left",
+          "nodes": [
+            "Femoral vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "femoral_vein_right",
+          "nodes": [
+            "Femoral vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "femur",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "femur_left",
+          "nodes": [
+            "Femur.l"
+          ]
+        },
+        "right": {
+          "structureId": "femur_right",
+          "nodes": [
+            "Femur.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fibula",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fibula_left",
+          "nodes": [
+            "Fibula.l"
+          ]
+        },
+        "right": {
+          "structureId": "fibula_right",
+          "nodes": [
+            "Fibula.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fibular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fibular_artery_left",
+          "nodes": [
+            "Fibular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "fibular_artery_right",
+          "nodes": [
+            "Fibular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fibular_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fibular_veins_left",
+          "nodes": [
+            "Fibular veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "fibular_veins_right",
+          "nodes": [
+            "Fibular veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fibularis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fibularis_brevis_left",
+          "nodes": [
+            "Fibularis brevis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "fibularis_brevis_right",
+          "nodes": [
+            "Fibularis brevis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fibularis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fibularis_longus_left",
+          "nodes": [
+            "Fibularis longus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "fibularis_longus_right",
+          "nodes": [
+            "Fibularis longus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fibularis_tertius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fibularis_tertius_left",
+          "nodes": [
+            "Fibularis tertius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "fibularis_tertius_right",
+          "nodes": [
+            "Fibularis tertius muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "fifth_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -685,6 +1811,28 @@
       }
     },
     {
+      "conceptId": "fifth_metatarsal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fifth_metatarsal_bone_left",
+          "nodes": [
+            "Fifth metatarsal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "fifth_metatarsal_bone_right",
+          "nodes": [
+            "Fifth metatarsal bone.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "first_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -702,6 +1850,28 @@
           "structureId": "first_metacarpal_bone_left",
           "nodes": [
             "First metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "first_metatarsal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "first_metatarsal_bone_left",
+          "nodes": [
+            "First metatarsal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "first_metatarsal_bone_right",
+          "nodes": [
+            "First metatarsal bone.r"
           ]
         }
       }
@@ -753,6 +1923,72 @@
       }
     },
     {
+      "conceptId": "flexor_digiti_minimi_of_foot",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "flexor_digiti_minimi_of_foot_left",
+          "nodes": [
+            "Flexor digiti minimi of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "flexor_digiti_minimi_of_foot_right",
+          "nodes": [
+            "Flexor digiti minimi of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_digitorum_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "flexor_digitorum_brevis_left",
+          "nodes": [
+            "Flexor digitorum brevis.l"
+          ]
+        },
+        "right": {
+          "structureId": "flexor_digitorum_brevis_right",
+          "nodes": [
+            "Flexor digitorum brevis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_digitorum_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "flexor_digitorum_longus_left",
+          "nodes": [
+            "Flexor digitorum longus.l"
+          ]
+        },
+        "right": {
+          "structureId": "flexor_digitorum_longus_right",
+          "nodes": [
+            "Flexor digitorum longus.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "flexor_digitorum_profundus",
       "kind": "muscle",
       "systems": [
@@ -794,6 +2030,52 @@
           "nodes": [
             "Humero-ulnar head of flexor digitorum superficialis.l",
             "Radial head of flexor digitorum superficialis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_hallucis_brevis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "flexor_hallucis_brevis_left",
+          "nodes": [
+            "Lateral head of flexor hallucis brevis.l",
+            "Medial head of flexor hallucis brevis.l"
+          ]
+        },
+        "right": {
+          "structureId": "flexor_hallucis_brevis_right",
+          "nodes": [
+            "Lateral head of flexor hallucis brevis.r",
+            "Medial head of flexor hallucis brevis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "flexor_hallucis_longus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "flexor_hallucis_longus_left",
+          "nodes": [
+            "Flexor hallucis longus.l"
+          ]
+        },
+        "right": {
+          "structureId": "flexor_hallucis_longus_right",
+          "nodes": [
+            "Flexor hallucis longus.r"
           ]
         }
       }
@@ -843,6 +2125,184 @@
       }
     },
     {
+      "conceptId": "fourth_metatarsal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "fourth_metatarsal_bone_left",
+          "nodes": [
+            "Fourth metatarsal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "fourth_metatarsal_bone_right",
+          "nodes": [
+            "Fourth metatarsal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "gastrocnemius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "gastrocnemius_left",
+          "nodes": [
+            "Lateral head of gastrocnemius.l",
+            "Medial head of gastrocnemius.l"
+          ]
+        },
+        "right": {
+          "structureId": "gastrocnemius_right",
+          "nodes": [
+            "Lateral head of gastrocnemius.r",
+            "Medial head of gastrocnemius.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "genicular_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "genicular_veins_left",
+          "nodes": [
+            "Genicular veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "genicular_veins_right",
+          "nodes": [
+            "Genicular veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "gluteus_maximus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "gluteus_maximus_left",
+          "nodes": [
+            "Gluteus maximus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "gluteus_maximus_right",
+          "nodes": [
+            "Gluteus maximus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "gluteus_medius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "gluteus_medius_left",
+          "nodes": [
+            "Gluteus medius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "gluteus_medius_right",
+          "nodes": [
+            "Gluteus medius muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "gluteus_minimus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "gluteus_minimus_left",
+          "nodes": [
+            "Gluteus minimus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "gluteus_minimus_right",
+          "nodes": [
+            "Gluteus minimus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "gracilis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "gracilis_left",
+          "nodes": [
+            "Gracilis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "gracilis_right",
+          "nodes": [
+            "Gracilis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "great_saphenous_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "great_saphenous_vein_left",
+          "nodes": [
+            "Great saphenous vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "great_saphenous_vein_right",
+          "nodes": [
+            "Great saphenous vein.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "hamate_bone",
       "kind": "bone",
       "systems": [
@@ -887,6 +2347,248 @@
       }
     },
     {
+      "conceptId": "iliacus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliacus_left",
+          "nodes": [
+            "Iliacus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliacus_right",
+          "nodes": [
+            "Iliacus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "iliotibial_tract",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "iliotibial_tract_left",
+          "nodes": [
+            "Iliotibial tract.l"
+          ]
+        },
+        "right": {
+          "structureId": "iliotibial_tract_right",
+          "nodes": [
+            "Iliotibial tract.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_gemellus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_gemellus_left",
+          "nodes": [
+            "Inferior gemellus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_gemellus_right",
+          "nodes": [
+            "Inferior gemellus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_gluteal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_gluteal_artery_left",
+          "nodes": [
+            "Inferior gluteal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_gluteal_artery_right",
+          "nodes": [
+            "Inferior gluteal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_gluteal_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_gluteal_veins_left",
+          "nodes": [
+            "Inferior gluteal veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_gluteal_veins_right",
+          "nodes": [
+            "Inferior gluteal veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_lateral_genicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_lateral_genicular_artery_left",
+          "nodes": [
+            "Inferior lateral genicular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_lateral_genicular_artery_right",
+          "nodes": [
+            "Inferior lateral genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_medial_genicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_medial_genicular_artery_left",
+          "nodes": [
+            "Inferior medial genicular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_medial_genicular_artery_right",
+          "nodes": [
+            "Inferior medial genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "infrapatellar_branch_of_saphenous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "infrapatellar_branch_of_saphenous_nerve_left",
+          "nodes": [
+            "Infrapatellar branch of saphenous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "infrapatellar_branch_of_saphenous_nerve_right",
+          "nodes": [
+            "Infrapatellar branch of saphenous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "intercapitular_veins_of_foot",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "intercapitular_veins_of_foot_left",
+          "nodes": [
+            "Intercapitular veins of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "intercapitular_veins_of_foot_right",
+          "nodes": [
+            "Intercapitular veins of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "intermediate_cuneiform_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "intermediate_cuneiform_bone_left",
+          "nodes": [
+            "Intermediate cuneiform bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "intermediate_cuneiform_bone_right",
+          "nodes": [
+            "Intermediate cuneiform bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "intermediate_dorsal_cutaneous_nerve_of_foot",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_left",
+          "nodes": [
+            "Intermediate dorsal cutaneous nerve of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "intermediate_dorsal_cutaneous_nerve_of_foot_right",
+          "nodes": [
+            "Intermediate dorsal cutaneous nerve of foot.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lateral_antebrachial_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -904,6 +2606,204 @@
           "structureId": "lateral_antebrachial_cutaneous_nerve_left",
           "nodes": [
             "Lateral antebrachial cutaneous nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_circumflex_femoral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_circumflex_femoral_artery_left",
+          "nodes": [
+            "Lateral circumflex femoral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_circumflex_femoral_artery_right",
+          "nodes": [
+            "Lateral circumflex femoral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_circumflex_femoral_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_circumflex_femoral_veins_left",
+          "nodes": [
+            "Lateral circumflex femoral veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_circumflex_femoral_veins_right",
+          "nodes": [
+            "Lateral circumflex femoral veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_cuneiform_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_cuneiform_bone_left",
+          "nodes": [
+            "Lateral cuneiform bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_cuneiform_bone_right",
+          "nodes": [
+            "Lateral cuneiform bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_femoral_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_femoral_cutaneous_nerve_left",
+          "nodes": [
+            "Lateral femoral cutaneous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_femoral_cutaneous_nerve_right",
+          "nodes": [
+            "Lateral femoral cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_plantar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_plantar_artery_left",
+          "nodes": [
+            "Lateral plantar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_plantar_artery_right",
+          "nodes": [
+            "Lateral plantar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_plantar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_plantar_nerve_left",
+          "nodes": [
+            "Lateral plantar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_plantar_nerve_right",
+          "nodes": [
+            "Lateral plantar nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_plantar_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_plantar_veins_left",
+          "nodes": [
+            "Lateral plantar veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_plantar_veins_right",
+          "nodes": [
+            "Lateral plantar veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_tarsal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lateral_tarsal_artery_left",
+          "nodes": [
+            "Lateral tarsal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_tarsal_artery_right",
+          "nodes": [
+            "Lateral tarsal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lumbrical_muscles_of_foot",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lumbrical_muscles_of_foot_left",
+          "nodes": [
+            "Lumbrical muscles of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "lumbrical_muscles_of_foot_right",
+          "nodes": [
+            "Lumbrical muscles of foot.r"
           ]
         }
       }
@@ -979,6 +2879,204 @@
       }
     },
     {
+      "conceptId": "medial_circumflex_femoral_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_circumflex_femoral_artery_left",
+          "nodes": [
+            "Medial circumflex femoral artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_circumflex_femoral_artery_right",
+          "nodes": [
+            "Medial circumflex femoral artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_circumflex_femoral_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_circumflex_femoral_veins_left",
+          "nodes": [
+            "Medial circumflex femoral veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_circumflex_femoral_veins_right",
+          "nodes": [
+            "Medial circumflex femoral veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_crural_cutaneous_branches_of_saphenous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_crural_cutaneous_branches_of_saphenous_nerve_left",
+          "nodes": [
+            "Medial crural cutaneous branches of saphenous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_crural_cutaneous_branches_of_saphenous_nerve_right",
+          "nodes": [
+            "Medial crural cutaneous branches of saphenous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_cuneiform_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_cuneiform_bone_left",
+          "nodes": [
+            "Medial cuneiform bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_cuneiform_bone_right",
+          "nodes": [
+            "Medial cuneiform bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_dorsal_cutaneous_nerve_of_foot",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_dorsal_cutaneous_nerve_of_foot_left",
+          "nodes": [
+            "Medial dorsal cutaneous nerve of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_dorsal_cutaneous_nerve_of_foot_right",
+          "nodes": [
+            "Medial dorsal cutaneous nerve of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_plantar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_plantar_artery_left",
+          "nodes": [
+            "Medial plantar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_plantar_artery_right",
+          "nodes": [
+            "Medial plantar artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_plantar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_plantar_nerve_left",
+          "nodes": [
+            "Medial plantar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_plantar_nerve_right",
+          "nodes": [
+            "Medial plantar nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_plantar_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_plantar_veins_left",
+          "nodes": [
+            "Medial plantar veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_plantar_veins_right",
+          "nodes": [
+            "Medial plantar veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "medial_sural_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "medial_sural_cutaneous_nerve_left",
+          "nodes": [
+            "Medial sural cutaneous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "medial_sural_cutaneous_nerve_right",
+          "nodes": [
+            "Medial sural cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "median_antebrachial_vein",
       "kind": "vein",
       "systems": [
@@ -1045,6 +3143,50 @@
       }
     },
     {
+      "conceptId": "middle_genicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "middle_genicular_artery_left",
+          "nodes": [
+            "Middle genicular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "middle_genicular_artery_right",
+          "nodes": [
+            "Middle genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "muscular_branches_of_deep_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "muscular_branches_of_deep_fibular_nerve_left",
+          "nodes": [
+            "Muscular branches of deep fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "muscular_branches_of_deep_fibular_nerve_right",
+          "nodes": [
+            "Muscular branches of deep fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "musculocutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -1067,6 +3209,182 @@
       }
     },
     {
+      "conceptId": "navicular_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "navicular_bone_left",
+          "nodes": [
+            "Navicular bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "navicular_bone_right",
+          "nodes": [
+            "Navicular bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nerve_to_piriformis_muscle",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "nerve_to_piriformis_muscle_left",
+          "nodes": [
+            "Nerve to piriformis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "nerve_to_piriformis_muscle_right",
+          "nodes": [
+            "Nerve to piriformis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nerve_to_quadratus_femoris_muscle",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "nerve_to_quadratus_femoris_muscle_left",
+          "nodes": [
+            "Nerve to quadratus femoris muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "nerve_to_quadratus_femoris_muscle_right",
+          "nodes": [
+            "Nerve to quadratus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "obturator_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "obturator_artery_left",
+          "nodes": [
+            "Obturator artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "obturator_artery_right",
+          "nodes": [
+            "Obturator artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "obturator_externus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "obturator_externus_left",
+          "nodes": [
+            "Obturator externus.l"
+          ]
+        },
+        "right": {
+          "structureId": "obturator_externus_right",
+          "nodes": [
+            "Obturator externus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "obturator_internus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "obturator_internus_left",
+          "nodes": [
+            "Obturator internus.l"
+          ]
+        },
+        "right": {
+          "structureId": "obturator_internus_right",
+          "nodes": [
+            "Obturator internus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "obturator_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "obturator_nerve_left",
+          "nodes": [
+            "Obturator nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "obturator_nerve_right",
+          "nodes": [
+            "Obturator nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "opponens_digiti_minimi_muscle_of_foot",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "opponens_digiti_minimi_muscle_of_foot_left",
+          "nodes": [
+            "(Opponens digiti minimi muscle of foot).l"
+          ]
+        },
+        "right": {
+          "structureId": "opponens_digiti_minimi_muscle_of_foot_right",
+          "nodes": [
+            "(Opponens digiti minimi muscle of foot).r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "palmaris_longus",
       "kind": "muscle",
       "systems": [
@@ -1084,6 +3402,166 @@
           "structureId": "palmaris_longus_left",
           "nodes": [
             "Palmaris longus muscle.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "patella",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "patella_left",
+          "nodes": [
+            "Patella.l"
+          ]
+        },
+        "right": {
+          "structureId": "patella_right",
+          "nodes": [
+            "Patella.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "patellar_anastomosis",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "patellar_anastomosis_left",
+          "nodes": [
+            "Patellar anastomosis.l"
+          ]
+        },
+        "right": {
+          "structureId": "patellar_anastomosis_right",
+          "nodes": [
+            "Patellar anastomosis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pectineus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "pectineus_left",
+          "nodes": [
+            "Pectineus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "pectineus_right",
+          "nodes": [
+            "Pectineus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "perforating_branches_of_plantar_metatarsal_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "perforating_branches_of_plantar_metatarsal_arteries_left",
+          "nodes": [
+            "Perforating branches of plantar metatarsal arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "perforating_branches_of_plantar_metatarsal_arteries_right",
+          "nodes": [
+            "Perforating branches of plantar metatarsal arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "perforating_femoral_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "perforating_femoral_arteries_left",
+          "nodes": [
+            "Perforating femoral arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "perforating_femoral_arteries_right",
+          "nodes": [
+            "Perforating femoral arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_fourth_toe",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "phalanges_of_fourth_toe_left",
+          "nodes": [
+            "Proximal phalanx of fourth finger of foot.l",
+            "Middle phalanx of fourth finger of foot.l",
+            "Distal phalanx of fourth finger of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "phalanges_of_fourth_toe_right",
+          "nodes": [
+            "Proximal phalanx of fourth finger of foot.r",
+            "Middle phalanx of fourth finger of foot.r",
+            "Distal phalanx of fourth finger of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_great_toe",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "phalanges_of_great_toe_left",
+          "nodes": [
+            "Proximal phalanx of first finger of foot.l",
+            "Distal phalanx of first finger of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "phalanges_of_great_toe_right",
+          "nodes": [
+            "Proximal phalanx of first finger of foot.r",
+            "Distal phalanx of first finger of foot.r"
           ]
         }
       }
@@ -1141,6 +3619,32 @@
       }
     },
     {
+      "conceptId": "phalanges_of_little_toe",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "phalanges_of_little_toe_left",
+          "nodes": [
+            "Proximal phalanx of fifth finger of foot.l",
+            "Middle phalanx of fifth finger of foot.l",
+            "Distal phalanx of fifth finger of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "phalanges_of_little_toe_right",
+          "nodes": [
+            "Proximal phalanx of fifth finger of foot.r",
+            "Middle phalanx of fifth finger of foot.r",
+            "Distal phalanx of fifth finger of foot.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "phalanges_of_middle_finger",
       "kind": "bone",
       "systems": [
@@ -1193,6 +3697,58 @@
       }
     },
     {
+      "conceptId": "phalanges_of_second_toe",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "phalanges_of_second_toe_left",
+          "nodes": [
+            "Proximal phalanx of second finger of foot.l",
+            "Middle phalanx of second finger of foot.l",
+            "Distal phalanx of second finger of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "phalanges_of_second_toe_right",
+          "nodes": [
+            "Proximal phalanx of second finger of foot.r",
+            "Middle phalanx of second finger of foot.r",
+            "Distal phalanx of second finger of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "phalanges_of_third_toe",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "phalanges_of_third_toe_left",
+          "nodes": [
+            "Proximal phalanx of third finger of foot.l",
+            "Middle phalanx of third finger of foot.l",
+            "Distal phalanx of third finger of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "phalanges_of_third_toe_right",
+          "nodes": [
+            "Proximal phalanx of third finger of foot.r",
+            "Middle phalanx of third finger of foot.r",
+            "Distal phalanx of third finger of foot.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "phalanges_of_thumb",
       "kind": "bone",
       "systems": [
@@ -1212,6 +3768,28 @@
           "nodes": [
             "Proximal phalanx of first finger of hand.l",
             "Distal phalanx of first finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "piriformis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "piriformis_left",
+          "nodes": [
+            "Piriformis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "piriformis_right",
+          "nodes": [
+            "Piriformis muscle.r"
           ]
         }
       }
@@ -1239,6 +3817,248 @@
       }
     },
     {
+      "conceptId": "plantar_aponeurosis",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_aponeurosis_left",
+          "nodes": [
+            "Plantar aponeurosis.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_aponeurosis_right",
+          "nodes": [
+            "Plantar aponeurosis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantar_arch",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_arch_left",
+          "nodes": [
+            "Plantar arch.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_arch_right",
+          "nodes": [
+            "Plantar arch.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantar_digital_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_digital_veins_left",
+          "nodes": [
+            "Plantar digital veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_digital_veins_right",
+          "nodes": [
+            "Plantar digital veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantar_interossei",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_interossei_left",
+          "nodes": [
+            "Plantar interossei muscles.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_interossei_right",
+          "nodes": [
+            "Plantar interossei muscles.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantar_metatarsal_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_metatarsal_arteries_left",
+          "nodes": [
+            "Plantar metatarsal arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_metatarsal_arteries_right",
+          "nodes": [
+            "Plantar metatarsal arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantar_metatarsal_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_metatarsal_veins_left",
+          "nodes": [
+            "Plantar metatarsal veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_metatarsal_veins_right",
+          "nodes": [
+            "Plantar metatarsal veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantar_venous_arch",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantar_venous_arch_left",
+          "nodes": [
+            "Plantar venous arch.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantar_venous_arch_right",
+          "nodes": [
+            "Plantar venous arch.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "plantaris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "plantaris_left",
+          "nodes": [
+            "Plantaris muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "plantaris_right",
+          "nodes": [
+            "Plantaris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "popliteal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "popliteal_artery_left",
+          "nodes": [
+            "Popliteal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "popliteal_artery_right",
+          "nodes": [
+            "Popliteal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "popliteal_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "popliteal_vein_left",
+          "nodes": [
+            "Popliteal vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "popliteal_vein_right",
+          "nodes": [
+            "Popliteal vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "popliteus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "popliteus_left",
+          "nodes": [
+            "Popliteus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "popliteus_right",
+          "nodes": [
+            "Popliteus muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_antebrachial_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -1261,6 +4081,28 @@
       }
     },
     {
+      "conceptId": "posterior_branch_of_obturator_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_branch_of_obturator_nerve_left",
+          "nodes": [
+            "Posterior branch of obturator nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_branch_of_obturator_nerve_right",
+          "nodes": [
+            "Posterior branch of obturator nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_cord_of_brachial_plexus",
       "kind": "nerve",
       "systems": [
@@ -1278,6 +4120,28 @@
           "structureId": "posterior_cord_of_brachial_plexus_left",
           "nodes": [
             "Posterior cord of brachial plexus.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_femoral_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_femoral_cutaneous_nerve_left",
+          "nodes": [
+            "Posterior femoral cutaneous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_femoral_cutaneous_nerve_right",
+          "nodes": [
+            "Posterior femoral cutaneous nerve.r"
           ]
         }
       }
@@ -1327,6 +4191,72 @@
       }
     },
     {
+      "conceptId": "posterior_root_of_posterior_femoral_cutaneous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_root_of_posterior_femoral_cutaneous_nerve_left",
+          "nodes": [
+            "Posterior root of posterior femoral cutaneous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_root_of_posterior_femoral_cutaneous_nerve_right",
+          "nodes": [
+            "Posterior root of posterior femoral cutaneous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_tibial_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_tibial_artery_left",
+          "nodes": [
+            "Posterior tibial artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_tibial_artery_right",
+          "nodes": [
+            "Posterior tibial artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "posterior_tibial_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "posterior_tibial_veins_left",
+          "nodes": [
+            "Posterior tibial veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_tibial_veins_right",
+          "nodes": [
+            "Posterior tibial veins.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "pronator_quadratus",
       "kind": "muscle",
       "systems": [
@@ -1368,6 +4298,138 @@
           "nodes": [
             "Superficial head of pronator teres.l",
             "Deep head of pronator teres.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "proper_plantar_digital_arteries",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "proper_plantar_digital_arteries_left",
+          "nodes": [
+            "Proper plantar digital arteries.l"
+          ]
+        },
+        "right": {
+          "structureId": "proper_plantar_digital_arteries_right",
+          "nodes": [
+            "Proper plantar digital arteries.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "proper_plantar_digital_branches_of_lateral_plantar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "proper_plantar_digital_branches_of_lateral_plantar_nerve_left",
+          "nodes": [
+            "Proper plantar digital branches of lateral plantar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "proper_plantar_digital_branches_of_lateral_plantar_nerve_right",
+          "nodes": [
+            "Proper plantar digital branches of lateral plantar nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "proper_plantar_digital_branches_of_medial_plantar_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "proper_plantar_digital_branches_of_medial_plantar_nerve_left",
+          "nodes": [
+            "Proper plantar digital branches of medial plantar nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "proper_plantar_digital_branches_of_medial_plantar_nerve_right",
+          "nodes": [
+            "Proper plantar digital branches of medial plantar nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "psoas_major",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "psoas_major_left",
+          "nodes": [
+            "Psoas major.l"
+          ]
+        },
+        "right": {
+          "structureId": "psoas_major_right",
+          "nodes": [
+            "Psoas major.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "quadratus_femoris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "quadratus_femoris_left",
+          "nodes": [
+            "Quadratus femoris muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "quadratus_femoris_right",
+          "nodes": [
+            "Quadratus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "quadratus_plantae",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "quadratus_plantae_left",
+          "nodes": [
+            "Quadratus plantae muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "quadratus_plantae_right",
+          "nodes": [
+            "Quadratus plantae muscle.r"
           ]
         }
       }
@@ -1461,6 +4523,72 @@
       }
     },
     {
+      "conceptId": "rectus_femoris",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "rectus_femoris_left",
+          "nodes": [
+            "Rectus femoris muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "rectus_femoris_right",
+          "nodes": [
+            "Rectus femoris muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "saphenous_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "saphenous_nerve_left",
+          "nodes": [
+            "Saphenous nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "saphenous_nerve_right",
+          "nodes": [
+            "Saphenous nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sartorius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sartorius_left",
+          "nodes": [
+            "Sartorius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "sartorius_right",
+          "nodes": [
+            "Sartorius muscle.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "scaphoid_bone",
       "kind": "bone",
       "systems": [
@@ -1505,6 +4633,28 @@
       }
     },
     {
+      "conceptId": "sciatic_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sciatic_nerve_left",
+          "nodes": [
+            "Sciatic nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "sciatic_nerve_right",
+          "nodes": [
+            "Sciatic nerve.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "second_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -1522,6 +4672,138 @@
           "structureId": "second_metacarpal_bone_left",
           "nodes": [
             "Second metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "second_metatarsal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "second_metatarsal_bone_left",
+          "nodes": [
+            "Second metatarsal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "second_metatarsal_bone_right",
+          "nodes": [
+            "Second metatarsal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "semimembranosus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "semimembranosus_left",
+          "nodes": [
+            "Semimembranosus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "semimembranosus_right",
+          "nodes": [
+            "Semimembranosus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "semitendinosus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "semitendinosus_left",
+          "nodes": [
+            "Semitendinosus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "semitendinosus_right",
+          "nodes": [
+            "Semitendinosus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sesamoid_bones_of_foot",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sesamoid_bones_of_foot_left",
+          "nodes": [
+            "Sesamoid bones of foot.l"
+          ]
+        },
+        "right": {
+          "structureId": "sesamoid_bones_of_foot_right",
+          "nodes": [
+            "Sesamoid bones of foot.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "small_saphenous_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "small_saphenous_vein_left",
+          "nodes": [
+            "Small saphenous vein.l"
+          ]
+        },
+        "right": {
+          "structureId": "small_saphenous_vein_right",
+          "nodes": [
+            "Small saphenous vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "soleus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "soleus_left",
+          "nodes": [
+            "Soleus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "soleus_right",
+          "nodes": [
+            "Soleus muscle.r"
           ]
         }
       }
@@ -1549,6 +4831,28 @@
       }
     },
     {
+      "conceptId": "superficial_branch_of_medial_plantar_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_branch_of_medial_plantar_artery_left",
+          "nodes": [
+            "Superficial branch of medial plantar artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_branch_of_medial_plantar_artery_right",
+          "nodes": [
+            "Superficial branch of medial plantar artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superficial_branch_of_radial_nerve",
       "kind": "nerve",
       "systems": [
@@ -1566,6 +4870,28 @@
           "structureId": "superficial_branch_of_radial_nerve_left",
           "nodes": [
             "Superficial branch of radial nerve.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_fibular_nerve_left",
+          "nodes": [
+            "Superficial fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_fibular_nerve_right",
+          "nodes": [
+            "Superficial fibular nerve.r"
           ]
         }
       }
@@ -1593,6 +4919,160 @@
       }
     },
     {
+      "conceptId": "superficial_transverse_metatarsal_ligament",
+      "kind": "ligament",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_transverse_metatarsal_ligament_left",
+          "nodes": [
+            "Superficial transverse metatarsal ligament.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_transverse_metatarsal_ligament_right",
+          "nodes": [
+            "Superficial transverse metatarsal ligament.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_gemellus",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_gemellus_left",
+          "nodes": [
+            "Superior gemellus muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_gemellus_right",
+          "nodes": [
+            "Superior gemellus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_gluteal_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_gluteal_artery_left",
+          "nodes": [
+            "Superior gluteal artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_gluteal_artery_right",
+          "nodes": [
+            "Superior gluteal artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_gluteal_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_gluteal_nerve_left",
+          "nodes": [
+            "Superior gluteal nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_gluteal_nerve_right",
+          "nodes": [
+            "Superior gluteal nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_gluteal_veins",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_gluteal_veins_left",
+          "nodes": [
+            "Superior gluteal veins.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_gluteal_veins_right",
+          "nodes": [
+            "Superior gluteal veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_lateral_genicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_lateral_genicular_artery_left",
+          "nodes": [
+            "Superior lateral genicular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_lateral_genicular_artery_right",
+          "nodes": [
+            "Superior lateral genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_medial_genicular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_medial_genicular_artery_left",
+          "nodes": [
+            "Superior medial genicular artery.l"
+          ]
+        },
+        "right": {
+          "structureId": "superior_medial_genicular_artery_right",
+          "nodes": [
+            "Superior medial genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "supinator",
       "kind": "muscle",
       "systems": [
@@ -1615,6 +5095,116 @@
       }
     },
     {
+      "conceptId": "sural_communicating_branch_of_common_fibular_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sural_communicating_branch_of_common_fibular_nerve_left",
+          "nodes": [
+            "Sural communicating branch of common fibular nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "sural_communicating_branch_of_common_fibular_nerve_right",
+          "nodes": [
+            "Sural communicating branch of common fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "sural_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sural_nerve_left",
+          "nodes": [
+            "Sural nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "sural_nerve_right",
+          "nodes": [
+            "Sural nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "talus",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "talus_left",
+          "nodes": [
+            "Talus.l"
+          ]
+        },
+        "right": {
+          "structureId": "talus_right",
+          "nodes": [
+            "Talus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tendon_of_extensor_digitorum_longus",
+      "kind": "tendon",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tendon_of_extensor_digitorum_longus_left",
+          "nodes": [
+            "Tendon of extensor digitorum longus.l"
+          ]
+        },
+        "right": {
+          "structureId": "tendon_of_extensor_digitorum_longus_right",
+          "nodes": [
+            "Tendon of extensor digitorum longus.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tensor_fasciae_latae",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tensor_fasciae_latae_left",
+          "nodes": [
+            "Tensor fasciae latae.l"
+          ]
+        },
+        "right": {
+          "structureId": "tensor_fasciae_latae_right",
+          "nodes": [
+            "Tensor fasciae latae.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "third_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -1632,6 +5222,116 @@
           "structureId": "third_metacarpal_bone_left",
           "nodes": [
             "Third metacarpal bone.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "third_metatarsal_bone",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "third_metatarsal_bone_left",
+          "nodes": [
+            "Third metatarsal bone.l"
+          ]
+        },
+        "right": {
+          "structureId": "third_metatarsal_bone_right",
+          "nodes": [
+            "Third metatarsal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tibia",
+      "kind": "bone",
+      "systems": [
+        "skeletal"
+      ],
+      "sourceFile": "SkeletalSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tibia_left",
+          "nodes": [
+            "Tibia.l"
+          ]
+        },
+        "right": {
+          "structureId": "tibia_right",
+          "nodes": [
+            "Tibia.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tibial_nerve",
+      "kind": "nerve",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "NervousSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tibial_nerve_left",
+          "nodes": [
+            "Tibial nerve.l"
+          ]
+        },
+        "right": {
+          "structureId": "tibial_nerve_right",
+          "nodes": [
+            "Tibial nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tibialis_anterior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tibialis_anterior_left",
+          "nodes": [
+            "Tibialis anterior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "tibialis_anterior_right",
+          "nodes": [
+            "Tibialis anterior muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tibialis_posterior",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "tibialis_posterior_left",
+          "nodes": [
+            "Tibialis posterior muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "tibialis_posterior_right",
+          "nodes": [
+            "Tibialis posterior muscle.r"
           ]
         }
       }
@@ -1834,6 +5534,72 @@
           "structureId": "ulnar_veins_left",
           "nodes": [
             "Ulnar veins.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vastus_intermedius",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vastus_intermedius_left",
+          "nodes": [
+            "Vastus intermedius muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "vastus_intermedius_right",
+          "nodes": [
+            "Vastus intermedius muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vastus_lateralis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vastus_lateralis_left",
+          "nodes": [
+            "Vastus lateralis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "vastus_lateralis_right",
+          "nodes": [
+            "Vastus lateralis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vastus_medialis",
+      "kind": "muscle",
+      "systems": [
+        "muscular"
+      ],
+      "sourceFile": "MuscularSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "vastus_medialis_left",
+          "nodes": [
+            "Vastus medialis muscle.l"
+          ]
+        },
+        "right": {
+          "structureId": "vastus_medialis_right",
+          "nodes": [
+            "Vastus medialis muscle.r"
           ]
         }
       }

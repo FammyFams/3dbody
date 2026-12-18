@@ -209,18 +209,28 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
     };
   }
 
-  it('discovers and validates scripts/assets/*.config.json and plans all 10 upper-limb bundles', () => {
+  it('discovers and validates scripts/assets/*.config.json and plans one bundle per limb, side and system', () => {
     const plan = loadAndValidateAssetConfigs(
       resolve(process.cwd(), 'scripts/assets'),
       resolve(process.cwd(), 'src/data/systems.json'),
     );
 
     expect(ALLOWED_SIDES).toEqual(['left', 'right', 'midline']);
-    expect(plan.configs.map((c) => c.regionGroup)).toEqual(['upper_limb']);
-    expect(plan.configs[0]?.filePrefix).toBe('upper-limb');
-    expect(plan.configs[0]?.proxies).toBe('upper_limb');
-    expect(plan.bundles).toHaveLength(10);
+    expect(plan.configs.map((c) => [c.regionGroup, c.filePrefix, c.proxies])).toEqual([
+      ['lower_limb', 'lower-limb', 'none'],
+      ['upper_limb', 'upper-limb', 'upper_limb'],
+    ]);
     expect(plan.bundles.map((b) => b.assetId)).toEqual([
+      'lower_limb_left_arterial',
+      'lower_limb_left_muscular',
+      'lower_limb_left_nervous',
+      'lower_limb_left_skeletal',
+      'lower_limb_left_venous',
+      'lower_limb_right_arterial',
+      'lower_limb_right_muscular',
+      'lower_limb_right_nervous',
+      'lower_limb_right_skeletal',
+      'lower_limb_right_venous',
       'upper_limb_left_arterial',
       'upper_limb_left_muscular',
       'upper_limb_left_nervous',

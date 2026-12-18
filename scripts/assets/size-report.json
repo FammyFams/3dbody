@@ -10,20 +10,149 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "totals": {
-    "upperLimbBytes": 2473328,
-    "upperLimbMegabytes": 2.359,
+    "regionBundlesBytes": 8868236,
+    "regionBundlesMegabytes": 8.457,
     "overviewBytes": 1247584,
     "overviewMegabytes": 1.19,
-    "allModelsBytes": 3720912,
-    "allModelsMegabytes": 3.549
+    "allModelsBytes": 10115820,
+    "allModelsMegabytes": 9.647,
+    "byRegionGroup": {
+      "lower_limb": {
+        "bytes": 6394908,
+        "megabytes": 6.099
+      },
+      "upper_limb": {
+        "bytes": 2473328,
+        "megabytes": 2.359
+      }
+    }
   },
   "budgets": {
-    "perUpperLimbBundlePreferredMaxMB": 5,
-    "allUpperLimbMaxMB": 20,
+    "perBundlePreferredMaxMB": 5,
     "overviewMaxMB": 6,
     "allBudgetsMet": true
   },
   "bundles": [
+    {
+      "assetId": "lower_limb_left_arterial",
+      "path": "models/lower-limb-left-arterial.36326a4f.glb",
+      "bytes": 473404,
+      "megabytes": 0.451,
+      "structureCount": 35,
+      "nodeCount": 35,
+      "trianglesBefore": 60311,
+      "trianglesAfter": 60311,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.011
+    },
+    {
+      "assetId": "lower_limb_left_muscular",
+      "path": "models/lower-limb-left-muscular.c9971317.glb",
+      "bytes": 1395744,
+      "megabytes": 1.331,
+      "structureCount": 57,
+      "nodeCount": 61,
+      "trianglesBefore": 252583,
+      "trianglesAfter": 198873,
+      "simplifiedNodeCount": 25,
+      "maxBboxErrorMm": 0.2454
+    },
+    {
+      "assetId": "lower_limb_left_nervous",
+      "path": "models/lower-limb-left-nervous.de61bc82.glb",
+      "bytes": 704496,
+      "megabytes": 0.672,
+      "structureCount": 34,
+      "nodeCount": 34,
+      "trianglesBefore": 102240,
+      "trianglesAfter": 102240,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0228
+    },
+    {
+      "assetId": "lower_limb_left_skeletal",
+      "path": "models/lower-limb-left-skeletal.8b418bdc.glb",
+      "bytes": 213400,
+      "megabytes": 0.204,
+      "structureCount": 22,
+      "nodeCount": 31,
+      "trianglesBefore": 23590,
+      "trianglesAfter": 21882,
+      "simplifiedNodeCount": 1,
+      "maxBboxErrorMm": 0.0151
+    },
+    {
+      "assetId": "lower_limb_left_venous",
+      "path": "models/lower-limb-left-venous.d7fb9c26.glb",
+      "bytes": 402564,
+      "megabytes": 0.384,
+      "structureCount": 22,
+      "nodeCount": 22,
+      "trianglesBefore": 54180,
+      "trianglesAfter": 54180,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0108
+    },
+    {
+      "assetId": "lower_limb_right_arterial",
+      "path": "models/lower-limb-right-arterial.ee0f431c.glb",
+      "bytes": 473060,
+      "megabytes": 0.451,
+      "structureCount": 35,
+      "nodeCount": 35,
+      "trianglesBefore": 60311,
+      "trianglesAfter": 60311,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.011
+    },
+    {
+      "assetId": "lower_limb_right_muscular",
+      "path": "models/lower-limb-right-muscular.d0c898f5.glb",
+      "bytes": 1419960,
+      "megabytes": 1.354,
+      "structureCount": 57,
+      "nodeCount": 61,
+      "trianglesBefore": 252583,
+      "trianglesAfter": 202637,
+      "simplifiedNodeCount": 24,
+      "maxBboxErrorMm": 0.2308
+    },
+    {
+      "assetId": "lower_limb_right_nervous",
+      "path": "models/lower-limb-right-nervous.467d4959.glb",
+      "bytes": 696448,
+      "megabytes": 0.664,
+      "structureCount": 34,
+      "nodeCount": 34,
+      "trianglesBefore": 102240,
+      "trianglesAfter": 102240,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0227
+    },
+    {
+      "assetId": "lower_limb_right_skeletal",
+      "path": "models/lower-limb-right-skeletal.bbbb4b4a.glb",
+      "bytes": 213604,
+      "megabytes": 0.204,
+      "structureCount": 22,
+      "nodeCount": 31,
+      "trianglesBefore": 23590,
+      "trianglesAfter": 21882,
+      "simplifiedNodeCount": 1,
+      "maxBboxErrorMm": 0.0151
+    },
+    {
+      "assetId": "lower_limb_right_venous",
+      "path": "models/lower-limb-right-venous.8ca0616b.glb",
+      "bytes": 402228,
+      "megabytes": 0.384,
+      "structureCount": 22,
+      "nodeCount": 22,
+      "trianglesBefore": 54180,
+      "trianglesAfter": 54180,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0108
+    },
     {
       "assetId": "overview",
       "path": "models/overview.783d9b9f.glb",
