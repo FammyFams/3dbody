@@ -24,7 +24,7 @@ These `.glb` files are derived from the **Z-Anatomy** human anatomy model (pre-2
 The upstream Z-Anatomy FBX models were modified by the reproducible Node build pipeline (`scripts/assets/build.mjs`) as follows:
 
 - Converted binary FBX sources to glTF/GLB using `fbx2gltf` (`0.9.7-p1`).
-- Selected bilateral upper-limb structures into 10 per-side, per-system bundles (`upper-limb-<side>-<system>.<hash8>.glb`) and built a whole-body context bundle (`overview.<hash8>.glb`) from skeletal and body-surface region meshes (excluding callout leader lines, attachment paint patches, hair, and nails).
+- Selected structures of the limbs, trunk, head and neck into bundles per body area, side and system (`<area>-<side>-<system>.<hash8>.glb`) and built a whole-body context bundle (`overview.<hash8>.glb`) from skeletal and body-surface region meshes (excluding callout leader lines, attachment paint patches, hair, and nails).
 - Baked world transforms into glTF meters (`+Y` up, `+Z` anterior, `-X` anatomical right, `+X` anatomical left).
 - Dropped upstream materials, UVs, tangents, and vertex colors while retaining positions and normals.
 - Renamed pickable structure nodes to `s__<structureId>__<partIndex>` with `extras.structureId`, and non-pickable overview context nodes to `context__skeleton` and `context__body_surface`.
