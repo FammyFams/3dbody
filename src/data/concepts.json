@@ -3188,7 +3188,7 @@
         ],
         "clinical": [
           {
-            "value": "Represents the nerve most frequently damaged during anterior shoulder dislocation and proximal humeral neck fractures, producing weak shoulder abduction (especially 15–90 degrees), weak external rotation, and lateral shoulder numbness.",
+            "value": "The nerve injured most often in shoulder dislocation, which is usually anterior; proximal humerus fractures can also damage it. Injury causes weak shoulder abduction (especially 15–90 degrees), weak external rotation, and numbness over the lateral shoulder.",
             "sources": [
               {
                 "sourceId": "pmc_axillary_nerve_2018",
@@ -28516,6 +28516,10 @@
               {
                 "sourceId": "pmc_radial_tunnel_2020",
                 "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Nerves (posterior interosseous nerve)"
               }
             ]
           }
@@ -28862,7 +28866,7 @@
         ],
         "variations": [
           {
-            "value": "It may have a high origin from the popliteal artery, arise in a trifurcation, or be hypoplastic or absent—in which case an enlarged fibular artery compensates for plantar foot perfusion.",
+            "value": "Variants of popliteal branching include an anterior tibial artery that arises high, a true three-way split into the anterior tibial, posterior tibial and fibular arteries, and a small or absent posterior tibial artery. In the last case a large fibular artery feeds the sole.",
             "sources": [
               {
                 "sourceId": "gray_1918_posterior_tibial_artery",
@@ -29847,6 +29851,10 @@
               {
                 "sourceId": "gray_1918_thigh",
                 "locator": "3. The Muscles of the Gluteal Region — Actions [60]"
+              },
+              {
+                "sourceId": "statpearls_femur",
+                "locator": "Muscles (quadratus femoris)"
               }
             ]
           }
@@ -35497,7 +35505,7 @@
         ],
         "variations": [
           {
-            "value": "Leaves the greater sciatic foramen as an undivided trunk in 75% of hemipelvises or already split into superior and inferior divisions in 25%; cadaveric series report bifurcation in 86.20% and trifurcation in 13.8%, occasional piriformis piercing, and variable branches to piriformis.",
+            "value": "Leaves the greater sciatic foramen as an undivided trunk in 75% of hemipelvises, or already split into superior and inferior divisions in 25%. Cadaveric series report two branches in 86.20% and three in 13.8%, and it often sends branches to piriformis.",
             "sources": [
               {
                 "sourceId": "statpearls_superior_gluteal_nerve",
@@ -37217,7 +37225,7 @@
         ],
         "variations": [
           {
-            "value": "Six formation patterns are described: aside from typical tibial-fibular union at varying calf levels, it may arise solely from the medial sural cutaneous nerve, directly from the common fibular or lateral sural cutaneous nerve, or rarely from the sciatic nerve, with left-right asymmetry common.",
+            "value": "Six formation patterns are described. Usually tibial and fibular branches unite at varying calf levels; it may also arise only from the medial sural cutaneous nerve, directly from the common fibular or lateral sural cutaneous nerve, or rarely from the sciatic nerve.",
             "sources": [
               {
                 "sourceId": "statpearls_sural_nerve",
@@ -38952,6 +38960,10 @@
               {
                 "sourceId": "gray_1918_leg",
                 "locator": "2. The Posterior Crural Muscles — Actions [43]"
+              },
+              {
+                "sourceId": "statpearls_foot_muscles",
+                "locator": "Muscles from the posterior leg compartment (tibialis posterior)"
               }
             ]
           }
