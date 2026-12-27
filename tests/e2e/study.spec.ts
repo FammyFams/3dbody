@@ -64,6 +64,34 @@ test.describe('Study modes, bookmarks and saved progress', () => {
     tracker.assertClean();
   });
 
+  test('a clinical question keeps its answer hidden in 3D until the student picks', async ({ page }, testInfo) => {
+    test.slow();
+    const isMobile = testInfo.project.name.includes('mobile');
+    await setupIsolatedPage(page);
+    await page.goto('/3dbody/?region=hand_right&systems=nervous,skeletal,muscular', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+    const area = await openStudyArea(page, isMobile);
+    await area.getByRole('radio', { name: 'Quiz' }).click();
+
+    const clinical = area.locator('.study-question[data-kind="clinical"]');
+    const selectedLabel = page.locator('.viewport-label--selected');
+    // Every quiz of the hand has some clinical questions; the order is random.
+    for (let i = 0; i < 10 && (await clinical.count()) === 0; i += 1) {
+      await area.locator('.study-option').first().click();
+      await area.getByRole('button', { name: 'Next question' }).click();
+    }
+    await expect(clinical).toHaveCount(1);
+    await expect(selectedLabel).toHaveCount(0);
+    await page.screenshot({ path: `test-results/${isMobile ? 'mobile' : 'desktop'}-clinical-before.png` });
+
+    await area.locator('.study-option').first().click();
+    await expect(selectedLabel).toHaveCount(1);
+    const answer = (await area.locator('.study-option.is-correct').textContent())?.split(' — ')[0]?.trim() ?? '';
+    await expect(selectedLabel).toContainText(answer);
+    expect(await area.locator('.study-feedback .study-sources li').count()).toBeGreaterThan(0);
+    await page.screenshot({ path: `test-results/${isMobile ? 'mobile' : 'desktop'}-clinical-after.png` });
+  });
+
   test('identify hides every on-screen name of the highlighted structure until answered', async ({
     page,
   }, testInfo) => {

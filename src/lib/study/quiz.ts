@@ -20,8 +20,11 @@
  * - Supply data is known to be incomplete, so an unlisted artery might truly supply the structure.
  *   "Which artery supplies X" is therefore asked only for organs in `ALSO_SUPPLY`, whose other
  *   arteries were listed by hand, and never for muscles.
+ * - Clinical questions are written by hand (`CLINICAL_QUESTIONS`). Each one rests on a cited fact, which
+ *   is shown word for word as the explanation.
  */
-import { formatNodeLabel, getEdgeLabel, type AtlasIndex, type EdgeType, type Id, type Kind, type Relationship } from '@/lib/anatomy/index';
+import { CLINICAL_QUESTIONS } from '@/data/clinicalQuestions';
+import { formatNodeLabel, getEdgeLabel, type AtlasIndex, type EdgeType, type Id, type Kind, type Relationship, type SourceRef } from '@/lib/anatomy/index';
 import { createRng, shuffle } from './random';
 
 export type QuestionKind =
@@ -33,6 +36,7 @@ export type QuestionKind =
   | 'continues_as'
   | 'drains_into'
   | 'supplied_by'
+  | 'clinical'
   | 'identify';
 
 export const QUESTION_KINDS: readonly QuestionKind[] = [
@@ -44,6 +48,7 @@ export const QUESTION_KINDS: readonly QuestionKind[] = [
   'continues_as',
   'drains_into',
   'supplied_by',
+  'clinical',
 ];
 
 export interface QuizOption {
@@ -67,6 +72,10 @@ export interface QuizQuestion {
   readonly explanation: string;
   /** Structures to highlight in 3D after answering. */
   readonly highlightIds: readonly Id[];
+  /** Citations for an explanation that rests on a fact instead of on edges. */
+  readonly sources?: readonly SourceRef[];
+  /** True when the subject is the answer, so 3D must not show it before the student picks. */
+  readonly hideSubject?: boolean;
 }
 
 export const OPTION_COUNT = 4;
@@ -658,6 +667,52 @@ export interface QuizRequest {
   readonly kinds?: readonly QuestionKind[];
 }
 
+/** The hand-written clinical questions whose answer is among the subjects, one per concept. */
+function buildClinicalQuestions(index: AtlasIndex, subjects: readonly Id[], rng: () => number): QuizQuestion[] {
+  const byConcept = new Map<Id, Id[]>();
+  for (const structure of index.structures) {
+    byConcept.set(structure.conceptId, [...(byConcept.get(structure.conceptId) ?? []), structure.id]);
+  }
+  const inScope = new Set(subjects);
+  const questions: QuizQuestion[] = [];
+  for (const item of CLINICAL_QUESTIONS) {
+    const fact = index.conceptsById.get(item.answer)?.description?.clinical?.find((f) => f.value.startsWith(item.fact));
+    const candidates = sortedIds(byConcept.get(item.answer) ?? []).filter(
+      (id) => inScope.has(id) && (!item.side || index.structuresById.get(id)?.side === item.side),
+    );
+    const answerId = shuffle(candidates, rng)[0];
+    if (!fact || !answerId) continue;
+    // Match the side of the answer where the wrong answer has one, so "Show in atlas" and labels agree.
+    const side = index.structuresById.get(answerId)?.side;
+    const wrongIds = item.wrong.flatMap((conceptId) => {
+      const ids = sortedIds(byConcept.get(conceptId) ?? []);
+      return ids.find((id) => index.structuresById.get(id)?.side === side) ?? ids[0] ?? [];
+    });
+    if (wrongIds.length !== OPTION_COUNT - 1) continue;
+    questions.push({
+      key: `clinical:${answerId}`,
+      kind: 'clinical',
+      prompt: item.prompt,
+      subjectId: answerId,
+      // No "(left)" or "(right)": the question is about which structure, not which side.
+      options: shuffle([answerId, ...wrongIds], rng).map((id) => ({ structureId: id, label: conceptLabel(index, id) })),
+      answerId,
+      correctIds: [answerId],
+      evidenceEdgeIds: [],
+      explanation: fact.value,
+      highlightIds: [answerId],
+      sources: fact.sources,
+      hideSubject: true,
+    });
+  }
+  return questions;
+}
+
+function conceptLabel(index: AtlasIndex, structureId: Id): string {
+  const conceptId = index.structuresById.get(structureId)?.conceptId;
+  return (conceptId && index.conceptsById.get(conceptId)?.name.value) || formatNodeLabel(structureId, index);
+}
+
 /** Every question the data supports for the subjects (one per template × subject), deterministic for the seed. */
 export function generateQuestionPool(index: AtlasIndex, request: QuizRequest): QuizQuestion[] {
   const rng = createRng(request.seed);
@@ -673,6 +728,7 @@ export function generateQuestionPool(index: AtlasIndex, request: QuizRequest): Q
       if (question) questions.push(question);
     }
   }
+  if (kinds.has('clinical')) questions.push(...buildClinicalQuestions(index, subjects, rng));
   return questions;
 }
 
@@ -686,7 +742,13 @@ export function generateQuiz(index: AtlasIndex, request: QuizRequest): QuizQuest
     list.push(question);
     byKind.set(question.kind, list);
   }
-  const queues = shuffle([...byKind.keys()].sort(), rng).map((kind) => shuffle(byKind.get(kind) ?? [], rng));
+  // Clinical questions are closest to the exam, so they take two turns in every round.
+  const queues = shuffle([...byKind.keys()].sort(), rng).flatMap((kind) => {
+    const list = shuffle(byKind.get(kind) ?? [], rng);
+    if (kind !== 'clinical') return [list];
+    const half = Math.ceil(list.length / 2);
+    return [list.slice(0, half), list.slice(half)];
+  });
   const quiz: QuizQuestion[] = [];
   const usedSubjects = new Set<Id>();
   while (quiz.length < count && queues.some((q) => q.length > 0)) {

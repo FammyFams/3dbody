@@ -13,6 +13,12 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'clinical-quiz',
+    date: '2026-12-27',
+    title: 'Quiz questions like the exam',
+    text: 'The quiz now also gives you a finding, such as wrist drop, and asks for the structure. 110 questions, each explained by a fact with its source. Checked by AI only.',
+  },
+  {
     id: 'organs',
     date: '2026-12-27',
     title: 'Organs are here',

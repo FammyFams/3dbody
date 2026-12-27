@@ -44,15 +44,13 @@ function newSeed(): number {
   return Math.floor(Math.random() * 1_000_000) + 1;
 }
 
-function uniqueSources(index: AtlasIndex, edgeIds: readonly Id[]): { id: Id; title: string; url?: string }[] {
+function uniqueSources(index: AtlasIndex, question: QuizQuestion): { id: Id; title: string; url?: string }[] {
   const seen = new Map<Id, { id: Id; title: string; url?: string }>();
-  for (const edgeId of edgeIds) {
-    const rel = index.relationshipsById.get(edgeId);
-    for (const ref of rel?.sources ?? []) {
-      if (seen.has(ref.sourceId)) continue;
-      const source = index.sourcesById.get(ref.sourceId);
-      if (source) seen.set(source.id, source.url ? { id: source.id, title: source.title, url: source.url } : { id: source.id, title: source.title });
-    }
+  const edgeRefs = question.evidenceEdgeIds.flatMap((edgeId) => index.relationshipsById.get(edgeId)?.sources ?? []);
+  for (const ref of [...(question.sources ?? []), ...edgeRefs]) {
+    if (seen.has(ref.sourceId)) continue;
+    const source = index.sourcesById.get(ref.sourceId);
+    if (source) seen.set(source.id, source.url ? { id: source.id, title: source.title, url: source.url } : { id: source.id, title: source.title });
   }
   return [...seen.values()];
 }
@@ -107,9 +105,9 @@ function QuestionCard({
   const promptRef = useFocusOnChange<HTMLParagraphElement>(questionNumber, focusOnMount);
   const answered = chosenId !== null;
   const correct = chosenId === question.answerId;
-  const sources = uniqueSources(index, question.evidenceEdgeIds);
+  const sources = uniqueSources(index, question);
   return (
-    <div className="study-question">
+    <div className="study-question" data-kind={question.kind}>
       <p className="study-prompt" id={`q-${question.key}`} ref={promptRef} tabIndex={-1}>{question.prompt}</p>
       <div className="study-options" role="group" aria-labelledby={`q-${question.key}`}>
         {question.options.map((option) => {
@@ -190,7 +188,9 @@ function QuizView({ index, scopeIds, scopeLabel, onProgress, onFocus, onShowInAt
   const score = questions.reduce((n, q, i) => n + (answers[i] === q.answerId ? 1 : 0), 0);
 
   useEffect(() => {
-    if (current) onFocus({ subjectId: current.subjectId, reveal: chosen !== null });
+    if (!current) return;
+    const answered = chosen !== null;
+    onFocus({ subjectId: current.hideSubject && !answered ? null : current.subjectId, reveal: answered && !current.hideSubject });
   }, [current, chosen, onFocus]);
 
   useEffect(() => {

@@ -12,6 +12,7 @@ import {
   VARIABLE_ORIGIN,
   type QuizQuestion,
 } from '@/lib/study/quiz';
+import { CLINICAL_QUESTIONS } from '@/data/clinicalQuestions';
 import { createRng, shuffle } from '@/lib/study/random';
 
 const { index } = buildStaticAtlasBundle();
@@ -52,10 +53,24 @@ function samePath(a: string, b: string): boolean {
   return above(a).has(b) || above(b).has(a);
 }
 
+function assertClinicalSafe(q: QuizQuestion): void {
+  // The subject is the answer, so the 3D view has to hide it until the student picks.
+  expect(q.hideSubject, q.key).toBe(true);
+  expect(q.subjectId).toBe(q.answerId);
+  // The explanation is a cited fact of the answer, word for word.
+  const concept = index.conceptsById.get(index.structuresById.get(q.answerId)!.conceptId)!;
+  const fact = concept.description?.clinical?.find((f) => f.value === q.explanation);
+  expect(fact, q.key).toBeDefined();
+  expect(q.sources).toEqual(fact!.sources);
+  expect(q.sources!.length).toBeGreaterThan(0);
+  expect(new Set(q.options.map((o) => o.label)).size).toBe(OPTION_COUNT);
+}
+
 function assertQuestionSafe(q: QuizQuestion): void {
   expect(q.options).toHaveLength(OPTION_COUNT);
   expect(new Set(q.options.map((o) => o.structureId)).size).toBe(OPTION_COUNT);
   expect(q.options.filter((o) => q.correctIds.includes(o.structureId)).map((o) => o.structureId)).toEqual([q.answerId]);
+  if (q.kind === 'clinical') return assertClinicalSafe(q);
   const subjectSide = index.structuresById.get(q.subjectId)?.side;
   for (const o of q.options) expect(index.structuresById.get(o.structureId)?.side).toBe(subjectSide);
   if (q.kind === 'identify') return;
@@ -109,6 +124,34 @@ describe('quiz generation on the real atlas', () => {
   it('covers every question kind', () => {
     const kinds = new Set(generateQuestionPool(index, { subjectIds: allIds, seed: 1 }).map((q) => q.kind));
     for (const kind of Object.keys(EDGE_FOR_KIND)) expect(kinds, kind).toContain(kind);
+  });
+
+  it('every clinical question has its fact, real options and no give-away', () => {
+    expect(new Set(CLINICAL_QUESTIONS.map((c) => c.answer)).size).toBe(CLINICAL_QUESTIONS.length);
+    const words = (s: string) => new Set(s.toLowerCase().match(/[a-z]{5,}/g) ?? []);
+    const common = new Set(['nerve', 'artery', 'branch', 'superior', 'inferior', 'anterior', 'posterior', 'bones', 'lymph', 'nodes', 'gland', 'gyrus', 'vertebra', 'carpal', 'metacarpal', 'common', 'femoral']);
+    for (const item of CLINICAL_QUESTIONS) {
+      const concept = index.conceptsById.get(item.answer);
+      expect(concept, item.answer).toBeDefined();
+      const matches = concept!.description?.clinical?.filter((f) => f.value.startsWith(item.fact)) ?? [];
+      expect(matches, `${item.answer}: "${item.fact}"`).toHaveLength(1);
+      expect(new Set([item.answer, ...item.wrong]).size).toBe(OPTION_COUNT);
+      for (const id of item.wrong) expect(index.structures.some((s) => s.conceptId === id), id).toBe(true);
+      const prompt = words(item.prompt);
+      const shared = [...words(concept!.name.value)].filter((w) => prompt.has(w) && !common.has(w));
+      expect(shared, `${item.answer}: the prompt names the answer`).toEqual([]);
+    }
+    const pool = generateQuestionPool(index, { subjectIds: allIds, seed: 1, kinds: ['clinical'] });
+    expect(pool).toHaveLength(CLINICAL_QUESTIONS.length);
+  });
+
+  it('never offers a parent or a branch of the answer in a clinical question', () => {
+    for (const q of generateQuestionPool(index, { subjectIds: allIds, seed: 1, kinds: ['clinical'] })) {
+      for (const o of q.options) {
+        if (o.structureId === q.answerId) continue;
+        expect(samePath(q.answerId, o.structureId), `${q.key}: ${o.structureId}`).toBe(false);
+      }
+    }
   });
 
   it('builds safe 10-question quizzes for every region', () => {
@@ -287,7 +330,8 @@ describe('identify questions', () => {
       index.regions.getRegionsForStructure(id).filter((r) => index.regions.getAncestors(r).length === 0);
     for (const seed of SEEDS) {
       const questions = [
-        ...generateQuestionPool(index, { subjectIds: allIds, seed }),
+        // The wrong answers of clinical questions are chosen by hand, so they are not checked here.
+        ...generateQuestionPool(index, { subjectIds: allIds, seed }).filter((q) => q.kind !== 'clinical'),
         ...Array.from({ length: 40 }, (_, i) => generateIdentifyQuestion(index, allIds, seed + i)).filter((q) => q !== null),
       ];
       for (const q of questions) {
