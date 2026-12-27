@@ -599,7 +599,11 @@ function buildFromTemplate(
       .map((s) => s.id),
   );
   const pick = (ids: readonly Id[]) => pickDistractors(index, ids, [subjectId, answerId], rng);
+  const parts = new Set([subjectId, ...(HUB_KINDS.includes(template.kind) ? [answerId] : [])].flatMap((id) => subRegions(index, id)));
+  const nearby = pool.filter((id) => subRegions(index, id).some((regionId) => parts.has(regionId)));
   let distractors: Id[] | null = null;
+  // A heart artery gives itself away in a question about the colon. With very few nearby, the options would never change.
+  if (HUB_KINDS.includes(template.kind) && nearby.length > OPTION_COUNT) distractors = pick(nearby);
   if (template.kind === 'innervated_by') {
     // Prefer nerves that supply some muscle: the optic tract gives itself away.
     const motor = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.from));
@@ -614,8 +618,6 @@ function buildFromTemplate(
         .map((rel) => rel.from),
     );
     const stems = new Set(adj.edges.filter((rel) => rel.type === 'branches_from').map((rel) => rel.to));
-    const parts = new Set(subRegions(index, subjectId));
-    const nearby = pool.filter((id) => subRegions(index, id).some((regionId) => parts.has(regionId)));
     distractors =
       pick(nearby.filter((id) => organArteries.has(id))) ??
       pick(nearby.filter((id) => organArteries.has(id) || stems.has(id))) ??
