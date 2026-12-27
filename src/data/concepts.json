@@ -23383,7 +23383,7 @@
         ],
         "clinical": [
           {
-            "value": "The intercostal vein, artery and nerve run between the internal and innermost intercostal muscles, just below each rib. A needle is therefore put in just above a rib.",
+            "value": "A needle in the chest is put in just above a rib, because the intercostal vein, artery and nerve run just below each rib.",
             "sources": [
               {
                 "sourceId": "statpearls_intercostal_nerves",
@@ -25501,7 +25501,7 @@
         ],
         "clinical": [
           {
-            "value": "This muscle closes the vocal cords. The recurrent laryngeal nerve supplies it, and damage to that nerve makes the voice hoarse.",
+            "value": "Damage to the recurrent laryngeal nerve paralyzes this muscle and makes the voice hoarse.",
             "sources": [
               {
                 "sourceId": "statpearls_laryngeal_muscles",
@@ -28450,17 +28450,6 @@
               {
                 "sourceId": "statpearls_teeth",
                 "locator": "Embryology"
-              }
-            ]
-          }
-        ],
-        "clinical": [
-          {
-            "value": "The lower first molar comes in at about 6 years, as one of the first permanent teeth.",
-            "sources": [
-              {
-                "sourceId": "statpearls_tooth_eruption",
-                "locator": "Structure and Function"
               }
             ]
           }
@@ -47073,17 +47062,6 @@
               }
             ]
           }
-        ],
-        "clinical": [
-          {
-            "value": "The second rib is found by feeling for the sternal angle. Doctors count the other ribs from there.",
-            "sources": [
-              {
-                "sourceId": "statpearls_angle_of_louis",
-                "locator": "Clinical Significance; Surgical Considerations"
-              }
-            ]
-          }
         ]
       },
       "verification": {
@@ -49629,17 +49607,6 @@
               }
             ]
           }
-        ],
-        "clinical": [
-          {
-            "value": "The glossopharyngeal nerve (CN IX) supplies this muscle and no other.",
-            "sources": [
-              {
-                "sourceId": "statpearls_pharynx",
-                "locator": "Nerves"
-              }
-            ]
-          }
         ]
       },
       "verification": {
@@ -50359,7 +50326,7 @@
         ],
         "clinical": [
           {
-            "value": "These nodes receive lymph from the floor of the mouth, the tip of the tongue and the middle of the lower lip. Cancer there can spread to them.",
+            "value": "Cancer of the floor of the mouth, the front of the tongue or the lower lip can spread to these nodes.",
             "sources": [
               {
                 "sourceId": "statpearls_submental_triangle",
@@ -60537,21 +60504,6 @@
               }
             ]
           }
-        ],
-        "clinical": [
-          {
-            "value": "C7 has a long spinous process that can be felt at the base of the neck. It is called the vertebra prominens.",
-            "sources": [
-              {
-                "sourceId": "statpearls_cervical_vertebrae",
-                "locator": "Introduction"
-              },
-              {
-                "sourceId": "statpearls_cervical_vertebrae_nbk539734",
-                "locator": "Structure and Function"
-              }
-            ]
-          }
         ]
       },
       "verification": {
@@ -60603,7 +60555,7 @@
         ],
         "clinical": [
           {
-            "value": "In adults, the spinal cord ends at about L1 to L2. A lumbar puncture is done below this level to avoid the cord.",
+            "value": "In adults, a lumbar puncture is done below L2, so that the needle cannot hit the spinal cord.",
             "sources": [
               {
                 "sourceId": "statpearls_lumbar_spine",
@@ -60748,17 +60700,6 @@
               {
                 "sourceId": "statpearls_saddle_anesthetic_block",
                 "locator": "Anatomy and Physiology"
-              }
-            ]
-          }
-        ],
-        "clinical": [
-          {
-            "value": "The line between the tops of the two iliac crests crosses L4. It helps to find the right space for a lumbar puncture, just above or below L4.",
-            "sources": [
-              {
-                "sourceId": "statpearls_spinal_meninges",
-                "locator": "Clinical Significance"
               }
             ]
           }
@@ -61297,17 +61238,6 @@
               },
               {
                 "sourceId": "statpearls_thoracic_paravertebral_block",
-                "locator": "Technique or Treatment"
-              }
-            ]
-          }
-        ],
-        "clinical": [
-          {
-            "value": "The lower tip of the scapula lies at about the level of T7.",
-            "sources": [
-              {
-                "sourceId": "statpearls_thoracic_segmental_spinal_anesthesia",
                 "locator": "Technique or Treatment"
               }
             ]
@@ -61865,7 +61795,7 @@
         ],
         "clinical": [
           {
-            "value": "This muscle lifts the corner of the mouth. When the facial nerve is damaged, the smile becomes uneven.",
+            "value": "When the facial nerve is damaged, this muscle is weak and the smile becomes uneven.",
             "sources": [
               {
                 "sourceId": "statpearls_facial_nerve_palsy",
