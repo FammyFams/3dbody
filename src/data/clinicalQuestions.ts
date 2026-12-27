@@ -32,10 +32,10 @@ export const CLINICAL_QUESTIONS: readonly ClinicalQuestion[] = [
   q('median_nerve', 'Compression beneath the flexor retinaculum', 'Which nerve is compressed in carpal tunnel syndrome?', ['ulnar_nerve', 'radial_nerve', 'musculocutaneous_nerve']),
   q('anterior_interosseous_nerve', 'Anterior interosseous nerve (Kiloh', 'A patient cannot make an “OK” sign with the thumb and index finger, but has no numbness. Which nerve is affected?', ['posterior_interosseous_nerve', 'ulnar_nerve', 'superficial_branch_of_radial_nerve']),
   q('musculocutaneous_nerve', 'Injury weakens elbow flexion', 'A patient has weak elbow flexion, weak forearm supination and numbness over the outer forearm. Which nerve is injured?', ['median_nerve', 'axillary_nerve', 'ulnar_nerve']),
-  q('long_thoracic_nerve', 'Vulnerable along its long superficial', 'After lymph nodes are removed from the armpit, the scapula wings out when the patient pushes against a wall. Which nerve was injured?', ['thoracodorsal_nerve', 'medial_pectoral_nerve', 'axillary_nerve']),
+  q('long_thoracic_nerve', 'The nerve is vulnerable along', 'After lymph nodes are removed from the armpit, the scapula wings out when the patient pushes against a wall. Which nerve was injured?', ['thoracodorsal_nerve', 'medial_pectoral_nerve', 'axillary_nerve']),
   q('accessory_nerve', 'Injury weakens shoulder shrugging', 'A patient has a drooping shoulder and weak shrugging, and struggles to raise the arm above the horizontal. Which nerve is injured?', ['axillary_nerve', 'suprascapular_nerve', 'thoracodorsal_nerve']),
   q('suprascapular_nerve', 'Compression at the suprascapular notch', 'The supraspinatus and infraspinatus are wasted, and external rotation of the arm is weak. Which nerve is compressed?', ['axillary_nerve', 'dorsal_scapular_nerve', 'long_thoracic_nerve']),
-  q('thoracodorsal_nerve', 'At risk during axillary lymph node dissection', 'After surgery in the armpit, a patient has trouble pushing up from a chair, because extending and adducting the arm is weak. Which nerve was injured?', ['long_thoracic_nerve', 'suprascapular_nerve', 'musculocutaneous_nerve']),
+  q('thoracodorsal_nerve', 'The thoracodorsal nerve is at risk', 'After surgery in the armpit, a patient has trouble pushing up from a chair, because extending and adducting the arm is weak. Which nerve was injured?', ['long_thoracic_nerve', 'suprascapular_nerve', 'musculocutaneous_nerve']),
 
   // Nerves of the leg and pelvis
   q('common_fibular_nerve', 'Injury impairs ankle dorsiflexion', 'A patient has foot drop, weak eversion of the foot and numbness over the top of the foot. Which nerve is injured?', ['tibial_nerve', 'femoral_nerve', 'obturator_nerve']),
@@ -91,8 +91,8 @@ export const CLINICAL_QUESTIONS: readonly ClinicalQuestion[] = [
   q('superior_mesenteric_artery', 'An embolus that lodges', 'An embolus causes severe abdominal pain that seems out of proportion to the physical examination. Which artery is most likely blocked?', ['renal_artery', 'splenic_artery', 'left_gastric_artery']),
   q('renal_artery', 'Narrowing of the renal artery', 'A young woman with fibromuscular dysplasia has high blood pressure. Which artery is narrowed?', ['splenic_artery', 'superior_mesenteric_artery', 'common_iliac_artery']),
   q('inferior_epigastric_artery', 'An indirect inguinal hernia', 'Which artery separates an indirect inguinal hernia (lateral to it) from a direct one (medial to it)?', ['obturator_artery', 'internal_pudendal_artery', 'superior_epigastric_artery']),
-  q('medial_circumflex_femoral_artery', 'Because its retinacular branches', 'The neck of the thigh bone breaks, and the head of the bone dies. Which artery was damaged?', ['superior_gluteal_artery', 'internal_pudendal_artery', 'popliteal_artery']),
-  q('popliteal_artery', 'Tethered proximally', 'Which artery can rupture in a knee dislocation, because it is held in place above and below the joint?', ['deep_femoral_artery', 'medial_circumflex_femoral_artery', 'obturator_artery']),
+  q('medial_circumflex_femoral_artery', 'The retinacular branches', 'The neck of the thigh bone breaks, and the head of the bone dies. Which artery was damaged?', ['superior_gluteal_artery', 'internal_pudendal_artery', 'popliteal_artery']),
+  q('popliteal_artery', 'The popliteal artery is tethered', 'Which artery can rupture in a knee dislocation, because it is held in place above and below the joint?', ['deep_femoral_artery', 'medial_circumflex_femoral_artery', 'obturator_artery']),
   q('splenic_vein', 'A clot in the splenic vein', 'After pancreatitis, a patient without cirrhosis has varices in the stomach. Which vein is blocked?', ['superior_mesenteric_vein', 'inferior_mesenteric_vein', 'renal_vein']),
   q('hepatic_veins', 'Blockage of the hepatic veins', 'A patient whose blood clots easily has abdominal pain, an enlarged liver and ascites (Budd-Chiari syndrome). What is blocked?', ['splenic_vein', 'inferior_mesenteric_vein', 'superior_mesenteric_vein']),
   q('renal_vein', 'The left testicular vein empties', 'A varicocele on the left can come from pressure on which vein on that side?', ['external_iliac_vein', 'internal_iliac_vein', 'femoral_vein'], 'left'),
@@ -129,10 +129,10 @@ export const CLINICAL_QUESTIONS: readonly ClinicalQuestion[] = [
   q('atlas_c1', 'A Jefferson fracture', 'A diver hits the top of the head and has a burst fracture (Jefferson fracture). Which vertebra is broken?', ['axis_c2', 'vertebra_c5', 'vertebra_c7']),
   q('axis_c2', 'A hangman', 'Which vertebra is broken in a hangman’s fracture?', ['atlas_c1', 'vertebra_c5', 'vertebra_c7']),
   q('vertebra_l5', 'A stress fracture of the pars', 'At which vertebra is a stress fracture of the pars interarticularis (spondylolysis) most common?', ['vertebra_l2', 'vertebra_t12', 'vertebra_c7']),
-  q('talus', 'Lacking muscular attachments', 'A displaced fracture through the neck of which foot bone often leads to avascular necrosis?', ['calcaneus', 'cuboid_bone', 'navicular_bone']),
+  q('talus', 'The talus lacks muscular', 'A displaced fracture through the neck of which foot bone often leads to avascular necrosis?', ['calcaneus', 'cuboid_bone', 'navicular_bone']),
 
   // Muscles
-  q('supraspinatus', 'Because its tendon passes', 'Which rotator cuff tendon is torn most often?', ['infraspinatus', 'teres_minor', 'subscapularis']),
+  q('supraspinatus', 'The supraspinatus tendon passes', 'Which rotator cuff tendon is torn most often?', ['infraspinatus', 'teres_minor', 'subscapularis']),
   q('serratus_anterior', 'Injury to the long thoracic nerve', 'The scapula wings out when a patient pushes against a wall after armpit surgery. Which muscle is weak?', ['latissimus_dorsi', 'pectoralis_minor', 'teres_major']),
   q('masseter', 'Painful spasm of the masseter', 'A patient with tetanus cannot open the mouth. Spasm of which of these muscles is a main sign?', ['platysma', 'orbicularis_oris', 'sternocleidomastoid']),
   q('adductor_pollicis', 'With ulnar nerve palsy', 'A patient bends the tip of the thumb to hold a sheet of paper in a pinch (Froment sign). Which muscle is weak?', ['opponens_pollicis', 'abductor_pollicis_brevis', 'extensor_pollicis_longus']),
