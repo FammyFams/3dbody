@@ -119,6 +119,28 @@ export const UNSAFE_ATTACHMENTS: Readonly<Record<Id, readonly Id[]>> = {
 export const VARIABLE_DRAINAGE: Readonly<Record<Id, readonly Id[]>> = {
   small_saphenous_vein: ['great_saphenous_vein', 'deep_femoral_vein', 'femoral_vein', 'inferior_gluteal_veins'],
   popliteal_vein: ['deep_femoral_vein'],
+  // The face, orbit and cavernous sinus are joined by veins in which blood can flow either way.
+  angular_vein: ['superior_ophthalmic_vein', 'cavernous_sinus'],
+  superior_ophthalmic_vein: ['angular_vein', 'facial_vein', 'inferior_ophthalmic_vein'],
+  facial_vein: ['external_jugular_vein'],
+  lingual_vein: ['common_facial_vein', 'facial_vein', 'retromandibular_vein'],
+  superior_thyroid_vein: ['common_facial_vein', 'facial_vein'],
+  submental_vein: ['anterior_jugular_vein'],
+  // These join each other to form the vein they drain into.
+  maxillary_veins: ['superficial_temporal_veins'],
+  superficial_temporal_veins: ['maxillary_veins'],
+  posterior_auricular_vein: ['posterior_division_of_retromandibular_vein', 'retromandibular_vein'],
+  posterior_division_of_retromandibular_vein: ['posterior_auricular_vein'],
+  superior_mesenteric_vein: ['splenic_vein'],
+  splenic_vein: ['superior_mesenteric_vein'],
+  // Tributaries of the gut veins often share a trunk.
+  middle_colic_vein: ['splenic_vein', 'inferior_mesenteric_vein', 'right_colic_vein', 'right_gastro_omental_vein'],
+  right_colic_vein: ['middle_colic_vein', 'right_gastro_omental_vein'],
+  right_gastro_omental_vein: ['splenic_vein', 'middle_colic_vein', 'right_colic_vein'],
+  azygos_vein: ['inferior_vena_cava'],
+  hemi_azygos_vein: ['accessory_hemi_azygos_vein'],
+  superficial_epigastric_vein: ['femoral_vein', 'external_pudendal_veins', 'lateral_thoracic_vein'],
+  external_pudendal_veins: ['femoral_vein', 'superficial_epigastric_vein'],
 };
 
 interface Adjacency {
@@ -155,15 +177,36 @@ function sideOf(index: AtlasIndex, id: Id): string | undefined {
  */
 export const VARIABLE_INNERVATION: Readonly<Record<Id, readonly Id[]>> = {
   brachialis: ['radial_nerve'],
+  bucinator: ['buccal_nerve'],
   extensor_digitorum_brevis: ['superficial_fibular_nerve'],
+  external_abdominal_oblique: ['iliohypogastric_nerve', 'ilio_inguinal_nerve'],
   fibularis_longus: ['deep_fibular_nerve', 'muscular_branches_of_deep_fibular_nerve'],
   flexor_hallucis_brevis: ['lateral_plantar_nerve'],
   flexor_pollicis_brevis: ['ulnar_nerve', 'median_nerve'],
+  levator_palpebrae_superioris: ['sympathetic_trunk'],
   opponens_pollicis: ['ulnar_nerve'],
   pectoralis_minor: ['lateral_pectoral_nerve'],
+  rectus_abdominis: ['iliohypogastric_nerve', 'ilio_inguinal_nerve'],
   teres_major: ['thoracodorsal_nerve', 'axillary_nerve'],
   triceps_brachii: ['axillary_nerve'],
+  // Vagus muscles: books differ on the share of the accessory nerve's cranial root and of the pharyngeal plexus.
+  ...Object.fromEntries(
+    [
+      'cricothyroid',
+      'posterior_crico_arytenoid',
+      'lateral_crico_arytenoid',
+      'transverse_arytenoid',
+      'thyro_arytenoid',
+      'superior_pharyngeal_constrictor',
+      'middle_pharyngeal_constrictor',
+      'inferior_pharyngeal_constrictor',
+      'palatopharyngeus',
+    ].map((muscle) => [muscle, ['accessory_nerve', 'glossopharyngeal_nerve']]),
+  ),
 };
+
+/** Roots whose fibers reach many muscles through named nerves: never a wrong answer to "which nerve innervates M". */
+const ROOT_NERVES: readonly Id[] = ['anterior_root_of_spinal_nerve', 'motor_root_of_trigeminal_nerve'];
 
 /**
  * The nerves `ids` come from, back to the plexus roots, and everything they give rise to. Sister branches
@@ -295,7 +338,7 @@ function buildFromTemplate(
     const subject = index.structuresById.get(subjectId)?.conceptId ?? '';
     for (const s of index.structures) {
       const [muscle, nerve] = template.kind === 'innervated_by' ? [subject, s.conceptId] : [s.conceptId, subject];
-      if (VARIABLE_INNERVATION[muscle]?.includes(nerve)) excluded.add(s.id);
+      if (VARIABLE_INNERVATION[muscle]?.includes(nerve) || ROOT_NERVES.includes(nerve)) excluded.add(s.id);
     }
   }
   if (template.kind === 'drains_into') {
