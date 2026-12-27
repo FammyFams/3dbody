@@ -24,7 +24,7 @@ import {
   FOCUS_TWEEN_DURATION_MS,
   framingZoneIds,
   mergeSpheres,
-  MIN_HEAD_FOCUS_RADIUS,
+  minFocusRadius,
   regionViewEye,
   zoneFocusMargin,
   shouldFocusStructureOnSelect,
@@ -55,6 +55,8 @@ export interface ViewportProps {
   readonly cameraCommand: CameraPresetCommand | null;
   readonly isMobile: boolean;
   readonly bottomSheetOpen: boolean;
+  /** Share of the view that the open sheet covers. */
+  readonly bottomSheetFraction: number;
   readonly contextOpacity: number;
   /** Ghost everything except the highlighted structures (Identify mode). */
   readonly focusOnly: boolean;
@@ -98,7 +100,6 @@ const ORBIT_TOUCHES = {
   TWO: THREE.TOUCH.DOLLY_PAN,
 };
 
-const MOBILE_SHEET_OCCLUSION = 0.44;
 const STRUCTURE_TARGET_PREFIX = 'struct:';
 const REGION_TARGET_PREFIX = 'region:';
 
@@ -157,6 +158,8 @@ interface AtlasSceneProps {
   readonly cameraCommand: CameraPresetCommand | null;
   readonly isMobile: boolean;
   readonly bottomSheetOpen: boolean;
+  /** Share of the view that the open sheet covers. */
+  readonly bottomSheetFraction: number;
   readonly prefersReducedMotion: boolean;
   readonly contextOpacity: number;
   /** Ghost everything except the highlighted structures (Identify mode). */
@@ -180,6 +183,7 @@ function AtlasScene({
   cameraCommand,
   isMobile,
   bottomSheetOpen,
+  bottomSheetFraction,
   prefersReducedMotion,
   contextOpacity,
   focusOnly,
@@ -404,7 +408,7 @@ function AtlasScene({
       ? [controls.target.x, controls.target.y, controls.target.z]
       : MODEL_FRAME.defaultTarget;
     const sceneSphere = registry.computeVisibleSceneSphere();
-    const bottomOcclusionFraction = isMobile && bottomSheetOpen ? MOBILE_SHEET_OCCLUSION : 0;
+    const bottomOcclusionFraction = isMobile && bottomSheetOpen ? bottomSheetFraction : 0;
     return {
       fov,
       aspect,
@@ -413,7 +417,7 @@ function AtlasScene({
       sceneRadius: sceneSphere?.radius ?? MODEL_FRAME.defaultRadius,
       bottomOcclusionFraction,
     };
-  }, [camera, size.width, size.height, registry, isMobile, bottomSheetOpen]);
+  }, [camera, size.width, size.height, registry, isMobile, bottomSheetOpen, bottomSheetFraction]);
 
   const focusStructureNow = useCallback(
     (structureId: Id): boolean => {
@@ -437,11 +441,11 @@ function AtlasScene({
         return false;
       }
 
-      const inHead = index.regions.getExpandedMembers('head').has(structureId);
+      const minRadius = minFocusRadius((id) => index.regions.getExpandedMembers(id).has(structureId));
       const m = getFocusMetrics();
       const pose = computeFocusPose(
         sphere.center,
-        inHead ? Math.max(sphere.radius, MIN_HEAD_FOCUS_RADIUS) : sphere.radius,
+        Math.max(sphere.radius, minRadius),
         m.eye,
         m.target,
         m.fov,
@@ -842,6 +846,7 @@ export function Viewport({
   cameraCommand,
   isMobile,
   bottomSheetOpen,
+  bottomSheetFraction,
   contextOpacity,
   focusOnly,
   showSkeletonContext,
@@ -996,6 +1001,7 @@ export function Viewport({
               cameraCommand={cameraCommand}
               isMobile={isMobile}
               bottomSheetOpen={bottomSheetOpen}
+              bottomSheetFraction={bottomSheetFraction}
               prefersReducedMotion={prefersReducedMotion}
               contextOpacity={contextOpacity}
               focusOnly={focusOnly}

@@ -6,11 +6,15 @@ export type MaterialVisualState =
   | 'normal'
   | 'dimmed'
   | 'ghost'
+  | 'see_through'
   | 'hovered'
   | 'selected'
   | 'related_direct'
   | 'related_extended'
   | 'skeleton_context';
+
+/** Organs in front of the selected structure: a hint of their shape, several layers deep. */
+const SEE_THROUGH_OPACITY = 0.1;
 
 const FALLBACK_COLORS: Readonly<Record<string, string>> = {
   '--color-system-nerve': '#b8860b',
@@ -76,11 +80,13 @@ export function appearanceToMaterialState(
       return 'dimmed';
     case 'ghost':
       return 'ghost';
+    case 'see_through':
+      return 'see_through';
   }
 }
 
 /**
- * Owns cached `MeshStandardMaterial` instances keyed by `(systemId, state)`.
+ * Owns cached `MeshStandardMaterial` instances keyed by `(system or organ colour, state)`.
  * Colors are read from CSS custom properties at startup and updated in place on
  * theme changes so meshes never clone materials per frame.
  */
@@ -96,22 +102,24 @@ export class AnatomyMaterialLibrary {
     this.isDark = isDark;
   }
 
-  private getKey(systemId: Id, state: MaterialVisualState): string {
-    return `${systemId}::${state}`;
+  private getKey(colorKey: string, state: MaterialVisualState): string {
+    return `${colorKey}::${state}`;
   }
 
-  private resolveSystemBaseColor(systemId: Id): THREE.Color {
-    const def = this.systemsById.get(systemId);
+  /** `colorKey` is a system ID, or a fixed `#rrggbb` colour for organs that have their own shade. */
+  private resolveBaseColor(colorKey: string): THREE.Color {
+    if (colorKey.startsWith('#')) return new THREE.Color(colorKey);
+    const def = this.systemsById.get(colorKey);
     const token = def?.colorToken ?? '--color-system-bone';
     return readCssColor(token, '#9ca3af');
   }
 
   private configureMaterial(
     mat: THREE.MeshStandardMaterial,
-    systemId: Id,
+    colorKey: string,
     state: MaterialVisualState,
   ): void {
-    const base = this.resolveSystemBaseColor(systemId);
+    const base = this.resolveBaseColor(colorKey);
     const selectionColor = readCssColor('--color-selection', '#0891b2');
     const relatedColor = readCssColor('--color-related', '#0d9488');
     const neutralColor = this.isDark ? new THREE.Color('#2a3542') : new THREE.Color('#b6c0ca');
@@ -148,6 +156,15 @@ export class AnatomyMaterialLibrary {
         mat.transparent = true;
         mat.opacity = this.ghostOpacity;
         mat.depthTest = true;
+        mat.depthWrite = false;
+        break;
+      }
+      case 'see_through': {
+        mat.color.copy(base);
+        mat.roughness = 0.75;
+        mat.metalness = 0;
+        mat.transparent = true;
+        mat.opacity = SEE_THROUGH_OPACITY;
         mat.depthWrite = false;
         break;
       }
@@ -200,15 +217,15 @@ export class AnatomyMaterialLibrary {
     mat.needsUpdate = true;
   }
 
-  getMaterial(systemId: Id, state: MaterialVisualState): THREE.MeshStandardMaterial {
-    const key = this.getKey(systemId, state);
+  getMaterial(colorKey: string, state: MaterialVisualState): THREE.MeshStandardMaterial {
+    const key = this.getKey(colorKey, state);
     const existing = this.cache.get(key);
     if (existing) {
       return existing;
     }
 
     const material = new THREE.MeshStandardMaterial();
-    this.configureMaterial(material, systemId, state);
+    this.configureMaterial(material, colorKey, state);
     this.cache.set(key, material);
     return material;
   }
@@ -218,9 +235,9 @@ export class AnatomyMaterialLibrary {
     for (const [key, mat] of this.cache.entries()) {
       const sep = key.indexOf('::');
       if (sep < 0) continue;
-      const systemId = key.slice(0, sep);
+      const colorKey = key.slice(0, sep);
       const state = key.slice(sep + 2) as MaterialVisualState;
-      this.configureMaterial(mat, systemId, state);
+      this.configureMaterial(mat, colorKey, state);
     }
   }
 

@@ -4,6 +4,7 @@ import {
   type Id,
 } from '@/lib/anatomy/index';
 import { getRelatedHits, type AtlasState } from '@/state/atlas';
+import { organHidesSelection } from './organCovers';
 
 export type StructureAppearance =
   | 'hidden'
@@ -14,7 +15,8 @@ export type StructureAppearance =
   | 'region_member'
   | 'normal'
   | 'dimmed'
-  | 'ghost';
+  | 'ghost'
+  | 'see_through';
 
 /** Context opacity below this threshold switches dimmed context into transparent non-pickable ghost mode. */
 export const GHOST_OPACITY_THRESHOLD = 0.6;
@@ -62,6 +64,7 @@ export function buildRelatedDepthMap(
  *   a selection is active and `contextOpacity < 1` (dimmed at >= 0.6, ghost below 0.6).
  * - With an active region, structures inside the region resolve to `'region_member'` and
  *   structures outside resolve to `'dimmed'` (>= 0.6) or `'ghost'` (< 0.6).
+ * - An organ that covers the selected structure is `'see_through'`, whatever the context opacity.
  * - With `focusOnly` and a selection, all remaining context (region members too) is `'ghost'`.
  */
 export function resolveAppearance(
@@ -106,6 +109,10 @@ export function resolveAppearance(
     return 'ghost';
   }
 
+  if (state.selectedId !== null && organHidesSelection(structureId, state.selectedId, index)) {
+    return 'see_through';
+  }
+
   const contextOpacity = options?.contextOpacity ?? 1;
 
   if (state.regionId !== null) {
@@ -128,5 +135,5 @@ export function resolveAppearance(
 }
 
 export function isAppearancePickable(appearance: StructureAppearance): boolean {
-  return appearance !== 'hidden' && appearance !== 'ghost';
+  return appearance !== 'hidden' && appearance !== 'ghost' && appearance !== 'see_through';
 }

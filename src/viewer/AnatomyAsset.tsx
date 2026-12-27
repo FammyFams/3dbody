@@ -13,6 +13,7 @@ import {
 } from './appearance';
 import { OVERVIEW_ASSET_ID, reconcileLoadedAsset } from './bundles';
 import { appearanceToMaterialState, type AnatomyMaterialLibrary } from './materials';
+import { ORGAN_COLORS } from './organColors';
 import { resolveStructureIdFromObject } from './picking';
 import type { SceneRegistry } from './sceneRegistry';
 
@@ -45,7 +46,8 @@ interface BoundMeshRecord {
   readonly mesh: THREE.Mesh;
   readonly structureId: Id;
   readonly nodeName: string;
-  readonly primarySystemId: Id;
+  /** Colour of the mesh: its organ's own shade, or its system's ID. */
+  readonly colorKey: string;
   readonly originalRaycast: THREE.Mesh['raycast'];
 }
 
@@ -111,13 +113,13 @@ function AnatomyAssetContent({
 
       if (structureId !== null && index.structuresById.has(structureId)) {
         const structure = index.structuresById.get(structureId);
-        const primarySystemId = structure?.systems[0] ?? 'skeletal';
+        const colorKey = ORGAN_COLORS[structure?.conceptId ?? ''] ?? structure?.systems[0] ?? 'skeletal';
         obj.userData['resolvedStructureId'] = structureId;
         bound.push({
           mesh: obj,
           structureId,
           nodeName: obj.name || obj.parent?.name || `s__${structureId}__0`,
-          primarySystemId,
+          colorKey,
           originalRaycast,
         });
       } else if (entry.id === OVERVIEW_ASSET_ID) {
@@ -185,7 +187,7 @@ function AnatomyAssetContent({
         // Overview skeleton bones may still show as faint non-pickable context when skeletal is off.
         if (isOverview && showSkeletonContext) {
           rec.mesh.visible = true;
-          rec.mesh.material = materialLibrary.getMaterial(rec.primarySystemId, 'skeleton_context');
+          rec.mesh.material = materialLibrary.getMaterial(rec.colorKey, 'skeleton_context');
           rec.mesh.raycast = NOOP_RAYCAST;
         } else {
           rec.mesh.visible = false;
@@ -202,7 +204,7 @@ function AnatomyAssetContent({
       }
 
       rec.mesh.visible = true;
-      rec.mesh.material = materialLibrary.getMaterial(rec.primarySystemId, matState);
+      rec.mesh.material = materialLibrary.getMaterial(rec.colorKey, matState);
       rec.mesh.raycast =
         !regionPickMode && isAppearancePickable(appearance)
           ? rec.originalRaycast

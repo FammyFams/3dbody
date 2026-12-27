@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildStaticAtlasBundle } from '@/state/atlasData';
 import {
+  ALSO_SUPPLY,
   generateIdentifyQuestion,
   generateQuestionPool,
   generateQuiz,
@@ -8,8 +9,10 @@ import {
   UNSAFE_ATTACHMENTS,
   VARIABLE_DRAINAGE,
   VARIABLE_INNERVATION,
+  VARIABLE_ORIGIN,
   type QuizQuestion,
 } from '@/lib/study/quiz';
+import { CLINICAL_QUESTIONS } from '@/data/clinicalQuestions';
 import { createRng, shuffle } from '@/lib/study/random';
 
 const { index } = buildStaticAtlasBundle();
@@ -25,6 +28,7 @@ const EDGE_FOR_KIND: Record<string, { type: string; subjectIs: 'from' | 'to' }> 
   branch_of: { type: 'branches_from', subjectIs: 'from' },
   continues_as: { type: 'continues_as', subjectIs: 'from' },
   drains_into: { type: 'drains_into', subjectIs: 'from' },
+  supplied_by: { type: 'supplies', subjectIs: 'to' },
 };
 
 /** Independent check: does the graph contain a direct edge (any type) between a and b? */
@@ -32,27 +36,8 @@ function directlyLinked(a: string, b: string): boolean {
   return index.relationships.some((r) => (r.from === a && r.to === b) || (r.from === b && r.to === a));
 }
 
-function continuityRelated(a: string, b: string): boolean {
-  // a and b connected through any chain of branches_from / continues_as edges (undirected)
-  const seen = new Set([a]);
-  const queue = [a];
-  while (queue.length) {
-    const id = queue.shift() as string;
-    if (id === b) return true;
-    for (const r of index.relationships) {
-      if (r.type !== 'branches_from' && r.type !== 'continues_as') continue;
-      const other = r.from === id ? r.to : r.to === id ? r.from : null;
-      if (other && !seen.has(other)) {
-        seen.add(other);
-        queue.push(other);
-      }
-    }
-  }
-  return false;
-}
-
-/** Is one nerve before or after the other on the way from the plexus roots? Sister branches are not. */
-function sameNervePath(a: string, b: string): boolean {
+/** Is one nerve or artery before or after the other on the same path? Sister branches are not. */
+function samePath(a: string, b: string): boolean {
   const above = (start: string) => {
     const seen = new Set([start]);
     for (const queue = [start]; queue.length > 0; ) {
@@ -68,10 +53,24 @@ function sameNervePath(a: string, b: string): boolean {
   return above(a).has(b) || above(b).has(a);
 }
 
+function assertClinicalSafe(q: QuizQuestion): void {
+  // The subject is the answer, so the 3D view has to hide it until the student picks.
+  expect(q.hideSubject, q.key).toBe(true);
+  expect(q.subjectId).toBe(q.answerId);
+  // The explanation is a cited fact of the answer, word for word.
+  const concept = index.conceptsById.get(index.structuresById.get(q.answerId)!.conceptId)!;
+  const fact = concept.description?.clinical?.find((f) => f.value === q.explanation);
+  expect(fact, q.key).toBeDefined();
+  expect(q.sources).toEqual(fact!.sources);
+  expect(q.sources!.length).toBeGreaterThan(0);
+  expect(new Set(q.options.map((o) => o.label)).size).toBe(OPTION_COUNT);
+}
+
 function assertQuestionSafe(q: QuizQuestion): void {
   expect(q.options).toHaveLength(OPTION_COUNT);
   expect(new Set(q.options.map((o) => o.structureId)).size).toBe(OPTION_COUNT);
   expect(q.options.filter((o) => q.correctIds.includes(o.structureId)).map((o) => o.structureId)).toEqual([q.answerId]);
+  if (q.kind === 'clinical') return assertClinicalSafe(q);
   const subjectSide = index.structuresById.get(q.subjectId)?.side;
   for (const o of q.options) expect(index.structuresById.get(o.structureId)?.side).toBe(subjectSide);
   if (q.kind === 'identify') return;
@@ -91,8 +90,7 @@ function assertQuestionSafe(q: QuizQuestion): void {
     if (o.structureId === q.answerId) continue;
     expect(directlyLinked(q.subjectId, o.structureId), `${q.key}: distractor ${o.structureId} linked to subject`).toBe(false);
     for (const c of q.correctIds) {
-      const isNerve = index.conceptsById.get(index.structuresById.get(c)!.conceptId)?.description.kind === 'nerve';
-      expect((isNerve ? sameNervePath : continuityRelated)(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
+      expect(samePath(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
     }
   }
   // The answer edge carries no qualifying note.
@@ -126,6 +124,34 @@ describe('quiz generation on the real atlas', () => {
   it('covers every question kind', () => {
     const kinds = new Set(generateQuestionPool(index, { subjectIds: allIds, seed: 1 }).map((q) => q.kind));
     for (const kind of Object.keys(EDGE_FOR_KIND)) expect(kinds, kind).toContain(kind);
+  });
+
+  it('every clinical question has its fact, real options and no give-away', () => {
+    expect(new Set(CLINICAL_QUESTIONS.map((c) => c.answer)).size).toBe(CLINICAL_QUESTIONS.length);
+    const words = (s: string) => new Set(s.toLowerCase().match(/[a-z]{5,}/g) ?? []);
+    const common = new Set(['nerve', 'artery', 'branch', 'superior', 'inferior', 'anterior', 'posterior', 'bones', 'lymph', 'nodes', 'gland', 'gyrus', 'vertebra', 'carpal', 'metacarpal', 'common', 'femoral']);
+    for (const item of CLINICAL_QUESTIONS) {
+      const concept = index.conceptsById.get(item.answer);
+      expect(concept, item.answer).toBeDefined();
+      const matches = concept!.description?.clinical?.filter((f) => f.value.startsWith(item.fact)) ?? [];
+      expect(matches, `${item.answer}: "${item.fact}"`).toHaveLength(1);
+      expect(new Set([item.answer, ...item.wrong]).size).toBe(OPTION_COUNT);
+      for (const id of item.wrong) expect(index.structures.some((s) => s.conceptId === id), id).toBe(true);
+      const prompt = words(item.prompt);
+      const shared = [...words(concept!.name.value)].filter((w) => prompt.has(w) && !common.has(w));
+      expect(shared, `${item.answer}: the prompt names the answer`).toEqual([]);
+    }
+    const pool = generateQuestionPool(index, { subjectIds: allIds, seed: 1, kinds: ['clinical'] });
+    expect(pool).toHaveLength(CLINICAL_QUESTIONS.length);
+  });
+
+  it('never offers a parent or a branch of the answer in a clinical question', () => {
+    for (const q of generateQuestionPool(index, { subjectIds: allIds, seed: 1, kinds: ['clinical'] })) {
+      for (const o of q.options) {
+        if (o.structureId === q.answerId) continue;
+        expect(samePath(q.answerId, o.structureId), `${q.key}: ${o.structureId}`).toBe(false);
+      }
+    }
   });
 
   it('builds safe 10-question quizzes for every region', () => {
@@ -209,6 +235,25 @@ describe('quiz generation on the real atlas', () => {
     expect(asked).toBeGreaterThan(0);
   });
 
+  it('offers only vessels and nerves that others join or leave, and no known variant origin of an artery', () => {
+    for (const [artery, origins] of Object.entries(VARIABLE_ORIGIN)) {
+      for (const id of [artery, ...origins]) expect(index.conceptsById.get(id)?.description.kind, id).toBe('artery');
+    }
+    const joined = new Set(index.relationships.filter((r) => ['branches_from', 'continues_as', 'drains_into'].includes(r.type)).map((r) => r.to));
+    let asked = 0;
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['branch_of', 'continues_as', 'drains_into'] })) {
+        asked += 1;
+        const variable = VARIABLE_ORIGIN[index.structuresById.get(q.subjectId)!.conceptId] ?? [];
+        for (const { structureId } of q.options) {
+          expect(joined.has(structureId), `${q.key} offers ${structureId}`).toBe(true);
+          if (!q.correctIds.includes(structureId)) expect(variable, q.key).not.toContain(index.structuresById.get(structureId)!.conceptId);
+        }
+      }
+    }
+    expect(asked).toBeGreaterThan(0);
+  });
+
   it('still asks about the arm nerves that the brachial plexus joins together', () => {
     const asked = new Set(generateQuestionPool(index, { subjectIds: allIds, seed: 1, kinds: ['innervated_by'] }).map((q) => q.subjectId));
     for (const muscle of ['extensor_digitorum_right', 'serratus_anterior_right', 'latissimus_dorsi_left', 'supraspinatus_right']) expect(asked, muscle).toContain(muscle);
@@ -226,6 +271,27 @@ describe('quiz generation on the real atlas', () => {
           if (q.correctIds.includes(structureId)) continue;
           const [muscle, nerve] = q.kind === 'innervated_by' ? [q.subjectId, structureId] : [structureId, q.subjectId];
           expect(VARIABLE_INNERVATION[concept(muscle)] ?? [], q.key).not.toContain(concept(nerve));
+        }
+      }
+    }
+  });
+
+  it('asks for the artery of an organ only when its other arteries are listed, and never offers those as wrong', () => {
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['supplied_by'] })) {
+        const others = ALSO_SUPPLY[index.structuresById.get(q.subjectId)!.conceptId];
+        expect(others, q.key).toBeDefined();
+        for (const o of q.options) if (o.structureId !== q.answerId) expect(others, q.key).not.toContain(index.structuresById.get(o.structureId)!.conceptId);
+      }
+    }
+  });
+
+  it('offers arteries from the same part of the body as the organ', () => {
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['supplied_by'] })) {
+        const parts = ['head', 'neck', 'thorax', 'abdomen', 'pelvis'].filter((id) => index.regions.isStructureInRegion(q.subjectId, id));
+        for (const o of q.options) if (o.structureId !== q.answerId) {
+          expect(parts.some((id) => index.regions.isStructureInRegion(o.structureId, id)), `${q.key}: ${o.label}`).toBe(true);
         }
       }
     }
@@ -264,7 +330,8 @@ describe('identify questions', () => {
       index.regions.getRegionsForStructure(id).filter((r) => index.regions.getAncestors(r).length === 0);
     for (const seed of SEEDS) {
       const questions = [
-        ...generateQuestionPool(index, { subjectIds: allIds, seed }),
+        // The wrong answers of clinical questions are chosen by hand, so they are not checked here.
+        ...generateQuestionPool(index, { subjectIds: allIds, seed }).filter((q) => q.kind !== 'clinical'),
         ...Array.from({ length: 40 }, (_, i) => generateIdentifyQuestion(index, allIds, seed + i)).filter((q) => q !== null),
       ];
       for (const q of questions) {

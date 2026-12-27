@@ -16,6 +16,24 @@
           ]
         },
         {
+          "value": "adrenal_gland_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Suprarenal gland.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "adrenal_gland_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Suprarenal gland.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "anterior_branch_of_renal_artery_left",
           "sources": [
             {
@@ -52,6 +70,33 @@
           ]
         },
         {
+          "value": "bile_duct_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Bile duct (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cecum_and_ascending_colon_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ascending colon (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "coeliac_nodes_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Coeliac nodes (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "coeliac_trunk_unpaired",
           "sources": [
             {
@@ -70,11 +115,38 @@
           ]
         },
         {
+          "value": "descending_and_sigmoid_colon_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Descending colon (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "diaphragm_midline",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — The Diaphragm, Table 11.7)"
+            }
+          ]
+        },
+        {
+          "value": "duodenum_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Duodenum (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "esophagus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Oesophagus (position in the model)"
             }
           ]
         },
@@ -93,6 +165,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "gallbladder_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Gallbladder (position in the model)"
             }
           ]
         },
@@ -232,6 +313,15 @@
           ]
         },
         {
+          "value": "inferior_mesenteric_nodes_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Left colic nodes, Sigmoid nodes (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "inferior_mesenteric_vein_unpaired",
           "sources": [
             {
@@ -322,6 +412,33 @@
           ]
         },
         {
+          "value": "jejunum_and_ileum_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Jejunum (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "kidney_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Kidney.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "kidney_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Kidney.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "left_colic_artery_unpaired",
           "sources": [
             {
@@ -358,6 +475,15 @@
           ]
         },
         {
+          "value": "liver_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Liver (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "lumbar_arteries_left",
           "sources": [
             {
@@ -372,6 +498,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "lumbar_nodes_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Pre-aortic nodes, Lateral aortic nodes, Retro-aortic nodes, Precaval nodes, Lateral caval nodes, Retrocaval nodes, Intermediate lumbar nodes (position in the model)"
             }
           ]
         },
@@ -417,6 +552,15 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Middle colic vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "pancreas_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Pancreas (position in the model)"
             }
           ]
         },
@@ -601,6 +745,15 @@
           ]
         },
         {
+          "value": "spleen_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Spleen (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "splenic_artery_unpaired",
           "sources": [
             {
@@ -615,6 +768,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Hepatic Portal System)"
+            }
+          ]
+        },
+        {
+          "value": "stomach_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Stomach (position in the model)"
             }
           ]
         },
@@ -700,6 +862,15 @@
           ]
         },
         {
+          "value": "superior_mesenteric_nodes_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Central superior mesenteric nodes, Ileocolic nodes, Middle colic nodes, Right colic nodes, Juxta-intestinal mesenteric nodes, Paracolic superior mesenteric nodes (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_mesenteric_vein_unpaired",
           "sources": [
             {
@@ -745,6 +916,15 @@
           ]
         },
         {
+          "value": "transverse_colon_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Transverse colon (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "transversus_abdominis_left",
           "sources": [
             {
@@ -759,6 +939,33 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.4 (Axial Muscles of the Abdominal Wall, and Thorax — Muscles of the Abdomen, Table 11.6)"
+            }
+          ]
+        },
+        {
+          "value": "ureter_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ureter.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ureter_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ureter.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "vermiform_appendix_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Vermiform appendix (position in the model)"
             }
           ]
         },
@@ -5358,6 +5565,24 @@
           ]
         },
         {
+          "value": "amygdala_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1753 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "amygdala_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1829 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "angular_artery_left",
           "sources": [
             {
@@ -5372,6 +5597,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Angular artery.r (position in the model, height 1.55–1.67 m)"
+            }
+          ]
+        },
+        {
+          "value": "angular_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1732 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "angular_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1733 (position in the model)"
             }
           ]
         },
@@ -5534,6 +5777,33 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Anterior intercavernous sinus (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_part_of_superior_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1837 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_part_of_superior_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1838 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_pituitary_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Adenohypophysis (position in the model)"
             }
           ]
         },
@@ -5736,6 +6006,24 @@
           ]
         },
         {
+          "value": "caudate_nucleus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1754 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "caudate_nucleus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1802 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "cavernous_sinus_left",
           "sources": [
             {
@@ -5772,6 +6060,33 @@
           ]
         },
         {
+          "value": "cerebellum_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1781 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cerebellum_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1830 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cerebral_aqueduct_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1738 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "chorda_tympani_left",
           "sources": [
             {
@@ -5786,6 +6101,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "NervousSystem100.fbx: Chorda tympani.r (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "cingulate_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1739 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cingulate_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1740 (position in the model)"
             }
           ]
         },
@@ -5822,6 +6155,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "corpus_callosum_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1742 (position in the model)"
             }
           ]
         },
@@ -6015,6 +6357,24 @@
           ]
         },
         {
+          "value": "fornix_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1756, FJ1804, FJ1741 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "fourth_ventricle_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1731 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "frontal_bone_midline",
           "sources": [
             {
@@ -6078,6 +6438,24 @@
           ]
         },
         {
+          "value": "fusiform_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1783 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "fusiform_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1784 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "genioglossus_left",
           "sources": [
             {
@@ -6092,6 +6470,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "globus_pallidus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1757 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "globus_pallidus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1805 (position in the model)"
             }
           ]
         },
@@ -6132,6 +6528,24 @@
           ]
         },
         {
+          "value": "hippocampus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1759 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "hippocampus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1807 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "hyoglossus_left",
           "sources": [
             {
@@ -6168,6 +6582,15 @@
           ]
         },
         {
+          "value": "hypothalamus_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1760, FJ1808 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "inferior_alveolar_artery_left",
           "sources": [
             {
@@ -6200,6 +6623,42 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "NervousSystem100.fbx: Inferior alveolar nerve.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_colliculus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1762 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_colliculus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1810 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_frontal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1744 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_frontal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1745 (position in the model)"
             }
           ]
         },
@@ -6339,6 +6798,24 @@
           ]
         },
         {
+          "value": "inferior_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1746 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1747 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "infra_orbital_artery_left",
           "sources": [
             {
@@ -6357,6 +6834,24 @@
           ]
         },
         {
+          "value": "insula_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1748 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "insula_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1749 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "insular_branches_of_middle_cerebral_artery_m2_left",
           "sources": [
             {
@@ -6371,6 +6866,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Insular branches of middle cerebral artery (M2).r (position in the model, height 1.62–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "internal_capsule_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1750 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_capsule_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1751 (position in the model)"
             }
           ]
         },
@@ -6533,6 +7046,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_ventricle_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1767 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_ventricle_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1814 (position in the model)"
             }
           ]
         },
@@ -6843,6 +7374,15 @@
           ]
         },
         {
+          "value": "mammillary_bodies_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1768, FJ1815 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "mandible_midline",
           "sources": [
             {
@@ -7014,6 +7554,15 @@
           ]
         },
         {
+          "value": "medulla_oblongata_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1769, FJ1831 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "meningeal_branch_of_maxillary_nerve_left",
           "sources": [
             {
@@ -7086,6 +7635,15 @@
           ]
         },
         {
+          "value": "midbrain_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1770, FJ1817, FJ1774, FJ1821 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "middle_cells_of_ethmoid_bone_left",
           "sources": [
             {
@@ -7140,6 +7698,24 @@
           ]
         },
         {
+          "value": "middle_frontal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1787 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_frontal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1788 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "middle_meningeal_artery_left",
           "sources": [
             {
@@ -7172,6 +7748,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Middle pharyngeal constrictor.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1789 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1790 (position in the model)"
             }
           ]
         },
@@ -7287,6 +7881,15 @@
           ]
         },
         {
+          "value": "nasopharynx_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Nasopharynx (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "nerve_to_mylohyoid_muscle_left",
           "sources": [
             {
@@ -7328,6 +7931,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_lobe_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1791 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_lobe_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1792 (position in the model)"
             }
           ]
         },
@@ -7530,6 +8151,24 @@
           ]
         },
         {
+          "value": "orbital_gyri_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1793 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "orbital_gyri_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1794 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "orbitofrontal_branches_of_anterior_cerebral_artery_left",
           "sources": [
             {
@@ -7544,6 +8183,15 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Orbitofrontal branches of anterior cerebral artery.r (position in the model, height 1.61–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "oropharynx_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Oropharynx (position in the model)"
             }
           ]
         },
@@ -7566,6 +8214,24 @@
           ]
         },
         {
+          "value": "palatine_tonsil_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Palatine tonsil.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "palatine_tonsil_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Palatine tonsil.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "palatopharyngeus_left",
           "sources": [
             {
@@ -7580,6 +8246,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.r (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "parahippocampal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1785 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "parahippocampal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1786 (position in the model)"
             }
           ]
         },
@@ -7638,6 +8322,24 @@
           ]
         },
         {
+          "value": "parotid_gland_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Parotid gland.l, (Accessory parotid gland).l, Parotid duct.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "parotid_gland_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Parotid gland.r, (Accessory parotid gland).r, Parotid duct.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "pericallosal_artery_left",
           "sources": [
             {
@@ -7652,6 +8354,15 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Pericallosal artery.r (position in the model, height 1.62–1.70 m)"
+            }
+          ]
+        },
+        {
+          "value": "pineal_gland_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Pineal gland (position in the model)"
             }
           ]
         },
@@ -7674,6 +8385,15 @@
           ]
         },
         {
+          "value": "pons_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1775, FJ1822 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "postcentral_arterial_branch_left",
           "sources": [
             {
@@ -7688,6 +8408,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Postcentral arterial branch.r (position in the model, height 1.63–1.69 m)"
+            }
+          ]
+        },
+        {
+          "value": "postcentral_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1797 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "postcentral_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1798 (position in the model)"
             }
           ]
         },
@@ -7899,6 +8637,33 @@
           ]
         },
         {
+          "value": "posterior_part_of_superior_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1839 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_part_of_superior_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1840 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_pituitary_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Neurohypophysis (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "posterior_septal_branches_of_sphenopalatine_artery_left",
           "sources": [
             {
@@ -7935,6 +8700,24 @@
           ]
         },
         {
+          "value": "precentral_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1800 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "precentral_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1801 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "prefrontal_artery_left",
           "sources": [
             {
@@ -7967,6 +8750,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Procerus muscle.r (position in the model, height 1.59–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "putamen_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1776 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "putamen_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1823 (position in the model)"
             }
           ]
         },
@@ -8133,6 +8934,15 @@
           ]
         },
         {
+          "value": "soft_palate_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Soft palate, Uvula of palate (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "sphenoid_bone_midline",
           "sources": [
             {
@@ -8165,6 +8975,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Stylopharyngeus muscle.r (position in the model, height 1.49–1.56 m)"
+            }
+          ]
+        },
+        {
+          "value": "sublingual_gland_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Sublingual gland.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "sublingual_gland_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Sublingual gland.r (position in the model)"
             }
           ]
         },
@@ -8259,6 +9087,42 @@
           ]
         },
         {
+          "value": "superior_colliculus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1779 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_colliculus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1826 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_frontal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1833 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_frontal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1834 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_labial_artery_left",
           "sources": [
             {
@@ -8327,6 +9191,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Superior ophthalmic vein.r (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_parietal_lobule_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1835 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_parietal_lobule_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1836 (position in the model)"
             }
           ]
         },
@@ -8408,6 +9290,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Supra-orbital artery.r (position in the model, height 1.60–1.65 m)"
+            }
+          ]
+        },
+        {
+          "value": "supramarginal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1841 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "supramarginal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1842 (position in the model)"
             }
           ]
         },
@@ -8498,6 +9398,42 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Temporoparietalis muscle.r (position in the model, height 1.57–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "thalamus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1782 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "thalamus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1827 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "third_ventricle_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1730 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "tongue_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Tongue (position in the model)"
             }
           ]
         },
@@ -9257,6 +10193,15 @@
           ]
         },
         {
+          "value": "superficial_inguinal_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.l, Superolateral superficial inguinal nodes.l, Superomedial superficial inguinal nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_gemellus_left",
           "sources": [
             {
@@ -9703,6 +10648,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.6 (Appendicular Muscles of the Pelvic Girdle and Lower Limbs — Thigh Muscles That Move the Femur, Tibia, and Fibula, Figure 11.31)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_inguinal_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.r, Superolateral superficial inguinal nodes.r, Superomedial superficial inguinal nodes.r (position in the model)"
             }
           ]
         },
@@ -11280,6 +12234,24 @@
           ]
         },
         {
+          "value": "deep_cervical_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Lateral superior jugular node.l, Inferior deep lateral cervical nodes.l, Anterior inferior jugular nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "deep_cervical_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Lateral superior jugular node.r, Inferior deep lateral cervical nodes.r, Anterior inferior jugular nodes.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "digastric_left",
           "sources": [
             {
@@ -11294,6 +12266,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles of the Anterior Neck, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "epiglottis_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Epiglottis (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "esophagus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Oesophagus (position in the model)"
             }
           ]
         },
@@ -11541,6 +12531,33 @@
           ]
         },
         {
+          "value": "jugulodigastric_node_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Jugulodigastric node.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "jugulodigastric_node_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Jugulodigastric node.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "laryngopharynx_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Laryngopharynx (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "lateral_crico_arytenoid_left",
           "sources": [
             {
@@ -11663,6 +12680,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.r (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "parathyroid_glands_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Superior parathyroid gland.l, Inferior parathyroid gland.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "parathyroid_glands_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Superior parathyroid gland.r, Inferior parathyroid gland.r (position in the model)"
             }
           ]
         },
@@ -11901,6 +12936,60 @@
           ]
         },
         {
+          "value": "submandibular_gland_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Submandibular gland.l, Submandibular duct.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "submandibular_gland_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Submandibular gland.r, Submandibular duct.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "submandibular_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Submandibular nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "submandibular_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Submandibular nodes.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "submental_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Submental nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "submental_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Submental nodes.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "submental_vein_left",
           "sources": [
             {
@@ -11951,6 +13040,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Superior thyroid vein.r (position in the model, height 1.46–1.51 m)"
+            }
+          ]
+        },
+        {
+          "value": "supraclavicular_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Supraclavicular nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "supraclavicular_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Supraclavicular nodes.r (position in the model)"
             }
           ]
         },
@@ -12014,6 +13121,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 22.1 (Organs and Structures of the Respiratory System — Larynx)"
+            }
+          ]
+        },
+        {
+          "value": "thyroid_gland_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Thyroid gland (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "trachea_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Trachea (position in the model)"
             }
           ]
         },
@@ -12315,6 +13440,15 @@
           ]
         },
         {
+          "value": "descending_and_sigmoid_colon_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Descending colon (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "dorsal_artery_of_penis_left",
           "sources": [
             {
@@ -12329,6 +13463,42 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Dorsal artery of penis.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ductus_deferens_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ductus deferens.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ductus_deferens_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ductus deferens.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "epididymis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Epididymis.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "epididymis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Epididymis.r (position in the model)"
             }
           ]
         },
@@ -12373,6 +13543,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — Abdominal Aorta and Major Branches, Table 20.8)"
+            }
+          ]
+        },
+        {
+          "value": "external_iliac_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.l, Medial external iliac nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "external_iliac_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.r, Medial external iliac nodes.r (position in the model)"
             }
           ]
         },
@@ -12683,6 +13871,15 @@
           ]
         },
         {
+          "value": "male_urethra_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Urethra (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "median_sacral_artery_midline",
           "sources": [
             {
@@ -12746,6 +13943,15 @@
           ]
         },
         {
+          "value": "prostate_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Prostate (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "pubo_analis_left",
           "sources": [
             {
@@ -12800,11 +14006,38 @@
           ]
         },
         {
+          "value": "rectum_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Sigmoid colon (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "sacrum_midline",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 8.3 (The Pelvic Girdle and Pelvis — Pelvis)"
+            }
+          ]
+        },
+        {
+          "value": "seminal_vesicle_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Seminal gland.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "seminal_vesicle_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Seminal gland.r (position in the model)"
             }
           ]
         },
@@ -12850,6 +14083,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Superficial external pudendal artery.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_inguinal_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.l, Superolateral superficial inguinal nodes.l, Superomedial superficial inguinal nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superficial_inguinal_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.r, Superolateral superficial inguinal nodes.r, Superomedial superficial inguinal nodes.r (position in the model)"
             }
           ]
         },
@@ -12913,6 +14164,51 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — The Inferior Vena Cava, Table 20.15)"
+            }
+          ]
+        },
+        {
+          "value": "testis_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Testis.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "testis_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Testis.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ureter_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ureter.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "ureter_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ureter.r (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "urinary_bladder_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Urinary bladder (position in the model)"
             }
           ]
         }
@@ -12995,6 +14291,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.l, Anterior axillary nodes.l, Apical axillary nodes.l, Central axillary nodes.l, Lateral axillary nodes.l (position in the model)"
             }
           ]
         },
@@ -13553,6 +14858,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 13.4 (The Peripheral Nervous System — Spinal Nerves)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.r, Anterior axillary nodes.r, Apical axillary nodes.r, Central axillary nodes.r, Lateral axillary nodes.r (position in the model)"
             }
           ]
         },
@@ -14349,6 +15663,15 @@
           ]
         },
         {
+          "value": "superficial_inguinal_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.l, Superolateral superficial inguinal nodes.l, Superomedial superficial inguinal nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_lateral_genicular_artery_left",
           "sources": [
             {
@@ -14719,6 +16042,15 @@
           ]
         },
         {
+          "value": "superficial_inguinal_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.r, Superolateral superficial inguinal nodes.r, Superomedial superficial inguinal nodes.r (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_lateral_genicular_artery_right",
           "sources": [
             {
@@ -14801,6 +16133,15 @@
           ]
         },
         {
+          "value": "anterior_interventricular_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior interventricular artery, Septal branches of anterior interventricular artery (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "aortic_arch_unpaired",
           "sources": [
             {
@@ -14810,11 +16151,38 @@
           ]
         },
         {
+          "value": "aortic_valve_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left coronary leaflet, Non-coronary leaflet, Right coronary leaflet (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "ascending_aorta_unpaired",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — The Aorta, Table 20.5)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.l, Anterior axillary nodes.l, Apical axillary nodes.l, Central axillary nodes.l, Lateral axillary nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "axillary_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.r, Anterior axillary nodes.r, Apical axillary nodes.r, Central axillary nodes.r, Lateral axillary nodes.r (position in the model)"
             }
           ]
         },
@@ -14860,6 +16228,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "circumflex_artery_of_heart_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Circumflex artery of heart (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "coronary_sinus_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Coronary sinus (position in the model)"
             }
           ]
         },
@@ -15089,6 +16475,15 @@
           ]
         },
         {
+          "value": "esophagus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Oesophagus (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "external_intercostal_left",
           "sources": [
             {
@@ -15179,11 +16574,38 @@
           ]
         },
         {
+          "value": "great_cardiac_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Great cardiac vein (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "hemi_azygos_vein_unpaired",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — The Superior Vena Cava, Table 20.11)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_lobe_of_lung_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Inferior lobe of left lung (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_lobe_of_lung_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Inferior lobe of right lung (position in the model)"
             }
           ]
         },
@@ -15332,6 +16754,33 @@
           ]
         },
         {
+          "value": "left_atrium_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left atrium (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "left_coronary_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left coronary artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "left_ventricle_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left ventricle, Inferior papillary muscle of left ventricle (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "levatores_breves_costarum_left",
           "sources": [
             {
@@ -15368,11 +16817,65 @@
           ]
         },
         {
+          "value": "lobar_and_segmental_bronchi_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Left superior lobar bronchus, Apicoposterior segmental bronchus of left lung (BI+BII), Anterior segmental bronchus of left lung (BIII), Superior lingular segmental bronchus of left lung (BIV), Inferior lingular segmental bronchus of left lung (BV), Left inferior lobar bronchus, Superior segmental bronchus of left lung (BVI), Medial basal segmental bronchus of left lung (BVII), Anterior basal segmental bronchus of left lung (BVIII), Lateral basal segmental bronchus of left lung (BIX), Posterior basal segmental bronchus of left lung (BX) (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lobar_and_segmental_bronchi_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Right superior lobar bronchus, Anterior segmental bronchus of right lung (BIII), Apical segmental bronchus of right lung (BI), Posterior segmental bronchus of right lung (BII), Intermediate bronchus.r, Right inferior lobar bronchus, Superior segmental bronchus of right lung (BVI), Posterior basal segmental bronchus of right lung (BX), Medial basal segmental bronchus of right lung (BVII), Lateral basal segmental bronchus of right lung (BIX), Anterior basal segmental bronchus of right lung (BVIII), Middle lobar bronchus.r, Lateral segmental bronchus of right lung (BIV), Medial segmental bronchus of right lung (BV) (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "main_bronchus_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Left main bronchus (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "main_bronchus_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Right main bronchus (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "manubrium_of_sternum_midline",
           "sources": [
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 7.4 (The Thoracic Cage — Sternum)"
+            }
+          ]
+        },
+        {
+          "value": "middle_cardiac_vein_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Middle cardiac vein (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_lobe_of_right_lung_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Middle lobe of right lung (position in the model)"
             }
           ]
         },
@@ -15427,6 +16930,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 7.4 (The Thoracic Cage — Ribs and Rib Classifications)"
+            }
+          ]
+        },
+        {
+          "value": "parasternal_nodes_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Parasternal nodes.l (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "parasternal_nodes_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Parasternal nodes.r (position in the model)"
             }
           ]
         },
@@ -15508,6 +17029,42 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Pulmonary trunk, Bifurcation of pulmonary trunk (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "pulmonary_valve_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior semilunar leaflet of pulmonary valve, Left semilunar leaflet of pulmonary valve, Right semilunar leaflet of pulmonary valve (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "right_atrium_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right atrium (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "right_coronary_artery_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right coronary artery, Right inferolateral branch of right coronary artery (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "right_ventricle_unpaired",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right ventricle, Inferior papillary muscle of right ventricle, Anterior papillary muscle of right ventricle, Septal papillary muscle of right ventricle (position in the model)"
             }
           ]
         },
@@ -15692,6 +17249,24 @@
           ]
         },
         {
+          "value": "superior_lobe_of_lung_left",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Superior lobe of left lung (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_lobe_of_lung_right",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Superior lobe of right lung (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_phrenic_arteries_unpaired",
           "sources": [
             {
@@ -15814,6 +17389,33 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 20.5 (Circulatory Pathways — The Aorta, Table 20.5)"
+            }
+          ]
+        },
+        {
+          "value": "thymus_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Left lobe of thymus, Right lobe of thymus (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "trachea_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Trachea (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "tracheobronchial_nodes_midline",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Superior tracheobronchial nodes, Inferior tracheobronchial nodes (position in the model)"
             }
           ]
         },

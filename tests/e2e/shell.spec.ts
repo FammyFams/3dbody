@@ -128,6 +128,16 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     tracker.assertClean();
   });
 
+  test('links on the browse page land on their entry', async ({ page }) => {
+    const topOf = (id: string) => page.locator(`#${id}`).evaluate((el) => Math.round(el.getBoundingClientRect().top));
+    await page.goto('/3dbody/browse/#kidney_left', { waitUntil: 'load' });
+    await expect.poll(() => topOf('kidney_left')).toBeGreaterThanOrEqual(0);
+    await expect.poll(() => topOf('kidney_left')).toBeLessThan(120);
+    await page.locator('#kidney_left').getByRole('link', { name: 'Renal artery (left)' }).click();
+    await expect.poll(() => topOf('renal_artery_left')).toBeGreaterThanOrEqual(0);
+    await expect.poll(() => topOf('renal_artery_left')).toBeLessThan(120);
+  });
+
   test('browse page lists real structures with anchors and works without JavaScript', async ({
     browser,
   }, testInfo) => {
@@ -279,6 +289,73 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     // The label already says what the button does; a pressed state would contradict it.
     const themeButton = toolbar.getByRole('button', { name: /Switch to (dark|light) theme/ });
     await expect(themeButton).not.toHaveAttribute('aria-pressed');
+    tracker.assertClean();
+  });
+
+  test('mobile details sheet starts at the top when a new structure is selected', async ({
+    page,
+  }, testInfo) => {
+    test.skip(!testInfo.project.name.includes('mobile'), 'Mobile details sheet');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/?region=forearm_right&systems=nervous,skeletal', {
+      waitUntil: 'networkidle',
+    });
+    await waitForViewportReady(page);
+
+    const sheetBody = page.locator('#atlas-details-sheet-body');
+    const nerve = sheetBody.getByRole('button', { name: 'Median nerve (right)' });
+    await expect(nerve).toBeVisible();
+    await sheetBody.evaluate((el) => {
+      el.scrollTop = 200;
+    });
+    expect(await sheetBody.evaluate((el) => el.scrollTop)).toBeGreaterThan(100);
+
+    // A direct click, so Playwright does not scroll the list first.
+    await nerve.evaluate((el) => (el as HTMLButtonElement).click());
+    const heading = sheetBody.getByRole('heading', { name: 'Median nerve', level: 3 });
+    await expect(heading).toBeInViewport();
+    expect(await sheetBody.evaluate((el) => el.scrollTop)).toBe(0);
+    tracker.assertClean();
+  });
+
+  test('mobile header opens search and study in one tap', async ({ page }, testInfo) => {
+    test.skip(!testInfo.project.name.includes('mobile'), 'Mobile header');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+
+    const header = page.getByRole('banner');
+    const search = header.getByRole('button', { name: 'Search structures' });
+    await search.click();
+    await expect(page.locator('#atlas-mobile-search-input')).toBeFocused();
+    await page.keyboard.press('Escape');
+    await expect(search).toBeFocused();
+
+    await header.getByRole('button', { name: 'Study' }).click();
+    const sheet = page.locator('.atlas-bottom-sheet');
+    await expect(sheet).toHaveClass(/is-open/);
+    await expect(sheet.locator('.study-mode-tabs').getByText('Quiz')).toBeInViewport();
+    await expect(page.locator('.sheet-toggle-label')).toHaveText('Quiz');
+
+    // A question, its answers and the next button fit without scrolling.
+    await expect(sheet.locator('.study-option').last()).toBeInViewport({ ratio: 1 });
+    await expect(sheet.locator('.study-actions .tool-btn').first()).toBeInViewport({ ratio: 1 });
+
+    // The header has to fit on small phones too.
+    for (const width of [360, 412]) {
+      await page.setViewportSize({ width, height: 740 });
+      const fits = await header.evaluate((el) => {
+        const boxes = [...el.querySelectorAll('button, a')]
+          .map((x) => x.getBoundingClientRect())
+          .filter((b) => b.width > 1)
+          .sort((a, b) => a.left - b.left);
+        return (
+          boxes.every((b) => b.left >= 0 && b.right <= window.innerWidth) &&
+          boxes.every((b, i) => i === 0 || b.left >= boxes[i - 1]!.right)
+        );
+      });
+      expect(fits, `header fits at ${width}px`).toBe(true);
+    }
     tracker.assertClean();
   });
 

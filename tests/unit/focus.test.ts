@@ -7,6 +7,7 @@ import {
   framingZoneIds,
   isFramedByZone,
   mergeSpheres,
+  minFocusRadius,
   regionViewEye,
   zoneFocusMargin,
   shouldFocusStructureOnSelect,
@@ -103,6 +104,13 @@ describe('focus distance math and camera presets (src/viewer/focus.ts & frame.ts
     expect(shouldFocusStructureOnSelect('bound')).toBe(true);
     expect(shouldFocusStructureOnSelect('text_only')).toBe(false);
     expect(shouldFocusStructureOnSelect(undefined)).toBe(false);
+  });
+
+  it('keeps some distance from small structures in the head and trunk, but not in the hands and feet', () => {
+    const inside = (...ids: string[]) => minFocusRadius((id) => ids.includes(id));
+    expect(inside('head')).toBe(0.05);
+    expect(inside('thorax')).toBe(0.045);
+    expect(inside('hand_left')).toBe(0);
   });
 
   it('frames only joints and the neck by their click zone', () => {

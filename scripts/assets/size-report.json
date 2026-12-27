@@ -10,36 +10,40 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "totals": {
-    "regionBundlesBytes": 23191020,
-    "regionBundlesMegabytes": 22.117,
+    "regionBundlesBytes": 28070600,
+    "regionBundlesMegabytes": 26.77,
     "overviewBytes": 1247584,
     "overviewMegabytes": 1.19,
-    "allModelsBytes": 24438604,
-    "allModelsMegabytes": 23.306,
+    "allModelsBytes": 29318184,
+    "allModelsMegabytes": 27.96,
     "byRegionGroup": {
       "abdomen": {
-        "bytes": 2653308,
-        "megabytes": 2.53
+        "bytes": 3781156,
+        "megabytes": 3.606
       },
       "back": {
         "bytes": 2084068,
         "megabytes": 1.988
       },
+      "brain": {
+        "bytes": 1559392,
+        "megabytes": 1.487
+      },
       "head_neck": {
-        "bytes": 6437740,
-        "megabytes": 6.14
+        "bytes": 6783140,
+        "megabytes": 6.469
       },
       "lower_limb": {
         "bytes": 4842028,
         "megabytes": 4.618
       },
       "pelvis": {
-        "bytes": 617668,
-        "megabytes": 0.589
+        "bytes": 867432,
+        "megabytes": 0.827
       },
       "thorax": {
-        "bytes": 3656348,
-        "megabytes": 3.487
+        "bytes": 5253524,
+        "megabytes": 5.01
       },
       "upper_limb": {
         "bytes": 2899860,
@@ -66,6 +70,18 @@
       "maxBboxErrorMm": 0.0414
     },
     {
+      "assetId": "abdomen_left_endocrine",
+      "path": "models/abdomen-left-endocrine.98b83ef7.glb",
+      "bytes": 28364,
+      "megabytes": 0.027,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 3996,
+      "trianglesAfter": 3996,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0016
+    },
+    {
       "assetId": "abdomen_left_muscular",
       "path": "models/abdomen-left-muscular.41dcb301.glb",
       "bytes": 1012932,
@@ -90,6 +106,18 @@
       "maxBboxErrorMm": 0.0043
     },
     {
+      "assetId": "abdomen_left_urinary",
+      "path": "models/abdomen-left-urinary.ad2f2cef.glb",
+      "bytes": 41512,
+      "megabytes": 0.04,
+      "structureCount": 2,
+      "nodeCount": 2,
+      "trianglesBefore": 5862,
+      "trianglesAfter": 5862,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0061
+    },
+    {
       "assetId": "abdomen_left_venous",
       "path": "models/abdomen-left-venous.cf93e008.glb",
       "bytes": 41900,
@@ -100,6 +128,18 @@
       "trianglesAfter": 4553,
       "simplifiedNodeCount": 5,
       "maxBboxErrorMm": 0.0234
+    },
+    {
+      "assetId": "abdomen_midline_lymphatic",
+      "path": "models/abdomen-midline-lymphatic.74bc91d2.glb",
+      "bytes": 120100,
+      "megabytes": 0.115,
+      "structureCount": 4,
+      "nodeCount": 16,
+      "trianglesBefore": 15120,
+      "trianglesAfter": 15120,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.005
     },
     {
       "assetId": "abdomen_midline_muscular",
@@ -126,6 +166,18 @@
       "maxBboxErrorMm": 0.0895
     },
     {
+      "assetId": "abdomen_right_endocrine",
+      "path": "models/abdomen-right-endocrine.6e52d52f.glb",
+      "bytes": 17536,
+      "megabytes": 0.017,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 2294,
+      "trianglesAfter": 2294,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0011
+    },
+    {
       "assetId": "abdomen_right_muscular",
       "path": "models/abdomen-right-muscular.2de712ff.glb",
       "bytes": 1121644,
@@ -150,6 +202,18 @@
       "maxBboxErrorMm": 0.0361
     },
     {
+      "assetId": "abdomen_right_urinary",
+      "path": "models/abdomen-right-urinary.4183442e.glb",
+      "bytes": 39196,
+      "megabytes": 0.037,
+      "structureCount": 2,
+      "nodeCount": 2,
+      "trianglesBefore": 5490,
+      "trianglesAfter": 5490,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0058
+    },
+    {
       "assetId": "abdomen_right_venous",
       "path": "models/abdomen-right-venous.83797b8f.glb",
       "bytes": 43712,
@@ -172,6 +236,30 @@
       "trianglesAfter": 19222,
       "simplifiedNodeCount": 16,
       "maxBboxErrorMm": 0.046
+    },
+    {
+      "assetId": "abdomen_unpaired_digestive",
+      "path": "models/abdomen-unpaired-digestive.4d05fd37.glb",
+      "bytes": 869796,
+      "megabytes": 0.83,
+      "structureCount": 11,
+      "nodeCount": 11,
+      "trianglesBefore": 117772,
+      "trianglesAfter": 117772,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0076
+    },
+    {
+      "assetId": "abdomen_unpaired_lymphatic",
+      "path": "models/abdomen-unpaired-lymphatic.f6dedae6.glb",
+      "bytes": 11344,
+      "megabytes": 0.011,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 1330,
+      "trianglesAfter": 1330,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0031
     },
     {
       "assetId": "abdomen_unpaired_venous",
@@ -258,6 +346,42 @@
       "maxBboxErrorMm": 0.0137
     },
     {
+      "assetId": "brain_left_nervous",
+      "path": "models/brain-left-nervous.e57aae52.glb",
+      "bytes": 579040,
+      "megabytes": 0.552,
+      "structureCount": 29,
+      "nodeCount": 29,
+      "trianglesBefore": 128510,
+      "trianglesAfter": 72932,
+      "simplifiedNodeCount": 13,
+      "maxBboxErrorMm": 0.0386
+    },
+    {
+      "assetId": "brain_midline_nervous",
+      "path": "models/brain-midline-nervous.e0076f26.glb",
+      "bytes": 404128,
+      "megabytes": 0.385,
+      "structureCount": 10,
+      "nodeCount": 19,
+      "trianglesBefore": 126598,
+      "trianglesAfter": 47558,
+      "simplifiedNodeCount": 14,
+      "maxBboxErrorMm": 0.053
+    },
+    {
+      "assetId": "brain_right_nervous",
+      "path": "models/brain-right-nervous.27232ec1.glb",
+      "bytes": 576224,
+      "megabytes": 0.55,
+      "structureCount": 29,
+      "nodeCount": 29,
+      "trianglesBefore": 126494,
+      "trianglesAfter": 71990,
+      "simplifiedNodeCount": 13,
+      "maxBboxErrorMm": 0.1132
+    },
+    {
       "assetId": "head_neck_left_arterial",
       "path": "models/head-neck-left-arterial.5449b749.glb",
       "bytes": 765144,
@@ -268,6 +392,42 @@
       "trianglesAfter": 85230,
       "simplifiedNodeCount": 66,
       "maxBboxErrorMm": 0.0622
+    },
+    {
+      "assetId": "head_neck_left_digestive",
+      "path": "models/head-neck-left-digestive.3eb660c2.glb",
+      "bytes": 43340,
+      "megabytes": 0.041,
+      "structureCount": 3,
+      "nodeCount": 6,
+      "trianglesBefore": 4936,
+      "trianglesAfter": 4936,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.001
+    },
+    {
+      "assetId": "head_neck_left_endocrine",
+      "path": "models/head-neck-left-endocrine.be6537e6.glb",
+      "bytes": 5424,
+      "megabytes": 0.005,
+      "structureCount": 1,
+      "nodeCount": 2,
+      "trianglesBefore": 256,
+      "trianglesAfter": 256,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0001
+    },
+    {
+      "assetId": "head_neck_left_lymphatic",
+      "path": "models/head-neck-left-lymphatic.d9a5bbf6.glb",
+      "bytes": 44588,
+      "megabytes": 0.043,
+      "structureCount": 6,
+      "nodeCount": 8,
+      "trianglesBefore": 4704,
+      "trianglesAfter": 4704,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0012
     },
     {
       "assetId": "head_neck_left_muscular",
@@ -330,6 +490,30 @@
       "maxBboxErrorMm": 0.0006
     },
     {
+      "assetId": "head_neck_midline_digestive",
+      "path": "models/head-neck-midline-digestive.24371737.glb",
+      "bytes": 81024,
+      "megabytes": 0.077,
+      "structureCount": 4,
+      "nodeCount": 5,
+      "trianglesBefore": 10968,
+      "trianglesAfter": 10968,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0016
+    },
+    {
+      "assetId": "head_neck_midline_endocrine",
+      "path": "models/head-neck-midline-endocrine.d809bafb.glb",
+      "bytes": 38188,
+      "megabytes": 0.036,
+      "structureCount": 4,
+      "nodeCount": 4,
+      "trianglesBefore": 4506,
+      "trianglesAfter": 4506,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0009
+    },
+    {
       "assetId": "head_neck_midline_muscular",
       "path": "models/head-neck-midline-muscular.f84e666b.glb",
       "bytes": 14440,
@@ -352,6 +536,18 @@
       "trianglesAfter": 532,
       "simplifiedNodeCount": 2,
       "maxBboxErrorMm": 0.0485
+    },
+    {
+      "assetId": "head_neck_midline_respiratory",
+      "path": "models/head-neck-midline-respiratory.8a4c5615.glb",
+      "bytes": 39356,
+      "megabytes": 0.038,
+      "structureCount": 2,
+      "nodeCount": 2,
+      "trianglesBefore": 5328,
+      "trianglesAfter": 5328,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0011
     },
     {
       "assetId": "head_neck_midline_skeletal",
@@ -388,6 +584,42 @@
       "trianglesAfter": 85144,
       "simplifiedNodeCount": 66,
       "maxBboxErrorMm": 0.0574
+    },
+    {
+      "assetId": "head_neck_right_digestive",
+      "path": "models/head-neck-right-digestive.cefd3552.glb",
+      "bytes": 43384,
+      "megabytes": 0.041,
+      "structureCount": 3,
+      "nodeCount": 6,
+      "trianglesBefore": 4936,
+      "trianglesAfter": 4936,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.001
+    },
+    {
+      "assetId": "head_neck_right_endocrine",
+      "path": "models/head-neck-right-endocrine.c5ee5d02.glb",
+      "bytes": 5440,
+      "megabytes": 0.005,
+      "structureCount": 1,
+      "nodeCount": 2,
+      "trianglesBefore": 256,
+      "trianglesAfter": 256,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0001
+    },
+    {
+      "assetId": "head_neck_right_lymphatic",
+      "path": "models/head-neck-right-lymphatic.f0debcc2.glb",
+      "bytes": 44656,
+      "megabytes": 0.043,
+      "structureCount": 6,
+      "nodeCount": 8,
+      "trianglesBefore": 4704,
+      "trianglesAfter": 4704,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0012
     },
     {
       "assetId": "head_neck_right_muscular",
@@ -588,6 +820,18 @@
       "maxBboxErrorMm": 0.0319
     },
     {
+      "assetId": "pelvis_left_lymphatic",
+      "path": "models/pelvis-left-lymphatic.d6cd00a6.glb",
+      "bytes": 35844,
+      "megabytes": 0.034,
+      "structureCount": 2,
+      "nodeCount": 5,
+      "trianglesBefore": 4200,
+      "trianglesAfter": 4200,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0021
+    },
+    {
       "assetId": "pelvis_left_muscular",
       "path": "models/pelvis-left-muscular.a62119f2.glb",
       "bytes": 62868,
@@ -610,6 +854,18 @@
       "trianglesAfter": 2732,
       "simplifiedNodeCount": 4,
       "maxBboxErrorMm": 0.0616
+    },
+    {
+      "assetId": "pelvis_left_reproductive",
+      "path": "models/pelvis-left-reproductive.59bdd406.glb",
+      "bytes": 52396,
+      "megabytes": 0.05,
+      "structureCount": 4,
+      "nodeCount": 4,
+      "trianglesBefore": 7022,
+      "trianglesAfter": 7022,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.003
     },
     {
       "assetId": "pelvis_left_skeletal",
@@ -648,6 +904,30 @@
       "maxBboxErrorMm": 0.0113
     },
     {
+      "assetId": "pelvis_midline_digestive",
+      "path": "models/pelvis-midline-digestive.03598266.glb",
+      "bytes": 25160,
+      "megabytes": 0.024,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 3432,
+      "trianglesAfter": 3432,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0027
+    },
+    {
+      "assetId": "pelvis_midline_reproductive",
+      "path": "models/pelvis-midline-reproductive.76c2597d.glb",
+      "bytes": 5440,
+      "megabytes": 0.005,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 468,
+      "trianglesAfter": 468,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0002
+    },
+    {
       "assetId": "pelvis_midline_skeletal",
       "path": "models/pelvis-midline-skeletal.6b2ae136.glb",
       "bytes": 94460,
@@ -658,6 +938,18 @@
       "trianglesAfter": 11172,
       "simplifiedNodeCount": 1,
       "maxBboxErrorMm": 0.0022
+    },
+    {
+      "assetId": "pelvis_midline_urinary",
+      "path": "models/pelvis-midline-urinary.f3e7854a.glb",
+      "bytes": 42392,
+      "megabytes": 0.04,
+      "structureCount": 2,
+      "nodeCount": 2,
+      "trianglesBefore": 5916,
+      "trianglesAfter": 5916,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0017
     },
     {
       "assetId": "pelvis_midline_venous",
@@ -684,6 +976,18 @@
       "maxBboxErrorMm": 0.075
     },
     {
+      "assetId": "pelvis_right_lymphatic",
+      "path": "models/pelvis-right-lymphatic.c8fc4843.glb",
+      "bytes": 35896,
+      "megabytes": 0.034,
+      "structureCount": 2,
+      "nodeCount": 5,
+      "trianglesBefore": 4200,
+      "trianglesAfter": 4200,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0021
+    },
+    {
       "assetId": "pelvis_right_muscular",
       "path": "models/pelvis-right-muscular.df988c67.glb",
       "bytes": 62848,
@@ -706,6 +1010,18 @@
       "trianglesAfter": 2740,
       "simplifiedNodeCount": 4,
       "maxBboxErrorMm": 0.0793
+    },
+    {
+      "assetId": "pelvis_right_reproductive",
+      "path": "models/pelvis-right-reproductive.e566bd9f.glb",
+      "bytes": 52636,
+      "megabytes": 0.05,
+      "structureCount": 4,
+      "nodeCount": 4,
+      "trianglesBefore": 7022,
+      "trianglesAfter": 7022,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.003
     },
     {
       "assetId": "pelvis_right_skeletal",
@@ -756,6 +1072,18 @@
       "maxBboxErrorMm": 0.0833
     },
     {
+      "assetId": "thorax_left_lymphatic",
+      "path": "models/thorax-left-lymphatic.220ffab6.glb",
+      "bytes": 38132,
+      "megabytes": 0.036,
+      "structureCount": 2,
+      "nodeCount": 6,
+      "trianglesBefore": 4368,
+      "trianglesAfter": 4368,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.001
+    },
+    {
       "assetId": "thorax_left_muscular",
       "path": "models/thorax-left-muscular.c970701e.glb",
       "bytes": 544544,
@@ -778,6 +1106,18 @@
       "trianglesAfter": 30663,
       "simplifiedNodeCount": 3,
       "maxBboxErrorMm": 0.025
+    },
+    {
+      "assetId": "thorax_left_respiratory",
+      "path": "models/thorax-left-respiratory.9a1f85d0.glb",
+      "bytes": 362252,
+      "megabytes": 0.345,
+      "structureCount": 4,
+      "nodeCount": 14,
+      "trianglesBefore": 51092,
+      "trianglesAfter": 51092,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0054
     },
     {
       "assetId": "thorax_left_skeletal",
@@ -804,6 +1144,30 @@
       "maxBboxErrorMm": 0.0468
     },
     {
+      "assetId": "thorax_midline_digestive",
+      "path": "models/thorax-midline-digestive.236ead7a.glb",
+      "bytes": 86824,
+      "megabytes": 0.083,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 16320,
+      "trianglesAfter": 16320,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0049
+    },
+    {
+      "assetId": "thorax_midline_lymphatic",
+      "path": "models/thorax-midline-lymphatic.dd4ec236.glb",
+      "bytes": 124692,
+      "megabytes": 0.119,
+      "structureCount": 2,
+      "nodeCount": 4,
+      "trianglesBefore": 18160,
+      "trianglesAfter": 18160,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0013
+    },
+    {
       "assetId": "thorax_midline_muscular",
       "path": "models/thorax-midline-muscular.ea36056a.glb",
       "bytes": 102680,
@@ -814,6 +1178,18 @@
       "trianglesAfter": 15546,
       "simplifiedNodeCount": 1,
       "maxBboxErrorMm": 0.0431
+    },
+    {
+      "assetId": "thorax_midline_respiratory",
+      "path": "models/thorax-midline-respiratory.e5c94817.glb",
+      "bytes": 33372,
+      "megabytes": 0.032,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 4756,
+      "trianglesAfter": 4756,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0032
     },
     {
       "assetId": "thorax_midline_skeletal",
@@ -840,6 +1216,18 @@
       "maxBboxErrorMm": 0.0515
     },
     {
+      "assetId": "thorax_right_lymphatic",
+      "path": "models/thorax-right-lymphatic.1cf041cf.glb",
+      "bytes": 38176,
+      "megabytes": 0.036,
+      "structureCount": 2,
+      "nodeCount": 6,
+      "trianglesBefore": 4368,
+      "trianglesAfter": 4368,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.001
+    },
+    {
       "assetId": "thorax_right_muscular",
       "path": "models/thorax-right-muscular.4e62c2cc.glb",
       "bytes": 544420,
@@ -862,6 +1250,18 @@
       "trianglesAfter": 30663,
       "simplifiedNodeCount": 3,
       "maxBboxErrorMm": 0.0192
+    },
+    {
+      "assetId": "thorax_right_respiratory",
+      "path": "models/thorax-right-respiratory.aa74a112.glb",
+      "bytes": 449968,
+      "megabytes": 0.429,
+      "structureCount": 4,
+      "nodeCount": 17,
+      "trianglesBefore": 63720,
+      "trianglesAfter": 63720,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.004
     },
     {
       "assetId": "thorax_right_skeletal",
@@ -889,27 +1289,51 @@
     },
     {
       "assetId": "thorax_unpaired_arterial",
-      "path": "models/thorax-unpaired-arterial.6eeb605f.glb",
-      "bytes": 37812,
-      "megabytes": 0.036,
+      "path": "models/thorax-unpaired-arterial.98673d29.glb",
+      "bytes": 137256,
+      "megabytes": 0.131,
+      "structureCount": 10,
+      "nodeCount": 13,
+      "trianglesBefore": 40585,
+      "trianglesAfter": 14997,
+      "simplifiedNodeCount": 6,
+      "maxBboxErrorMm": 0.0391
+    },
+    {
+      "assetId": "thorax_unpaired_cardiovascular",
+      "path": "models/thorax-unpaired-cardiovascular.b50195cc.glb",
+      "bytes": 258092,
+      "megabytes": 0.246,
       "structureCount": 6,
-      "nodeCount": 7,
-      "trianglesBefore": 7411,
-      "trianglesAfter": 3361,
-      "simplifiedNodeCount": 1,
-      "maxBboxErrorMm": 0.0043
+      "nodeCount": 14,
+      "trianglesBefore": 35583,
+      "trianglesAfter": 35583,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.003
+    },
+    {
+      "assetId": "thorax_unpaired_respiratory",
+      "path": "models/thorax-unpaired-respiratory.0489b4ae.glb",
+      "bytes": 47916,
+      "megabytes": 0.046,
+      "structureCount": 1,
+      "nodeCount": 1,
+      "trianglesBefore": 7396,
+      "trianglesAfter": 7396,
+      "simplifiedNodeCount": 0,
+      "maxBboxErrorMm": 0.0057
     },
     {
       "assetId": "thorax_unpaired_venous",
-      "path": "models/thorax-unpaired-venous.4f2559be.glb",
-      "bytes": 32952,
-      "megabytes": 0.031,
-      "structureCount": 4,
-      "nodeCount": 4,
-      "trianglesBefore": 6018,
-      "trianglesAfter": 3680,
-      "simplifiedNodeCount": 3,
-      "maxBboxErrorMm": 0.0206
+      "path": "models/thorax-unpaired-venous.bfb71d5f.glb",
+      "bytes": 91260,
+      "megabytes": 0.087,
+      "structureCount": 7,
+      "nodeCount": 7,
+      "trianglesBefore": 25735,
+      "trianglesAfter": 10745,
+      "simplifiedNodeCount": 6,
+      "maxBboxErrorMm": 0.0387
     },
     {
       "assetId": "upper_limb_left_arterial",

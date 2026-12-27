@@ -342,9 +342,12 @@ input:disabled {
   border-bottom: 1px solid var(--border-default);
 }
 
+/* The page lists every structure, so entries are laid out only when they come near the screen. */
 .browse-structure {
   padding: var(--space-4) 0;
   border-bottom: 1px solid var(--border-default);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 24rem;
 }
 
 .browse-structure:last-child {

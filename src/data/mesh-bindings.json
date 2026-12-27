@@ -145,6 +145,24 @@
       }
     },
     {
+      "structureId": "adrenal_gland_left",
+      "side": "left",
+      "assetId": "abdomen_left_endocrine",
+      "nodeName": "s__adrenal_gland_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Suprarenal gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Suprarenal gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "external_abdominal_oblique_left",
       "side": "left",
       "assetId": "abdomen_left_muscular",
@@ -307,6 +325,42 @@
       }
     },
     {
+      "structureId": "kidney_left",
+      "side": "left",
+      "assetId": "abdomen_left_urinary",
+      "nodeName": "s__kidney_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Kidney.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Kidney.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ureter_left",
+      "side": "left",
+      "assetId": "abdomen_left_urinary",
+      "nodeName": "s__ureter_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Ureter.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Ureter.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "inferior_epigastric_vein_left",
       "side": "left",
       "assetId": "abdomen_left_venous",
@@ -388,6 +442,294 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Superior epigastric veins.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "coeliac_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__coeliac_nodes_midline__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Coeliac nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Coeliac nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__inferior_mesenteric_nodes_midline__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Left colic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Left colic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__inferior_mesenteric_nodes_midline__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Sigmoid nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Sigmoid nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Pre-aortic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Pre-aortic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Lateral aortic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Lateral aortic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Retro-aortic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Retro-aortic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__3",
+      "sourcePart": "LymphoidOrgans100.fbx: Precaval nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Precaval nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__4",
+      "sourcePart": "LymphoidOrgans100.fbx: Lateral caval nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Lateral caval nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__5",
+      "sourcePart": "LymphoidOrgans100.fbx: Retrocaval nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Retrocaval nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lumbar_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__lumbar_nodes_midline__6",
+      "sourcePart": "LymphoidOrgans100.fbx: Intermediate lumbar nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Intermediate lumbar nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__superior_mesenteric_nodes_midline__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Central superior mesenteric nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Central superior mesenteric nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__superior_mesenteric_nodes_midline__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Ileocolic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Ileocolic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__superior_mesenteric_nodes_midline__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Middle colic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Middle colic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__superior_mesenteric_nodes_midline__3",
+      "sourcePart": "LymphoidOrgans100.fbx: Right colic nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Right colic nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__superior_mesenteric_nodes_midline__4",
+      "sourcePart": "LymphoidOrgans100.fbx: Juxta-intestinal mesenteric nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Juxta-intestinal mesenteric nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_mesenteric_nodes_midline",
+      "side": "midline",
+      "assetId": "abdomen_midline_lymphatic",
+      "nodeName": "s__superior_mesenteric_nodes_midline__5",
+      "sourcePart": "LymphoidOrgans100.fbx: Paracolic superior mesenteric nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Paracolic superior mesenteric nodes"
         }
       ],
       "verification": {
@@ -559,6 +901,24 @@
       }
     },
     {
+      "structureId": "adrenal_gland_right",
+      "side": "right",
+      "assetId": "abdomen_right_endocrine",
+      "nodeName": "s__adrenal_gland_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Suprarenal gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Suprarenal gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "external_abdominal_oblique_right",
       "side": "right",
       "assetId": "abdomen_right_muscular",
@@ -712,6 +1072,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Iliohypogastric nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "kidney_right",
+      "side": "right",
+      "assetId": "abdomen_right_urinary",
+      "nodeName": "s__kidney_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Kidney.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Kidney.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ureter_right",
+      "side": "right",
+      "assetId": "abdomen_right_urinary",
+      "nodeName": "s__ureter_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Ureter.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Ureter.r"
         }
       ],
       "verification": {
@@ -1216,6 +1612,222 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Superior mesenteric artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "bile_duct_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__bile_duct_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Bile duct",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Bile duct"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cecum_and_ascending_colon_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__cecum_and_ascending_colon_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Ascending colon",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Ascending colon"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "descending_and_sigmoid_colon_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__descending_and_sigmoid_colon_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Descending colon",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Descending colon"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "duodenum_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__duodenum_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Duodenum",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Duodenum"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "gallbladder_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__gallbladder_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Gallbladder",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Gallbladder"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "jejunum_and_ileum_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__jejunum_and_ileum_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Jejunum",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Jejunum"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "liver_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__liver_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Liver",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Liver"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pancreas_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__pancreas_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Pancreas",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Pancreas"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "stomach_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__stomach_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Stomach",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Stomach"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "transverse_colon_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__transverse_colon_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Transverse colon",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Transverse colon"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "vermiform_appendix_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_digestive",
+      "nodeName": "s__vermiform_appendix_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Vermiform appendix",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Vermiform appendix"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "spleen_unpaired",
+      "side": "unpaired",
+      "assetId": "abdomen_unpaired_lymphatic",
+      "nodeName": "s__spleen_unpaired__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Spleen",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Spleen"
         }
       ],
       "verification": {
@@ -3133,6 +3745,1392 @@
       }
     },
     {
+      "structureId": "amygdala_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__amygdala_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1753",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1753"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "angular_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__angular_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1732",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1732"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_part_of_superior_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__anterior_part_of_superior_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1837",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1837"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "caudate_nucleus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__caudate_nucleus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1754",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1754"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cerebellum_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__cerebellum_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1781",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1781"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cingulate_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__cingulate_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1739",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1739"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fusiform_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__fusiform_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1783",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1783"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "globus_pallidus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__globus_pallidus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1757",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1757"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hippocampus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__hippocampus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1759",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1759"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_colliculus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__inferior_colliculus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1762",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1762"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_frontal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__inferior_frontal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1744",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1744"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__inferior_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1746",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1746"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "insula_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__insula_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1748",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1748"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "internal_capsule_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__internal_capsule_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1750",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1750"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_ventricle_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__lateral_ventricle_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1767",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1767"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_frontal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__middle_frontal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1787",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1787"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__middle_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1789",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1789"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "occipital_lobe_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__occipital_lobe_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1791",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1791"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "orbital_gyri_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__orbital_gyri_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1793",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1793"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parahippocampal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__parahippocampal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1785",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1785"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "postcentral_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__postcentral_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1797",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1797"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_part_of_superior_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__posterior_part_of_superior_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1839",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1839"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "precentral_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__precentral_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1800",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1800"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "putamen_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__putamen_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1776",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1776"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_colliculus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__superior_colliculus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1779",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1779"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_frontal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__superior_frontal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1833",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1833"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_parietal_lobule_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__superior_parietal_lobule_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1835",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1835"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supramarginal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__supramarginal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1841",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1841"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thalamus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__thalamus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1782",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1782"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cerebral_aqueduct_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__cerebral_aqueduct_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1738",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1738"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "corpus_callosum_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__corpus_callosum_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1742",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1742"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fornix_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fornix_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1756",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1756"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fornix_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fornix_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1804",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1804"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fornix_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fornix_midline__2",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1741",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1741"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fourth_ventricle_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fourth_ventricle_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1731",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1731"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hypothalamus_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__hypothalamus_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1760",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1760"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hypothalamus_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__hypothalamus_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1808",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1808"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "mammillary_bodies_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__mammillary_bodies_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1768",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1768"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "mammillary_bodies_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__mammillary_bodies_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1815",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1815"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medulla_oblongata_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__medulla_oblongata_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1769",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1769"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medulla_oblongata_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__medulla_oblongata_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1831",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1831"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1770",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1770"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1817",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1817"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__2",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1774",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1774"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__3",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1821",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1821"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pons_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__pons_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1775",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1775"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pons_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__pons_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1822",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1822"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "third_ventricle_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__third_ventricle_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1730",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1730"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "amygdala_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__amygdala_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1829",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1829"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "angular_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__angular_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1733",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1733"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_part_of_superior_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__anterior_part_of_superior_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1838",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1838"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "caudate_nucleus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__caudate_nucleus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1802",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1802"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cerebellum_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__cerebellum_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1830",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1830"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cingulate_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__cingulate_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1740",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1740"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fusiform_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__fusiform_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1784",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1784"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "globus_pallidus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__globus_pallidus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1805",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1805"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hippocampus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__hippocampus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1807",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1807"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_colliculus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__inferior_colliculus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1810",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1810"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_frontal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__inferior_frontal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1745",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1745"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__inferior_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1747",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1747"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "insula_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__insula_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1749",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1749"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "internal_capsule_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__internal_capsule_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1751",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1751"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_ventricle_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__lateral_ventricle_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1814",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1814"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_frontal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__middle_frontal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1788",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1788"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__middle_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1790",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1790"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "occipital_lobe_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__occipital_lobe_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1792",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1792"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "orbital_gyri_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__orbital_gyri_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1794",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1794"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parahippocampal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__parahippocampal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1786",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1786"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "postcentral_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__postcentral_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1798",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1798"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_part_of_superior_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__posterior_part_of_superior_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1840",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1840"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "precentral_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__precentral_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1801",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1801"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "putamen_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__putamen_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1823",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1823"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_colliculus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__superior_colliculus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1826",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1826"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_frontal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__superior_frontal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1834",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1834"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_parietal_lobule_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__superior_parietal_lobule_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1836",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1836"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supramarginal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__supramarginal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1842",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1842"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thalamus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__thalamus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1827",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1827"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "accessory_branch_of_middle_meningeal_artery_left",
       "side": "left",
       "assetId": "head_neck_left_arterial",
@@ -4474,6 +6472,294 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Vertebral artery.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parotid_gland_left",
+      "side": "left",
+      "assetId": "head_neck_left_digestive",
+      "nodeName": "s__parotid_gland_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Parotid gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Parotid gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parotid_gland_left",
+      "side": "left",
+      "assetId": "head_neck_left_digestive",
+      "nodeName": "s__parotid_gland_left__1",
+      "sourcePart": "VisceralSystem100.fbx: (Accessory parotid gland).l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: (Accessory parotid gland).l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parotid_gland_left",
+      "side": "left",
+      "assetId": "head_neck_left_digestive",
+      "nodeName": "s__parotid_gland_left__2",
+      "sourcePart": "VisceralSystem100.fbx: Parotid duct.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Parotid duct.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "sublingual_gland_left",
+      "side": "left",
+      "assetId": "head_neck_left_digestive",
+      "nodeName": "s__sublingual_gland_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Sublingual gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Sublingual gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submandibular_gland_left",
+      "side": "left",
+      "assetId": "head_neck_left_digestive",
+      "nodeName": "s__submandibular_gland_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Submandibular gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Submandibular gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submandibular_gland_left",
+      "side": "left",
+      "assetId": "head_neck_left_digestive",
+      "nodeName": "s__submandibular_gland_left__1",
+      "sourcePart": "VisceralSystem100.fbx: Submandibular duct.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Submandibular duct.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parathyroid_glands_left",
+      "side": "left",
+      "assetId": "head_neck_left_endocrine",
+      "nodeName": "s__parathyroid_glands_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Superior parathyroid gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior parathyroid gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parathyroid_glands_left",
+      "side": "left",
+      "assetId": "head_neck_left_endocrine",
+      "nodeName": "s__parathyroid_glands_left__1",
+      "sourcePart": "VisceralSystem100.fbx: Inferior parathyroid gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Inferior parathyroid gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_cervical_nodes_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__deep_cervical_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Lateral superior jugular node.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Lateral superior jugular node.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_cervical_nodes_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__deep_cervical_nodes_left__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Inferior deep lateral cervical nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Inferior deep lateral cervical nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_cervical_nodes_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__deep_cervical_nodes_left__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Anterior inferior jugular nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Anterior inferior jugular nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "jugulodigastric_node_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__jugulodigastric_node_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Jugulodigastric node.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Jugulodigastric node.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "palatine_tonsil_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__palatine_tonsil_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Palatine tonsil.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Palatine tonsil.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submandibular_nodes_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__submandibular_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Submandibular nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Submandibular nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submental_nodes_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__submental_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Submental nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Submental nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supraclavicular_nodes_left",
+      "side": "left",
+      "assetId": "head_neck_left_lymphatic",
+      "nodeName": "s__supraclavicular_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Supraclavicular nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Supraclavicular nodes.l"
         }
       ],
       "verification": {
@@ -7219,6 +9505,168 @@
       }
     },
     {
+      "structureId": "laryngopharynx_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_digestive",
+      "nodeName": "s__laryngopharynx_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Laryngopharynx",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Laryngopharynx"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "oropharynx_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_digestive",
+      "nodeName": "s__oropharynx_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Oropharynx",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Oropharynx"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "soft_palate_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_digestive",
+      "nodeName": "s__soft_palate_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Soft palate",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Soft palate"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "soft_palate_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_digestive",
+      "nodeName": "s__soft_palate_midline__1",
+      "sourcePart": "VisceralSystem100.fbx: Uvula of palate",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Uvula of palate"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "tongue_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_digestive",
+      "nodeName": "s__tongue_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Tongue",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Tongue"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_pituitary_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_endocrine",
+      "nodeName": "s__anterior_pituitary_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Adenohypophysis",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Adenohypophysis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pineal_gland_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_endocrine",
+      "nodeName": "s__pineal_gland_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Pineal gland",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Pineal gland"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_pituitary_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_endocrine",
+      "nodeName": "s__posterior_pituitary_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Neurohypophysis",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Neurohypophysis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thyroid_gland_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_endocrine",
+      "nodeName": "s__thyroid_gland_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Thyroid gland",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Thyroid gland"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "transverse_arytenoid_midline",
       "side": "midline",
       "assetId": "head_neck_midline_muscular",
@@ -7264,6 +9712,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Optic chiasm.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "epiglottis_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_respiratory",
+      "nodeName": "s__epiglottis_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Epiglottis",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Epiglottis"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "nasopharynx_midline",
+      "side": "midline",
+      "assetId": "head_neck_midline_respiratory",
+      "nodeName": "s__nasopharynx_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Nasopharynx",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Nasopharynx"
         }
       ],
       "verification": {
@@ -9082,6 +11566,294 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Vertebral artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parotid_gland_right",
+      "side": "right",
+      "assetId": "head_neck_right_digestive",
+      "nodeName": "s__parotid_gland_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Parotid gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Parotid gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parotid_gland_right",
+      "side": "right",
+      "assetId": "head_neck_right_digestive",
+      "nodeName": "s__parotid_gland_right__1",
+      "sourcePart": "VisceralSystem100.fbx: (Accessory parotid gland).r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: (Accessory parotid gland).r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parotid_gland_right",
+      "side": "right",
+      "assetId": "head_neck_right_digestive",
+      "nodeName": "s__parotid_gland_right__2",
+      "sourcePart": "VisceralSystem100.fbx: Parotid duct.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Parotid duct.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "sublingual_gland_right",
+      "side": "right",
+      "assetId": "head_neck_right_digestive",
+      "nodeName": "s__sublingual_gland_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Sublingual gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Sublingual gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submandibular_gland_right",
+      "side": "right",
+      "assetId": "head_neck_right_digestive",
+      "nodeName": "s__submandibular_gland_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Submandibular gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Submandibular gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submandibular_gland_right",
+      "side": "right",
+      "assetId": "head_neck_right_digestive",
+      "nodeName": "s__submandibular_gland_right__1",
+      "sourcePart": "VisceralSystem100.fbx: Submandibular duct.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Submandibular duct.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parathyroid_glands_right",
+      "side": "right",
+      "assetId": "head_neck_right_endocrine",
+      "nodeName": "s__parathyroid_glands_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Superior parathyroid gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior parathyroid gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parathyroid_glands_right",
+      "side": "right",
+      "assetId": "head_neck_right_endocrine",
+      "nodeName": "s__parathyroid_glands_right__1",
+      "sourcePart": "VisceralSystem100.fbx: Inferior parathyroid gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Inferior parathyroid gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_cervical_nodes_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__deep_cervical_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Lateral superior jugular node.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Lateral superior jugular node.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_cervical_nodes_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__deep_cervical_nodes_right__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Inferior deep lateral cervical nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Inferior deep lateral cervical nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "deep_cervical_nodes_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__deep_cervical_nodes_right__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Anterior inferior jugular nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Anterior inferior jugular nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "jugulodigastric_node_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__jugulodigastric_node_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Jugulodigastric node.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Jugulodigastric node.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "palatine_tonsil_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__palatine_tonsil_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Palatine tonsil.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Palatine tonsil.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submandibular_nodes_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__submandibular_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Submandibular nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Submandibular nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "submental_nodes_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__submental_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Submental nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Submental nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supraclavicular_nodes_right",
+      "side": "right",
+      "assetId": "head_neck_right_lymphatic",
+      "nodeName": "s__supraclavicular_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Supraclavicular nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Supraclavicular nodes.r"
         }
       ],
       "verification": {
@@ -18613,6 +21385,96 @@
       }
     },
     {
+      "structureId": "external_iliac_nodes_left",
+      "side": "left",
+      "assetId": "pelvis_left_lymphatic",
+      "nodeName": "s__external_iliac_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "external_iliac_nodes_left",
+      "side": "left",
+      "assetId": "pelvis_left_lymphatic",
+      "nodeName": "s__external_iliac_nodes_left__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Medial external iliac nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Medial external iliac nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_inguinal_nodes_left",
+      "side": "left",
+      "assetId": "pelvis_left_lymphatic",
+      "nodeName": "s__superficial_inguinal_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_inguinal_nodes_left",
+      "side": "left",
+      "assetId": "pelvis_left_lymphatic",
+      "nodeName": "s__superficial_inguinal_nodes_left__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Superolateral superficial inguinal nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Superolateral superficial inguinal nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_inguinal_nodes_left",
+      "side": "left",
+      "assetId": "pelvis_left_lymphatic",
+      "nodeName": "s__superficial_inguinal_nodes_left__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Superomedial superficial inguinal nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Superomedial superficial inguinal nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "coccygeus_left",
       "side": "left",
       "assetId": "pelvis_left_muscular",
@@ -18784,6 +21646,78 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Pudendal nerve.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ductus_deferens_left",
+      "side": "left",
+      "assetId": "pelvis_left_reproductive",
+      "nodeName": "s__ductus_deferens_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Ductus deferens.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Ductus deferens.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "epididymis_left",
+      "side": "left",
+      "assetId": "pelvis_left_reproductive",
+      "nodeName": "s__epididymis_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Epididymis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Epididymis.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "seminal_vesicle_left",
+      "side": "left",
+      "assetId": "pelvis_left_reproductive",
+      "nodeName": "s__seminal_vesicle_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Seminal gland.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Seminal gland.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "testis_left",
+      "side": "left",
+      "assetId": "pelvis_left_reproductive",
+      "nodeName": "s__testis_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Testis.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Testis.l"
         }
       ],
       "verification": {
@@ -18973,6 +21907,42 @@
       }
     },
     {
+      "structureId": "rectum_midline",
+      "side": "midline",
+      "assetId": "pelvis_midline_digestive",
+      "nodeName": "s__rectum_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Sigmoid colon",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Sigmoid colon"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "prostate_midline",
+      "side": "midline",
+      "assetId": "pelvis_midline_reproductive",
+      "nodeName": "s__prostate_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Prostate",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Prostate"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "coccyx_midline",
       "side": "midline",
       "assetId": "pelvis_midline_skeletal",
@@ -19000,6 +21970,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "SkeletalSystem100.fbx: Sacrum"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "male_urethra_midline",
+      "side": "midline",
+      "assetId": "pelvis_midline_urinary",
+      "nodeName": "s__male_urethra_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Urethra",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Urethra"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "urinary_bladder_midline",
+      "side": "midline",
+      "assetId": "pelvis_midline_urinary",
+      "nodeName": "s__urinary_bladder_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Urinary bladder",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Urinary bladder"
         }
       ],
       "verification": {
@@ -19315,6 +22321,96 @@
       }
     },
     {
+      "structureId": "external_iliac_nodes_right",
+      "side": "right",
+      "assetId": "pelvis_right_lymphatic",
+      "nodeName": "s__external_iliac_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "external_iliac_nodes_right",
+      "side": "right",
+      "assetId": "pelvis_right_lymphatic",
+      "nodeName": "s__external_iliac_nodes_right__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Medial external iliac nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Medial external iliac nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_inguinal_nodes_right",
+      "side": "right",
+      "assetId": "pelvis_right_lymphatic",
+      "nodeName": "s__superficial_inguinal_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_inguinal_nodes_right",
+      "side": "right",
+      "assetId": "pelvis_right_lymphatic",
+      "nodeName": "s__superficial_inguinal_nodes_right__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Superolateral superficial inguinal nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Superolateral superficial inguinal nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superficial_inguinal_nodes_right",
+      "side": "right",
+      "assetId": "pelvis_right_lymphatic",
+      "nodeName": "s__superficial_inguinal_nodes_right__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Superomedial superficial inguinal nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Superomedial superficial inguinal nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "coccygeus_right",
       "side": "right",
       "assetId": "pelvis_right_muscular",
@@ -19486,6 +22582,78 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Pudendal nerve.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "ductus_deferens_right",
+      "side": "right",
+      "assetId": "pelvis_right_reproductive",
+      "nodeName": "s__ductus_deferens_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Ductus deferens.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Ductus deferens.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "epididymis_right",
+      "side": "right",
+      "assetId": "pelvis_right_reproductive",
+      "nodeName": "s__epididymis_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Epididymis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Epididymis.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "seminal_vesicle_right",
+      "side": "right",
+      "assetId": "pelvis_right_reproductive",
+      "nodeName": "s__seminal_vesicle_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Seminal gland.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Seminal gland.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "testis_right",
+      "side": "right",
+      "assetId": "pelvis_right_reproductive",
+      "nodeName": "s__testis_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Testis.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Testis.r"
         }
       ],
       "verification": {
@@ -19837,6 +23005,114 @@
       }
     },
     {
+      "structureId": "axillary_nodes_left",
+      "side": "left",
+      "assetId": "thorax_left_lymphatic",
+      "nodeName": "s__axillary_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Posterior axillary nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_left",
+      "side": "left",
+      "assetId": "thorax_left_lymphatic",
+      "nodeName": "s__axillary_nodes_left__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Anterior axillary nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Anterior axillary nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_left",
+      "side": "left",
+      "assetId": "thorax_left_lymphatic",
+      "nodeName": "s__axillary_nodes_left__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Apical axillary nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Apical axillary nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_left",
+      "side": "left",
+      "assetId": "thorax_left_lymphatic",
+      "nodeName": "s__axillary_nodes_left__3",
+      "sourcePart": "LymphoidOrgans100.fbx: Central axillary nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Central axillary nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_left",
+      "side": "left",
+      "assetId": "thorax_left_lymphatic",
+      "nodeName": "s__axillary_nodes_left__4",
+      "sourcePart": "LymphoidOrgans100.fbx: Lateral axillary nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Lateral axillary nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parasternal_nodes_left",
+      "side": "left",
+      "assetId": "thorax_left_lymphatic",
+      "nodeName": "s__parasternal_nodes_left__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Parasternal nodes.l",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Parasternal nodes.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "external_intercostal_left",
       "side": "left",
       "assetId": "thorax_left_muscular",
@@ -20098,6 +23374,258 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Ganglia of sympathetic trunk.l"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_lobe_of_lung_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__inferior_lobe_of_lung_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Inferior lobe of left lung",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Inferior lobe of left lung"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Left superior lobar bronchus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Left superior lobar bronchus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__1",
+      "sourcePart": "VisceralSystem100.fbx: Apicoposterior segmental bronchus of left lung (BI+BII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Apicoposterior segmental bronchus of left lung (BI+BII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__10",
+      "sourcePart": "VisceralSystem100.fbx: Posterior basal segmental bronchus of left lung (BX)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Posterior basal segmental bronchus of left lung (BX)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__2",
+      "sourcePart": "VisceralSystem100.fbx: Anterior segmental bronchus of left lung (BIII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Anterior segmental bronchus of left lung (BIII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__3",
+      "sourcePart": "VisceralSystem100.fbx: Superior lingular segmental bronchus of left lung (BIV)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior lingular segmental bronchus of left lung (BIV)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__4",
+      "sourcePart": "VisceralSystem100.fbx: Inferior lingular segmental bronchus of left lung (BV)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Inferior lingular segmental bronchus of left lung (BV)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__5",
+      "sourcePart": "VisceralSystem100.fbx: Left inferior lobar bronchus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Left inferior lobar bronchus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__6",
+      "sourcePart": "VisceralSystem100.fbx: Superior segmental bronchus of left lung (BVI)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior segmental bronchus of left lung (BVI)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__7",
+      "sourcePart": "VisceralSystem100.fbx: Medial basal segmental bronchus of left lung (BVII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Medial basal segmental bronchus of left lung (BVII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__8",
+      "sourcePart": "VisceralSystem100.fbx: Anterior basal segmental bronchus of left lung (BVIII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Anterior basal segmental bronchus of left lung (BVIII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_left__9",
+      "sourcePart": "VisceralSystem100.fbx: Lateral basal segmental bronchus of left lung (BIX)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Lateral basal segmental bronchus of left lung (BIX)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "main_bronchus_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__main_bronchus_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Left main bronchus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Left main bronchus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_lobe_of_lung_left",
+      "side": "left",
+      "assetId": "thorax_left_respiratory",
+      "nodeName": "s__superior_lobe_of_lung_left__0",
+      "sourcePart": "VisceralSystem100.fbx: Superior lobe of left lung",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior lobe of left lung"
         }
       ],
       "verification": {
@@ -20647,6 +24175,96 @@
       }
     },
     {
+      "structureId": "esophagus_midline",
+      "side": "midline",
+      "assetId": "thorax_midline_digestive",
+      "nodeName": "s__esophagus_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Oesophagus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Oesophagus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thymus_midline",
+      "side": "midline",
+      "assetId": "thorax_midline_lymphatic",
+      "nodeName": "s__thymus_midline__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Left lobe of thymus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Left lobe of thymus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thymus_midline",
+      "side": "midline",
+      "assetId": "thorax_midline_lymphatic",
+      "nodeName": "s__thymus_midline__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Right lobe of thymus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Right lobe of thymus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "tracheobronchial_nodes_midline",
+      "side": "midline",
+      "assetId": "thorax_midline_lymphatic",
+      "nodeName": "s__tracheobronchial_nodes_midline__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Superior tracheobronchial nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Superior tracheobronchial nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "tracheobronchial_nodes_midline",
+      "side": "midline",
+      "assetId": "thorax_midline_lymphatic",
+      "nodeName": "s__tracheobronchial_nodes_midline__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Inferior tracheobronchial nodes",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Inferior tracheobronchial nodes"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "diaphragm_midline",
       "side": "midline",
       "assetId": "thorax_midline_muscular",
@@ -20656,6 +24274,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "MuscularSystem100.fbx: Diaphragm"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "trachea_midline",
+      "side": "midline",
+      "assetId": "thorax_midline_respiratory",
+      "nodeName": "s__trachea_midline__0",
+      "sourcePart": "VisceralSystem100.fbx: Trachea",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Trachea"
         }
       ],
       "verification": {
@@ -20872,6 +24508,114 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Supreme intercostal artery.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_right",
+      "side": "right",
+      "assetId": "thorax_right_lymphatic",
+      "nodeName": "s__axillary_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Posterior axillary nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_right",
+      "side": "right",
+      "assetId": "thorax_right_lymphatic",
+      "nodeName": "s__axillary_nodes_right__1",
+      "sourcePart": "LymphoidOrgans100.fbx: Anterior axillary nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Anterior axillary nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_right",
+      "side": "right",
+      "assetId": "thorax_right_lymphatic",
+      "nodeName": "s__axillary_nodes_right__2",
+      "sourcePart": "LymphoidOrgans100.fbx: Apical axillary nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Apical axillary nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_right",
+      "side": "right",
+      "assetId": "thorax_right_lymphatic",
+      "nodeName": "s__axillary_nodes_right__3",
+      "sourcePart": "LymphoidOrgans100.fbx: Central axillary nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Central axillary nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "axillary_nodes_right",
+      "side": "right",
+      "assetId": "thorax_right_lymphatic",
+      "nodeName": "s__axillary_nodes_right__4",
+      "sourcePart": "LymphoidOrgans100.fbx: Lateral axillary nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Lateral axillary nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parasternal_nodes_right",
+      "side": "right",
+      "assetId": "thorax_right_lymphatic",
+      "nodeName": "s__parasternal_nodes_right__0",
+      "sourcePart": "LymphoidOrgans100.fbx: Parasternal nodes.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "LymphoidOrgans100.fbx: Parasternal nodes.r"
         }
       ],
       "verification": {
@@ -21142,6 +24886,312 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "NervousSystem100.fbx: Ganglia of sympathetic trunk.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_lobe_of_lung_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__inferior_lobe_of_lung_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Inferior lobe of right lung",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Inferior lobe of right lung"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Right superior lobar bronchus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Right superior lobar bronchus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__1",
+      "sourcePart": "VisceralSystem100.fbx: Anterior segmental bronchus of right lung (BIII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Anterior segmental bronchus of right lung (BIII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__10",
+      "sourcePart": "VisceralSystem100.fbx: Anterior basal segmental bronchus of right lung (BVIII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Anterior basal segmental bronchus of right lung (BVIII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__11",
+      "sourcePart": "VisceralSystem100.fbx: Middle lobar bronchus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Middle lobar bronchus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__12",
+      "sourcePart": "VisceralSystem100.fbx: Lateral segmental bronchus of right lung (BIV)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Lateral segmental bronchus of right lung (BIV)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__13",
+      "sourcePart": "VisceralSystem100.fbx: Medial segmental bronchus of right lung (BV)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Medial segmental bronchus of right lung (BV)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__2",
+      "sourcePart": "VisceralSystem100.fbx: Apical segmental bronchus of right lung (BI)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Apical segmental bronchus of right lung (BI)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__3",
+      "sourcePart": "VisceralSystem100.fbx: Posterior segmental bronchus of right lung (BII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Posterior segmental bronchus of right lung (BII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__4",
+      "sourcePart": "VisceralSystem100.fbx: Intermediate bronchus.r",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Intermediate bronchus.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__5",
+      "sourcePart": "VisceralSystem100.fbx: Right inferior lobar bronchus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Right inferior lobar bronchus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__6",
+      "sourcePart": "VisceralSystem100.fbx: Superior segmental bronchus of right lung (BVI)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior segmental bronchus of right lung (BVI)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__7",
+      "sourcePart": "VisceralSystem100.fbx: Posterior basal segmental bronchus of right lung (BX)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Posterior basal segmental bronchus of right lung (BX)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__8",
+      "sourcePart": "VisceralSystem100.fbx: Medial basal segmental bronchus of right lung (BVII)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Medial basal segmental bronchus of right lung (BVII)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lobar_and_segmental_bronchi_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__lobar_and_segmental_bronchi_right__9",
+      "sourcePart": "VisceralSystem100.fbx: Lateral basal segmental bronchus of right lung (BIX)",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Lateral basal segmental bronchus of right lung (BIX)"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "main_bronchus_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__main_bronchus_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Right main bronchus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Right main bronchus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_lobe_of_lung_right",
+      "side": "right",
+      "assetId": "thorax_right_respiratory",
+      "nodeName": "s__superior_lobe_of_lung_right__0",
+      "sourcePart": "VisceralSystem100.fbx: Superior lobe of right lung",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Superior lobe of right lung"
         }
       ],
       "verification": {
@@ -21709,6 +25759,42 @@
       }
     },
     {
+      "structureId": "anterior_interventricular_artery_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_arterial",
+      "nodeName": "s__anterior_interventricular_artery_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Anterior interventricular artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior interventricular artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_interventricular_artery_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_arterial",
+      "nodeName": "s__anterior_interventricular_artery_unpaired__1",
+      "sourcePart": "CardioVascular41.fbx: Septal branches of anterior interventricular artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Septal branches of anterior interventricular artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "aortic_arch_unpaired",
       "side": "unpaired",
       "assetId": "thorax_unpaired_arterial",
@@ -21763,6 +25849,42 @@
       }
     },
     {
+      "structureId": "circumflex_artery_of_heart_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_arterial",
+      "nodeName": "s__circumflex_artery_of_heart_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Circumflex artery of heart",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Circumflex artery of heart"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "left_coronary_artery_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_arterial",
+      "nodeName": "s__left_coronary_artery_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Left coronary artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left coronary artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "pulmonary_trunk_unpaired",
       "side": "unpaired",
       "assetId": "thorax_unpaired_arterial",
@@ -21790,6 +25912,42 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Bifurcation of pulmonary trunk"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_coronary_artery_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_arterial",
+      "nodeName": "s__right_coronary_artery_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Right coronary artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right coronary artery"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_coronary_artery_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_arterial",
+      "nodeName": "s__right_coronary_artery_unpaired__1",
+      "sourcePart": "CardioVascular41.fbx: Right inferolateral branch of right coronary artery",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right inferolateral branch of right coronary artery"
         }
       ],
       "verification": {
@@ -21835,6 +25993,276 @@
       }
     },
     {
+      "structureId": "aortic_valve_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__aortic_valve_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Left coronary leaflet",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left coronary leaflet"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "aortic_valve_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__aortic_valve_unpaired__1",
+      "sourcePart": "CardioVascular41.fbx: Non-coronary leaflet",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Non-coronary leaflet"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "aortic_valve_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__aortic_valve_unpaired__2",
+      "sourcePart": "CardioVascular41.fbx: Right coronary leaflet",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right coronary leaflet"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "left_atrium_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__left_atrium_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Left atrium",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left atrium"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "left_ventricle_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__left_ventricle_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Left ventricle",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left ventricle"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "left_ventricle_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__left_ventricle_unpaired__1",
+      "sourcePart": "CardioVascular41.fbx: Inferior papillary muscle of left ventricle",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Inferior papillary muscle of left ventricle"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pulmonary_valve_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__pulmonary_valve_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Anterior semilunar leaflet of pulmonary valve",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pulmonary_valve_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__pulmonary_valve_unpaired__1",
+      "sourcePart": "CardioVascular41.fbx: Left semilunar leaflet of pulmonary valve",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Left semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pulmonary_valve_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__pulmonary_valve_unpaired__2",
+      "sourcePart": "CardioVascular41.fbx: Right semilunar leaflet of pulmonary valve",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_atrium_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__right_atrium_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Right atrium",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right atrium"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_ventricle_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__right_ventricle_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Right ventricle",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Right ventricle"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_ventricle_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__right_ventricle_unpaired__1",
+      "sourcePart": "CardioVascular41.fbx: Inferior papillary muscle of right ventricle",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Inferior papillary muscle of right ventricle"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_ventricle_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__right_ventricle_unpaired__2",
+      "sourcePart": "CardioVascular41.fbx: Anterior papillary muscle of right ventricle",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Anterior papillary muscle of right ventricle"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "right_ventricle_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_cardiovascular",
+      "nodeName": "s__right_ventricle_unpaired__3",
+      "sourcePart": "CardioVascular41.fbx: Septal papillary muscle of right ventricle",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Septal papillary muscle of right ventricle"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_lobe_of_right_lung_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_respiratory",
+      "nodeName": "s__middle_lobe_of_right_lung_unpaired__0",
+      "sourcePart": "VisceralSystem100.fbx: Middle lobe of right lung",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "VisceralSystem100.fbx: Middle lobe of right lung"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "accessory_hemi_azygos_vein_unpaired",
       "side": "unpaired",
       "assetId": "thorax_unpaired_venous",
@@ -21871,6 +26299,42 @@
       }
     },
     {
+      "structureId": "coronary_sinus_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_venous",
+      "nodeName": "s__coronary_sinus_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Coronary sinus",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Coronary sinus"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "great_cardiac_vein_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_venous",
+      "nodeName": "s__great_cardiac_vein_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Great cardiac vein",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Great cardiac vein"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "hemi_azygos_vein_unpaired",
       "side": "unpaired",
       "assetId": "thorax_unpaired_venous",
@@ -21880,6 +26344,24 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Hemi-azygos vein"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_cardiac_vein_unpaired",
+      "side": "unpaired",
+      "assetId": "thorax_unpaired_venous",
+      "nodeName": "s__middle_cardiac_vein_unpaired__0",
+      "sourcePart": "CardioVascular41.fbx: Middle cardiac vein",
+      "sources": [
+        {
+          "sourceId": "z_anatomy_unity_24cd3fb",
+          "locator": "CardioVascular41.fbx: Middle cardiac vein"
         }
       ],
       "verification": {

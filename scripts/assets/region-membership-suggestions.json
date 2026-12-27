@@ -9,14 +9,29 @@
         "fractionInside": 0.4812
       },
       {
+        "structureId": "coeliac_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 1
+      },
+      {
         "structureId": "diaphragm_midline",
         "kind": "muscle",
         "fractionInside": 0.2814
       },
       {
+        "structureId": "inferior_mesenteric_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 1
+      },
+      {
         "structureId": "linea_alba_midline",
         "kind": "tendon",
         "fractionInside": 0.3977
+      },
+      {
+        "structureId": "lumbar_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 1
       },
       {
         "structureId": "median_sacral_artery_midline",
@@ -27,6 +42,11 @@
         "structureId": "sacrum_midline",
         "kind": "bone",
         "fractionInside": 0.228
+      },
+      {
+        "structureId": "superior_mesenteric_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 1
       },
       {
         "structureId": "vertebra_l1_midline",
@@ -735,9 +755,29 @@
         "fractionInside": 0.4814
       },
       {
+        "structureId": "esophagus_midline",
+        "kind": "organ",
+        "fractionInside": 0.7586
+      },
+      {
+        "structureId": "lumbar_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.1532
+      },
+      {
         "structureId": "sacrum_midline",
         "kind": "bone",
         "fractionInside": 0.353
+      },
+      {
+        "structureId": "trachea_midline",
+        "kind": "organ",
+        "fractionInside": 0.2688
+      },
+      {
+        "structureId": "tracheobronchial_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.986
       },
       {
         "structureId": "vertebra_c7_midline",
@@ -3028,6 +3068,11 @@
         "fractionInside": 1
       },
       {
+        "structureId": "anterior_pituitary_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "atlas_c1_midline",
         "kind": "bone",
         "fractionInside": 1
@@ -3048,8 +3093,33 @@
         "fractionInside": 1
       },
       {
+        "structureId": "cerebral_aqueduct_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "corpus_callosum_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "epiglottis_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "ethmoid_bone_midline",
         "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "fornix_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "fourth_ventricle_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -3063,8 +3133,23 @@
         "fractionInside": 1
       },
       {
+        "structureId": "hypothalamus_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "inferior_sagittal_sinus_midline",
         "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "laryngopharynx_midline",
+        "kind": "organ",
+        "fractionInside": 0.6543
+      },
+      {
+        "structureId": "mammillary_bodies_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -3073,9 +3158,24 @@
         "fractionInside": 0.8478
       },
       {
+        "structureId": "medulla_oblongata_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "midbrain_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "nasal_septal_cartilage_midline",
         "kind": "other",
         "fractionInside": 0.8297
+      },
+      {
+        "structureId": "nasopharynx_midline",
+        "kind": "organ",
+        "fractionInside": 1
       },
       {
         "structureId": "occipital_bone_midline",
@@ -3093,8 +3193,28 @@
         "fractionInside": 1
       },
       {
+        "structureId": "oropharynx_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pineal_gland_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pons_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "posterior_intercavernous_sinus_midline",
         "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "posterior_pituitary_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -3105,6 +3225,11 @@
       {
         "structureId": "sinus_of_sphenoid_bone_midline",
         "kind": "other",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "soft_palate_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -3123,9 +3248,24 @@
         "fractionInside": 1
       },
       {
+        "structureId": "third_ventricle_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "thyroid_cartilage_midline",
         "kind": "other",
         "fractionInside": 0.5338
+      },
+      {
+        "structureId": "thyroid_gland_midline",
+        "kind": "organ",
+        "fractionInside": 0.2711
+      },
+      {
+        "structureId": "tongue_midline",
+        "kind": "organ",
+        "fractionInside": 1
       },
       {
         "structureId": "transverse_arytenoid_midline",
@@ -3225,9 +3365,19 @@
         "fractionInside": 0.1766
       },
       {
+        "structureId": "ductus_deferens_left",
+        "kind": "organ",
+        "fractionInside": 0.3659
+      },
+      {
         "structureId": "external_iliac_artery_left",
         "kind": "artery",
         "fractionInside": 0.8846
+      },
+      {
+        "structureId": "external_iliac_nodes_left",
+        "kind": "lymphatic",
+        "fractionInside": 0.8705
       },
       {
         "structureId": "external_iliac_vein_left",
@@ -3510,6 +3660,11 @@
         "fractionInside": 0.7785
       },
       {
+        "structureId": "seminal_vesicle_left",
+        "kind": "organ",
+        "fractionInside": 0.7692
+      },
+      {
         "structureId": "semitendinosus_left",
         "kind": "muscle",
         "fractionInside": 0.2646
@@ -3528,6 +3683,11 @@
         "structureId": "superficial_external_pudendal_artery_left",
         "kind": "artery",
         "fractionInside": 0.2773
+      },
+      {
+        "structureId": "superficial_inguinal_nodes_left",
+        "kind": "lymphatic",
+        "fractionInside": 0.7
       },
       {
         "structureId": "superior_gemellus_left",
@@ -3568,6 +3728,11 @@
         "structureId": "testicular_vein_left",
         "kind": "vein",
         "fractionInside": 0.5214
+      },
+      {
+        "structureId": "ureter_left",
+        "kind": "organ",
+        "fractionInside": 0.52
       }
     ],
     "hip_right": [
@@ -3642,9 +3807,19 @@
         "fractionInside": 0.1766
       },
       {
+        "structureId": "ductus_deferens_right",
+        "kind": "organ",
+        "fractionInside": 0.3659
+      },
+      {
         "structureId": "external_iliac_artery_right",
         "kind": "artery",
         "fractionInside": 0.8846
+      },
+      {
+        "structureId": "external_iliac_nodes_right",
+        "kind": "lymphatic",
+        "fractionInside": 0.8705
       },
       {
         "structureId": "external_iliac_vein_right",
@@ -3927,6 +4102,11 @@
         "fractionInside": 0.7785
       },
       {
+        "structureId": "seminal_vesicle_right",
+        "kind": "organ",
+        "fractionInside": 0.7692
+      },
+      {
         "structureId": "semitendinosus_right",
         "kind": "muscle",
         "fractionInside": 0.2646
@@ -3945,6 +4125,11 @@
         "structureId": "superficial_external_pudendal_artery_right",
         "kind": "artery",
         "fractionInside": 0.2773
+      },
+      {
+        "structureId": "superficial_inguinal_nodes_right",
+        "kind": "lymphatic",
+        "fractionInside": 0.7
       },
       {
         "structureId": "superior_gemellus_right",
@@ -3985,6 +4170,11 @@
         "structureId": "testicular_vein_right",
         "kind": "vein",
         "fractionInside": 0.506
+      },
+      {
+        "structureId": "ureter_right",
+        "kind": "organ",
+        "fractionInside": 0.5674
       }
     ],
     "knee_left": [
@@ -4802,14 +4992,39 @@
         "fractionInside": 1
       },
       {
+        "structureId": "epiglottis_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "esophagus_midline",
+        "kind": "organ",
+        "fractionInside": 0.2824
+      },
+      {
         "structureId": "hyoid_bone_midline",
         "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "laryngopharynx_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
         "structureId": "mandible_midline",
         "kind": "bone",
         "fractionInside": 0.7029
+      },
+      {
+        "structureId": "medulla_oblongata_midline",
+        "kind": "organ",
+        "fractionInside": 0.4277
+      },
+      {
+        "structureId": "nasopharynx_midline",
+        "kind": "organ",
+        "fractionInside": 0.5491
       },
       {
         "structureId": "occipital_bone_midline",
@@ -4822,9 +5037,34 @@
         "fractionInside": 0.4887
       },
       {
+        "structureId": "oropharynx_midline",
+        "kind": "organ",
+        "fractionInside": 0.8446
+      },
+      {
+        "structureId": "soft_palate_midline",
+        "kind": "organ",
+        "fractionInside": 0.9977
+      },
+      {
         "structureId": "thyroid_cartilage_midline",
         "kind": "other",
         "fractionInside": 1
+      },
+      {
+        "structureId": "thyroid_gland_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tongue_midline",
+        "kind": "organ",
+        "fractionInside": 0.8513
+      },
+      {
+        "structureId": "trachea_midline",
+        "kind": "organ",
+        "fractionInside": 0.6813
       },
       {
         "structureId": "transverse_arytenoid_midline",
@@ -4894,13 +5134,33 @@
         "fractionInside": 0.4689
       },
       {
+        "structureId": "inferior_mesenteric_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.5556
+      },
+      {
         "structureId": "linea_alba_midline",
         "kind": "tendon",
         "fractionInside": 0.2456
       },
       {
+        "structureId": "male_urethra_midline",
+        "kind": "organ",
+        "fractionInside": 0.5588
+      },
+      {
         "structureId": "median_sacral_artery_midline",
         "kind": "artery",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "prostate_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "rectum_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -4912,6 +5172,16 @@
         "structureId": "superficial_dorsal_veins_of_penis_midline",
         "kind": "vein",
         "fractionInside": 0.1686
+      },
+      {
+        "structureId": "superior_mesenteric_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.2269
+      },
+      {
+        "structureId": "urinary_bladder_midline",
+        "kind": "organ",
+        "fractionInside": 1
       },
       {
         "structureId": "vertebra_l3_midline",
@@ -4964,6 +5234,11 @@
         "structureId": "axillary_nerve_left",
         "kind": "nerve",
         "fractionInside": 1
+      },
+      {
+        "structureId": "axillary_nodes_left",
+        "kind": "lymphatic",
+        "fractionInside": 0.7778
       },
       {
         "structureId": "axillary_vein_left",
@@ -5246,6 +5521,11 @@
         "structureId": "axillary_nerve_right",
         "kind": "nerve",
         "fractionInside": 1
+      },
+      {
+        "structureId": "axillary_nodes_right",
+        "kind": "lymphatic",
+        "fractionInside": 0.7778
       },
       {
         "structureId": "axillary_vein_right",
@@ -5755,6 +6035,11 @@
         "fractionInside": 0.1552
       },
       {
+        "structureId": "superficial_inguinal_nodes_left",
+        "kind": "lymphatic",
+        "fractionInside": 0.2
+      },
+      {
         "structureId": "superior_lateral_genicular_artery_left",
         "kind": "artery",
         "fractionInside": 1
@@ -6047,6 +6332,11 @@
         "fractionInside": 0.1552
       },
       {
+        "structureId": "superficial_inguinal_nodes_right",
+        "kind": "lymphatic",
+        "fractionInside": 0.2
+      },
+      {
         "structureId": "superior_lateral_genicular_artery_right",
         "kind": "artery",
         "fractionInside": 1
@@ -6084,6 +6374,11 @@
         "fractionInside": 1
       },
       {
+        "structureId": "coeliac_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 1
+      },
+      {
         "structureId": "cricoid_cartilage_midline",
         "kind": "other",
         "fractionInside": 0.419
@@ -6094,13 +6389,53 @@
         "fractionInside": 0.8209
       },
       {
+        "structureId": "esophagus_midline",
+        "kind": "organ",
+        "fractionInside": 0.9412
+      },
+      {
+        "structureId": "inferior_mesenteric_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.2222
+      },
+      {
         "structureId": "linea_alba_midline",
         "kind": "tendon",
         "fractionInside": 0.4211
       },
       {
+        "structureId": "lumbar_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.7941
+      },
+      {
         "structureId": "manubrium_of_sternum_midline",
         "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "superior_mesenteric_nodes_midline",
+        "kind": "lymphatic",
+        "fractionInside": 0.2326
+      },
+      {
+        "structureId": "thymus_midline",
+        "kind": "lymphatic",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "thyroid_gland_midline",
+        "kind": "organ",
+        "fractionInside": 0.1659
+      },
+      {
+        "structureId": "trachea_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "tracheobronchial_nodes_midline",
+        "kind": "lymphatic",
         "fractionInside": 1
       },
       {
@@ -6189,6 +6524,11 @@
         "structureId": "axillary_nerve_left",
         "kind": "nerve",
         "fractionInside": 0.2998
+      },
+      {
+        "structureId": "axillary_nodes_left",
+        "kind": "lymphatic",
+        "fractionInside": 0.551
       },
       {
         "structureId": "axillary_vein_left",
@@ -6391,6 +6731,11 @@
         "structureId": "axillary_nerve_right",
         "kind": "nerve",
         "fractionInside": 0.2998
+      },
+      {
+        "structureId": "axillary_nodes_right",
+        "kind": "lymphatic",
+        "fractionInside": 0.551
       },
       {
         "structureId": "axillary_vein_right",
