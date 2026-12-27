@@ -509,6 +509,13 @@ function rootRegions(index: AtlasIndex, id: Id): readonly Id[] {
     .filter((regionId) => index.regions.getAncestors(regionId).length === 0);
 }
 
+/** Regions below the top level (e.g. abdomen) that contain the structure. */
+function subRegions(index: AtlasIndex, id: Id): readonly Id[] {
+  return index.regions
+    .getRegionsForStructure(id)
+    .filter((regionId) => index.regions.getAncestors(regionId).length > 0);
+}
+
 /**
  * Picks wrong answers from the same limb as the question: an arm muscle among leg muscles would give
  * the answer away. `nearIds` are the subject and the answer, since some (e.g. the brachial plexus
@@ -585,24 +592,37 @@ function buildFromTemplate(
   }
   if (template.kind === 'supplied_by') {
     for (const s of index.structures) if (alsoSupply?.includes(s.conceptId)) excluded.add(s.id);
-    // Only arteries known to supply another organ: believable answers, and never a small branch of the right one.
-    const known = new Set(
-      adj.edges
-        .filter((rel) => rel.type === 'supplies' && ['organ', 'lymphatic'].includes(kindOf(index, rel.to) ?? ''))
-        .map((rel) => rel.from),
-    );
-    for (const s of index.structures) if (!known.has(s.id)) excluded.add(s.id);
   }
   const pool = sortedIds(
     index.structures
       .filter((s) => s.side === side && !excluded.has(s.id) && kindOf(index, s.id) === template.answerKind)
       .map((s) => s.id),
   );
-  // For a muscle, prefer nerves that supply some muscle: the optic tract gives itself away.
-  const motor = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.from));
-  const distractors =
-    (template.kind === 'innervated_by' && pickDistractors(index, pool.filter((id) => motor.has(id)), [subjectId, answerId], rng)) ||
-    pickDistractors(index, pool, [subjectId, answerId], rng);
+  const pick = (ids: readonly Id[]) => pickDistractors(index, ids, [subjectId, answerId], rng);
+  let distractors: Id[] | null = null;
+  if (template.kind === 'innervated_by') {
+    // Prefer nerves that supply some muscle: the optic tract gives itself away.
+    const motor = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.from));
+    distractors = pick(pool.filter((id) => motor.has(id)));
+  }
+  if (template.kind === 'supplied_by') {
+    // Only arteries known to supply another organ, best from the same part of the body: a colon artery gives
+    // itself away in a question about the heart. A part with few of them can use arteries that others branch from.
+    const organArteries = new Set(
+      adj.edges
+        .filter((rel) => rel.type === 'supplies' && ['organ', 'lymphatic'].includes(kindOf(index, rel.to) ?? ''))
+        .map((rel) => rel.from),
+    );
+    const stems = new Set(adj.edges.filter((rel) => rel.type === 'branches_from').map((rel) => rel.to));
+    const parts = new Set(subRegions(index, subjectId));
+    const nearby = pool.filter((id) => subRegions(index, id).some((regionId) => parts.has(regionId)));
+    distractors =
+      pick(nearby.filter((id) => organArteries.has(id))) ??
+      pick(nearby.filter((id) => organArteries.has(id) || stems.has(id))) ??
+      pick(pool.filter((id) => organArteries.has(id)));
+  } else {
+    distractors ??= pick(pool);
+  }
   if (!distractors) return null;
   const options = shuffle([answerId, ...distractors], rng).map((id) => ({ structureId: id, label: formatNodeLabel(id, index) }));
   const subjectLabel = formatNodeLabel(subjectId, index);

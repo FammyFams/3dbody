@@ -228,13 +228,16 @@ test.describe('3D Body WebGL viewer, labels, picking, and visibility tools', () 
     await waitForViewportReady(page, 900);
     await expect(page.locator('.viewport-label--selected')).toBeInViewport();
 
-    const boxes = await page.locator('.viewport-label').evaluateAll((els) =>
-      els
-        .map((el) => ({ text: el.textContent ?? '', rect: el.getBoundingClientRect() }))
-        .filter(({ rect }) => rect.right > 0 && rect.bottom > 0)
-        .map(({ text, rect }) => ({ text, l: rect.left, r: rect.right, t: rect.top, b: rect.bottom })),
-    );
-    expect(boxes.length).toBeGreaterThan(1);
+    const readBoxes = () =>
+      page.locator('.viewport-label').evaluateAll((els) =>
+        els
+          .map((el) => ({ text: el.textContent ?? '', rect: el.getBoundingClientRect() }))
+          .filter(({ rect }) => rect.right > 0 && rect.bottom > 0)
+          .map(({ text, rect }) => ({ text, l: rect.left, r: rect.right, t: rect.top, b: rect.bottom })),
+      );
+    // On a busy computer the camera may still be moving, with only some labels placed.
+    await expect.poll(async () => (await readBoxes()).length).toBeGreaterThan(1);
+    const boxes = await readBoxes();
     boxes.forEach((a, i) => {
       for (const b of boxes.slice(i + 1)) {
         const apart = a.r <= b.l || b.r <= a.l || a.b <= b.t || b.b <= a.t;

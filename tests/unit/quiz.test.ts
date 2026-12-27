@@ -243,6 +243,17 @@ describe('quiz generation on the real atlas', () => {
     }
   });
 
+  it('offers arteries from the same part of the body as the organ', () => {
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['supplied_by'] })) {
+        const parts = ['head', 'neck', 'thorax', 'abdomen', 'pelvis'].filter((id) => index.regions.isStructureInRegion(q.subjectId, id));
+        for (const o of q.options) if (o.structureId !== q.answerId) {
+          expect(parts.some((id) => index.regions.isStructureInRegion(o.structureId, id)), `${q.key}: ${o.label}`).toBe(true);
+        }
+      }
+    }
+  });
+
   it('pronator teres is innervated by the median nerve', () => {
     const q = generateQuestionPool(index, { subjectIds: ['pronator_teres_right'], seed: 3 }).find((x) => x.kind === 'innervated_by');
     expect(q?.answerId).toBe('median_nerve_right');
