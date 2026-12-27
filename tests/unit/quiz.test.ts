@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildStaticAtlasBundle } from '@/state/atlasData';
 import {
+  ALSO_SUPPLY,
   generateIdentifyQuestion,
   generateQuestionPool,
   generateQuiz,
@@ -25,6 +26,7 @@ const EDGE_FOR_KIND: Record<string, { type: string; subjectIs: 'from' | 'to' }> 
   branch_of: { type: 'branches_from', subjectIs: 'from' },
   continues_as: { type: 'continues_as', subjectIs: 'from' },
   drains_into: { type: 'drains_into', subjectIs: 'from' },
+  supplied_by: { type: 'supplies', subjectIs: 'to' },
 };
 
 /** Independent check: does the graph contain a direct edge (any type) between a and b? */
@@ -51,8 +53,8 @@ function continuityRelated(a: string, b: string): boolean {
   return false;
 }
 
-/** Is one nerve before or after the other on the way from the plexus roots? Sister branches are not. */
-function sameNervePath(a: string, b: string): boolean {
+/** Is one nerve or artery before or after the other on the same path? Sister branches are not. */
+function samePath(a: string, b: string): boolean {
   const above = (start: string) => {
     const seen = new Set([start]);
     for (const queue = [start]; queue.length > 0; ) {
@@ -92,7 +94,7 @@ function assertQuestionSafe(q: QuizQuestion): void {
     expect(directlyLinked(q.subjectId, o.structureId), `${q.key}: distractor ${o.structureId} linked to subject`).toBe(false);
     for (const c of q.correctIds) {
       const isNerve = index.conceptsById.get(index.structuresById.get(c)!.conceptId)?.description.kind === 'nerve';
-      expect((isNerve ? sameNervePath : continuityRelated)(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
+      expect((isNerve || q.kind === 'supplied_by' ? samePath : continuityRelated)(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
     }
   }
   // The answer edge carries no qualifying note.
@@ -227,6 +229,16 @@ describe('quiz generation on the real atlas', () => {
           const [muscle, nerve] = q.kind === 'innervated_by' ? [q.subjectId, structureId] : [structureId, q.subjectId];
           expect(VARIABLE_INNERVATION[concept(muscle)] ?? [], q.key).not.toContain(concept(nerve));
         }
+      }
+    }
+  });
+
+  it('asks for the artery of an organ only when its other arteries are listed, and never offers those as wrong', () => {
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['supplied_by'] })) {
+        const others = ALSO_SUPPLY[index.structuresById.get(q.subjectId)!.conceptId];
+        expect(others, q.key).toBeDefined();
+        for (const o of q.options) if (o.structureId !== q.answerId) expect(others, q.key).not.toContain(index.structuresById.get(o.structureId)!.conceptId);
       }
     }
   });

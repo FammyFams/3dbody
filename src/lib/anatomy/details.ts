@@ -64,7 +64,13 @@ export type Details =
       readonly attachments?: Links;
     })
   | (CommonDetailsProse & {
-      readonly kind: 'joint' | 'organ' | 'lymphatic' | 'skin' | 'other';
+      readonly kind: 'organ' | 'lymphatic';
+      readonly innervation?: Links;
+      readonly arterialSupply?: Links;
+      readonly venousDrainage?: Links;
+    })
+  | (CommonDetailsProse & {
+      readonly kind: 'joint' | 'skin' | 'other';
     });
 
 function compareAscii(a: string, b: string): number {
@@ -312,6 +318,27 @@ export function getStructureDetails(structureId: Id, index: AtlasIndex): Details
     if (arterialSupply.length > 0) result.arterialSupply = arterialSupply;
     if (venousDrainage.length > 0) result.venousDrainage = venousDrainage;
     if (description.action !== undefined) result.action = description.action;
+    return result;
+  }
+
+  if (description.kind === 'organ' || description.kind === 'lymphatic') {
+    const innervation = collect('innervates', 'in');
+    const arterialSupply = collect('supplies', 'in');
+    const venousDrainage = collect('drains', 'in');
+    const result: {
+      kind: 'organ' | 'lymphatic';
+      summary?: Prose;
+      clinical?: Prose;
+      variations?: Prose;
+      innervation?: Links;
+      arterialSupply?: Links;
+      venousDrainage?: Links;
+    } = { kind: description.kind };
+    assignCommonProse(result, description);
+
+    if (innervation.length > 0) result.innervation = innervation;
+    if (arterialSupply.length > 0) result.arterialSupply = arterialSupply;
+    if (venousDrainage.length > 0) result.venousDrainage = venousDrainage;
     return result;
   }
 

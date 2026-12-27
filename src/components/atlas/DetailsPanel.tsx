@@ -89,6 +89,12 @@ function collectLinkSections(details: Details): readonly LinkSectionSpec[] {
       pushIfPresent('arterialSupply', 'Supplied by', details.arterialSupply);
       pushIfPresent('venousDrainage', 'Drained by', details.venousDrainage);
       break;
+    case 'organ':
+    case 'lymphatic':
+      pushIfPresent('arterialSupply', 'Supplied by', details.arterialSupply);
+      pushIfPresent('venousDrainage', 'Drained by', details.venousDrainage);
+      pushIfPresent('innervation', 'Innervated by', details.innervation);
+      break;
     case 'bone':
       pushIfPresent('articulations', 'Articulations', details.articulations);
       break;

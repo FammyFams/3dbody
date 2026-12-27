@@ -6,7 +6,7 @@
  *   question type; exactly one member of it is offered as an option.
  * - Distractors exclude: the subject, anything with any direct edge to the subject, every member of
  *   the correct set, and everything before or after it on the same path (branches_from / continues_as).
- *   For arteries, sister branches are excluded too, because their origins vary. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
+ *   For "branches from which artery", sister branches are excluded too, because their origins vary. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
  *   posterior interosseous nerve (a radial-nerve continuation) supplies.
  * - Edges whose note qualifies the fact (partial, variable, indirect…) are never used as the answer.
  * - A muscle with no innervation in the data is never a wrong answer to "which muscle does N
@@ -15,8 +15,9 @@
  *   (see `UNSAFE_ATTACHMENTS`).
  * - For "into which vein does V drain", veins further along the same route are never wrong answers
  *   (the blood does reach them), nor are known variant endings (see `VARIABLE_DRAINAGE`).
- * - Arterial-supply questions are not generated: supply data is known to be incomplete, so an
- *   unlisted artery might truly supply the structure and must not be presented as wrong.
+ * - Supply data is known to be incomplete, so an unlisted artery might truly supply the structure.
+ *   "Which artery supplies X" is therefore asked only for organs in `ALSO_SUPPLY`, whose other
+ *   arteries were listed by hand, and never for muscles.
  */
 import { formatNodeLabel, getEdgeLabel, type AtlasIndex, type EdgeType, type Id, type Kind, type Relationship } from '@/lib/anatomy/index';
 import { createRng, shuffle } from './random';
@@ -29,6 +30,7 @@ export type QuestionKind =
   | 'branch_of'
   | 'continues_as'
   | 'drains_into'
+  | 'supplied_by'
   | 'identify';
 
 export const QUESTION_KINDS: readonly QuestionKind[] = [
@@ -39,6 +41,7 @@ export const QUESTION_KINDS: readonly QuestionKind[] = [
   'branch_of',
   'continues_as',
   'drains_into',
+  'supplied_by',
 ];
 
 export interface QuizOption {
@@ -88,6 +91,8 @@ const TEMPLATES: readonly Template[] = [
   { kind: 'continues_as', subjectKind: 'nerve', edgeType: 'continues_as', direction: 'out', answerKind: 'nerve', prompt: (s) => `${s} continues as which nerve?` },
   { kind: 'continues_as', subjectKind: 'artery', edgeType: 'continues_as', direction: 'out', answerKind: 'artery', prompt: (s) => `${s} continues as which artery?` },
   { kind: 'drains_into', subjectKind: 'vein', edgeType: 'drains_into', direction: 'out', answerKind: 'vein', prompt: (s) => `Into which vein does ${s} drain?` },
+  { kind: 'supplied_by', subjectKind: 'organ', edgeType: 'supplies', direction: 'in', answerKind: 'artery', prompt: (s) => `Which artery supplies ${s}?` },
+  { kind: 'supplied_by', subjectKind: 'lymphatic', edgeType: 'supplies', direction: 'in', answerKind: 'artery', prompt: (s) => `Which artery supplies ${s}?` },
 ];
 
 /**
@@ -141,6 +146,165 @@ export const VARIABLE_DRAINAGE: Readonly<Record<Id, readonly Id[]>> = {
   hemi_azygos_vein: ['accessory_hemi_azygos_vein'],
   superficial_epigastric_vein: ['femoral_vein', 'external_pudendal_veins', 'lateral_thoracic_vein'],
   external_pudendal_veins: ['femoral_vein', 'superficial_epigastric_vein'],
+};
+
+/**
+ * Arteries that also reach an organ, or do so in some people, although the data does not link them.
+ * They are never offered as wrong answers to "which artery supplies this organ".
+ */
+export const ALSO_SUPPLY: Readonly<Record<Id, readonly Id[]>> = {
+  stomach: ['proper_hepatic_artery', 'common_hepatic_artery', 'inferior_phrenic_artery'],
+  esophagus: ['inferior_thyroid_artery', 'inferior_phrenic_artery', 'posterior_intercostal_arteries', 'splenic_artery'],
+  liver: [
+    'left_gastric_artery',
+    'superior_mesenteric_artery',
+    'inferior_phrenic_artery',
+    'gastroduodenal_artery',
+    'common_hepatic_artery',
+    'splenic_artery',
+  ],
+  duodenum: [
+    'proper_hepatic_artery',
+    'common_hepatic_artery',
+    'anterior_inferior_pancreaticoduodenal_artery',
+    'splenic_artery',
+    'coeliac_trunk',
+  ],
+  pancreas: [
+    'proper_hepatic_artery',
+    'common_hepatic_artery',
+    'anterior_inferior_pancreaticoduodenal_artery',
+    'coeliac_trunk',
+  ],
+  spleen: ['left_gastric_artery', 'gastroduodenal_artery'],
+  jejunum_and_ileum: [
+    'appendicular_artery',
+    'right_colic_artery',
+    'middle_colic_artery',
+    'inferior_pancreaticoduodenal_artery',
+  ],
+  cecum_and_ascending_colon: ['appendicular_artery', 'middle_colic_artery', 'superior_mesenteric_artery'],
+  vermiform_appendix: ['right_colic_artery', 'superior_mesenteric_artery', 'ileocolic_artery'],
+  transverse_colon: [
+    'right_colic_artery',
+    'left_colic_artery',
+    'inferior_mesenteric_artery',
+    'superior_mesenteric_artery',
+  ],
+  descending_and_sigmoid_colon: ['middle_colic_artery', 'superior_anorectal_artery', 'superior_mesenteric_artery'],
+  rectum: [
+    'sigmoid_arteries',
+    'internal_iliac_artery',
+    'anterior_division_of_internal_iliac_artery',
+    'internal_pudendal_artery',
+    'median_sacral_artery',
+  ],
+  kidney: [
+    'inferior_suprarenal_artery',
+    'testicular_artery',
+    'lumbar_arteries',
+    'anterior_branch_of_renal_artery',
+    'posterior_branch_of_renal_artery',
+  ],
+  adrenal_gland: ['renal_artery', 'inferior_phrenic_artery'],
+  testis: [
+    'inferior_epigastric_artery',
+    'internal_iliac_artery',
+    'anterior_division_of_internal_iliac_artery',
+    'internal_pudendal_artery',
+    'deep_external_pudendal_artery',
+  ],
+  epididymis: [
+    'inferior_epigastric_artery',
+    'internal_iliac_artery',
+    'anterior_division_of_internal_iliac_artery',
+    'internal_pudendal_artery',
+    'deep_external_pudendal_artery',
+  ],
+  right_atrium: ['left_coronary_artery', 'circumflex_artery_of_heart', 'marginal_artery'],
+  left_atrium: ['right_coronary_artery', 'anterior_interventricular_artery'],
+  right_ventricle: ['left_coronary_artery', 'anterior_interventricular_artery'],
+  left_ventricle: ['right_coronary_artery', 'marginal_artery'],
+  main_bronchus: [
+    'posterior_intercostal_arteries',
+    'first_posterior_intercostal_artery',
+    'internal_thoracic_artery',
+    'subclavian_artery',
+    'right_coronary_artery',
+    'left_coronary_artery',
+    'circumflex_artery_of_heart',
+  ],
+  superior_frontal_gyrus: [
+    'callosomarginal_artery',
+    'frontal_branches_of_callosomarginal_artery',
+    'pericallosal_artery',
+    'prefrontal_artery',
+    'middle_cerebral_artery_m1_segment',
+    'insular_branches_of_middle_cerebral_artery_m2',
+    'middle_cerebral_artery_m3_segment',
+  ],
+  cingulate_gyrus: ['callosomarginal_artery', 'pericallosal_artery', 'posterior_cerebral_artery'],
+  corpus_callosum: [
+    'posterior_cerebral_artery',
+    'posterior_communicating_artery',
+    'anterior_communicating_artery',
+    'callosomarginal_artery',
+  ],
+  putamen: [
+    'anterior_cerebral_artery',
+    'internal_carotid_artery',
+    'middle_cerebral_artery_m1_segment',
+    'insular_branches_of_middle_cerebral_artery_m2',
+    'middle_cerebral_artery_m3_segment',
+  ],
+  globus_pallidus: [
+    'anterior_cerebral_artery',
+    'internal_carotid_artery',
+    'posterior_communicating_artery',
+    'middle_cerebral_artery_m1_segment',
+    'insular_branches_of_middle_cerebral_artery_m2',
+    'middle_cerebral_artery_m3_segment',
+  ],
+  internal_capsule: ['posterior_cerebral_artery', 
+    'anterior_cerebral_artery',
+    'internal_carotid_artery',
+    'posterior_communicating_artery',
+    'middle_cerebral_artery_m1_segment',
+    'insular_branches_of_middle_cerebral_artery_m2',
+    'middle_cerebral_artery_m3_segment',
+  ],
+  insula: [
+    'lateral_frontobasal_artery',
+    'middle_cerebral_artery_m1_segment',
+    'insular_branches_of_middle_cerebral_artery_m2',
+    'middle_cerebral_artery_m3_segment',
+  ],
+  occipital_lobe: [
+    'posterior_communicating_artery',
+    'vertebral_artery',
+    'middle_cerebral_artery_m3_segment',
+    'parietal_branches_of_middle_cerebral_artery',
+    'temporal_branches_of_middle_cerebral_artery',
+    'posterior_parietal_artery',
+    'angular_artery',
+    'middle_cerebral_artery_m1_segment',
+    'insular_branches_of_middle_cerebral_artery_m2',
+  ],
+  thalamus: ['vertebral_artery', 
+    'basilar_artery',
+    'internal_carotid_artery',
+    'superior_cerebellar_artery',
+    'middle_cerebral_artery_m1_segment',
+  ],
+  midbrain: ['vertebral_artery', 'superior_cerebellar_artery', 'posterior_communicating_artery'],
+  pons: [
+    'superior_cerebellar_artery',
+    'vertebral_artery',
+    'posterior_cerebral_artery',
+    'posterior_inferior_cerebellar_artery',
+  ],
+  medulla_oblongata: ['basilar_artery', 'anterior_inferior_cerebellar_artery'],
+  cerebellum: ['basilar_artery', 'vertebral_artery'],
 };
 
 interface Adjacency {
@@ -209,11 +373,11 @@ export const VARIABLE_INNERVATION: Readonly<Record<Id, readonly Id[]>> = {
 const ROOT_NERVES: readonly Id[] = ['anterior_root_of_spinal_nerve', 'motor_root_of_trigeminal_nerve'];
 
 /**
- * The nerves `ids` come from, back to the plexus roots, and everything they give rise to. Sister branches
+ * The nerves or arteries `ids` come from, back to the first one, and everything they give rise to. Sister branches
  * are left out: the plexus joins every nerve of the arm, but the axillary nerve is a fair wrong answer
  * for a muscle of the radial nerve.
  */
-function nerveLineage(adj: Adjacency, ids: readonly Id[]): Set<Id> {
+function lineage(adj: Adjacency, ids: readonly Id[]): Set<Id> {
   const out = new Set<Id>(ids);
   for (const up of [true, false]) {
     const seen = new Set<Id>(ids);
@@ -308,6 +472,8 @@ function buildFromTemplate(
       (template.direction === 'out' ? rel.from === subjectId : rel.to === subjectId),
   );
   if (edges.length === 0) return null;
+  const alsoSupply = ALSO_SUPPLY[index.structuresById.get(subjectId)?.conceptId ?? ''];
+  if (template.kind === 'supplied_by' && !alsoSupply) return null;
   const answerOf = (rel: Relationship) => (template.direction === 'out' ? rel.to : rel.from);
   const correct = new Set(edges.map(answerOf));
   const side = sideOf(index, subjectId);
@@ -319,12 +485,13 @@ function buildFromTemplate(
   const answerEdge = shuffle(answerEdges, rng)[0] as Relationship;
   const answerId = answerOf(answerEdge);
 
-  const excluded = template.answerKind === 'nerve' ? nerveLineage(adj, [...correct]) : continuityClosure(adj, [...correct]);
+  // An artery's sister branches are fair wrong answers for an organ; its parents and branches are not.
+  const excluded = template.answerKind === 'nerve' || template.kind === 'supplied_by' ? lineage(adj, [...correct]) : continuityClosure(adj, [...correct]);
   excluded.add(subjectId);
   for (const id of directNeighbors(adj, subjectId)) excluded.add(id);
   // For "which muscle does N innervate", muscles innervated by N's ancestors/descendants are also excluded.
   if (template.kind === 'innervates') {
-    for (const nerve of nerveLineage(adj, [subjectId])) {
+    for (const nerve of lineage(adj, [subjectId])) {
       for (const rel of adj.byNode.get(nerve) ?? []) if (rel.type === 'innervates' && rel.from === nerve) excluded.add(rel.to);
     }
     const known = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.to));
@@ -345,6 +512,16 @@ function buildFromTemplate(
     for (const id of downstreamVeins(adj, subjectId)) excluded.add(id);
     const variable = VARIABLE_DRAINAGE[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
     for (const s of index.structures) if (variable.includes(s.conceptId)) excluded.add(s.id);
+  }
+  if (template.kind === 'supplied_by') {
+    for (const s of index.structures) if (alsoSupply?.includes(s.conceptId)) excluded.add(s.id);
+    // Only arteries known to supply another organ: believable answers, and never a small branch of the right one.
+    const known = new Set(
+      adj.edges
+        .filter((rel) => rel.type === 'supplies' && ['organ', 'lymphatic'].includes(kindOf(index, rel.to) ?? ''))
+        .map((rel) => rel.from),
+    );
+    for (const s of index.structures) if (!known.has(s.id)) excluded.add(s.id);
   }
   const pool = sortedIds(
     index.structures
