@@ -310,6 +310,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "After damage to the ulnar nerve, the muscles at the base of the little finger (hypothenar eminence) waste away.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_hypothenar_eminence",
+                "locator": "Surgical Considerations; Clinical Significance; Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -3523,12 +3534,27 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "When the anterior spinal artery is blocked, both sides of the body below that level lose strength and the sense of pain and temperature. Vibration and position sense remain, because the posterior spinal arteries supply the back of the cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anterior_spinal_artery_syndrome",
+                "locator": "Pearls and Other Issues; History and Physical; Introduction"
+              },
+              {
+                "sourceId": "statpearls_anterior_cord_syndrome",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemma4-12b, checked by claude-opus-5-5",
-        "checkedOn": "2026-12-18"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -5107,12 +5133,27 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The right basilic vein is the first choice for a peripherally inserted central catheter (PICC). The vein is also used for dialysis fistulas.",
+            "sources": [
+              {
+                "sourceId": "statpearls_peripherally_inserted_central_catheter_line_placement",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_forearm_arteries",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -5421,6 +5462,21 @@
               {
                 "sourceId": "statpearls_sternum",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "After a fracture of the sternum, an ECG is done to look for injury to the heart.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sternum",
+                "locator": "Other Issues"
+              },
+              {
+                "sourceId": "statpearls_sternal_fractures",
+                "locator": "Treatment / Management"
               }
             ]
           }
@@ -5753,6 +5809,21 @@
               {
                 "sourceId": "statpearls_carotid_endarterectomy",
                 "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "After a tracheostomy, an opening can form between the trachea and the brachiocephalic (innominate) artery. This is rare, but the bleeding is often fatal.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachiocephalic_arteries",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_innominate_artery_injury",
+                "locator": "Treatment / Management; Etiology"
               }
             ]
           }
@@ -8177,6 +8248,17 @@
               {
                 "sourceId": "gray_1918_5a_2_the_abdominal_aorta",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In May-Thurner syndrome, the right common iliac artery squeezes the left common iliac vein, which lies between it and the spine. This can cause deep vein thrombosis in the left leg.",
+            "sources": [
+              {
+                "sourceId": "statpearls_may_thurner_syndrome",
+                "locator": "Introduction; Continuing Education Activity; Pathophysiology; Epidemiology"
               }
             ]
           }
@@ -14141,6 +14223,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In a kidney transplant, the new renal artery is usually joined to the external iliac artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_external_iliac_arteries",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -14342,6 +14435,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The external jugular vein can be used to give fluids and drugs in an emergency when other veins are hard to reach.",
+            "sources": [
+              {
+                "sourceId": "statpearls_external_jugular_veins",
+                "locator": "Clinical Significance; Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -14429,6 +14533,17 @@
               {
                 "sourceId": "statpearls_facial_artery",
                 "locator": "Structure and Function; Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The facial artery can be injured when the submandibular gland is removed, because it runs through the capsule of the gland.",
+            "sources": [
+              {
+                "sourceId": "statpearls_submandibular_gland",
+                "locator": "Surgical Considerations; Blood Supply and Lymphatics"
               }
             ]
           }
@@ -15848,12 +15963,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "A Bennett fracture breaks the base of the first metacarpal through its joint surface. The usual cause is a force along the length of the thumb, often while the thumb is bent.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bennett_fracture",
+                "locator": "Introduction; Etiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gpt-6.3-astra",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -18077,6 +18203,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Stroking the inner thigh makes the cremaster lift the testis (cremasteric reflex). The genital branch carries the signal to the muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_nerves_nbk532304",
+                "locator": "Clinical Significance; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_genitofemoral_nerve",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -19981,6 +20122,25 @@
               {
                 "sourceId": "statpearls_levator_ani_muscle",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "This muscle is part of the levator ani, which childbirth can stretch or tear. That can lead to prolapse of the pelvic organs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pelvis",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "statpearls_pelvic_outlet",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_female_internal_genitals",
+                "locator": "Muscles"
               }
             ]
           }
@@ -22615,6 +22775,17 @@
               {
                 "sourceId": "statpearls_posterior_abdominal_wall_arteries",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Late in pregnancy, the uterus can squeeze the inferior vena cava when the woman lies flat on her back. Less blood returns to the heart and the blood pressure drops, so she is tilted to her left side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_supine_hypotensive_syndrome",
+                "locator": "Introduction; Etiology; Deterrence and Patient Education"
               }
             ]
           }
@@ -26578,6 +26749,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Stomach ulcers form most often along the lesser curvature, which the left and right gastric arteries supply. An ulcer that erodes an artery bleeds heavily.",
+            "sources": [
+              {
+                "sourceId": "statpearls_celiac_trunk",
+                "locator": "Clinical Significance; Structure and Function; Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_arteries",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -28064,6 +28250,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "An infection of a lower second or third molar can spread under the tongue and jaw (Ludwig angina). The swelling can block the airway.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ludwig_angina",
+                "locator": "Pearls and Other Issues"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -28942,6 +29139,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The sternal angle, where the manubrium meets the body of the sternum, lies level with the disc between T4 and T5.",
+            "sources": [
+              {
+                "sourceId": "statpearls_angle_of_louis",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -29057,6 +29265,17 @@
               {
                 "sourceId": "statpearls_masseter_muscle",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Painful spasm of the masseter is a main sign of tetanus. The person cannot open the mouth (lockjaw or trismus).",
+            "sources": [
+              {
+                "sourceId": "statpearls_tetanus_prophylaxis",
+                "locator": "Introduction; Evaluation"
               }
             ]
           }
@@ -29184,6 +29403,17 @@
               {
                 "sourceId": "statpearls_sphenopalatine_artery",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Nosebleeds from the back of the nose often come from the sphenopalatine artery, an end branch of the maxillary artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_maxillary_artery",
+                "locator": "Clinical Significance; Blood Supply and Lymphatics"
               }
             ]
           }
@@ -30570,6 +30800,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "If the needle for an inferior alveolar nerve block goes in too medially, it can enter the medial pterygoid. The mouth is then hard to open.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_pterygoid_muscle",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -30920,6 +31161,21 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "This superficial vein in front of the elbow is the one most often chosen for drawing blood.",
+            "sources": [
+              {
+                "sourceId": "statpearls_phlebotomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_elbow_cubital_fossa",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "Superficial cubital venous patterns vary widely among people and even between a person's own left and right arms (asymmetric in 28–51% of individuals): besides the single oblique N-type vein (~50–55%), many limbs show an M-type pattern formed by a bifurcating median antebrachial vein (~26–47%), doubled median cubital veins, an arched connector, or complete absence of a cephalic-basilic communication.",
@@ -30947,8 +31203,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -32397,6 +32653,17 @@
               {
                 "sourceId": "gray_1918_5e_the_trigeminal_nerve",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "When the pterygoid muscles are weak on one side, the jaw moves toward the weak side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cranial_nerve_testing",
+                "locator": "Technique or Treatment"
               }
             ]
           }
@@ -34839,6 +35106,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In amaurosis fugax, one eye goes blind for a short time. The usual cause is a clot from a narrowed internal carotid artery, which gives off the ophthalmic artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_amaurosis_fugax",
+                "locator": "Pathophysiology; History and Physical; Etiology"
+              },
+              {
+                "sourceId": "statpearls_eye",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -35121,6 +35403,21 @@
               {
                 "sourceId": "statpearls_hand_opponens_pollicis_muscle",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "After damage to the median nerve, the thumb can no longer be moved across the palm to touch the other fingertips.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hand_thenar_eminence",
+                "locator": "Clinical Significance; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_hand_muscles",
+                "locator": "Surgical Considerations"
               }
             ]
           }
@@ -37457,12 +37754,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In mallet finger, the extensor tendon tears off at the last finger joint, so the fingertip droops and cannot be straightened.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mallet_finger_injuries",
+                "locator": "Etiology; Continuing Education Activity; Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gpt-6.3-astra",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -42552,6 +42860,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "A saddle embolus is a clot stuck where the pulmonary trunk divides. It can cause shock and sudden death.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_pulmonary_arteries",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_lungs",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -43058,6 +43381,17 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "The radial artery is close to the skin at the wrist, so it is used for blood samples and arterial lines. It can also serve as a graft in heart bypass surgery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_forearm_radial_artery",
+                "locator": "Structure and Function; Clinical Significance"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "The superficial palmar branch is absent in about 5% of hands, and rarely a superficial radial artery passes over the anatomical snuffbox adjacent to the cephalic vein (0.5–1%).",
@@ -43076,8 +43410,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -44267,6 +44601,29 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the dorsal scapular nerve weakens the rhomboids and can cause a winged scapula.",
+            "sources": [
+              {
+                "sourceId": "statpearls_arm_abductor_muscles",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_dorsal_scapular_nerve",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_rhomboid_muscles",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -45398,6 +45755,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The brachial plexus passes between the anterior and middle scalene muscles. It can be squeezed there in thoracic outlet syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_posterior_cervical_region",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_wall",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -46047,6 +46419,17 @@
               {
                 "sourceId": "statpearls_angle_of_louis",
                 "locator": "Introduction; Structure and Function; Physiologic Variants; Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The second rib is found by feeling for the sternal angle. Doctors count the other ribs from there.",
+            "sources": [
+              {
+                "sourceId": "statpearls_angle_of_louis",
+                "locator": "Clinical Significance; Surgical Considerations"
               }
             ]
           }
@@ -48573,6 +48956,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The glossopharyngeal nerve (CN IX) supplies this muscle and no other.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pharynx",
+                "locator": "Nerves"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -50214,6 +50608,21 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "In the Allen test, both arteries at the wrist are pressed shut, then the ulnar artery is released. If the hand turns pink again, that artery alone can supply it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_princeps_pollicis_artery",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_forearm_radial_artery",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "Formation is highly variable: complete arches may be ulnar-radial, purely ulnar, ulnar-median (with a persistent median artery), or three-vessel ulnar-median-radial, while incomplete arches lacking anastomosis occur frequently (reported up to 25–50% across studies).",
@@ -50232,8 +50641,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -50520,6 +50929,21 @@
               {
                 "sourceId": "gray_1918_4_the_arteries_of_the_upper_extremity_a_the_subclavian_artery",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The superior cerebellar artery is the usual cause of trigeminal neuralgia: it presses on the root of the trigeminal nerve, which causes stabbing pain in the face.",
+            "sources": [
+              {
+                "sourceId": "statpearls_trigeminal_neuralgia",
+                "locator": "Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_cranial_nerve_5",
+                "locator": "Clinical Significance; Surgical Considerations"
               }
             ]
           }
@@ -52077,6 +52501,21 @@
               {
                 "sourceId": "statpearls_lung_veins",
                 "locator": "Structure and Function; Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Atrial fibrillation is often triggered by signals from the pulmonary veins. Ablation treats it by isolating these veins from the left atrium.",
+            "sources": [
+              {
+                "sourceId": "statpearls_atrial_fibrillation",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_cryoballoon_pulmonary_vein_catheter_ablation_of_atrial_fibrillation",
+                "locator": "Anatomy and Physiology; Introduction"
               }
             ]
           }
@@ -54870,6 +55309,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Costochondritis is a harmless cause of chest pain. It usually affects the cartilage joints of the second to fifth ribs and hurts when pressed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_costochondritis",
+                "locator": "Introduction; Pathophysiology; History and Physical"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -54915,6 +55365,21 @@
               {
                 "sourceId": "statpearls_cerebrospinal_fluid",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A colloid cyst in the third ventricle can block the interventricular foramen (of Monro) and cause hydrocephalus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_colloid_brain_cyst",
+                "locator": "Introduction; Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_ventricular_system",
+                "locator": "Clinical Significance"
               }
             ]
           }
@@ -55071,6 +55536,17 @@
               {
                 "sourceId": "statpearls_axillary_artery",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The latissimus dorsi, with the thoracodorsal artery that feeds it, can be moved to rebuild a breast after cancer surgery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_latissimus_dorsi_flap",
+                "locator": "Indications; Anatomy and Physiology; Introduction"
               }
             ]
           }
@@ -55546,6 +56022,21 @@
               {
                 "sourceId": "statpearls_larynx_vocal_cords",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "When a breathing tube cannot be placed, an emergency airway can be made through the membrane between the thyroid and cricoid cartilages.",
+            "sources": [
+              {
+                "sourceId": "statpearls_airway",
+                "locator": "Clinical Significance; Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_cricoid_cartilage",
+                "locator": "Surgical Considerations"
               }
             ]
           }
@@ -56592,6 +57083,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "An infection of the middle ear or mastoid can spread to the sigmoid and transverse sinuses and cause a clot there.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebral_venous_sinus_thrombosis",
+                "locator": "Etiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -57360,6 +57862,17 @@
               {
                 "sourceId": "statpearls_ribs",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A break of the lower ribs can come with an injury of the kidney, spleen or liver.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rib_fracture",
+                "locator": "History and Physical; Complications"
               }
             ]
           }
@@ -58932,6 +59445,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "An injury of the spinal cord at C3 to C5 can paralyze the diaphragm, because the phrenic nerve arises there.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cervical_injury",
+                "locator": "Pearls and Other Issues; Complications; History and Physical"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -59106,6 +59630,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "C7 has a long spinous process that can be felt at the base of the neck. It is called the vertebra prominens.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cervical_vertebrae",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_cervical_vertebrae_nbk539734",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -59151,6 +59690,17 @@
               {
                 "sourceId": "statpearls_cauda_equina",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In adults, the spinal cord ends at about L1 to L2. A lumbar puncture is done below this level to avoid the cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lumbar_spine",
+                "locator": "Clinical Significance"
               }
             ]
           }
@@ -59291,6 +59841,17 @@
               {
                 "sourceId": "statpearls_saddle_anesthetic_block",
                 "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The line between the tops of the two iliac crests crosses L4. It helps to find the right space for a lumbar puncture, just above or below L4.",
+            "sources": [
+              {
+                "sourceId": "statpearls_spinal_meninges",
+                "locator": "Clinical Significance"
               }
             ]
           }
@@ -59863,6 +60424,21 @@
               {
                 "sourceId": "statpearls_diaphragm",
                 "locator": "Introduction; Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In osteoporosis, thoracic vertebrae can collapse without a real injury (compression fracture).",
+            "sources": [
+              {
+                "sourceId": "statpearls_thoracic_vertebrae",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_vertebral_compression_fractures",
+                "locator": "Evaluation; Epidemiology"
               }
             ]
           }
