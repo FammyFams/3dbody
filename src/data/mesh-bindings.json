@@ -3745,6 +3745,1392 @@
       }
     },
     {
+      "structureId": "amygdala_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__amygdala_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1753",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1753"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "angular_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__angular_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1732",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1732"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_part_of_superior_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__anterior_part_of_superior_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1837",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1837"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "caudate_nucleus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__caudate_nucleus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1754",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1754"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cerebellum_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__cerebellum_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1781",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1781"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cingulate_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__cingulate_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1739",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1739"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fusiform_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__fusiform_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1783",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1783"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "globus_pallidus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__globus_pallidus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1757",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1757"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hippocampus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__hippocampus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1759",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1759"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_colliculus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__inferior_colliculus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1762",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1762"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_frontal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__inferior_frontal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1744",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1744"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__inferior_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1746",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1746"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "insula_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__insula_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1748",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1748"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "internal_capsule_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__internal_capsule_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1750",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1750"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_ventricle_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__lateral_ventricle_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1767",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1767"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_frontal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__middle_frontal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1787",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1787"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__middle_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1789",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1789"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "occipital_lobe_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__occipital_lobe_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1791",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1791"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "orbital_gyri_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__orbital_gyri_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1793",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1793"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parahippocampal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__parahippocampal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1785",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1785"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "postcentral_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__postcentral_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1797",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1797"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_part_of_superior_temporal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__posterior_part_of_superior_temporal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1839",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1839"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "precentral_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__precentral_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1800",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1800"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "putamen_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__putamen_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1776",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1776"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_colliculus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__superior_colliculus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1779",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1779"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_frontal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__superior_frontal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1833",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1833"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_parietal_lobule_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__superior_parietal_lobule_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1835",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1835"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supramarginal_gyrus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__supramarginal_gyrus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1841",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1841"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thalamus_left",
+      "side": "left",
+      "assetId": "brain_left_nervous",
+      "nodeName": "s__thalamus_left__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1782",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1782"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cerebral_aqueduct_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__cerebral_aqueduct_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1738",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1738"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "corpus_callosum_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__corpus_callosum_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1742",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1742"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fornix_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fornix_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1756",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1756"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fornix_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fornix_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1804",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1804"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fornix_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fornix_midline__2",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1741",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1741"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fourth_ventricle_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__fourth_ventricle_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1731",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1731"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hypothalamus_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__hypothalamus_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1760",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1760"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hypothalamus_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__hypothalamus_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1808",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1808"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "mammillary_bodies_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__mammillary_bodies_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1768",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1768"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "mammillary_bodies_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__mammillary_bodies_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1815",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1815"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medulla_oblongata_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__medulla_oblongata_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1769",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1769"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "medulla_oblongata_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__medulla_oblongata_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1831",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1831"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1770",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1770"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1817",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1817"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__2",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1774",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1774"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "midbrain_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__midbrain_midline__3",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1821",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1821"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pons_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__pons_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1775",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1775"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "pons_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__pons_midline__1",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1822",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1822"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "third_ventricle_midline",
+      "side": "midline",
+      "assetId": "brain_midline_nervous",
+      "nodeName": "s__third_ventricle_midline__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1730",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1730"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "amygdala_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__amygdala_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1829",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1829"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "angular_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__angular_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1733",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1733"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "anterior_part_of_superior_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__anterior_part_of_superior_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1838",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1838"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "caudate_nucleus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__caudate_nucleus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1802",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1802"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cerebellum_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__cerebellum_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1830",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1830"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "cingulate_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__cingulate_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1740",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1740"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "fusiform_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__fusiform_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1784",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1784"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "globus_pallidus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__globus_pallidus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1805",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1805"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "hippocampus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__hippocampus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1807",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1807"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_colliculus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__inferior_colliculus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1810",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1810"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_frontal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__inferior_frontal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1745",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1745"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "inferior_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__inferior_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1747",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1747"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "insula_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__insula_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1749",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1749"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "internal_capsule_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__internal_capsule_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1751",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1751"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "lateral_ventricle_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__lateral_ventricle_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1814",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1814"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_frontal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__middle_frontal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1788",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1788"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "middle_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__middle_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1790",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1790"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "occipital_lobe_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__occipital_lobe_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1792",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1792"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "orbital_gyri_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__orbital_gyri_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1794",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1794"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "parahippocampal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__parahippocampal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1786",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1786"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "postcentral_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__postcentral_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1798",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1798"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "posterior_part_of_superior_temporal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__posterior_part_of_superior_temporal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1840",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1840"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "precentral_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__precentral_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1801",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1801"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "putamen_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__putamen_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1823",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1823"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_colliculus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__superior_colliculus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1826",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1826"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_frontal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__superior_frontal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1834",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1834"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "superior_parietal_lobule_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__superior_parietal_lobule_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1836",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1836"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "supramarginal_gyrus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__supramarginal_gyrus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1842",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1842"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "structureId": "thalamus_right",
+      "side": "right",
+      "assetId": "brain_right_nervous",
+      "nodeName": "s__thalamus_right__0",
+      "sourcePart": "isa_BP3D_4.0_obj_99: FJ1827",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1827"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "structureId": "accessory_branch_of_middle_meningeal_artery_left",
       "side": "left",
       "assetId": "head_neck_left_arterial",

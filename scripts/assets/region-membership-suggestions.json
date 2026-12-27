@@ -3093,6 +3093,16 @@
         "fractionInside": 1
       },
       {
+        "structureId": "cerebral_aqueduct_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "corpus_callosum_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "epiglottis_midline",
         "kind": "organ",
         "fractionInside": 1
@@ -3100,6 +3110,16 @@
       {
         "structureId": "ethmoid_bone_midline",
         "kind": "bone",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "fornix_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "fourth_ventricle_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -3113,6 +3133,11 @@
         "fractionInside": 1
       },
       {
+        "structureId": "hypothalamus_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "inferior_sagittal_sinus_midline",
         "kind": "vein",
         "fractionInside": 1
@@ -3123,9 +3148,24 @@
         "fractionInside": 0.6543
       },
       {
+        "structureId": "mammillary_bodies_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
         "structureId": "mandible_midline",
         "kind": "bone",
         "fractionInside": 0.8478
+      },
+      {
+        "structureId": "medulla_oblongata_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "midbrain_midline",
+        "kind": "organ",
+        "fractionInside": 1
       },
       {
         "structureId": "nasal_septal_cartilage_midline",
@@ -3159,6 +3199,11 @@
       },
       {
         "structureId": "pineal_gland_midline",
+        "kind": "organ",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "pons_midline",
         "kind": "organ",
         "fractionInside": 1
       },
@@ -3200,6 +3245,11 @@
       {
         "structureId": "superior_sagittal_sinus_midline",
         "kind": "vein",
+        "fractionInside": 1
+      },
+      {
+        "structureId": "third_ventricle_midline",
+        "kind": "organ",
         "fractionInside": 1
       },
       {
@@ -4965,6 +5015,11 @@
         "structureId": "mandible_midline",
         "kind": "bone",
         "fractionInside": 0.7029
+      },
+      {
+        "structureId": "medulla_oblongata_midline",
+        "kind": "organ",
+        "fractionInside": 0.4277
       },
       {
         "structureId": "nasopharynx_midline",

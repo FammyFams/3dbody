@@ -1048,6 +1048,30 @@
       }
     },
     {
+      "id": "amygdala",
+      "name": {
+        "value": "Amygdala",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1829"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2281 (FMA61841: \"amygdala\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "anconeus",
       "name": {
         "value": "Anconeus",
@@ -1152,6 +1176,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "angular_gyrus",
+      "name": {
+        "value": "Angular gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1733"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2289 (FMA61898: \"angular gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus angularis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5556 (TA2ID 5472)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -2369,6 +2426,30 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_part_of_superior_temporal_gyrus",
+      "name": {
+        "value": "Anterior part of superior temporal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1838"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2579 (FMA70701: \"anterior part of superior temporal gyrus\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -5019,6 +5100,39 @@
       }
     },
     {
+      "id": "caudate_nucleus",
+      "name": {
+        "value": "Caudate nucleus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1802"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2278 (FMA61833: \"caudate nucleus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nucleus caudatus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5645 (TA2ID 5561)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "cavernous_sinus",
       "name": {
         "value": "Cavernous sinus",
@@ -5217,6 +5331,74 @@
       }
     },
     {
+      "id": "cerebellum",
+      "name": {
+        "value": "Cerebellum",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1830"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2408 (FMA67944: \"cerebellum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Cerebellum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5872 (TA2ID 5788)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "cerebral_aqueduct",
+      "name": {
+        "value": "Cerebral aqueduct",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1738"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2769 (FMA78467: \"cerebral aqueduct\")"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Aqueduct of Sylvius",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1738"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "chorda_tympani",
       "name": {
         "value": "Chorda tympani",
@@ -5247,6 +5429,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "cingulate_gyrus",
+      "name": {
+        "value": "Cingulate gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1740"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2324 (FMA62434: \"cingulate gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus cinguli",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5597 (TA2ID 5513)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -6391,6 +6606,39 @@
       },
       "description": {
         "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "corpus_callosum",
+      "name": {
+        "value": "Corpus callosum",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1742"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2872 (FMA86464: \"corpus callosum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Corpus callosum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5688 (TA2ID 5604)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -13164,6 +13412,39 @@
       }
     },
     {
+      "id": "fornix",
+      "name": {
+        "value": "Fornix",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1756, FJ1804, FJ1741"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2298 (FMA61965: \"fornix of forebrain\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Fornix",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5717 (TA2ID 5633)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "fourth_metacarpal_bone",
       "name": {
         "value": "Fourth metacarpal bone",
@@ -13325,6 +13606,39 @@
       }
     },
     {
+      "id": "fourth_ventricle",
+      "name": {
+        "value": "Fourth ventricle",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1731"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2770 (FMA78469: \"fourth ventricle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ventriculus quartus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6050 (TA2ID 5966)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "frontal_bone",
       "name": {
         "value": "Frontal bone",
@@ -13436,6 +13750,30 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "fusiform_gyrus",
+      "name": {
+        "value": "Fusiform gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1784"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2293 (FMA61908: \"fusiform gyrus\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -13783,6 +14121,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "globus_pallidus",
+      "name": {
+        "value": "Globus pallidus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1805"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2280 (FMA61835: \"globus pallidus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Globus pallidus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5653 (TA2ID 5569)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -14627,6 +14998,39 @@
       ]
     },
     {
+      "id": "hippocampus",
+      "name": {
+        "value": "Hippocampus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1807"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2327 (FMA62493: \"hippocampus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Hippocampus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5602 (TA2ID 5518)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "humerus",
       "name": {
         "value": "Humerus",
@@ -14816,6 +15220,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hypothalamus",
+      "name": {
+        "value": "Hypothalamus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1760, FJ1808"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2308 (FMA62008: \"hypothalamus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Hypothalamus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5798 (TA2ID 5714)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -15370,6 +15807,39 @@
       }
     },
     {
+      "id": "inferior_colliculus",
+      "name": {
+        "value": "Inferior colliculus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1810"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2323 (FMA62404: \"inferior colliculus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Colliculus inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6000 (TA2ID 5916)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "inferior_epigastric_artery",
       "name": {
         "value": "Inferior epigastric artery",
@@ -15433,6 +15903,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_frontal_gyrus",
+      "name": {
+        "value": "Inferior frontal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1745"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2285 (FMA61860: \"inferior frontal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus frontalis inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5531 (TA2ID 5447)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -16644,6 +17147,39 @@
       }
     },
     {
+      "id": "inferior_temporal_gyrus",
+      "name": {
+        "value": "Inferior temporal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1747"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2292 (FMA61907: \"inferior temporal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus temporalis inferior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5581 (TA2ID 5497)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "inferior_thyroid_artery",
       "name": {
         "value": "Inferior thyroid artery",
@@ -17211,6 +17747,39 @@
       }
     },
     {
+      "id": "insula",
+      "name": {
+        "value": "Insula",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1749"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2395 (FMA67329: \"insula\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Insula",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5586 (TA2ID 5502)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "insular_branches_of_middle_cerebral_artery_m2",
       "name": {
         "value": "Insular branches of middle cerebral artery (M2)",
@@ -17583,6 +18152,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_capsule",
+      "name": {
+        "value": "Internal capsule",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1751"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2296 (FMA61950: \"internal capsule\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Capsula interna",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5660 (TA2ID 5576)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -19547,6 +20149,39 @@
       }
     },
     {
+      "id": "lateral_ventricle",
+      "name": {
+        "value": "Lateral ventricle",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1814"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2765 (FMA78448: \"lateral ventricle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ventriculus lateralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5723 (TA2ID 5639)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "latissimus_dorsi",
       "name": {
         "value": "Latissimus dorsi",
@@ -21186,6 +21821,30 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 3533 (TA2ID 3442)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "mammillary_bodies",
+      "name": {
+        "value": "Mammillary bodies",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1768, FJ1815"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2720 (FMA74877: \"mammillary body\")"
           }
         ]
       },
@@ -23250,6 +23909,50 @@
       }
     },
     {
+      "id": "medulla_oblongata",
+      "name": {
+        "value": "Medulla oblongata",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1769, FJ1831"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2306 (FMA62004: \"medulla oblongata\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Medulla oblongata",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6067 (TA2ID 5983)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Medulla",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1769, FJ1831"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "meningeal_branch_of_maxillary_nerve",
       "name": {
         "value": "Meningeal branch of maxillary nerve",
@@ -23379,6 +24082,50 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "midbrain",
+      "name": {
+        "value": "Midbrain",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1770, FJ1817, FJ1774, FJ1821"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2302 (FMA61993: \"midbrain\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Mesencephalon",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5958 (TA2ID 5874)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Mesencephalon",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1770, FJ1817, FJ1774, FJ1821"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -23571,6 +24318,39 @@
       }
     },
     {
+      "id": "middle_frontal_gyrus",
+      "name": {
+        "value": "Middle frontal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1788"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2284 (FMA61859: \"middle frontal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus frontalis medius",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5538 (TA2ID 5454)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "middle_genicular_artery",
       "name": {
         "value": "Middle genicular artery",
@@ -23706,6 +24486,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "middle_temporal_gyrus",
+      "name": {
+        "value": "Middle temporal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1790"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2291 (FMA61906: \"middle temporal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus temporalis medius",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5579 (TA2ID 5495)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -25293,6 +26106,39 @@
       }
     },
     {
+      "id": "occipital_lobe",
+      "name": {
+        "value": "Occipital lobe",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1792"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2394 (FMA67325: \"occipital lobe\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Lobus occipitalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5564 (TA2ID 5480)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "occipital_sinus",
       "name": {
         "value": "Occipital sinus",
@@ -25941,6 +26787,39 @@
       }
     },
     {
+      "id": "orbital_gyri",
+      "name": {
+        "value": "Orbital gyri",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1794"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2889 (FMA256194: \"orbital gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyri orbitales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5548 (TA2ID 5464)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "orbitofrontal_branches_of_anterior_cerebral_artery",
       "name": {
         "value": "Orbitofrontal branches of anterior cerebral artery",
@@ -26314,6 +27193,39 @@
           {
             "sourceId": "ta2_z_anatomy_4a317a3",
             "locator": "TA2.csv row 3209 (TA2ID 3114)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "parahippocampal_gyrus",
+      "name": {
+        "value": "Parahippocampal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1786"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2294 (FMA61918: \"parahippocampal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus parahippocampalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5599 (TA2ID 5515)"
           }
         ]
       },
@@ -28240,6 +29152,39 @@
       }
     },
     {
+      "id": "pons",
+      "name": {
+        "value": "Pons",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1775, FJ1822"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2407 (FMA67943: \"pons\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Pons",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 6005 (TA2ID 5921)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "popliteal_artery",
       "name": {
         "value": "Popliteal artery",
@@ -28586,6 +29531,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "postcentral_gyrus",
+      "name": {
+        "value": "Postcentral gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1798"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2287 (FMA61896: \"postcentral gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus postcentralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5553 (TA2ID 5469)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -30147,6 +31125,30 @@
       }
     },
     {
+      "id": "posterior_part_of_superior_temporal_gyrus",
+      "name": {
+        "value": "Posterior part of superior temporal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1840"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2580 (FMA70703: \"posterior part of superior temporal gyrus\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "posterior_pituitary",
       "name": {
         "value": "Posterior pituitary",
@@ -30513,6 +31515,39 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "precentral_gyrus",
+      "name": {
+        "value": "Precentral gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1801"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2286 (FMA61894: \"precentral gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus precentralis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5542 (TA2ID 5458)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -31396,6 +32431,39 @@
           ]
         }
       ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "putamen",
+      "name": {
+        "value": "Putamen",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1823"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2279 (FMA61834: \"putamen\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Putamen",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5650 (TA2ID 5566)"
+          }
+        ]
+      },
       "description": {
         "kind": "organ"
       },
@@ -37252,6 +38320,39 @@
       }
     },
     {
+      "id": "superior_colliculus",
+      "name": {
+        "value": "Superior colliculus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1826"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2322 (FMA62403: \"superior colliculus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Colliculus superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5996 (TA2ID 5912)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "superior_epigastric_artery",
       "name": {
         "value": "Superior epigastric artery",
@@ -37315,6 +38416,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_frontal_gyrus",
+      "name": {
+        "value": "Superior frontal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1834"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2283 (FMA61857: \"superior frontal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus frontalis superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5540 (TA2ID 5456)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -38152,6 +39286,39 @@
       }
     },
     {
+      "id": "superior_parietal_lobule",
+      "name": {
+        "value": "Superior parietal lobule",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1836"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2290 (FMA61899: \"superior parietal lobule\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Lobulus parietalis superior",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5560 (TA2ID 5476)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "superior_petrosal_sinus",
       "name": {
         "value": "Superior petrosal sinus",
@@ -38808,6 +39975,39 @@
       },
       "description": {
         "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supramarginal_gyrus",
+      "name": {
+        "value": "Supramarginal gyrus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1842"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2288 (FMA61897: \"supramarginal gyrus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gyrus supramarginalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5557 (TA2ID 5473)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
       },
       "verification": {
         "status": "ai_source_checked",
@@ -40258,6 +41458,39 @@
       }
     },
     {
+      "id": "thalamus",
+      "name": {
+        "value": "Thalamus",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1827"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2307 (FMA62007: \"thalamus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Thalamus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5762 (TA2ID 5678)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "third_metacarpal_bone",
       "name": {
         "value": "Third metacarpal bone",
@@ -40399,6 +41632,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "third_ventricle",
+      "name": {
+        "value": "Third ventricle",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_BP3D_4.0_obj_99: FJ1730"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2768 (FMA78454: \"third ventricle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ventriculus tertius",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5853 (TA2ID 5769)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {

@@ -914,6 +914,72 @@
       }
     },
     {
+      "id": "amygdala_left",
+      "conceptId": "amygdala",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72833",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2688 (\"left amygdala\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1753"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2688 (FMA72833: \"left amygdala\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "amygdala_right",
+      "conceptId": "amygdala",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72832",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2687 (\"right amygdala\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1829"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2687 (FMA72832: \"right amygdala\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "anconeus_left",
       "conceptId": "anconeus",
       "side": "left",
@@ -1017,6 +1083,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "angular_gyrus_left",
+      "conceptId": "angular_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72670",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2662 (\"left angular gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1732"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2662 (FMA72670: \"left angular gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "angular_gyrus_right",
+      "conceptId": "angular_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72669",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2661 (\"right angular gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1733"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2661 (FMA72669: \"right angular gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -2009,6 +2141,46 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_part_of_superior_temporal_gyrus_left",
+      "conceptId": "anterior_part_of_superior_temporal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1837"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "anterior_part_of_superior_temporal_gyrus_right",
+      "conceptId": "anterior_part_of_superior_temporal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1838"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -4148,6 +4320,72 @@
       }
     },
     {
+      "id": "caudate_nucleus_left",
+      "conceptId": "caudate_nucleus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72827",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2682 (\"left caudate nucleus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1754"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2682 (FMA72827: \"left caudate nucleus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "caudate_nucleus_right",
+      "conceptId": "caudate_nucleus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72826",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2681 (\"right caudate nucleus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1802"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2681 (FMA72826: \"right caudate nucleus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "cavernous_sinus_left",
       "conceptId": "cavernous_sinus",
       "side": "left",
@@ -4314,6 +4552,79 @@
       }
     },
     {
+      "id": "cerebellum_left",
+      "conceptId": "cerebellum",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1781"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "cerebellum_right",
+      "conceptId": "cerebellum",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1830"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "cerebral_aqueduct_midline",
+      "conceptId": "cerebral_aqueduct",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:78467",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2769 (\"cerebral aqueduct\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1738"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2769 (FMA78467: \"cerebral aqueduct\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "chorda_tympani_left",
       "conceptId": "chorda_tympani",
       "side": "left",
@@ -4351,6 +4662,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "cingulate_gyrus_left",
+      "conceptId": "cingulate_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72718",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2676 (\"left cingulate gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1739"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2676 (FMA72718: \"left cingulate gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "cingulate_gyrus_right",
+      "conceptId": "cingulate_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72717",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2675 (\"right cingulate gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1740"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2675 (FMA72717: \"right cingulate gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -5417,6 +5794,39 @@
         {
           "sourceId": "bp3d_4_0",
           "locator": "isa_parts_list_e.txt row 67 (FMA4706: \"coronary sinus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "corpus_callosum_midline",
+      "conceptId": "corpus_callosum",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:86464",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2872 (\"corpus callosum\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1742"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2872 (FMA86464: \"corpus callosum\")"
         }
       ],
       "verification": {
@@ -11124,6 +11534,39 @@
       }
     },
     {
+      "id": "fornix_midline",
+      "conceptId": "fornix",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:61965",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2298 (\"fornix of forebrain\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1756, FJ1804, FJ1741"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2298 (FMA61965: \"fornix of forebrain\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "fourth_metacarpal_bone_left",
       "conceptId": "fourth_metacarpal_bone",
       "side": "left",
@@ -11322,6 +11765,39 @@
       }
     },
     {
+      "id": "fourth_ventricle_midline",
+      "conceptId": "fourth_ventricle",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:78469",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2770 (\"fourth ventricle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1731"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2770 (FMA78469: \"fourth ventricle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "frontal_bone_midline",
       "conceptId": "frontal_bone",
       "side": "midline",
@@ -11472,6 +11948,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "fusiform_gyrus_left",
+      "conceptId": "fusiform_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72690",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2670 (\"left fusiform gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1783"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2670 (FMA72690: \"left fusiform gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "fusiform_gyrus_right",
+      "conceptId": "fusiform_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72689",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2669 (\"right fusiform gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1784"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2669 (FMA72689: \"right fusiform gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -11817,6 +12359,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "globus_pallidus_left",
+      "conceptId": "globus_pallidus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72831",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2686 (\"left globus pallidus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1757"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2686 (FMA72831: \"left globus pallidus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "globus_pallidus_right",
+      "conceptId": "globus_pallidus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72830",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2685 (\"right globus pallidus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1805"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2685 (FMA72830: \"right globus pallidus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -12468,6 +13076,72 @@
       }
     },
     {
+      "id": "hippocampus_left",
+      "conceptId": "hippocampus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72714",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2674 (\"left hippocampus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1759"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2674 (FMA72714: \"left hippocampus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "hippocampus_right",
+      "conceptId": "hippocampus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72713",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2673 (\"right hippocampus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1807"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2673 (FMA72713: \"right hippocampus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "humerus_left",
       "conceptId": "humerus",
       "side": "left",
@@ -12670,6 +13344,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "hypothalamus_midline",
+      "conceptId": "hypothalamus",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:62008",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2308 (\"hypothalamus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1760, FJ1808"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2308 (FMA62008: \"hypothalamus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -13250,6 +13957,72 @@
       }
     },
     {
+      "id": "inferior_colliculus_left",
+      "conceptId": "inferior_colliculus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:73435",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2709 (\"left inferior colliculus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1762"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2709 (FMA73435: \"left inferior colliculus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "inferior_colliculus_right",
+      "conceptId": "inferior_colliculus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:73434",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2708 (\"right inferior colliculus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1810"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2708 (FMA73434: \"right inferior colliculus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "inferior_epigastric_artery_left",
       "conceptId": "inferior_epigastric_artery",
       "side": "left",
@@ -13379,6 +14152,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "inferior_frontal_gyrus_left",
+      "conceptId": "inferior_frontal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72658",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2654 (\"left inferior frontal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1744"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2654 (FMA72658: \"left inferior frontal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "inferior_frontal_gyrus_right",
+      "conceptId": "inferior_frontal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72657",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2653 (\"right inferior frontal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1745"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2653 (FMA72657: \"right inferior frontal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -14464,6 +15303,72 @@
       }
     },
     {
+      "id": "inferior_temporal_gyrus_left",
+      "conceptId": "inferior_temporal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72688",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2668 (\"left inferior temporal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1746"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2668 (FMA72688: \"left inferior temporal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "inferior_temporal_gyrus_right",
+      "conceptId": "inferior_temporal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72687",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2667 (\"right inferior temporal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1747"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2667 (FMA72687: \"right inferior temporal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "inferior_thyroid_artery_left",
       "conceptId": "inferior_thyroid_artery",
       "side": "left",
@@ -14895,6 +15800,72 @@
       }
     },
     {
+      "id": "insula_left",
+      "conceptId": "insula",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72978",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2697 (\"left insula\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1748"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2697 (FMA72978: \"left insula\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "insula_right",
+      "conceptId": "insula",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72977",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2696 (\"right insula\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1749"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2696 (FMA72977: \"right insula\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "insular_branches_of_middle_cerebral_artery_m2_left",
       "conceptId": "insular_branches_of_middle_cerebral_artery_m2",
       "side": "left",
@@ -15198,6 +16169,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "internal_capsule_left",
+      "conceptId": "internal_capsule",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72907",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2690 (\"left internal capsule\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1750"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2690 (FMA72907: \"left internal capsule\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "internal_capsule_right",
+      "conceptId": "internal_capsule",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72906",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2689 (\"right internal capsule\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1751"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2689 (FMA72906: \"right internal capsule\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -17157,6 +18194,72 @@
       }
     },
     {
+      "id": "lateral_ventricle_left",
+      "conceptId": "lateral_ventricle",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:78450",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2767 (\"left lateral ventricle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1767"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2767 (FMA78450: \"left lateral ventricle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "lateral_ventricle_right",
+      "conceptId": "lateral_ventricle",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:78449",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2766 (\"right lateral ventricle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1814"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2766 (FMA78449: \"right lateral ventricle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "latissimus_dorsi_left",
       "conceptId": "latissimus_dorsi",
       "side": "left",
@@ -18796,6 +19899,39 @@
       }
     },
     {
+      "id": "mammillary_bodies_midline",
+      "conceptId": "mammillary_bodies",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:74877",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2720 (\"mammillary body\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1768, FJ1815"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2720 (FMA74877: \"mammillary body\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "mandible_midline",
       "conceptId": "mandible",
       "side": "midline",
@@ -20039,6 +21175,39 @@
       }
     },
     {
+      "id": "medulla_oblongata_midline",
+      "conceptId": "medulla_oblongata",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:62004",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2306 (\"medulla oblongata\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1769, FJ1831"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2306 (FMA62004: \"medulla oblongata\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "meningeal_branch_of_maxillary_nerve_left",
       "conceptId": "meningeal_branch_of_maxillary_nerve",
       "side": "left",
@@ -20196,6 +21365,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "midbrain_midline",
+      "conceptId": "midbrain",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:61993",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2302 (\"midbrain\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1770, FJ1817, FJ1774, FJ1821"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2302 (FMA61993: \"midbrain\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -20418,6 +21620,72 @@
       }
     },
     {
+      "id": "middle_frontal_gyrus_left",
+      "conceptId": "middle_frontal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72656",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2652 (\"left middle frontal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1787"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2652 (FMA72656: \"left middle frontal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "middle_frontal_gyrus_right",
+      "conceptId": "middle_frontal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72655",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2651 (\"right middle frontal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1788"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2651 (FMA72655: \"right middle frontal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "middle_genicular_artery_left",
       "conceptId": "middle_genicular_artery",
       "side": "left",
@@ -20607,6 +21875,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "middle_temporal_gyrus_left",
+      "conceptId": "middle_temporal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72686",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2666 (\"left middle temporal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1789"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2666 (FMA72686: \"left middle temporal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "middle_temporal_gyrus_right",
+      "conceptId": "middle_temporal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72685",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2665 (\"right middle temporal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1790"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2665 (FMA72685: \"right middle temporal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -21799,6 +23133,72 @@
       }
     },
     {
+      "id": "occipital_lobe_left",
+      "conceptId": "occipital_lobe",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72976",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2695 (\"left occipital lobe\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1791"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2695 (FMA72976: \"left occipital lobe\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "occipital_lobe_right",
+      "conceptId": "occipital_lobe",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72975",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2694 (\"right occipital lobe\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1792"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2694 (FMA72975: \"right occipital lobe\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "occipital_sinus_midline",
       "conceptId": "occipital_sinus",
       "side": "midline",
@@ -22568,6 +23968,46 @@
       }
     },
     {
+      "id": "orbital_gyri_left",
+      "conceptId": "orbital_gyri",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1793"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "orbital_gyri_right",
+      "conceptId": "orbital_gyri",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1794"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "orbitofrontal_branches_of_anterior_cerebral_artery_left",
       "conceptId": "orbitofrontal_branches_of_anterior_cerebral_artery",
       "side": "left",
@@ -22930,6 +24370,72 @@
         {
           "sourceId": "bp3d_4_0",
           "locator": "isa_parts_list_e.txt row 123 (FMA7198: \"pancreas\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "parahippocampal_gyrus_left",
+      "conceptId": "parahippocampal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72706",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2672 (\"left parahippocampal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1785"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2672 (FMA72706: \"left parahippocampal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "parahippocampal_gyrus_right",
+      "conceptId": "parahippocampal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72705",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2671 (\"right parahippocampal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1786"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2671 (FMA72705: \"right parahippocampal gyrus\")"
         }
       ],
       "verification": {
@@ -24659,6 +26165,39 @@
       }
     },
     {
+      "id": "pons_midline",
+      "conceptId": "pons",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:67943",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2407 (\"pons\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1775, FJ1822"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2407 (FMA67943: \"pons\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "popliteal_artery_left",
       "conceptId": "popliteal_artery",
       "side": "left",
@@ -24894,6 +26433,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "postcentral_gyrus_left",
+      "conceptId": "postcentral_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72666",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2658 (\"left postcentral gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1797"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2658 (FMA72666: \"left postcentral gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "postcentral_gyrus_right",
+      "conceptId": "postcentral_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72665",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2657 (\"right postcentral gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1798"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2657 (FMA72665: \"right postcentral gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -26087,6 +27692,46 @@
       }
     },
     {
+      "id": "posterior_part_of_superior_temporal_gyrus_left",
+      "conceptId": "posterior_part_of_superior_temporal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1839"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "posterior_part_of_superior_temporal_gyrus_right",
+      "conceptId": "posterior_part_of_superior_temporal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1840"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "posterior_pituitary_midline",
       "conceptId": "posterior_pituitary",
       "side": "midline",
@@ -26370,6 +28015,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "precentral_gyrus_left",
+      "conceptId": "precentral_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72662",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2656 (\"left precentral gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1800"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2656 (FMA72662: \"left precentral gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "precentral_gyrus_right",
+      "conceptId": "precentral_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72661",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2655 (\"right precentral gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1801"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2655 (FMA72661: \"right precentral gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -27082,6 +28793,72 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "CardioVascular41.fbx: Anterior semilunar leaflet of pulmonary valve, Left semilunar leaflet of pulmonary valve, Right semilunar leaflet of pulmonary valve"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "putamen_left",
+      "conceptId": "putamen",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72829",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2684 (\"left putamen\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1776"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2684 (FMA72829: \"left putamen\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "putamen_right",
+      "conceptId": "putamen",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72828",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2683 (\"right putamen\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1823"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2683 (FMA72828: \"right putamen\")"
         }
       ],
       "verification": {
@@ -32580,6 +34357,72 @@
       }
     },
     {
+      "id": "superior_colliculus_left",
+      "conceptId": "superior_colliculus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:73423",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2707 (\"left superior colliculus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1779"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2707 (FMA73423: \"left superior colliculus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "superior_colliculus_right",
+      "conceptId": "superior_colliculus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:73422",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2706 (\"right superior colliculus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1826"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2706 (FMA73422: \"right superior colliculus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "superior_epigastric_artery_left",
       "conceptId": "superior_epigastric_artery",
       "side": "left",
@@ -32683,6 +34526,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_frontal_gyrus_left",
+      "conceptId": "superior_frontal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72654",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2650 (\"left superior frontal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1833"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2650 (FMA72654: \"left superior frontal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "superior_frontal_gyrus_right",
+      "conceptId": "superior_frontal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72653",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2649 (\"right superior frontal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1834"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2649 (FMA72653: \"right superior frontal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -33301,6 +35210,72 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "superior_parietal_lobule_left",
+      "conceptId": "superior_parietal_lobule",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72672",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2664 (\"left superior parietal lobule\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1835"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2664 (FMA72672: \"left superior parietal lobule\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "superior_parietal_lobule_right",
+      "conceptId": "superior_parietal_lobule",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72671",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2663 (\"right superior parietal lobule\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1836"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2663 (FMA72671: \"right superior parietal lobule\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -33958,6 +35933,72 @@
         {
           "sourceId": "z_anatomy_unity_24cd3fb",
           "locator": "LymphoidOrgans100.fbx: Supraclavicular nodes.r"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supramarginal_gyrus_left",
+      "conceptId": "supramarginal_gyrus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72668",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2660 (\"left supramarginal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1841"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2660 (FMA72668: \"left supramarginal gyrus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supramarginal_gyrus_right",
+      "conceptId": "supramarginal_gyrus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:72667",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2659 (\"right supramarginal gyrus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1842"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2659 (FMA72667: \"right supramarginal gyrus\")"
         }
       ],
       "verification": {
@@ -35199,6 +37240,72 @@
       }
     },
     {
+      "id": "thalamus_left",
+      "conceptId": "thalamus",
+      "side": "left",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:258716",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2893 (\"left thalamus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1782"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2893 (FMA258716: \"left thalamus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "thalamus_right",
+      "conceptId": "thalamus",
+      "side": "right",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:258714",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2892 (\"right thalamus\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1827"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2892 (FMA258714: \"right thalamus\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "third_metacarpal_bone_left",
       "conceptId": "third_metacarpal_bone",
       "side": "left",
@@ -35394,6 +37501,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "third_ventricle_midline",
+      "conceptId": "third_ventricle",
+      "side": "midline",
+      "systems": [
+        "nervous"
+      ],
+      "fma": {
+        "value": "FMA:78454",
+        "sources": [
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2768 (\"third ventricle\")"
+          }
+        ]
+      },
+      "geometry": "bound",
+      "sources": [
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_BP3D_4.0_obj_99: FJ1730"
+        },
+        {
+          "sourceId": "bp3d_4_0",
+          "locator": "isa_parts_list_e.txt row 2768 (FMA78454: \"third ventricle\")"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {

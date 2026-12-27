@@ -24,6 +24,7 @@ import { EXTMeshoptCompression, KHRMeshQuantization } from '@gltf-transform/exte
 import { meshopt, quantize } from '@gltf-transform/functions';
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
 
+import { BP3D_FORMAT, readBp3dParts } from './bp3d.mjs';
 import { loadAndValidateAssetConfigs } from './config.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -988,7 +989,15 @@ async function main() {
       fbxPairsNeeded.set(key, { sha, fbxName });
     }
   };
+  const bp3dNeeded = new Map();
   for (const entry of allStructures) {
+    if (entry._sourceRelease.format === BP3D_FORMAT) {
+      const key = `${entry._sourceRelease.commit}::${entry.source.file}`;
+      const need = bp3dNeeded.get(key) ?? { release: entry._sourceRelease, file: entry.source.file, parts: [] };
+      need.parts.push(...entry.source.nodes);
+      bp3dNeeded.set(key, need);
+      continue;
+    }
     addFbxNeeded(entry._sourceRelease.commit, entry.source.file);
   }
   addFbxNeeded(primarySourceRelease.commit, 'SkeletalSystem100.fbx');
@@ -997,10 +1006,18 @@ async function main() {
   const sourceDocs = new Map();
   const nodeIndexBySourceKey = new Map();
 
-  for (const key of Array.from(fbxPairsNeeded.keys()).sort()) {
+  const loadSource = async (key) => {
+    const bp3d = bp3dNeeded.get(key);
+    if (bp3d) {
+      const objDir = path.join(CACHE_DIR, `downloads/bp3d-${bp3d.release.commit}/obj`, bp3d.file);
+      return readBp3dParts(objDir, bp3d.parts, bp3d.release.placement);
+    }
     const { sha, fbxName } = fbxPairsNeeded.get(key);
-    const rawGlbPath = await ensureConvertedFbx(fbxName, sha);
-    const doc = await rawIo.read(rawGlbPath);
+    return rawIo.read(await ensureConvertedFbx(fbxName, sha));
+  };
+
+  for (const key of [...fbxPairsNeeded.keys(), ...bp3dNeeded.keys()].sort()) {
+    const doc = await loadSource(key);
     sourceDocs.set(key, doc);
     const byName = new Map();
     for (const node of doc.getRoot().listNodes()) {
@@ -1035,7 +1052,7 @@ async function main() {
   for (const bundle of bundles) {
     const sha = bundle.sourceRelease.commit;
     const sourceId = bundle.sourceRelease.sourceId;
-    const repoUrl = buildZAnatomyRepoUrl(bundle.sourceRelease);
+    const fromBp3d = bundle.sourceRelease.format === BP3D_FORMAT;
 
     const doc = new Document();
     doc.getRoot().getAsset().generator = '3dbody-assets-pipeline';
@@ -1073,7 +1090,18 @@ async function main() {
             outGeom = simp.geom;
             simplifiedNodeCount++;
           }
-        } else if (isTubular(bundle.system) && rawTris > 500) {
+        } else if (entry.kind === 'organ' && fromBp3d && rawTris > 3000) {
+          const simp = simplifyBakedGeometry(rawGeom, {
+            ratio: 0.35,
+            error: 0.0002,
+            errorInMetres: true,
+            maxBboxDelta: 0.0003,
+          });
+          if (simp.simplified) {
+            outGeom = simp.geom;
+            simplifiedNodeCount++;
+          }
+        } else if (isTubular(bundle.system) && entry.kind !== 'organ' && rawTris > 500) {
           // Thin tubes: a limit relative to a long nerve's size would flatten it, so use a fixed one.
           const simp = simplifyBakedGeometry(rawGeom, {
             ratio: 0.3,
@@ -1179,7 +1207,9 @@ async function main() {
     }
 
     const modifications = [
-      'Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)',
+      fromBp3d
+        ? 'Converted OBJ to glTF/GLB; scaled by 0.97475 and shifted to fit the Z-Anatomy skull'
+        : 'Converted FBX to glTF/GLB via fbx2gltf (0.9.7-p1)',
       'Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)',
       'Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals',
       'Renamed nodes to s__<structureId>__<partIndex> with extras.structureId',
@@ -1200,16 +1230,31 @@ async function main() {
       path: `models/${fileName}`,
       sha256,
       bytes: glbBytes.byteLength,
-      source: 'Z-Anatomy (derived from BodyParts3D)',
-      author: 'Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science',
-      url: repoUrl,
-      version: sha,
-      license: {
-        id: 'CC-BY-SA-4.0',
-        url: 'https://creativecommons.org/licenses/by-sa/4.0/',
-        noticeUrl: 'models/LICENSE.md',
-      },
-      attribution: `Z-Anatomy (CC BY-SA 4.0, commit ${sha.slice(0, 7)}), derived from ${BP3D_ATTRIBUTION_VERBATIM}`,
+      ...(fromBp3d
+        ? {
+            source: 'BodyParts3D',
+            author: 'BodyParts3D © The Database Center for Life Science',
+            url: bundle.sourceRelease.url,
+            version: sha,
+            license: {
+              id: 'CC-BY-4.0',
+              url: 'https://creativecommons.org/licenses/by/4.0/',
+              noticeUrl: 'models/LICENSE.md',
+            },
+            attribution: BP3D_ATTRIBUTION_VERBATIM,
+          }
+        : {
+            source: 'Z-Anatomy (derived from BodyParts3D)',
+            author: 'Gauthier Kervyn / Z-Anatomy; BodyParts3D © The Database Center for Life Science',
+            url: buildZAnatomyRepoUrl(bundle.sourceRelease),
+            version: sha,
+            license: {
+              id: 'CC-BY-SA-4.0',
+              url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+              noticeUrl: 'models/LICENSE.md',
+            },
+            attribution: `Z-Anatomy (CC BY-SA 4.0, commit ${sha.slice(0, 7)}), derived from ${BP3D_ATTRIBUTION_VERBATIM}`,
+          }),
       modifications,
       structureIds: bundle.entries.map((e) => e.structureId),
       verification: VERIFICATION_STAMP,

@@ -6,11 +6,15 @@ export type MaterialVisualState =
   | 'normal'
   | 'dimmed'
   | 'ghost'
+  | 'see_through'
   | 'hovered'
   | 'selected'
   | 'related_direct'
   | 'related_extended'
   | 'skeleton_context';
+
+/** Organs in front of the selected structure: a hint of their shape, several layers deep. */
+const SEE_THROUGH_OPACITY = 0.1;
 
 const FALLBACK_COLORS: Readonly<Record<string, string>> = {
   '--color-system-nerve': '#b8860b',
@@ -76,6 +80,8 @@ export function appearanceToMaterialState(
       return 'dimmed';
     case 'ghost':
       return 'ghost';
+    case 'see_through':
+      return 'see_through';
   }
 }
 
@@ -150,6 +156,15 @@ export class AnatomyMaterialLibrary {
         mat.transparent = true;
         mat.opacity = this.ghostOpacity;
         mat.depthTest = true;
+        mat.depthWrite = false;
+        break;
+      }
+      case 'see_through': {
+        mat.color.copy(base);
+        mat.roughness = 0.75;
+        mat.metalness = 0;
+        mat.transparent = true;
+        mat.opacity = SEE_THROUGH_OPACITY;
         mat.depthWrite = false;
         break;
       }

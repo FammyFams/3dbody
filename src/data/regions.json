@@ -5565,6 +5565,24 @@
           ]
         },
         {
+          "value": "amygdala_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1753 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "amygdala_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1829 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "angular_artery_left",
           "sources": [
             {
@@ -5579,6 +5597,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Angular artery.r (position in the model, height 1.55–1.67 m)"
+            }
+          ]
+        },
+        {
+          "value": "angular_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1732 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "angular_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1733 (position in the model)"
             }
           ]
         },
@@ -5741,6 +5777,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Anterior intercavernous sinus (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_part_of_superior_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1837 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "anterior_part_of_superior_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1838 (position in the model)"
             }
           ]
         },
@@ -5952,6 +6006,24 @@
           ]
         },
         {
+          "value": "caudate_nucleus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1754 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "caudate_nucleus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1802 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "cavernous_sinus_left",
           "sources": [
             {
@@ -5988,6 +6060,33 @@
           ]
         },
         {
+          "value": "cerebellum_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1781 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cerebellum_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1830 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cerebral_aqueduct_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1738 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "chorda_tympani_left",
           "sources": [
             {
@@ -6002,6 +6101,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "NervousSystem100.fbx: Chorda tympani.r (position in the model, height 1.56–1.58 m)"
+            }
+          ]
+        },
+        {
+          "value": "cingulate_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1739 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "cingulate_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1740 (position in the model)"
             }
           ]
         },
@@ -6038,6 +6155,15 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "corpus_callosum_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1742 (position in the model)"
             }
           ]
         },
@@ -6231,6 +6357,24 @@
           ]
         },
         {
+          "value": "fornix_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1756, FJ1804, FJ1741 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "fourth_ventricle_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1731 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "frontal_bone_midline",
           "sources": [
             {
@@ -6294,6 +6438,24 @@
           ]
         },
         {
+          "value": "fusiform_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1783 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "fusiform_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1784 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "genioglossus_left",
           "sources": [
             {
@@ -6308,6 +6470,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Tongue, Figure 11.12)"
+            }
+          ]
+        },
+        {
+          "value": "globus_pallidus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1757 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "globus_pallidus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1805 (position in the model)"
             }
           ]
         },
@@ -6348,6 +6528,24 @@
           ]
         },
         {
+          "value": "hippocampus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1759 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "hippocampus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1807 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "hyoglossus_left",
           "sources": [
             {
@@ -6384,6 +6582,15 @@
           ]
         },
         {
+          "value": "hypothalamus_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1760, FJ1808 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "inferior_alveolar_artery_left",
           "sources": [
             {
@@ -6416,6 +6623,42 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "NervousSystem100.fbx: Inferior alveolar nerve.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_colliculus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1762 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_colliculus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1810 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_frontal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1744 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_frontal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1745 (position in the model)"
             }
           ]
         },
@@ -6555,6 +6798,24 @@
           ]
         },
         {
+          "value": "inferior_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1746 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "inferior_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1747 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "infra_orbital_artery_left",
           "sources": [
             {
@@ -6573,6 +6834,24 @@
           ]
         },
         {
+          "value": "insula_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1748 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "insula_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1749 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "insular_branches_of_middle_cerebral_artery_m2_left",
           "sources": [
             {
@@ -6587,6 +6866,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Insular branches of middle cerebral artery (M2).r (position in the model, height 1.62–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "internal_capsule_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1750 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "internal_capsule_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1751 (position in the model)"
             }
           ]
         },
@@ -6749,6 +7046,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 11.3 (Axial Muscles of the Head, Neck, and Back — Muscles That Move the Eyes, Table 11.3)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_ventricle_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1767 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "lateral_ventricle_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1814 (position in the model)"
             }
           ]
         },
@@ -7059,6 +7374,15 @@
           ]
         },
         {
+          "value": "mammillary_bodies_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1768, FJ1815 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "mandible_midline",
           "sources": [
             {
@@ -7230,6 +7554,15 @@
           ]
         },
         {
+          "value": "medulla_oblongata_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1769, FJ1831 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "meningeal_branch_of_maxillary_nerve_left",
           "sources": [
             {
@@ -7302,6 +7635,15 @@
           ]
         },
         {
+          "value": "midbrain_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1770, FJ1817, FJ1774, FJ1821 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "middle_cells_of_ethmoid_bone_left",
           "sources": [
             {
@@ -7356,6 +7698,24 @@
           ]
         },
         {
+          "value": "middle_frontal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1787 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_frontal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1788 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "middle_meningeal_artery_left",
           "sources": [
             {
@@ -7388,6 +7748,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Middle pharyngeal constrictor.r (position in the model, height 1.50–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "middle_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1789 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "middle_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1790 (position in the model)"
             }
           ]
         },
@@ -7553,6 +7931,24 @@
             {
               "sourceId": "openstax_ap_2e",
               "locator": "Section 7.2 (The Skull — Bones of the Brain Case)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_lobe_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1791 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "occipital_lobe_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1792 (position in the model)"
             }
           ]
         },
@@ -7755,6 +8151,24 @@
           ]
         },
         {
+          "value": "orbital_gyri_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1793 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "orbital_gyri_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1794 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "orbitofrontal_branches_of_anterior_cerebral_artery_left",
           "sources": [
             {
@@ -7832,6 +8246,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Palatopharyngeus muscle.r (position in the model, height 1.46–1.55 m)"
+            }
+          ]
+        },
+        {
+          "value": "parahippocampal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1785 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "parahippocampal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1786 (position in the model)"
             }
           ]
         },
@@ -7953,6 +8385,15 @@
           ]
         },
         {
+          "value": "pons_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1775, FJ1822 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "postcentral_arterial_branch_left",
           "sources": [
             {
@@ -7967,6 +8408,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Postcentral arterial branch.r (position in the model, height 1.63–1.69 m)"
+            }
+          ]
+        },
+        {
+          "value": "postcentral_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1797 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "postcentral_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1798 (position in the model)"
             }
           ]
         },
@@ -8178,6 +8637,24 @@
           ]
         },
         {
+          "value": "posterior_part_of_superior_temporal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1839 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "posterior_part_of_superior_temporal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1840 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "posterior_pituitary_midline",
           "sources": [
             {
@@ -8223,6 +8700,24 @@
           ]
         },
         {
+          "value": "precentral_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1800 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "precentral_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1801 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "prefrontal_artery_left",
           "sources": [
             {
@@ -8255,6 +8750,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Procerus muscle.r (position in the model, height 1.59–1.63 m)"
+            }
+          ]
+        },
+        {
+          "value": "putamen_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1776 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "putamen_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1823 (position in the model)"
             }
           ]
         },
@@ -8574,6 +9087,42 @@
           ]
         },
         {
+          "value": "superior_colliculus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1779 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_colliculus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1826 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_frontal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1833 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_frontal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1834 (position in the model)"
+            }
+          ]
+        },
+        {
           "value": "superior_labial_artery_left",
           "sources": [
             {
@@ -8642,6 +9191,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Superior ophthalmic vein.r (position in the model, height 1.60–1.61 m)"
+            }
+          ]
+        },
+        {
+          "value": "superior_parietal_lobule_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1835 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "superior_parietal_lobule_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1836 (position in the model)"
             }
           ]
         },
@@ -8723,6 +9290,24 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "CardioVascular41.fbx: Supra-orbital artery.r (position in the model, height 1.60–1.65 m)"
+            }
+          ]
+        },
+        {
+          "value": "supramarginal_gyrus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1841 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "supramarginal_gyrus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1842 (position in the model)"
             }
           ]
         },
@@ -8813,6 +9398,33 @@
             {
               "sourceId": "z_anatomy_unity_24cd3fb",
               "locator": "MuscularSystem100.fbx: Temporoparietalis muscle.r (position in the model, height 1.57–1.68 m)"
+            }
+          ]
+        },
+        {
+          "value": "thalamus_left",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1782 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "thalamus_right",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1827 (position in the model)"
+            }
+          ]
+        },
+        {
+          "value": "third_ventricle_midline",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_BP3D_4.0_obj_99: FJ1730 (position in the model)"
             }
           ]
         },

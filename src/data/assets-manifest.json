@@ -902,6 +902,167 @@
       }
     },
     {
+      "id": "brain_left_nervous",
+      "path": "models/brain-left-nervous.e57aae52.glb",
+      "sha256": "e57aae52dead74952d930d86ebcb736d56484267aab05db5423c5c19ca1a55e1",
+      "bytes": 579040,
+      "source": "BodyParts3D",
+      "author": "BodyParts3D © The Database Center for Life Science",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "version": "4.0",
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted OBJ to glTF/GLB; scaled by 0.97475 and shifted to fit the Z-Anatomy skull",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 13 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "amygdala_left",
+        "angular_gyrus_left",
+        "anterior_part_of_superior_temporal_gyrus_left",
+        "caudate_nucleus_left",
+        "cerebellum_left",
+        "cingulate_gyrus_left",
+        "fusiform_gyrus_left",
+        "globus_pallidus_left",
+        "hippocampus_left",
+        "inferior_colliculus_left",
+        "inferior_frontal_gyrus_left",
+        "inferior_temporal_gyrus_left",
+        "insula_left",
+        "internal_capsule_left",
+        "lateral_ventricle_left",
+        "middle_frontal_gyrus_left",
+        "middle_temporal_gyrus_left",
+        "occipital_lobe_left",
+        "orbital_gyri_left",
+        "parahippocampal_gyrus_left",
+        "postcentral_gyrus_left",
+        "posterior_part_of_superior_temporal_gyrus_left",
+        "precentral_gyrus_left",
+        "putamen_left",
+        "superior_colliculus_left",
+        "superior_frontal_gyrus_left",
+        "superior_parietal_lobule_left",
+        "supramarginal_gyrus_left",
+        "thalamus_left"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brain_midline_nervous",
+      "path": "models/brain-midline-nervous.e0076f26.glb",
+      "sha256": "e0076f26397bd1edc0fce310b40279124cc0d72d26114ab6ec1524e3eec3ef83",
+      "bytes": 404128,
+      "source": "BodyParts3D",
+      "author": "BodyParts3D © The Database Center for Life Science",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "version": "4.0",
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted OBJ to glTF/GLB; scaled by 0.97475 and shifted to fit the Z-Anatomy skull",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 14 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "cerebral_aqueduct_midline",
+        "corpus_callosum_midline",
+        "fornix_midline",
+        "fourth_ventricle_midline",
+        "hypothalamus_midline",
+        "mammillary_bodies_midline",
+        "medulla_oblongata_midline",
+        "midbrain_midline",
+        "pons_midline",
+        "third_ventricle_midline"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "brain_right_nervous",
+      "path": "models/brain-right-nervous.27232ec1.glb",
+      "sha256": "27232ec1ee1d648446db75ee91d4ca5f41736d061cef10b3d4374b0bb63b525a",
+      "bytes": 576224,
+      "source": "BodyParts3D",
+      "author": "BodyParts3D © The Database Center for Life Science",
+      "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+      "version": "4.0",
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "noticeUrl": "models/LICENSE.md"
+      },
+      "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "modifications": [
+        "Converted OBJ to glTF/GLB; scaled by 0.97475 and shifted to fit the Z-Anatomy skull",
+        "Baked world transforms into glTF meters (+Y up, +Z anterior, -X anatomical right)",
+        "Dropped source materials, UVs, tangents, and vertex colors; retained positions and normals",
+        "Renamed nodes to s__<structureId>__<partIndex> with extras.structureId",
+        "Per-primitive MeshoptSimplifier on nervous meshes (>500 tris, error<=0.1mm, bbox drift<=0.3mm; 13 nodes simplified)",
+        "Quantized attributes (14-bit position, 10-bit normal) and compressed via EXT_meshopt_compression (level=medium)"
+      ],
+      "structureIds": [
+        "amygdala_right",
+        "angular_gyrus_right",
+        "anterior_part_of_superior_temporal_gyrus_right",
+        "caudate_nucleus_right",
+        "cerebellum_right",
+        "cingulate_gyrus_right",
+        "fusiform_gyrus_right",
+        "globus_pallidus_right",
+        "hippocampus_right",
+        "inferior_colliculus_right",
+        "inferior_frontal_gyrus_right",
+        "inferior_temporal_gyrus_right",
+        "insula_right",
+        "internal_capsule_right",
+        "lateral_ventricle_right",
+        "middle_frontal_gyrus_right",
+        "middle_temporal_gyrus_right",
+        "occipital_lobe_right",
+        "orbital_gyri_right",
+        "parahippocampal_gyrus_right",
+        "postcentral_gyrus_right",
+        "posterior_part_of_superior_temporal_gyrus_right",
+        "precentral_gyrus_right",
+        "putamen_right",
+        "superior_colliculus_right",
+        "superior_frontal_gyrus_right",
+        "superior_parietal_lobule_right",
+        "supramarginal_gyrus_right",
+        "thalamus_right"
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "gemini-4-neon-high",
+        "checkedOn": "2026-12-17"
+      }
+    },
+    {
       "id": "head_neck_left_arterial",
       "path": "models/head-neck-left-arterial.5449b749.glb",
       "sha256": "5449b749fa2eec663bf867cede8b03d27decd8a4dff56af6a5ff6933e30e5b9e",

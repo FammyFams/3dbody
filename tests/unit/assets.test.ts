@@ -320,6 +320,7 @@ describe('multi-region asset pipeline config discovery and validation (scripts/a
     expect(plan.configs.map((c) => [c.regionGroup, c.filePrefix, c.proxies])).toEqual([
       ['abdomen', 'abdomen', 'abdomen'],
       ['back', 'back', 'back'],
+      ['brain', 'brain', 'none'],
       ['head_neck', 'head-neck', 'head_neck'],
       ['lower_limb', 'lower-limb', 'lower_limb'],
       ['pelvis', 'pelvis', 'pelvis'],

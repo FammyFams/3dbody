@@ -10,12 +10,12 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "totals": {
-    "regionBundlesBytes": 26511208,
-    "regionBundlesMegabytes": 25.283,
+    "regionBundlesBytes": 28070600,
+    "regionBundlesMegabytes": 26.77,
     "overviewBytes": 1247584,
     "overviewMegabytes": 1.19,
-    "allModelsBytes": 27758792,
-    "allModelsMegabytes": 26.473,
+    "allModelsBytes": 29318184,
+    "allModelsMegabytes": 27.96,
     "byRegionGroup": {
       "abdomen": {
         "bytes": 3781156,
@@ -24,6 +24,10 @@
       "back": {
         "bytes": 2084068,
         "megabytes": 1.988
+      },
+      "brain": {
+        "bytes": 1559392,
+        "megabytes": 1.487
       },
       "head_neck": {
         "bytes": 6783140,
@@ -340,6 +344,42 @@
       "trianglesAfter": 5610,
       "simplifiedNodeCount": 2,
       "maxBboxErrorMm": 0.0137
+    },
+    {
+      "assetId": "brain_left_nervous",
+      "path": "models/brain-left-nervous.e57aae52.glb",
+      "bytes": 579040,
+      "megabytes": 0.552,
+      "structureCount": 29,
+      "nodeCount": 29,
+      "trianglesBefore": 128510,
+      "trianglesAfter": 72932,
+      "simplifiedNodeCount": 13,
+      "maxBboxErrorMm": 0.0386
+    },
+    {
+      "assetId": "brain_midline_nervous",
+      "path": "models/brain-midline-nervous.e0076f26.glb",
+      "bytes": 404128,
+      "megabytes": 0.385,
+      "structureCount": 10,
+      "nodeCount": 19,
+      "trianglesBefore": 126598,
+      "trianglesAfter": 47558,
+      "simplifiedNodeCount": 14,
+      "maxBboxErrorMm": 0.053
+    },
+    {
+      "assetId": "brain_right_nervous",
+      "path": "models/brain-right-nervous.27232ec1.glb",
+      "bytes": 576224,
+      "megabytes": 0.55,
+      "structureCount": 29,
+      "nodeCount": 29,
+      "trianglesBefore": 126494,
+      "trianglesAfter": 71990,
+      "simplifiedNodeCount": 13,
+      "maxBboxErrorMm": 0.1132
     },
     {
       "assetId": "head_neck_left_arterial",

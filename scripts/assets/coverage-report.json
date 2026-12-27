@@ -10,8 +10,8 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 827,
-    "foundStructureCount": 1506,
+    "foundConceptCount": 866,
+    "foundStructureCount": 1574,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
@@ -383,6 +383,28 @@
       }
     },
     {
+      "conceptId": "amygdala",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "amygdala_left",
+          "nodes": [
+            "FJ1753"
+          ]
+        },
+        "right": {
+          "structureId": "amygdala_right",
+          "nodes": [
+            "FJ1829"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anconeus",
       "kind": "muscle",
       "systems": [
@@ -422,6 +444,28 @@
           "structureId": "angular_artery_right",
           "nodes": [
             "Angular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "angular_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "angular_gyrus_left",
+          "nodes": [
+            "FJ1732"
+          ]
+        },
+        "right": {
+          "structureId": "angular_gyrus_right",
+          "nodes": [
+            "FJ1733"
           ]
         }
       }
@@ -905,6 +949,28 @@
           "structureId": "anterior_jugular_vein_right",
           "nodes": [
             "Anterior jugular vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_part_of_superior_temporal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "anterior_part_of_superior_temporal_gyrus_left",
+          "nodes": [
+            "FJ1837"
+          ]
+        },
+        "right": {
+          "structureId": "anterior_part_of_superior_temporal_gyrus_right",
+          "nodes": [
+            "FJ1838"
           ]
         }
       }
@@ -1898,6 +1964,28 @@
       }
     },
     {
+      "conceptId": "caudate_nucleus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "caudate_nucleus_left",
+          "nodes": [
+            "FJ1754"
+          ]
+        },
+        "right": {
+          "structureId": "caudate_nucleus_right",
+          "nodes": [
+            "FJ1802"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "cavernous_sinus",
       "kind": "vein",
       "systems": [
@@ -1980,6 +2068,44 @@
       }
     },
     {
+      "conceptId": "cerebellum",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "cerebellum_left",
+          "nodes": [
+            "FJ1781"
+          ]
+        },
+        "right": {
+          "structureId": "cerebellum_right",
+          "nodes": [
+            "FJ1830"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "cerebral_aqueduct",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "cerebral_aqueduct_midline",
+          "nodes": [
+            "FJ1738"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "chorda_tympani",
       "kind": "nerve",
       "systems": [
@@ -1997,6 +2123,28 @@
           "structureId": "chorda_tympani_right",
           "nodes": [
             "Chorda tympani.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "cingulate_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "cingulate_gyrus_left",
+          "nodes": [
+            "FJ1739"
+          ]
+        },
+        "right": {
+          "structureId": "cingulate_gyrus_right",
+          "nodes": [
+            "FJ1740"
           ]
         }
       }
@@ -2445,6 +2593,22 @@
           "structureId": "coronary_sinus_unpaired",
           "nodes": [
             "Coronary sinus"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "corpus_callosum",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "corpus_callosum_midline",
+          "nodes": [
+            "FJ1742"
           ]
         }
       }
@@ -4890,6 +5054,24 @@
       }
     },
     {
+      "conceptId": "fornix",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "fornix_midline",
+          "nodes": [
+            "FJ1756",
+            "FJ1804",
+            "FJ1741"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "fourth_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -4951,6 +5133,22 @@
           "structureId": "fourth_rib_right",
           "nodes": [
             "Fourth rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fourth_ventricle",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "fourth_ventricle_midline",
+          "nodes": [
+            "FJ1731"
           ]
         }
       }
@@ -5033,6 +5231,28 @@
           "structureId": "frontalis_right",
           "nodes": [
             "Frontalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "fusiform_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "fusiform_gyrus_left",
+          "nodes": [
+            "FJ1783"
+          ]
+        },
+        "right": {
+          "structureId": "fusiform_gyrus_right",
+          "nodes": [
+            "FJ1784"
           ]
         }
       }
@@ -5199,6 +5419,28 @@
           "structureId": "genitofemoral_nerve_right",
           "nodes": [
             "Genitofemoral nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "globus_pallidus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "globus_pallidus_left",
+          "nodes": [
+            "FJ1757"
+          ]
+        },
+        "right": {
+          "structureId": "globus_pallidus_right",
+          "nodes": [
+            "FJ1805"
           ]
         }
       }
@@ -5466,6 +5708,28 @@
       }
     },
     {
+      "conceptId": "hippocampus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "hippocampus_left",
+          "nodes": [
+            "FJ1759"
+          ]
+        },
+        "right": {
+          "structureId": "hippocampus_right",
+          "nodes": [
+            "FJ1807"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "humerus",
       "kind": "bone",
       "systems": [
@@ -5543,6 +5807,23 @@
           "structureId": "hypoglossal_nerve_right",
           "nodes": [
             "Hypoglossal nerve (XII).r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "hypothalamus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "hypothalamus_midline",
+          "nodes": [
+            "FJ1760",
+            "FJ1808"
           ]
         }
       }
@@ -5812,6 +6093,28 @@
       }
     },
     {
+      "conceptId": "inferior_colliculus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "inferior_colliculus_left",
+          "nodes": [
+            "FJ1762"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_colliculus_right",
+          "nodes": [
+            "FJ1810"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_epigastric_artery",
       "kind": "artery",
       "systems": [
@@ -5851,6 +6154,28 @@
           "structureId": "inferior_epigastric_vein_right",
           "nodes": [
             "Inferior epigastric vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_frontal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "inferior_frontal_gyrus_left",
+          "nodes": [
+            "FJ1744"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_frontal_gyrus_right",
+          "nodes": [
+            "FJ1745"
           ]
         }
       }
@@ -6327,6 +6652,28 @@
       }
     },
     {
+      "conceptId": "inferior_temporal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "inferior_temporal_gyrus_left",
+          "nodes": [
+            "FJ1746"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_temporal_gyrus_right",
+          "nodes": [
+            "FJ1747"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_thyroid_artery",
       "kind": "artery",
       "systems": [
@@ -6520,6 +6867,28 @@
       }
     },
     {
+      "conceptId": "insula",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "insula_left",
+          "nodes": [
+            "FJ1748"
+          ]
+        },
+        "right": {
+          "structureId": "insula_right",
+          "nodes": [
+            "FJ1749"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "insular_branches_of_middle_cerebral_artery_m2",
       "kind": "artery",
       "systems": [
@@ -6669,6 +7038,28 @@
           "structureId": "internal_abdominal_oblique_right",
           "nodes": [
             "Internal abdominal oblique muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "internal_capsule",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "internal_capsule_left",
+          "nodes": [
+            "FJ1750"
+          ]
+        },
+        "right": {
+          "structureId": "internal_capsule_right",
+          "nodes": [
+            "FJ1751"
           ]
         }
       }
@@ -7479,6 +7870,28 @@
           "structureId": "lateral_thoracic_vein_right",
           "nodes": [
             "Lateral thoracic vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lateral_ventricle",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "lateral_ventricle_left",
+          "nodes": [
+            "FJ1767"
+          ]
+        },
+        "right": {
+          "structureId": "lateral_ventricle_right",
+          "nodes": [
+            "FJ1814"
           ]
         }
       }
@@ -8366,6 +8779,23 @@
       }
     },
     {
+      "conceptId": "mammillary_bodies",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "mammillary_bodies_midline",
+          "nodes": [
+            "FJ1768",
+            "FJ1815"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "mandible",
       "kind": "bone",
       "systems": [
@@ -8942,6 +9372,23 @@
       }
     },
     {
+      "conceptId": "medulla_oblongata",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "medulla_oblongata_midline",
+          "nodes": [
+            "FJ1769",
+            "FJ1831"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "meningeal_branch_of_maxillary_nerve",
       "kind": "nerve",
       "systems": [
@@ -9025,6 +9472,25 @@
           "structureId": "mentalis_right",
           "nodes": [
             "Mentalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "midbrain",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "midbrain_midline",
+          "nodes": [
+            "FJ1770",
+            "FJ1817",
+            "FJ1774",
+            "FJ1821"
           ]
         }
       }
@@ -9144,6 +9610,28 @@
       }
     },
     {
+      "conceptId": "middle_frontal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "middle_frontal_gyrus_left",
+          "nodes": [
+            "FJ1787"
+          ]
+        },
+        "right": {
+          "structureId": "middle_frontal_gyrus_right",
+          "nodes": [
+            "FJ1788"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "middle_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -9221,6 +9709,28 @@
           "structureId": "middle_pharyngeal_constrictor_right",
           "nodes": [
             "Middle pharyngeal constrictor.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_temporal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "middle_temporal_gyrus_left",
+          "nodes": [
+            "FJ1789"
+          ]
+        },
+        "right": {
+          "structureId": "middle_temporal_gyrus_right",
+          "nodes": [
+            "FJ1790"
           ]
         }
       }
@@ -9806,6 +10316,28 @@
       }
     },
     {
+      "conceptId": "occipital_lobe",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "occipital_lobe_left",
+          "nodes": [
+            "FJ1791"
+          ]
+        },
+        "right": {
+          "structureId": "occipital_lobe_right",
+          "nodes": [
+            "FJ1792"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "occipital_sinus",
       "kind": "vein",
       "systems": [
@@ -10149,6 +10681,28 @@
       }
     },
     {
+      "conceptId": "orbital_gyri",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "orbital_gyri_left",
+          "nodes": [
+            "FJ1793"
+          ]
+        },
+        "right": {
+          "structureId": "orbital_gyri_right",
+          "nodes": [
+            "FJ1794"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "orbitofrontal_branches_of_anterior_cerebral_artery",
       "kind": "artery",
       "systems": [
@@ -10308,6 +10862,28 @@
           "structureId": "pancreas_unpaired",
           "nodes": [
             "Pancreas"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parahippocampal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "parahippocampal_gyrus_left",
+          "nodes": [
+            "FJ1785"
+          ]
+        },
+        "right": {
+          "structureId": "parahippocampal_gyrus_right",
+          "nodes": [
+            "FJ1786"
           ]
         }
       }
@@ -11167,6 +11743,23 @@
       }
     },
     {
+      "conceptId": "pons",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "pons_midline",
+          "nodes": [
+            "FJ1775",
+            "FJ1822"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "popliteal_artery",
       "kind": "artery",
       "systems": [
@@ -11250,6 +11843,28 @@
           "structureId": "postcentral_arterial_branch_right",
           "nodes": [
             "Postcentral arterial branch.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "postcentral_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "postcentral_gyrus_left",
+          "nodes": [
+            "FJ1797"
+          ]
+        },
+        "right": {
+          "structureId": "postcentral_gyrus_right",
+          "nodes": [
+            "FJ1798"
           ]
         }
       }
@@ -11843,6 +12458,28 @@
       }
     },
     {
+      "conceptId": "posterior_part_of_superior_temporal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "posterior_part_of_superior_temporal_gyrus_left",
+          "nodes": [
+            "FJ1839"
+          ]
+        },
+        "right": {
+          "structureId": "posterior_part_of_superior_temporal_gyrus_right",
+          "nodes": [
+            "FJ1840"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_pituitary",
       "kind": "organ",
       "systems": [
@@ -11986,6 +12623,28 @@
           "structureId": "posterior_tibial_veins_right",
           "nodes": [
             "Posterior tibial veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "precentral_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "precentral_gyrus_left",
+          "nodes": [
+            "FJ1800"
+          ]
+        },
+        "right": {
+          "structureId": "precentral_gyrus_right",
+          "nodes": [
+            "FJ1801"
           ]
         }
       }
@@ -12321,6 +12980,28 @@
             "Anterior semilunar leaflet of pulmonary valve",
             "Left semilunar leaflet of pulmonary valve",
             "Right semilunar leaflet of pulmonary valve"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "putamen",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "putamen_left",
+          "nodes": [
+            "FJ1776"
+          ]
+        },
+        "right": {
+          "structureId": "putamen_right",
+          "nodes": [
+            "FJ1823"
           ]
         }
       }
@@ -14661,6 +15342,28 @@
       }
     },
     {
+      "conceptId": "superior_colliculus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "superior_colliculus_left",
+          "nodes": [
+            "FJ1779"
+          ]
+        },
+        "right": {
+          "structureId": "superior_colliculus_right",
+          "nodes": [
+            "FJ1826"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_epigastric_artery",
       "kind": "artery",
       "systems": [
@@ -14700,6 +15403,28 @@
           "structureId": "superior_epigastric_veins_right",
           "nodes": [
             "Superior epigastric veins.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_frontal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "superior_frontal_gyrus_left",
+          "nodes": [
+            "FJ1833"
+          ]
+        },
+        "right": {
+          "structureId": "superior_frontal_gyrus_right",
+          "nodes": [
+            "FJ1834"
           ]
         }
       }
@@ -15022,6 +15747,28 @@
       }
     },
     {
+      "conceptId": "superior_parietal_lobule",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "superior_parietal_lobule_left",
+          "nodes": [
+            "FJ1835"
+          ]
+        },
+        "right": {
+          "structureId": "superior_parietal_lobule_right",
+          "nodes": [
+            "FJ1836"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_petrosal_sinus",
       "kind": "vein",
       "systems": [
@@ -15323,6 +16070,28 @@
           "structureId": "supraclavicular_nodes_right",
           "nodes": [
             "Supraclavicular nodes.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supramarginal_gyrus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "supramarginal_gyrus_left",
+          "nodes": [
+            "FJ1841"
+          ]
+        },
+        "right": {
+          "structureId": "supramarginal_gyrus_right",
+          "nodes": [
+            "FJ1842"
           ]
         }
       }
@@ -15836,6 +16605,28 @@
       }
     },
     {
+      "conceptId": "thalamus",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "left": {
+          "structureId": "thalamus_left",
+          "nodes": [
+            "FJ1782"
+          ]
+        },
+        "right": {
+          "structureId": "thalamus_right",
+          "nodes": [
+            "FJ1827"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "third_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -15897,6 +16688,22 @@
           "structureId": "third_rib_right",
           "nodes": [
             "Third rib.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "third_ventricle",
+      "kind": "organ",
+      "systems": [
+        "nervous"
+      ],
+      "sourceFile": "isa_BP3D_4.0_obj_99",
+      "sides": {
+        "midline": {
+          "structureId": "third_ventricle_midline",
+          "nodes": [
+            "FJ1730"
           ]
         }
       }
