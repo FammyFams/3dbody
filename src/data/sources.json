@@ -2071,6 +2071,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_adrenal_glands",
+      "title": "Anatomy, Abdomen and Pelvis: Adrenal Glands (Suprarenal Glands)",
+      "author": "Rishi Megha; Chase J. Wehrle; Sarang Kashyap; Stephen W. Leslie",
+      "version": "Updated 2022-10-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482264/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_ain_syndrome",
       "title": "Anterior Interosseous Syndrome",
       "author": "Hossein Akhondi; Forshing Lui; Matthew A. Varacallo",
@@ -2743,6 +2751,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_cingulate_cortex",
+      "title": "Neuroanatomy, Cingulate Cortex",
+      "author": "Fareed R. Jumah; Rimal H. Dossani",
+      "version": "Updated 2022-12-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537077/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_circle_of_willis",
       "title": "Neuroanatomy, Circle of Willis",
       "author": "Julie Rosner; Vamsi Reddy; Forshing Lui",
@@ -3127,6 +3143,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_epiglottic_vallecula",
+      "title": "Anatomy, Head and Neck: Epiglottic Vallecula",
+      "author": "Khristopher R. Faiss; Sandeep Sharma",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538223/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_epistaxis_evaluation_and_management",
       "title": "Epistaxis: Evaluation and Management",
       "author": "Ayesha Tabassom; Candace Crist; Julia J. Dahlstrom",
@@ -3332,6 +3356,14 @@
       "author": "Marc H. Hohman; Ahmed A. Al-Sayed",
       "version": "Updated 2023-03-01",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK553095/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_female_external_genitalia",
+      "title": "Anatomy, Abdomen and Pelvis: Female External Genitalia",
+      "author": "John D. Nguyen; Adegbenro O. Fakoya; Hieu Duong",
+      "version": "Updated 2025-02-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547703/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3572,6 +3604,14 @@
       "author": "Muhammad Atif Ameer; Sarosh Vaqar; Amrut Savadkar; Babak Khazaeni",
       "version": "Updated 2024-05-02",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK459376/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_glabella",
+      "title": "Anatomy, Head and Neck: Glabella",
+      "author": "Hannah M. Walker; Pradip R. Chauhan",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK555993/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4735,6 +4775,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_nerves",
+      "title": "Anatomy, Abdomen and Pelvis, Nerves",
+      "author": "Sharon B. Park; Dr. Rohin Garg; Paramvir Singh",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542245/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_neurogenic_bladder_and_neurogenic_lower_urinary_tract_dysfunction",
       "title": "Neurogenic Bladder and Neurogenic Lower Urinary Tract Dysfunction",
       "author": "Stephen W. Leslie; Prasanna Tadi; Muhammad Tayyeb",
@@ -5263,6 +5311,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_posterior_auricular_nerve",
+      "title": "Anatomy, Head and Neck, Posterior Auricular Nerve",
+      "author": "Paul T. Cowan; Sunil Munakomi",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544243/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_posterior_cerebral_arteries",
       "title": "Neuroanatomy, Posterior Cerebral Arteries",
       "author": "Kinaan Javed; Vamsi Reddy; Joe M. Das",
@@ -5373,6 +5429,14 @@
       "version": "Updated 2023-08-08",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK535418/",
       "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_pterygopalatine_fossa",
+      "title": "Anatomy, Pterygopalatine Fossa",
+      "author": "Zachary J. Cappello; Tafline C. Arbor; Kevin L. Potts",
+      "version": "Updated 2024-04-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK513269/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_pudendal_nerve",
@@ -5780,6 +5844,14 @@
       "author": "Abdulraheem A. Altalib; Kathleen H. Miao; Ritesh G. Menezes",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK541141/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_stomach",
+      "title": "Anatomy, Abdomen and Pelvis: Stomach",
+      "author": "Shazia R. Chaudhry; Maria Nataly P. Liman; Adekunle E. Omole; Diana C. Peterson",
+      "version": "Updated 2024-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482334/",
       "accessedOn": "2026-12-27"
     },
     {
