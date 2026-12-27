@@ -2223,6 +2223,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_appendicular_skeleton",
+      "title": "Anatomy, Appendicular Skeleton",
+      "author": "Bradley W. Anderson; John Ekblad; Asa C. Black; Bruno Bordoni",
+      "version": "Updated 2024-04-21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535397/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_appendix",
       "title": "Anatomy, Abdomen and Pelvis: Appendix",
       "author": "Bonnie D. Hodge; Sarang Kashyap; Arshia Khorasani-Zadeh",
@@ -2663,6 +2671,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_cerebral_blood_flow",
+      "title": "Anatomy, Head and Neck: Cerebral Blood Flow",
+      "author": "Mahammed Z. Khan Suheb; Bruno Bordoni",
+      "version": "Updated 2026-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538134/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_cerebral_blood_supply",
       "title": "Neuroanatomy, Cerebral Blood Supply",
       "author": "Landry M. Konan; Vamsi Reddy; Fassil B. Mesfin",
@@ -2836,6 +2852,14 @@
       "author": "Yash Nene; Talha N. Jilani",
       "version": "Updated 2023-08-07",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK545227/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_coronary_sinus",
+      "title": "Anatomy, Thorax, Coronary Sinus",
+      "author": "Alexander Wilson; Beenish S. Bhutta",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557566/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3815,6 +3839,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_heart_anterior_right_atrial_arteries",
+      "title": "Anatomy, Thorax, Heart Anterior Right Atrial Arteries",
+      "author": "Ibrahim B. Baida; Nazia M. Sadiq",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545215/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_heart_aorta",
       "title": "Anatomy, Thorax, Heart Aorta",
       "author": "James S. Shahoud; Julia H. Miao; Srinivasa Rao Bolla",
@@ -3836,6 +3868,14 @@
       "author": "William D. Tucker; Carly Weber; Bracken Burns",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534812/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_heart_veins",
+      "title": "Anatomy, Thorax, Heart Veins",
+      "author": "Julia H. Miao; Amgad N. Makaryus",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549786/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5116,6 +5156,14 @@
       "author": "Peter Sam; Chad A. LaGrange",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK482236/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_percutaneous_transluminal_coronary_arteriography",
+      "title": "Percutaneous Transluminal Coronary Arteriography",
+      "author": "Maheswara Satya G. Golla; Kristen N. Brown; Nagendra Gupta",
+      "version": "Updated 2023-03-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538158/",
       "accessedOn": "2026-12-27"
     },
     {

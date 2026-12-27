@@ -9,6 +9,7 @@ import {
   UNSAFE_ATTACHMENTS,
   VARIABLE_DRAINAGE,
   VARIABLE_INNERVATION,
+  VARIABLE_ORIGIN,
   type QuizQuestion,
 } from '@/lib/study/quiz';
 import { createRng, shuffle } from '@/lib/study/random';
@@ -32,25 +33,6 @@ const EDGE_FOR_KIND: Record<string, { type: string; subjectIs: 'from' | 'to' }> 
 /** Independent check: does the graph contain a direct edge (any type) between a and b? */
 function directlyLinked(a: string, b: string): boolean {
   return index.relationships.some((r) => (r.from === a && r.to === b) || (r.from === b && r.to === a));
-}
-
-function continuityRelated(a: string, b: string): boolean {
-  // a and b connected through any chain of branches_from / continues_as edges (undirected)
-  const seen = new Set([a]);
-  const queue = [a];
-  while (queue.length) {
-    const id = queue.shift() as string;
-    if (id === b) return true;
-    for (const r of index.relationships) {
-      if (r.type !== 'branches_from' && r.type !== 'continues_as') continue;
-      const other = r.from === id ? r.to : r.to === id ? r.from : null;
-      if (other && !seen.has(other)) {
-        seen.add(other);
-        queue.push(other);
-      }
-    }
-  }
-  return false;
 }
 
 /** Is one nerve or artery before or after the other on the same path? Sister branches are not. */
@@ -93,8 +75,7 @@ function assertQuestionSafe(q: QuizQuestion): void {
     if (o.structureId === q.answerId) continue;
     expect(directlyLinked(q.subjectId, o.structureId), `${q.key}: distractor ${o.structureId} linked to subject`).toBe(false);
     for (const c of q.correctIds) {
-      const isNerve = index.conceptsById.get(index.structuresById.get(c)!.conceptId)?.description.kind === 'nerve';
-      expect((isNerve || q.kind === 'supplied_by' ? samePath : continuityRelated)(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
+      expect(samePath(c, o.structureId), `${q.key}: distractor ${o.structureId} related to ${c}`).toBe(false);
     }
   }
   // The answer edge carries no qualifying note.
@@ -205,6 +186,25 @@ describe('quiz generation on the real atlas', () => {
           if (q.correctIds.includes(structureId)) continue;
           expect(route.has(structureId), `${q.key} offers ${structureId}`).toBe(false);
           expect(variable, q.key).not.toContain(index.structuresById.get(structureId)!.conceptId);
+        }
+      }
+    }
+    expect(asked).toBeGreaterThan(0);
+  });
+
+  it('offers only vessels and nerves that others join or leave, and no known variant origin of an artery', () => {
+    for (const [artery, origins] of Object.entries(VARIABLE_ORIGIN)) {
+      for (const id of [artery, ...origins]) expect(index.conceptsById.get(id)?.description.kind, id).toBe('artery');
+    }
+    const joined = new Set(index.relationships.filter((r) => ['branches_from', 'continues_as', 'drains_into'].includes(r.type)).map((r) => r.to));
+    let asked = 0;
+    for (const seed of SEEDS) {
+      for (const q of generateQuestionPool(index, { subjectIds: allIds, seed, kinds: ['branch_of', 'continues_as', 'drains_into'] })) {
+        asked += 1;
+        const variable = VARIABLE_ORIGIN[index.structuresById.get(q.subjectId)!.conceptId] ?? [];
+        for (const { structureId } of q.options) {
+          expect(joined.has(structureId), `${q.key} offers ${structureId}`).toBe(true);
+          if (!q.correctIds.includes(structureId)) expect(variable, q.key).not.toContain(index.structuresById.get(structureId)!.conceptId);
         }
       }
     }

@@ -5648,6 +5648,23 @@
       }
     },
     {
+      "id": "branches_from_anterior_interventricular_artery_unpaired_to_left_coronary_artery_unpaired",
+      "type": "branches_from",
+      "from": "anterior_interventricular_artery_unpaired",
+      "to": "left_coronary_artery_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_percutaneous_transluminal_coronary_arteriography",
+          "locator": "Anatomy and Physiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "branches_from_anterior_spinal_artery_left_to_vertebral_artery_left",
       "type": "branches_from",
       "from": "anterior_spinal_artery_left",
@@ -6196,6 +6213,23 @@
       }
     },
     {
+      "id": "branches_from_circumflex_artery_of_heart_unpaired_to_left_coronary_artery_unpaired",
+      "type": "branches_from",
+      "from": "circumflex_artery_of_heart_unpaired",
+      "to": "left_coronary_artery_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_percutaneous_transluminal_coronary_arteriography",
+          "locator": "Anatomy and Physiology"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "branches_from_circumflex_scapular_artery_left_to_subscapular_artery_left",
       "type": "branches_from",
       "from": "circumflex_scapular_artery_left",
@@ -6697,6 +6731,40 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_deep_branch_of_transverse_cervical_artery_left_to_transverse_cervical_artery_left",
+      "type": "branches_from",
+      "from": "deep_branch_of_transverse_cervical_artery_left",
+      "to": "transverse_cervical_artery_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_levator_scapulae_muscles",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "branches_from_deep_branch_of_transverse_cervical_artery_right_to_transverse_cervical_artery_right",
+      "type": "branches_from",
+      "from": "deep_branch_of_transverse_cervical_artery_right",
+      "to": "transverse_cervical_artery_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_levator_scapulae_muscles",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -8894,6 +8962,40 @@
       }
     },
     {
+      "id": "branches_from_lateral_pontine_branches_of_basilar_artery_left_to_basilar_artery_midline",
+      "type": "branches_from",
+      "from": "lateral_pontine_branches_of_basilar_artery_left",
+      "to": "basilar_artery_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebral_blood_flow",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "branches_from_lateral_pontine_branches_of_basilar_artery_right_to_basilar_artery_midline",
+      "type": "branches_from",
+      "from": "lateral_pontine_branches_of_basilar_artery_right",
+      "to": "basilar_artery_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebral_blood_flow",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "branches_from_lateral_tarsal_artery_left_to_dorsalis_pedis_artery_left",
       "type": "branches_from",
       "from": "lateral_tarsal_artery_left",
@@ -8978,6 +9080,23 @@
         {
           "sourceId": "statpearls_inferior_mesenteric_artery",
           "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "branches_from_left_coronary_artery_unpaired_to_ascending_aorta_unpaired",
+      "type": "branches_from",
+      "from": "left_coronary_artery_unpaired",
+      "to": "ascending_aorta_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_percutaneous_transluminal_coronary_arteriography",
+          "locator": "Anatomy and Physiology"
         }
       ],
       "verification": {
@@ -9647,6 +9766,40 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "branches_from_medial_pontine_branches_of_basilar_artery_left_to_basilar_artery_midline",
+      "type": "branches_from",
+      "from": "medial_pontine_branches_of_basilar_artery_left",
+      "to": "basilar_artery_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebral_blood_flow",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "branches_from_medial_pontine_branches_of_basilar_artery_right_to_basilar_artery_midline",
+      "type": "branches_from",
+      "from": "medial_pontine_branches_of_basilar_artery_right",
+      "to": "basilar_artery_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebral_blood_flow",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -12011,6 +12164,40 @@
       }
     },
     {
+      "id": "branches_from_recurrent_interosseous_artery_left_to_posterior_interosseous_artery_left",
+      "type": "branches_from",
+      "from": "recurrent_interosseous_artery_left",
+      "to": "posterior_interosseous_artery_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "branches_from_recurrent_interosseous_artery_right_to_posterior_interosseous_artery_right",
+      "type": "branches_from",
+      "from": "recurrent_interosseous_artery_right",
+      "to": "posterior_interosseous_artery_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_forearm_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "branches_from_renal_artery_left_to_abdominal_aorta_unpaired",
       "type": "branches_from",
       "from": "renal_artery_left",
@@ -12054,6 +12241,23 @@
         {
           "sourceId": "statpearls_superior_mesenteric_artery",
           "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "branches_from_right_coronary_artery_unpaired_to_ascending_aorta_unpaired",
+      "type": "branches_from",
+      "from": "right_coronary_artery_unpaired",
+      "to": "ascending_aorta_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart_anterior_right_atrial_arteries",
+          "locator": "Introduction"
         }
       ],
       "verification": {
@@ -14444,6 +14648,40 @@
       }
     },
     {
+      "id": "continues_as_subclavian_artery_left_to_axillary_artery_left",
+      "type": "continues_as",
+      "from": "subclavian_artery_left",
+      "to": "axillary_artery_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_appendicular_skeleton",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "continues_as_subclavian_artery_right_to_axillary_artery_right",
+      "type": "continues_as",
+      "from": "subclavian_artery_right",
+      "to": "axillary_artery_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_appendicular_skeleton",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "continues_as_thoracic_aorta_unpaired_to_abdominal_aorta_unpaired",
       "type": "continues_as",
       "from": "thoracic_aorta_unpaired",
@@ -15574,6 +15812,23 @@
       }
     },
     {
+      "id": "drains_into_great_cardiac_vein_unpaired_to_coronary_sinus_unpaired",
+      "type": "drains_into",
+      "from": "great_cardiac_vein_unpaired",
+      "to": "coronary_sinus_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_coronary_sinus",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "drains_into_great_saphenous_vein_left_to_femoral_vein_left",
       "type": "drains_into",
       "from": "great_saphenous_vein_left",
@@ -16580,6 +16835,23 @@
       }
     },
     {
+      "id": "drains_into_middle_cardiac_vein_unpaired_to_coronary_sinus_unpaired",
+      "type": "drains_into",
+      "from": "middle_cardiac_vein_unpaired",
+      "to": "coronary_sinus_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart_veins",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "drains_into_middle_colic_vein_unpaired_to_superior_mesenteric_vein_unpaired",
       "type": "drains_into",
       "from": "middle_colic_vein_unpaired",
@@ -16622,6 +16894,40 @@
         {
           "sourceId": "statpearls_anterolateral_abdominal_wall_veins",
           "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "drains_into_occipital_sinus_midline_to_transverse_sinus_left",
+      "type": "drains_into",
+      "from": "occipital_sinus_midline",
+      "to": "transverse_sinus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_occipital_bone_artery_vein_and_nerve",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "drains_into_occipital_sinus_midline_to_transverse_sinus_right",
+      "type": "drains_into",
+      "from": "occipital_sinus_midline",
+      "to": "transverse_sinus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_occipital_bone_artery_vein_and_nerve",
+          "locator": "Structure and Function"
         }
       ],
       "verification": {
@@ -17295,6 +17601,40 @@
       }
     },
     {
+      "id": "drains_into_subcostal_vein_left_to_hemi_azygos_vein_unpaired",
+      "type": "drains_into",
+      "from": "subcostal_vein_left",
+      "to": "hemi_azygos_vein_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_abdominal_wall",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "drains_into_subcostal_vein_right_to_azygos_vein_unpaired",
+      "type": "drains_into",
+      "from": "subcostal_vein_right",
+      "to": "azygos_vein_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_abdominal_wall",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "drains_into_submental_vein_left_to_facial_vein_left",
       "type": "drains_into",
       "from": "submental_vein_left",
@@ -17515,6 +17855,23 @@
       }
     },
     {
+      "id": "drains_into_superior_intercostal_vein_left_to_brachiocephalic_vein_left",
+      "type": "drains_into",
+      "from": "superior_intercostal_vein_left",
+      "to": "brachiocephalic_vein_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_vena_cava",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "drains_into_superior_labial_vein_left_to_facial_vein_left",
       "type": "drains_into",
       "from": "superior_labial_vein_left",
@@ -17590,6 +17947,40 @@
       "sources": [
         {
           "sourceId": "statpearls_eye_ophthalmic_vein",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "drains_into_superior_petrosal_sinus_left_to_sigmoid_sinus_left",
+      "type": "drains_into",
+      "from": "superior_petrosal_sinus_left",
+      "to": "sigmoid_sinus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_petrosal_sinus",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "drains_into_superior_petrosal_sinus_right_to_sigmoid_sinus_right",
+      "type": "drains_into",
+      "from": "superior_petrosal_sinus_right",
+      "to": "sigmoid_sinus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_petrosal_sinus",
           "locator": "Introduction"
         }
       ],

@@ -6,8 +6,10 @@
  *   question type; exactly one member of it is offered as an option.
  * - Distractors exclude: the subject, anything with any direct edge to the subject, every member of
  *   the correct set, and everything before or after it on the same path (branches_from / continues_as).
- *   For "branches from which artery", sister branches are excluded too, because their origins vary. This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the
- *   posterior interosseous nerve (a radial-nerve continuation) supplies.
+ *   This keeps e.g. "radial nerve" out of the wrong answers for a muscle that the posterior
+ *   interosseous nerve (a radial-nerve continuation) supplies. Sister branches stay in.
+ * - For "branches from which artery", arteries it comes from in some people are never wrong answers
+ *   (see `VARIABLE_ORIGIN`), and the wrong answers are vessels that others really join or leave.
  * - Edges whose note qualifies the fact (partial, variable, indirect…) are never used as the answer.
  * - A muscle with no innervation in the data is never a wrong answer to "which muscle does N
  *   innervate": unlisted means unknown, and N might truly supply it.
@@ -138,6 +140,8 @@ export const VARIABLE_DRAINAGE: Readonly<Record<Id, readonly Id[]>> = {
   posterior_division_of_retromandibular_vein: ['posterior_auricular_vein'],
   superior_mesenteric_vein: ['splenic_vein'],
   splenic_vein: ['superior_mesenteric_vein'],
+  superior_petrosal_sinus: ['transverse_sinus'],
+  occipital_sinus: ['sigmoid_sinus', 'internal_jugular_vein'],
   // Tributaries of the gut veins often share a trunk.
   middle_colic_vein: ['splenic_vein', 'inferior_mesenteric_vein', 'right_colic_vein', 'right_gastro_omental_vein'],
   right_colic_vein: ['middle_colic_vein', 'right_gastro_omental_vein'],
@@ -146,6 +150,69 @@ export const VARIABLE_DRAINAGE: Readonly<Record<Id, readonly Id[]>> = {
   hemi_azygos_vein: ['accessory_hemi_azygos_vein'],
   superficial_epigastric_vein: ['femoral_vein', 'external_pudendal_veins', 'lateral_thoracic_vein'],
   external_pudendal_veins: ['femoral_vein', 'superficial_epigastric_vein'],
+};
+
+/**
+ * Arteries that begin from another artery in some people, or that books place differently.
+ * Those are never offered as wrong answers to where the artery comes from.
+ */
+export const VARIABLE_ORIGIN: Readonly<Record<Id, readonly Id[]>> = {
+  // Pelvis and thigh.
+  obturator_artery: ['external_iliac_artery', 'femoral_artery'],
+  inferior_epigastric_artery: ['internal_iliac_artery', 'anterior_division_of_internal_iliac_artery'],
+  iliolumbar_artery: ['external_iliac_artery', 'anterior_division_of_internal_iliac_artery'],
+  internal_pudendal_artery: ['posterior_division_of_internal_iliac_artery'],
+  deep_artery_of_penis: ['external_iliac_artery'],
+  dorsal_artery_of_penis: ['external_iliac_artery'],
+  deep_external_pudendal_artery: ['deep_femoral_artery'],
+  // Leg and foot: the arteries of the top and the sole of the foot join each other.
+  fibular_artery: ['anterior_tibial_artery'],
+  dorsalis_pedis_artery: ['fibular_artery'],
+  anterior_tibial_artery: ['fibular_artery'],
+  lateral_tarsal_artery: ['fibular_artery'],
+  dorsal_metatarsal_arteries: ['plantar_arch', 'plantar_metatarsal_arteries'],
+  dorsal_digital_arteries_of_foot: ['plantar_arch', 'plantar_metatarsal_arteries'],
+  plantar_metatarsal_arteries: ['dorsalis_pedis_artery', 'dorsal_metatarsal_arteries'],
+  proper_plantar_digital_arteries: ['dorsal_metatarsal_arteries', 'medial_plantar_artery'],
+  // Neck and chest.
+  vertebral_artery: ['common_carotid_artery', 'internal_carotid_artery', 'brachiocephalic_trunk'],
+  suprascapular_artery: ['axillary_artery', 'costocervical_trunk'],
+  transverse_cervical_artery: ['costocervical_trunk'],
+  inferior_thyroid_artery: ['common_carotid_artery', 'vertebral_artery'],
+  deep_cervical_artery: ['thyrocervical_trunk'],
+  supreme_intercostal_artery: ['thyrocervical_trunk', 'vertebral_artery'],
+  internal_thoracic_artery: ['axillary_artery'],
+  // Arm and hand: each forearm artery also helps to form the other palmar arch.
+  deep_brachial_artery: ['subscapular_artery'],
+  radial_artery: ['superficial_palmar_arch'],
+  ulnar_artery: ['deep_palmar_arch'],
+  common_interosseous_artery: ['radial_artery'],
+  anterior_interosseous_artery: ['radial_artery'],
+  posterior_interosseous_artery: ['radial_artery'],
+  radial_recurrent_artery: ['ulnar_artery'],
+  // Head and brain.
+  ascending_pharyngeal_artery: ['internal_carotid_artery'],
+  occipital_artery: ['internal_carotid_artery'],
+  middle_meningeal_artery: ['ophthalmic_artery', 'internal_carotid_artery'],
+  ophthalmic_artery: ['maxillary_artery'],
+  lacrimal_artery: ['maxillary_artery'],
+  angular_artery: ['ophthalmic_artery'],
+  supratrochlear_artery: ['facial_artery'],
+  transverse_facial_artery: ['facial_artery'],
+  buccal_artery: ['facial_artery'],
+  anterior_deep_temporal_artery: ['superficial_temporal_artery'],
+  posterior_deep_temporal_artery: ['superficial_temporal_artery'],
+  posterior_communicating_artery: ['posterior_cerebral_artery'],
+  posterior_cerebral_artery: ['internal_carotid_artery'],
+  // Gut.
+  common_hepatic_artery: ['superior_mesenteric_artery'],
+  proper_hepatic_artery: ['superior_mesenteric_artery'],
+  gastroduodenal_artery: ['superior_mesenteric_artery'],
+  splenic_artery: ['superior_mesenteric_artery'],
+  middle_colic_artery: ['coeliac_trunk', 'common_hepatic_artery'],
+  left_colic_artery: ['superior_mesenteric_artery'],
+  inferior_pancreaticoduodenal_artery: ['coeliac_trunk', 'common_hepatic_artery'],
+  anterior_inferior_pancreaticoduodenal_artery: ['coeliac_trunk', 'common_hepatic_artery'],
 };
 
 /**
@@ -183,15 +250,21 @@ export const ALSO_SUPPLY: Readonly<Record<Id, readonly Id[]>> = {
     'middle_colic_artery',
     'inferior_pancreaticoduodenal_artery',
   ],
-  cecum_and_ascending_colon: ['appendicular_artery', 'middle_colic_artery', 'superior_mesenteric_artery'],
+  cecum_and_ascending_colon: ['marginal_artery', 'appendicular_artery', 'middle_colic_artery', 'superior_mesenteric_artery'],
   vermiform_appendix: ['right_colic_artery', 'superior_mesenteric_artery', 'ileocolic_artery'],
   transverse_colon: [
+    'marginal_artery',
     'right_colic_artery',
     'left_colic_artery',
     'inferior_mesenteric_artery',
     'superior_mesenteric_artery',
   ],
-  descending_and_sigmoid_colon: ['middle_colic_artery', 'superior_anorectal_artery', 'superior_mesenteric_artery'],
+  descending_and_sigmoid_colon: [
+    'marginal_artery',
+    'middle_colic_artery',
+    'superior_anorectal_artery',
+    'superior_mesenteric_artery',
+  ],
   rectum: [
     'sigmoid_arteries',
     'internal_iliac_artery',
@@ -221,10 +294,10 @@ export const ALSO_SUPPLY: Readonly<Record<Id, readonly Id[]>> = {
     'internal_pudendal_artery',
     'deep_external_pudendal_artery',
   ],
-  right_atrium: ['left_coronary_artery', 'circumflex_artery_of_heart', 'marginal_artery'],
+  right_atrium: ['left_coronary_artery', 'circumflex_artery_of_heart'],
   left_atrium: ['right_coronary_artery', 'anterior_interventricular_artery'],
   right_ventricle: ['left_coronary_artery', 'anterior_interventricular_artery'],
-  left_ventricle: ['right_coronary_artery', 'marginal_artery'],
+  left_ventricle: ['right_coronary_artery'],
   main_bronchus: [
     'posterior_intercostal_arteries',
     'first_posterior_intercostal_artery',
@@ -371,6 +444,10 @@ export const VARIABLE_INNERVATION: Readonly<Record<Id, readonly Id[]>> = {
   ),
 };
 
+/** Questions whose answer is a vessel or nerve that others join or leave. */
+const HUB_KINDS: readonly QuestionKind[] = ['branch_of', 'continues_as', 'drains_into'];
+const HUB_EDGES: readonly EdgeType[] = ['branches_from', 'continues_as', 'drains_into'];
+
 /** Roots whose fibers reach many muscles through named nerves: never a wrong answer to "which nerve innervates M". */
 const ROOT_NERVES: readonly Id[] = ['anterior_root_of_spinal_nerve', 'motor_root_of_trigeminal_nerve'];
 
@@ -398,24 +475,6 @@ function lineage(adj: Adjacency, ids: readonly Id[]): Set<Id> {
     }
   }
   return out;
-}
-
-/** All structures reachable from `ids` through continuity edges in either direction. */
-function continuityClosure(adj: Adjacency, ids: readonly Id[]): Set<Id> {
-  const seen = new Set<Id>(ids);
-  const queue = [...ids];
-  while (queue.length > 0) {
-    const id = queue.shift() as Id;
-    for (const rel of adj.byNode.get(id) ?? []) {
-      if (!CONTINUITY.includes(rel.type)) continue;
-      const other = rel.from === id ? rel.to : rel.from;
-      if (!seen.has(other)) {
-        seen.add(other);
-        queue.push(other);
-      }
-    }
-  }
-  return seen;
 }
 
 /** Every vein that blood from `id` passes through on its way. */
@@ -487,8 +546,8 @@ function buildFromTemplate(
   const answerEdge = shuffle(answerEdges, rng)[0] as Relationship;
   const answerId = answerOf(answerEdge);
 
-  // An artery's sister branches are fair wrong answers for an organ; its parents and branches are not.
-  const excluded = template.answerKind === 'nerve' || template.kind === 'supplied_by' ? lineage(adj, [...correct]) : continuityClosure(adj, [...correct]);
+  // Sister branches are fair wrong answers; parents and further branches are not.
+  const excluded = lineage(adj, [...correct]);
   excluded.add(subjectId);
   for (const id of directNeighbors(adj, subjectId)) excluded.add(id);
   // For "which muscle does N innervate", muscles innervated by N's ancestors/descendants are also excluded.
@@ -514,6 +573,15 @@ function buildFromTemplate(
     for (const id of downstreamVeins(adj, subjectId)) excluded.add(id);
     const variable = VARIABLE_DRAINAGE[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
     for (const s of index.structures) if (variable.includes(s.conceptId)) excluded.add(s.id);
+  }
+  if (template.answerKind === 'artery' && template.kind !== 'supplied_by') {
+    const variable = VARIABLE_ORIGIN[index.structuresById.get(subjectId)?.conceptId ?? ''] ?? [];
+    for (const s of index.structures) if (variable.includes(s.conceptId)) excluded.add(s.id);
+  }
+  if (HUB_KINDS.includes(template.kind)) {
+    // Only vessels and nerves that something else really joins or leaves: a tiny end branch is no believable answer.
+    const hubs = new Set(adj.edges.filter((rel) => HUB_EDGES.includes(rel.type)).map((rel) => rel.to));
+    for (const s of index.structures) if (!hubs.has(s.id)) excluded.add(s.id);
   }
   if (template.kind === 'supplied_by') {
     for (const s of index.structures) if (alsoSupply?.includes(s.conceptId)) excluded.add(s.id);
