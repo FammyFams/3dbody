@@ -1928,6 +1928,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "An infection of the ethmoid sinuses can pass through the thin bone into the orbit (orbital cellulitis).",
+            "sources": [
+              {
+                "sourceId": "statpearls_orbital_cellulitis",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -3178,6 +3189,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The anterior jugular veins can bleed during a tracheostomy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tracheostomy",
+                "locator": "Complications"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -4229,6 +4251,17 @@
               {
                 "sourceId": "statpearls_larynx_cartilage",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A breathing tube can push the arytenoid cartilage out of place. The voice is then hoarse.",
+            "sources": [
+              {
+                "sourceId": "statpearls_arytenoid_subluxation",
+                "locator": "Continuing Education Activity; History and Physical"
               }
             ]
           }
@@ -5663,6 +5696,21 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "A catheter in an arm vein can cause deep vein thrombosis of the arm. The arm swells and hurts.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_venous_thrombosis",
+                "locator": "Etiology; Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_subclavian_veins",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "Termination varies substantially: cadaveric studies identify at least six drainage patterns, with the lateral and medial brachial veins most often entering the axillary vein separately rather than fusing into a common trunk, and rare cases showing triple independent segmental drainage into the basilic vein.",
@@ -5681,8 +5729,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -7773,6 +7821,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Stomach cancer can spread through the lymph and the thoracic duct to a node above the left collarbone (Virchow node).",
+            "sources": [
+              {
+                "sourceId": "statpearls_virchow_node",
+                "locator": "Clinical Significance; Definition/Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -9205,6 +9264,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In slipping rib syndrome, a loose cartilage of the eighth to tenth ribs moves and causes pain at the lower edge of the ribs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ribs",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_costochondritis",
+                "locator": "Differential Diagnosis"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -10144,6 +10218,17 @@
               {
                 "sourceId": "statpearls_penis",
                 "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "During an erection, the swollen erectile tissue squeezes the small veins that drain it, so the blood stays in the penis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_erection",
+                "locator": "Issues of Concern; Mechanism"
               }
             ]
           }
@@ -11355,6 +11440,17 @@
               {
                 "sourceId": "statpearls_suprahyoid_muscle",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The posterior belly of the digastric is a landmark in neck surgery. It helps to find the carotid arteries, the internal jugular vein and the hypoglossal nerve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_digastric_muscle",
+                "locator": "Surgical Considerations"
               }
             ]
           }
@@ -14168,6 +14264,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In the neck, the external carotid artery gives off branches and the internal carotid artery gives off none. An artery with branches there is the external one.",
+            "sources": [
+              {
+                "sourceId": "statpearls_carotid_arteries",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_neck_triangle",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -14273,6 +14384,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Bladder cancer can spread to the external and internal iliac nodes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bladder_cancer",
+                "locator": "Staging"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -14314,6 +14436,17 @@
               {
                 "sourceId": "gray_1918_lower_limb_veins",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A clot in the iliac and femoral veins usually causes worse symptoms than a clot in the calf.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_venous_thrombosis",
+                "locator": "History and Physical"
               }
             ]
           }
@@ -15924,6 +16057,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The heartbeat can normally be felt in the space below the left fifth rib, in line with the middle of the clavicle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cardiac_examination",
+                "locator": "Issues of Concern"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -17203,6 +17347,17 @@
               {
                 "sourceId": "statpearls_mammillary_bodies",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the fornix can cause trouble with memory.",
+            "sources": [
+              {
+                "sourceId": "statpearls_limbic_system",
+                "locator": "Clinical Significance"
               }
             ]
           }
@@ -19004,6 +19159,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The greater palatine artery helps to form the Kiesselbach plexus at the front of the nasal septum, where most nosebleeds start.",
+            "sources": [
+              {
+                "sourceId": "statpearls_epistaxis_evaluation_and_management",
+                "locator": "Introduction; Pathophysiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -19841,6 +20007,17 @@
               {
                 "sourceId": "statpearls_ileocolic_artery",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The ileocolic artery is tied off in a right hemicolectomy, the operation for cancer of the cecum or ascending colon.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hemicolectomy",
+                "locator": "Technique or Treatment; Anatomy and Physiology"
               }
             ]
           }
@@ -21671,6 +21848,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Lymph from the sigmoid colon ends up in these nodes, so cancer there can spread to them.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sigmoid_colon",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_nuclear_medicine_pet_ct_gastrointestinal_assessment_protocols_and_interpretation",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -21777,6 +21969,25 @@
               {
                 "sourceId": "statpearls_nasal_concha",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In allergic rhinitis, the lining of the inferior concha swells and looks pale or bluish. This blocks the nose.",
+            "sources": [
+              {
+                "sourceId": "statpearls_allergic_rhinitis",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_nasal_concha",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_type_i_hypersensitivity_reaction",
+                "locator": "History and Physical"
               }
             ]
           }
@@ -21904,6 +22115,17 @@
               {
                 "sourceId": "gray_1918_3b_5_the_sinuses_of_the_dura_mater",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "An infection of the face can spread through the ophthalmic veins to the cavernous sinus and cause a clot there.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cavernous_sinus_thrombosis",
+                "locator": "Etiology; Pathophysiology"
               }
             ]
           }
@@ -23158,6 +23380,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The intercostal vein, artery and nerve run between the internal and innermost intercostal muscles, just below each rib. A needle is therefore put in just above a rib.",
+            "sources": [
+              {
+                "sourceId": "statpearls_intercostal_nerves",
+                "locator": "Structure and Function; Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_thoracentesis",
+                "locator": "Technique or Treatment"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -23219,6 +23456,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In a stroke of the middle cerebral artery, the outline of the insula can become blurred early on a CT scan (insular ribbon sign).",
+            "sources": [
+              {
+                "sourceId": "statpearls_middle_cerebral_artery_stroke",
+                "locator": "Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_stroke_imaging",
+                "locator": "Computed Tomography"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -23264,6 +23516,21 @@
               {
                 "sourceId": "statpearls_insular_cortex",
                 "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "On the dominant side, a stroke in the superior division of the middle cerebral artery causes Broca aphasia. In the inferior division, it causes Wernicke aphasia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_broca_area",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_middle_cerebral_artery_stroke",
+                "locator": "History and Physical; Introduction"
               }
             ]
           }
@@ -23968,6 +24235,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Pelvic veins join the vein network around the spine (Batson plexus). Prostate cancer can reach the vertebrae this way.",
+            "sources": [
+              {
+                "sourceId": "statpearls_prostate_cancer",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_vertebral_canal_blood_supply",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -24157,6 +24439,21 @@
               {
                 "sourceId": "statpearls_internal_iliac_arteries",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "This artery supplies the penis. Narrowing of it or its branches can cause erectile dysfunction.",
+            "sources": [
+              {
+                "sourceId": "statpearls_penis",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_erectile_dysfunction",
+                "locator": "Etiology"
               }
             ]
           }
@@ -24697,6 +24994,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "When the tear duct is blocked, surgeons can open the lacrimal bone to connect the lacrimal sac to the nose (dacryocystorhinostomy).",
+            "sources": [
+              {
+                "sourceId": "statpearls_dacryocystorhinostomy",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -25107,6 +25415,21 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "The lateral cord gives off the musculocutaneous nerve and part of the median nerve. Damage weakens bending of the elbow.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "Frequently sends extra roots to the median nerve (21.7–43% across cadaveric series) and may send communicating fibers to the ulnar nerve (8%) or direct muscular twigs to coracobrachialis (14%).",
@@ -25129,8 +25452,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -25172,6 +25495,21 @@
               {
                 "sourceId": "statpearls_cervical_respiratory_larynx_and_cricoarytenoid",
                 "locator": "Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "This muscle closes the vocal cords. The recurrent laryngeal nerve supplies it, and damage to that nerve makes the voice hoarse.",
+            "sources": [
+              {
+                "sourceId": "statpearls_laryngeal_muscles",
+                "locator": "Muscles; Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_larynx_muscles",
+                "locator": "Nerves"
               }
             ]
           }
@@ -26635,6 +26973,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "At the splenic flexure, the areas of the superior and inferior mesenteric arteries meet. This border zone is easily damaged when the blood pressure drops.",
+            "sources": [
+              {
+                "sourceId": "statpearls_arteries",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_superior_mesenteric_artery",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -26691,6 +27044,25 @@
               {
                 "sourceId": "statpearls_heart_arteries",
                 "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The branches of this artery feed most of the left ventricle, so a severe narrowing near its start is dangerous. It is a common reason for bypass surgery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_internal_mammary_arteries",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_heart_anomalous_left_coronary_artery",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cardiac_surgery",
+                "locator": "Indications"
               }
             ]
           }
@@ -27648,6 +28020,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "When a person breathes something in while lying on the back, it usually goes to the upper part of the lower lobes or the back of the upper lobes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_aspiration_pneumonia",
+                "locator": "Evaluation"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -28067,6 +28450,17 @@
               {
                 "sourceId": "statpearls_teeth",
                 "locator": "Embryology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The lower first molar comes in at about 6 years, as one of the first permanent teeth.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tooth_eruption",
+                "locator": "Structure and Function"
               }
             ]
           }
@@ -28570,6 +28964,21 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "In diabetic nerve damage, the small muscles of the foot become weak and the toes curl into claws.",
+            "sources": [
+              {
+                "sourceId": "statpearls_diabetic_foot_care",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_neuropathic_ulcer",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "One or more lumbricals may be absent, the third or fourth may double or split into dual distal tendons, and origins may variably involve flexor hallucis longus, flexor hallucis brevis, or tibialis posterior tendons.",
@@ -28588,8 +28997,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-18"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -30031,6 +30440,21 @@
             ]
           }
         ],
+        "clinical": [
+          {
+            "value": "The medial cord carries fibers from C8 and T1. Damage weakens the small muscles of the hand.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brachial_plexus_head_neck",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_neck_movements",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
         "variations": [
           {
             "value": "Occasionally sends a shared trunk for medial brachial and antebrachial cutaneous nerves (3–5%), connects with the lateral cord, or rarely fuses with the posterior cord.",
@@ -30049,8 +30473,8 @@
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -30734,6 +31158,17 @@
               {
                 "sourceId": "statpearls_nucleus_gracilis",
                 "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A blockage of these branches damages the pons near the midline. The opposite side of the body becomes weak, the face is weak on the same side, and the eyes cannot move sideways properly.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brainstem_stroke",
+                "locator": "Evaluation"
               }
             ]
           }
@@ -32370,6 +32805,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The bronchus of the middle lobe is narrower than those of the other lobes, so it is easily blocked. The lobe can then collapse again and again (middle lobe syndrome).",
+            "sources": [
+              {
+                "sourceId": "statpearls_right_middle_lobe_syndrome",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_atelectasis",
+                "locator": "Etiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -33225,6 +33675,25 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The mylohyoid separates the space under the tongue from the space under the jaw. The roots of the lower second and third molars end below it, so their infections spread to the space under the jaw.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mylohyoid_muscle",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_odontogenic_orofacial_space_infections",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_ludwig_angina",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -33663,6 +34132,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "This nerve sometimes carries feeling from the lower teeth. That can explain why a tooth still hurts after an inferior alveolar nerve block.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mylohyoid_nerve",
+                "locator": "Structure and Function; Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_local_anesthesia_techniques_in_dentistry_and_oral_surgery",
+                "locator": "Anatomy and Physiology; Complications"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -33938,6 +34422,21 @@
               {
                 "sourceId": "gray_1918_6b_the_suboccipital_muscles",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The greater occipital nerve bends around this muscle. Pressure on the nerve there can cause pain in the back of the head (occipital neuralgia).",
+            "sources": [
+              {
+                "sourceId": "statpearls_occipital_neuralgia",
+                "locator": "Treatment / Management"
+              },
+              {
+                "sourceId": "statpearls_occipital_nerves",
+                "locator": "Physiologic Variants"
               }
             ]
           }
@@ -35820,6 +36319,25 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In a facial nerve palsy, this muscle is weak, so the corner of the mouth droops and food or saliva can run out.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bell_palsy",
+                "locator": "History and Physical; Introduction"
+              },
+              {
+                "sourceId": "statpearls_facial_nerve_palsy",
+                "locator": "Complications"
+              },
+              {
+                "sourceId": "statpearls_orbicularis_oris_muscle",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -36568,6 +37086,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Breast cancer can spread to the parasternal (internal mammary) nodes, mostly from the inner half of the breast.",
+            "sources": [
+              {
+                "sourceId": "statpearls_breast",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_mammary_gland",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -36702,6 +37235,17 @@
               {
                 "sourceId": "statpearls_postcraniotomy_headache",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The parietal bone is the skull bone that breaks most often.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_sinus_fractures",
+                "locator": "Epidemiology"
               }
             ]
           }
@@ -37020,12 +37564,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The arteries around the knee join each other, which gives the blood a second way past the knee.",
+            "sources": [
+              {
+                "sourceId": "statpearls_popliteal_artery",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-18"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -37416,12 +37971,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "A break of the femoral shaft can tear these branches of the deep femoral artery. More than a liter of blood can be lost into the thigh.",
+            "sources": [
+              {
+                "sourceId": "statpearls_femoral_shaft_fractures",
+                "locator": "History and Physical"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-18"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -37954,12 +38520,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In skier's thumb, the ulnar collateral ligament at the base of the first phalanx tears. Pinching something then hurts and can be weak.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ulnar_collateral_ligament_injury",
+                "locator": "Continuing Education Activity; History and Physical"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gpt-6.3-astra",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -38761,6 +39338,17 @@
               {
                 "sourceId": "statpearls_platysma",
                 "locator": "Structure and Function; Muscles; Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A neck wound that goes through the platysma counts as a penetrating neck injury, because the vessels, airway and esophagus may be hurt.",
+            "sources": [
+              {
+                "sourceId": "statpearls_neck_trauma",
+                "locator": "Etiology"
               }
             ]
           }
@@ -41577,6 +42165,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "A dental nerve block at the back of the upper jaw, near this artery, can damage the blood vessels there. Blood then collects in the tissue (hematoma).",
+            "sources": [
+              {
+                "sourceId": "statpearls_pterygoid_plexus",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -41746,12 +42345,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Deep vein thrombosis often starts in the veins of the calf, such as the posterior tibial veins. The clot can grow up into the popliteal vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_deep_venous_thrombosis",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-18"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -42278,12 +42888,23 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In a Morton neuroma, a nerve between two toes is thickened, most often between the third and fourth toes. It causes burning pain in the ball of the foot.",
+            "sources": [
+              {
+                "sourceId": "statpearls_morton_neuroma",
+                "locator": "Pathophysiology; Introduction; History and Physical"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gemini-4-neon-high",
-        "checkedOn": "2026-12-18"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -43204,6 +43825,21 @@
               {
                 "sourceId": "statpearls_quadratus_lumborum",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Numbing medicine injected next to this muscle (quadratus lumborum block) eases pain after surgery on the belly.",
+            "sources": [
+              {
+                "sourceId": "statpearls_quadratus_lumborum",
+                "locator": "Introduction; Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_quadratus_lumborum_block",
+                "locator": "Introduction"
               }
             ]
           }
@@ -44543,6 +45179,21 @@
               {
                 "sourceId": "gray_1918_3b_the_veins_of_the_head_and_neck",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The retromandibular vein helps surgeons to find the facial nerve in the parotid gland, because the nerve runs just superficial to the vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_parotidectomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_parotid_gland",
+                "locator": "Surgical Considerations"
               }
             ]
           }
@@ -46598,6 +47249,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Prostate cancer that has grown into the seminal vesicles has a worse outlook.",
+            "sources": [
+              {
+                "sourceId": "statpearls_prostate_cancer",
+                "locator": "Pathophysiology; Staging"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -47363,6 +48025,17 @@
               {
                 "sourceId": "statpearls_inferior_mesenteric_artery",
                 "locator": "Introduction; Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The border zone between the last sigmoid artery and the superior rectal artery (Sudeck point) is easily damaged when blood flow drops.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sigmoid_colon",
+                "locator": "Blood Supply and Lymphatics"
               }
             ]
           }
@@ -49295,6 +49968,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "When the clavicle breaks, the subclavius helps to protect the brachial plexus and the subclavian vessels below it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pectoral_muscles",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -49565,6 +50249,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "An infection of a tooth can make the submandibular nodes swell.",
+            "sources": [
+              {
+                "sourceId": "statpearls_permanent_dentition",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_odontogenic_orofacial_space_infections",
+                "locator": "Evaluation"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -49653,6 +50352,21 @@
               },
               {
                 "sourceId": "statpearls_lips",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "These nodes receive lymph from the floor of the mouth, the tip of the tongue and the middle of the lower lip. Cancer there can spread to them.",
+            "sources": [
+              {
+                "sourceId": "statpearls_submental_triangle",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_lymph_nodes",
                 "locator": "Blood Supply and Lymphatics"
               }
             ]
@@ -50877,6 +51591,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "This artery supplies the anal canal above the dentate line, where internal hemorrhoids form. They bleed but usually do not hurt.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anal_canal",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_internal_hemorrhoid",
+                "locator": "History and Physical"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -51043,6 +51772,25 @@
               {
                 "sourceId": "statpearls_epigastric_artery",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A TRAM flap uses skin, fat and rectus abdominis muscle from the belly to rebuild a breast. The superior epigastric artery keeps it alive.",
+            "sources": [
+              {
+                "sourceId": "statpearls_breast_reconstruction",
+                "locator": "Technique or Treatment"
+              },
+              {
+                "sourceId": "statpearls_bipedicled_tram_breast_reconstruction",
+                "locator": "Indications; Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_unipedicled_transverse_rectus_abdominis_myocutaneous_flap_breast_reconstruction",
+                "locator": "Continuing Education Activity"
               }
             ]
           }
@@ -51621,6 +52369,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "A branch of the superior labial artery joins the Kiesselbach plexus at the front of the nasal septum, where most nosebleeds start.",
+            "sources": [
+              {
+                "sourceId": "statpearls_epistaxis_evaluation_and_management",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -52015,6 +52774,21 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Cancer of the right side of the colon, such as the cecum, can spread to these nodes, because its lymph flows here.",
+            "sources": [
+              {
+                "sourceId": "statpearls_appendix",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_nuclear_medicine_pet_ct_gastrointestinal_assessment_protocols_and_interpretation",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -52067,6 +52841,21 @@
               {
                 "sourceId": "statpearls_superior_mesenteric_vein",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A clot in the superior mesenteric vein can cut off the blood flow of the bowel. People whose blood clots too easily are at risk.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bowel_ischemia",
+                "locator": "Etiology"
+              },
+              {
+                "sourceId": "statpearls_diverticular_disease_of_the_colon",
+                "locator": "Complications"
               }
             ]
           }
@@ -52386,6 +53175,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The palatine tonsil lies on this muscle. In a peritonsillar abscess, pus collects between the tonsil and this muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_peritonsillar_abscess",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -52571,6 +53371,17 @@
               {
                 "sourceId": "statpearls_eye_superior_rectus_muscle",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "To test the superior rectus, the patient looks outward and then up.",
+            "sources": [
+              {
+                "sourceId": "statpearls_eye_superior_rectus_muscle",
+                "locator": "Clinical Significance"
               }
             ]
           }
@@ -53327,6 +54138,17 @@
               {
                 "sourceId": "statpearls_suprascapular_nerve",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The arteries around the scapula join each other. If the axillary artery is blocked near its start, blood can still reach the arm this way.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_artery",
+                "locator": "Structure and Function"
               }
             ]
           }
@@ -54319,6 +55141,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "In giant cell arteritis, chewing can hurt because the chewing muscles get too little blood (jaw claudication).",
+            "sources": [
+              {
+                "sourceId": "statpearls_giant_cell_arteritis",
+                "locator": "Introduction; History and Physical; Pathophysiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -54628,6 +55461,17 @@
               {
                 "sourceId": "openstax_ap_2e_ch7_4",
                 "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The spleen lies under the left ninth to eleventh ribs. A break of these ribs can tear it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_spleen",
+                "locator": "Structure and Function; Clinical Significance"
               }
             ]
           }
@@ -55848,6 +56692,17 @@
               {
                 "sourceId": "statpearls_laryngeal_muscles",
                 "locator": "Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In adductor spasmodic dysphonia, this muscle cramps and the voice sounds strained. Injections of botulinum toxin into it can help.",
+            "sources": [
+              {
+                "sourceId": "statpearls_laryngeal_botulinum_toxin_injection",
+                "locator": "Introduction"
               }
             ]
           }
@@ -57271,12 +58126,27 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "Osteoarthritis can affect the joint between the trapezium and the first metacarpal. The base of the thumb then looks square.",
+            "sources": [
+              {
+                "sourceId": "statpearls_primary_osteoarthritis",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_hand_carpal_bones",
+                "locator": "Introduction"
+              }
+            ]
+          }
         ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "gpt-6.3-astra",
-        "checkedOn": "2026-12-17"
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -57709,6 +58579,17 @@
               {
                 "sourceId": "statpearls_eye_extraocular_muscles",
                 "locator": "Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In Brown syndrome, the superior oblique tendon cannot slide through the trochlea. The eye cannot look up when it is turned inward.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brown_syndrome",
+                "locator": "Introduction; Pathophysiology"
               }
             ]
           }
@@ -58392,6 +59273,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The upper canine is the tooth that most often gets stuck in the jaw (impacted), apart from the third molars.",
+            "sources": [
+              {
+                "sourceId": "statpearls_oral_surgery_extraction_of_unerupted_teeth",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -58428,6 +59320,21 @@
               {
                 "sourceId": "statpearls_teeth",
                 "locator": "Embryology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The roots of the upper first molar lie close to the floor of the maxillary sinus. An infected tooth can cause sinusitis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_nose_paranasal_sinuses",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_odontogenic_orofacial_space_infections",
+                "locator": "Treatment / Management"
               }
             ]
           }
@@ -60247,6 +61154,17 @@
               }
             ]
           }
+        ],
+        "clinical": [
+          {
+            "value": "The T4 dermatome covers the skin at the level of the nipples.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_spinal_cord",
+                "locator": "Mechanism"
+              }
+            ]
+          }
         ]
       },
       "verification": {
@@ -60379,6 +61297,17 @@
               },
               {
                 "sourceId": "statpearls_thoracic_paravertebral_block",
+                "locator": "Technique or Treatment"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The lower tip of the scapula lies at about the level of T7.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thoracic_segmental_spinal_anesthesia",
                 "locator": "Technique or Treatment"
               }
             ]
@@ -60930,6 +61859,17 @@
               {
                 "sourceId": "statpearls_facial_muscles",
                 "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "This muscle lifts the corner of the mouth. When the facial nerve is damaged, the smile becomes uneven.",
+            "sources": [
+              {
+                "sourceId": "statpearls_facial_nerve_palsy",
+                "locator": "Introduction"
               }
             ]
           }
