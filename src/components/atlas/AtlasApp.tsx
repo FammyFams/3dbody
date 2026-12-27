@@ -146,6 +146,7 @@ export function AtlasApp() {
   const shellRef = useRef<HTMLDivElement | null>(null);
   const drawerTriggerRef = useRef<HTMLButtonElement | null>(null);
   const sheetToggleRef = useRef<HTMLButtonElement | null>(null);
+  const sheetBodyRef = useRef<HTMLDivElement | null>(null);
   const drawerCloseRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
@@ -273,6 +274,14 @@ export function AtlasApp() {
       }
     }
   }, [regionId, bundle.index, isMobile]);
+
+  // Reset the mobile sheet's scroll position when the selection, region or study mode changes,
+  // so a previously scrolled sheet doesn't hide the heading of the new content.
+  useEffect(() => {
+    if (sheetBodyRef.current) {
+      sheetBodyRef.current.scrollTop = 0;
+    }
+  }, [selectedId, regionId, studyMode]);
 
   const handleToggleTheme = useCallback(() => {
     setTheme((prev) => {
@@ -792,6 +801,7 @@ export function AtlasApp() {
             </span>
           </button>
           <div
+            ref={sheetBodyRef}
             id="atlas-details-sheet-body"
             className="sheet-body"
             hidden={!sheetOpen}
