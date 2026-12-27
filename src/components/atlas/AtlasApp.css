@@ -1082,6 +1082,12 @@
     max-height: 48dvh;
     overflow-y: auto;
   }
+
+  /* Tall enough for a question, its four answers and the next button. */
+  .sheet-body--study {
+    height: 56dvh;
+    max-height: 56dvh;
+  }
 }
 
 @media (max-width: 479px) {

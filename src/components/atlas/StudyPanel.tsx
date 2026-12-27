@@ -389,10 +389,10 @@ export function StudyPanel(props: StudyPanelProps) {
   const { mode } = props;
   return (
     <div className="study-panel">
-      <p className="study-notice">{REVIEW_NOTICE}</p>
       {mode === 'quiz' ? <QuizView {...props} /> : null}
       {mode === 'identify' ? <IdentifyView {...props} /> : null}
       {mode === 'flashcards' ? <FlashcardsView {...props} /> : null}
+      <p className="study-notice">{REVIEW_NOTICE}</p>
     </div>
   );
 }

@@ -792,6 +792,7 @@ export function AtlasApp() {
             cameraCommand={cameraCommand}
             isMobile={isMobile}
             bottomSheetOpen={isMobile && sheetOpen}
+            bottomSheetFraction={studyMode === 'explore' ? 0.44 : 0.56}
             contextOpacity={contextOpacity}
             focusOnly={studyMode === 'identify'}
             showSkeletonContext={showSkeletonContext}
@@ -858,7 +859,7 @@ export function AtlasApp() {
           <div
             ref={sheetBodyRef}
             id="atlas-details-sheet-body"
-            className="sheet-body"
+            className={studyMode === 'explore' ? 'sheet-body' : 'sheet-body sheet-body--study'}
             hidden={!sheetOpen}
           >
             <h2 className="sr-only">Details and study</h2>

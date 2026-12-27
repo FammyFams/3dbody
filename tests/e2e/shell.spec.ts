@@ -327,6 +327,10 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     await expect(sheet.locator('.study-mode-tabs').getByText('Quiz')).toBeInViewport();
     await expect(page.locator('.sheet-toggle-label')).toHaveText('Quiz');
 
+    // A question, its answers and the next button fit without scrolling.
+    await expect(sheet.locator('.study-option').last()).toBeInViewport({ ratio: 1 });
+    await expect(sheet.locator('.study-actions .tool-btn').first()).toBeInViewport({ ratio: 1 });
+
     // The header has to fit on small phones too.
     for (const width of [360, 412]) {
       await page.setViewportSize({ width, height: 740 });
