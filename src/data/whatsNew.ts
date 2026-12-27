@@ -13,6 +13,26 @@ export interface WhatsNewItem {
 /** Newest first. Add an entry at the top when something students can notice goes live. */
 export const WHATS_NEW: readonly WhatsNewItem[] = [
   {
+    id: 'organs',
+    date: '2026-12-27',
+    title: 'Organs are here',
+    text: 'Heart, lungs, gut, liver, kidneys, glands, lymph nodes and more, with key facts and quiz questions on their arteries. Checked by AI only.',
+    regionId: 'abdomen',
+  },
+  {
+    id: 'brain',
+    date: '2026-12-27',
+    title: 'A brain you can explore',
+    text: '39 parts, from the Broca area to the medulla, with what happens when each one is damaged. Checked by AI only.',
+    regionId: 'head_and_neck',
+  },
+  {
+    id: 'high-yield-facts',
+    date: '2026-12-27',
+    title: 'Hundreds of new exam facts',
+    text: 'Head, neck, chest, belly and spine: nerve palsies, artery territories, fractures and other classics, each with its source. Checked by AI only.',
+  },
+  {
     id: 'brain-gut-pelvis-facts',
     date: '2026-12-18',
     title: 'Cranial nerves, brain and gut arteries, and more',

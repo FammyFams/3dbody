@@ -265,7 +265,8 @@ export const ALSO_SUPPLY: Readonly<Record<Id, readonly Id[]>> = {
     'insular_branches_of_middle_cerebral_artery_m2',
     'middle_cerebral_artery_m3_segment',
   ],
-  internal_capsule: ['posterior_cerebral_artery', 
+  internal_capsule: [
+    'posterior_cerebral_artery',
     'anterior_cerebral_artery',
     'internal_carotid_artery',
     'posterior_communicating_artery',
@@ -290,7 +291,8 @@ export const ALSO_SUPPLY: Readonly<Record<Id, readonly Id[]>> = {
     'middle_cerebral_artery_m1_segment',
     'insular_branches_of_middle_cerebral_artery_m2',
   ],
-  thalamus: ['vertebral_artery', 
+  thalamus: [
+    'vertebral_artery',
     'basilar_artery',
     'internal_carotid_artery',
     'superior_cerebellar_artery',
