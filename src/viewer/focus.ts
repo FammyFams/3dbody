@@ -65,6 +65,15 @@ export function regionViewEye(regionId: string, eye: Vec3, target: Vec3): Vec3 {
  */
 export const MIN_HEAD_FOCUS_RADIUS = 0.05;
 
+/** The same for the trunk and neck, where a close view of a short vessel ends up inside its neighbours. */
+export const MIN_TRUNK_FOCUS_RADIUS = 0.045;
+
+/** Smallest radius to frame around a structure, given a test for the regions it is in. */
+export function minFocusRadius(isInRegion: (regionId: string) => boolean): number {
+  if (isInRegion('head')) return MIN_HEAD_FOCUS_RADIUS;
+  return ['neck', 'thorax', 'abdomen', 'pelvis'].some(isInRegion) ? MIN_TRUNK_FOCUS_RADIUS : 0;
+}
+
 /**
  * Extra room around the click zone so the neighbouring structures stay in view,
  * and more around the shoulder so the brachial plexus is in view.

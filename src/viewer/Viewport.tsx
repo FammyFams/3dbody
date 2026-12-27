@@ -24,7 +24,7 @@ import {
   FOCUS_TWEEN_DURATION_MS,
   framingZoneIds,
   mergeSpheres,
-  MIN_HEAD_FOCUS_RADIUS,
+  minFocusRadius,
   regionViewEye,
   zoneFocusMargin,
   shouldFocusStructureOnSelect,
@@ -441,11 +441,11 @@ function AtlasScene({
         return false;
       }
 
-      const inHead = index.regions.getExpandedMembers('head').has(structureId);
+      const minRadius = minFocusRadius((id) => index.regions.getExpandedMembers(id).has(structureId));
       const m = getFocusMetrics();
       const pose = computeFocusPose(
         sphere.center,
-        inHead ? Math.max(sphere.radius, MIN_HEAD_FOCUS_RADIUS) : sphere.radius,
+        Math.max(sphere.radius, minRadius),
         m.eye,
         m.target,
         m.fov,

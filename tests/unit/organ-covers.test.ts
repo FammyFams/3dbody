@@ -40,4 +40,11 @@ describe('organs in front of the selection (src/viewer/organCovers.ts)', () => {
     expect(appearanceOf(['arterial', 'respiratory'], lad, 'left_ventricle_unpaired')).not.toBe('see_through');
     expect(appearanceOf(['arterial', 'respiratory'], lad, 'superior_lobe_of_lung_left')).toBe('see_through');
   });
+
+  it('shows the vessels at the back of the heart through it, and the left coronary artery through the pulmonary trunk', () => {
+    const systems = ['arterial', 'venous', 'cardiovascular'];
+    expect(appearanceOf(systems, 'coronary_sinus_unpaired', 'right_ventricle_unpaired')).toBe('see_through');
+    expect(appearanceOf(systems, 'left_coronary_artery_unpaired', 'pulmonary_trunk_unpaired')).toBe('see_through');
+    expect(appearanceOf(systems, 'coronary_sinus_unpaired', 'pulmonary_trunk_unpaired')).not.toBe('see_through');
+  });
 });

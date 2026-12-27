@@ -54,21 +54,28 @@ const COVERED_BY: ReadonlyMap<Id, ReadonlySet<Id>> = new Map(
   COVER_LISTS.map(([id, covers]) => [id, new Set(covers.filter((cover) => cover !== id))]),
 );
 
-/** These run on the surface of the heart, so the chambers behind them stay solid. */
+/** These run on the front of the heart, so the chambers behind them stay solid. */
 const ON_THE_HEART: ReadonlySet<Id> = new Set([
-  'right_coronary_artery', 'left_coronary_artery', 'circumflex_artery_of_heart',
-  'anterior_interventricular_artery', 'coronary_sinus', 'great_cardiac_vein', 'middle_cardiac_vein',
+  'right_coronary_artery', 'anterior_interventricular_artery', 'great_cardiac_vein',
+]);
+
+/** Vessels that hide a selected vessel; organs are the usual cover. */
+const COVERED_BY_VESSEL: ReadonlyMap<Id, ReadonlySet<Id>> = new Map([
+  ['left_coronary_artery', new Set(['pulmonary_trunk'])],
+  ['circumflex_artery_of_heart', new Set(['pulmonary_trunk'])],
 ]);
 
 /**
- * True when an organ would hide the selected structure and should turn see-through. Any organ does that
+ * True when an organ (or a listed vessel) would hide the selected structure and should turn see-through. Any organ does that
  * to a selected nerve, vessel, muscle, bone or lymph node; between organs only the listed ones do.
  */
 export function organHidesSelection(organId: Id, selectedId: Id, index: AtlasIndex): boolean {
   const conceptOf = (id: Id) => index.conceptsById.get(index.structuresById.get(id)?.conceptId ?? '');
   const organ = conceptOf(organId);
   const selected = conceptOf(selectedId);
-  if (organ?.description.kind !== 'organ' || !selected || organ.id === selected.id) return false;
+  if (!organ || !selected || organ.id === selected.id) return false;
+  if (COVERED_BY_VESSEL.get(selected.id)?.has(organ.id)) return true;
+  if (organ.description.kind !== 'organ') return false;
   if (selected.description.kind !== 'organ' && !COVERED_BY.has(selected.id)) {
     return !(ON_THE_HEART.has(selected.id) && HEART_CHAMBERS.includes(organ.id));
   }
@@ -76,5 +83,5 @@ export function organHidesSelection(organId: Id, selectedId: Id, index: AtlasInd
 }
 
 export const ORGAN_COVER_CONCEPT_IDS: readonly Id[] = [
-  ...new Set([...COVERED_BY].flatMap(([id, covers]) => [id, ...covers]).concat([...ON_THE_HEART])),
+  ...new Set([...COVERED_BY].flatMap(([id, covers]) => [id, ...covers]).concat([...ON_THE_HEART], [...COVERED_BY_VESSEL].flatMap(([id, covers]) => [id, ...covers]))),
 ];
