@@ -39610,6 +39610,7 @@
       "type": "supplies",
       "from": "ileocolic_artery_unpaired",
       "to": "jejunum_and_ileum_unpaired",
+      "note": "distal ileum",
       "sources": [
         {
           "sourceId": "statpearls_ileocolic_artery",
@@ -40102,6 +40103,7 @@
       "type": "supplies",
       "from": "inferior_mesenteric_artery_unpaired",
       "to": "rectum_midline",
+      "note": "upper part, through its last branch",
       "sources": [
         {
           "sourceId": "statpearls_inferior_mesenteric_artery",
@@ -40779,6 +40781,7 @@
       "type": "supplies",
       "from": "left_colic_artery_unpaired",
       "to": "descending_and_sigmoid_colon_unpaired",
+      "note": "descending colon",
       "sources": [
         {
           "sourceId": "statpearls_inferior_mesenteric_artery",
@@ -40830,6 +40833,7 @@
       "type": "supplies",
       "from": "left_gastric_artery_unpaired",
       "to": "esophagus_midline",
+      "note": "distal part",
       "sources": [
         {
           "sourceId": "statpearls_celiac_trunk",
@@ -43626,6 +43630,7 @@
       "type": "supplies",
       "from": "right_colic_artery_unpaired",
       "to": "cecum_and_ascending_colon_unpaired",
+      "note": "ascending colon",
       "sources": [
         {
           "sourceId": "statpearls_superior_mesenteric_artery",
@@ -43677,6 +43682,7 @@
       "type": "supplies",
       "from": "sigmoid_arteries_unpaired",
       "to": "descending_and_sigmoid_colon_unpaired",
+      "note": "sigmoid colon",
       "sources": [
         {
           "sourceId": "statpearls_inferior_mesenteric_artery",
@@ -43745,6 +43751,7 @@
       "type": "supplies",
       "from": "superior_anorectal_artery_unpaired",
       "to": "rectum_midline",
+      "note": "upper part",
       "sources": [
         {
           "sourceId": "statpearls_inferior_mesenteric_artery",
@@ -44339,6 +44346,7 @@
       "type": "supplies",
       "from": "thoracic_aorta_unpaired",
       "to": "esophagus_midline",
+      "note": "thoracic part",
       "sources": [
         {
           "sourceId": "statpearls_esophagus",
