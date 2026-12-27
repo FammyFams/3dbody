@@ -1337,11 +1337,68 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "Each adrenal gland sits on top of a kidney. The outer cortex makes steroid hormones, and the inner medulla makes adrenaline and noradrenaline.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adrenal_glands",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_physiology_adrenal_gland",
+                "locator": "Cellular Level; Introduction"
+              }
+            ]
+          },
+          {
+            "value": "From outside in, the cortex makes aldosterone (glomerulosa), cortisol (fasciculata) and androgens (reticularis).",
+            "sources": [
+              {
+                "sourceId": "statpearls_adrenal_glands",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_physiology_adrenal_gland",
+                "locator": "Cellular Level"
+              }
+            ]
+          },
+          {
+            "value": "The right adrenal vein drains straight into the inferior vena cava, while the left drains into the left renal vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adrenal_glands",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In primary adrenal insufficiency (Addison disease), low cortisol and aldosterone cause low blood pressure, high potassium and darker skin.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adrenal_insufficiency",
+                "locator": "Introduction; Etiology; History and Physical; Evaluation"
+              }
+            ]
+          },
+          {
+            "value": "A pheochromocytoma is a tumor of the medulla that causes attacks of headache, sweating and a fast heartbeat with high blood pressure.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pheochromocytoma",
+                "locator": "Continuing Education Activity; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -1361,11 +1418,33 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The amygdala lies in the front of the temporal lobe, just before the hippocampus. It takes part in fear and other emotions.",
+            "sources": [
+              {
+                "sourceId": "statpearls_amygdala",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to both amygdalae causes Klüver-Bucy syndrome: little fear, putting objects in the mouth, overeating and increased sexual behavior.",
+            "sources": [
+              {
+                "sourceId": "statpearls_kluver_bucy_syndrome",
+                "locator": "Introduction; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -1527,11 +1606,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The angular gyrus is part of the inferior parietal lobule. It takes part in reading, writing and calculating.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_cerebral_cortex_functions",
+                "locator": "Function"
+              },
+              {
+                "sourceId": "statpearls_agraphia",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the angular gyrus of the dominant hemisphere causes Gerstmann syndrome: trouble with writing, calculating, naming fingers, and telling left from right.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gerstmann_syndrome",
+                "locator": "Etiology; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -2969,11 +3074,56 @@
         }
       ],
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The anterior interventricular artery, known clinically as the left anterior descending artery (LAD), runs down the front of the heart between the two ventricles toward the apex.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_heart_left_anterior_descending_artery",
+                "locator": "Structure and Function; Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It supplies the front wall of the left ventricle and the front two-thirds of the wall between the ventricles.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_left_anterior_descending_artery",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The LAD is the coronary artery that is blocked most often. This causes an anterior heart attack, with ST elevation in the chest leads V1 to V4.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_heart_left_anterior_descending_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -3037,11 +3187,45 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The superior temporal gyrus lies just below the lateral (Sylvian) fissure. The primary auditory cortex lies on its upper surface, hidden in the fissure.",
+            "sources": [
+              {
+                "sourceId": "statpearls_temporal_lobe",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_physiology_cerebral_cortex_functions",
+                "locator": "Function"
+              },
+              {
+                "sourceId": "statpearls_sylvian_fissure",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Each auditory cortex receives sound from both ears, mostly from the opposite one. Deafness that comes from the cortex needs damage on both sides.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebral_hemisphere",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_anton_syndrome",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -3090,11 +3274,59 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The anterior pituitary makes ACTH, TSH, FSH, LH, growth hormone and prolactin. The hypothalamus controls it through a portal blood system.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_anterior_pituitary",
+                "locator": "Cellular Level"
+              }
+            ]
+          },
+          {
+            "value": "It develops from Rathke pouch, an outgrowth of the roof of the mouth.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_anterior_pituitary",
+                "locator": "Development"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A prolactinoma is the most common hormone-producing pituitary tumor. It can cause milk discharge, missed periods and low sex drive.",
+            "sources": [
+              {
+                "sourceId": "statpearls_adenohypophysis",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_pituitary_adenoma",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_sheehan_syndrome",
+                "locator": "Etiology"
+              }
+            ]
+          },
+          {
+            "value": "In Sheehan syndrome, heavy bleeding at childbirth starves the enlarged pituitary of blood. Failure to breastfeed is an early sign.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sheehan_syndrome",
+                "locator": "Etiology; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -3584,11 +3816,61 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The aortic valve lies between the left ventricle and the aorta and normally has three cusps. The coronary arteries arise just above it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_aortic_stenosis",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_heart_aorta",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Aortic stenosis causes a systolic murmur, heard best at the right upper sternal border, that spreads to the carotid arteries.",
+            "sources": [
+              {
+                "sourceId": "statpearls_aortic_stenosis",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "Classic symptoms of severe aortic stenosis are chest pain, fainting and shortness of breath on exertion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_aortic_stenosis",
+                "locator": "Continuing Education Activity; History and Physical"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "About 1 in 100 people have an aortic valve with two cusps, which tends to calcify and narrow at a younger age.",
+            "sources": [
+              {
+                "sourceId": "statpearls_surgical_approaches_to_congenital_aortic_stenosis",
+                "locator": "Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -4349,11 +4631,75 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The axillary nodes drain the arm and most of the breast (about three-quarters of its lymph).",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_lymph_nodes",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_breast_cancer",
+                "locator": "Surgical Oncology"
+              },
+              {
+                "sourceId": "statpearls_thoracic_trauma",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_lymph_nodes_nbk557717",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          },
+          {
+            "value": "The nodes are grouped into levels I, II and III by their position to the side of, behind and medial to the pectoralis minor.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_lymphadenectomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_axillary_lymph_nodes",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_sentinel_lymph_node_biopsy",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The state of the axillary nodes is a key factor in the outlook of breast cancer. The first draining node (sentinel node) is tested first.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_lymph_nodes",
+                "locator": "Introduction; Surgical Considerations"
+              }
+            ]
+          },
+          {
+            "value": "Removing the axillary nodes can cause lymphedema of the arm. It can also injure the long thoracic nerve and cause a winged scapula.",
+            "sources": [
+              {
+                "sourceId": "statpearls_axillary_lymph_nodes",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_sentinel_lymph_node_biopsy",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -4991,11 +5337,50 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The common bile duct forms where the common hepatic duct and cystic duct join. It passes through the head of the pancreas and opens into the duodenum with the main pancreatic duct.",
+            "sources": [
+              {
+                "sourceId": "statpearls_biliary_ducts",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_sphincter_of_oddi",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_biliary_obstruction",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A stone in the common bile duct causes jaundice, dark urine and pale stools.",
+            "sources": [
+              {
+                "sourceId": "statpearls_choledocholithiasis",
+                "locator": "Introduction; Continuing Education Activity; History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "Fever, jaundice and pain in the upper right abdomen (Charcot triad) point to infection of the bile ducts (cholangitis).",
+            "sources": [
+              {
+                "sourceId": "statpearls_cholangitis",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -6256,11 +6641,45 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The caudate nucleus belongs to the basal ganglia and is shaped like the letter C. Its head bulges into the lateral ventricle. Together with the putamen it forms the striatum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_nucleus_caudate",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_basal_ganglia",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In Huntington disease, the caudate nucleus and putamen shrink. This causes involuntary dance-like movements (chorea) and dementia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_huntington_disease",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_basal_ganglia",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hemiballismus",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -6381,11 +6800,42 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The cecum is the pouch where the large intestine begins, in the lower right part of the abdomen. The ileum opens into it through the ileocecal valve.",
+            "sources": [
+              {
+                "sourceId": "statpearls_large_intestine",
+                "locator": "Structure and Function; Introduction"
+              }
+            ]
+          },
+          {
+            "value": "The superior mesenteric artery supplies the cecum and ascending colon. The ascending colon lies behind the peritoneum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_large_intestine",
+                "locator": "Blood Supply and Lymphatics; Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Cancer on the right side of the colon tends to cause iron deficiency anemia. Cancer on the left side more often changes bowel habits.",
+            "sources": [
+              {
+                "sourceId": "statpearls_colon_cancer",
+                "locator": "History and Physical; Evaluation"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -6576,11 +7026,76 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The cerebellum coordinates movement, balance and posture. It lies below the occipital lobes, behind the pons and medulla.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebellar_dysfunction",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cerebellum",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "Each half works for its own side of the body: the left half for the left side, the right half for the right.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebellum",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to one hemisphere causes clumsy limbs and a tremor during movement on the same side. Damage to the vermis causes swaying of the trunk and a wide-based walk.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebellum",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_fine_motor_disability",
+                "locator": "Etiology"
+              },
+              {
+                "sourceId": "statpearls_cerebellar_dysfunction",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Long-term heavy alcohol use can damage the cerebellum and make walking unsteady.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ethanol_toxicity",
+                "locator": "Complications"
+              },
+              {
+                "sourceId": "statpearls_gait_disturbances",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "In Chiari I malformation, the cerebellar tonsils extend below the foramen magnum. This is linked to headaches and a syrinx in the cervical spinal cord.",
+            "sources": [
+              {
+                "sourceId": "statpearls_chiari_malformation_type_1",
+                "locator": "Introduction; History and Physical; Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -6611,11 +7126,41 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The cerebral aqueduct carries cerebrospinal fluid through the midbrain, from the third to the fourth ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebral_aqueduct",
+                "locator": "Structure and Function; Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Narrowing of the aqueduct is a common cause of hydrocephalus in newborns. The lateral and third ventricles swell, but the fourth does not.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebral_aqueduct",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hydrocephalus",
+                "locator": "Etiology"
+              },
+              {
+                "sourceId": "statpearls_ventricular_system",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -6719,11 +7264,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The cingulate gyrus curves around the corpus callosum. It is part of the limbic system and takes part in emotion, motivation and pain.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cingulate_cortex",
+                "locator": "Structure and Function; Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_limbic_system",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In subfalcine herniation, the cingulate gyrus is pushed under the falx cerebri and can compress the anterior cerebral artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brain_herniation",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -6772,11 +7343,52 @@
         }
       ],
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The circumflex artery is a branch of the left coronary artery. It runs in the groove between the left atrium and left ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_heart_left_anterior_descending_artery",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "It supplies the left atrium and the side and back walls of the left ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_sudden_cardiac_death",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A blocked circumflex artery causes a lateral heart attack. The ECG changes appear in I, aVL, V5 and V6.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -7075,11 +7687,22 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The celiac nodes lie around the celiac trunk. They drain the stomach, liver, gallbladder, spleen and pancreas.",
+            "sources": [
+              {
+                "sourceId": "statpearls_celiac_trunk",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -8157,11 +8780,41 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "The coronary sinus is the largest vein of the heart. It collects most of the heart's venous blood and opens into the right atrium.",
+            "sources": [
+              {
+                "sourceId": "statpearls_coronary_sinus",
+                "locator": "Structure and Function; Introduction"
+              },
+              {
+                "sourceId": "statpearls_heart_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The coronary sinus is wide when more blood than normal returns to it. A persistent left superior vena cava, for example, can drain into it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_coronary_sinus_thrombosis",
+                "locator": "Differential Diagnosis"
+              },
+              {
+                "sourceId": "statpearls_truncus_arteriosus",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -8190,11 +8843,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The corpus callosum is the largest bundle of fibers between the two cerebral hemispheres. The anterior cerebral artery supplies most of it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_disconnective_procedures_in_epilepsy_surgery",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_corpus_callosum",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Cutting the corpus callosum can help severe epilepsy with drop attacks. The two halves of the brain can then no longer share information.",
+            "sources": [
+              {
+                "sourceId": "statpearls_corpus_callosum",
+                "locator": "Surgical Considerations; Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -9308,11 +9987,41 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The deep cervical nodes lie along the internal jugular vein and receive lymph from many parts of the head and neck, such as the tongue, eyelids and middle ear.",
+            "sources": [
+              {
+                "sourceId": "statpearls_styloglossus",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_levator_palpebrae_superioris_muscle",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_middle_ear_anatomy_and_physiology",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A painless lump in the neck can be the first sign of a head or neck cancer, for example squamous cell carcinoma.",
+            "sources": [
+              {
+                "sourceId": "statpearls_supraclavicular_lymph_node",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -10213,11 +10922,51 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The inferior mesenteric artery supplies the descending and sigmoid colon. The sigmoid colon is S-shaped and leads into the rectum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_large_intestine",
+                "locator": "Blood Supply and Lymphatics; Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Diverticula are most common in the sigmoid colon. When inflamed, they cause pain in the lower left abdomen and fever.",
+            "sources": [
+              {
+                "sourceId": "statpearls_diverticular_disease_of_the_colon",
+                "locator": "Introduction; History and Physical; Continuing Education Activity"
+              }
+            ]
+          },
+          {
+            "value": "The sigmoid colon can twist on its mesentery (volvulus). An X-ray shows a \"coffee bean\" shape.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sigmoid_colon",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "In Hirschsprung disease, nerve cells are missing from the wall of the rectum and sometimes more of the colon, so the first meconium often takes more than 48 hours to pass.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hirschsprung_disease",
+                "locator": "Introduction; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -11462,11 +12211,54 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The ductus deferens carries sperm from the epididymis through the spermatic cord and inguinal canal to the ejaculatory duct.",
+            "sources": [
+              {
+                "sourceId": "statpearls_vasectomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_male_genitourinary_tract",
+                "locator": "Structure and Function; Introduction"
+              },
+              {
+                "sourceId": "statpearls_physiology_male_reproductive_system",
+                "locator": "Mechanism"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In a vasectomy, both ducts are cut. Sperm can remain for weeks to months, so other contraception is needed until a semen test is clear.",
+            "sources": [
+              {
+                "sourceId": "statpearls_vasectomy",
+                "locator": "Introduction; Technique or Treatment; Preparation"
+              }
+            ]
+          },
+          {
+            "value": "Men with cystic fibrosis are often born without the ductus deferens and are therefore infertile.",
+            "sources": [
+              {
+                "sourceId": "statpearls_male_infertility",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_cystic_fibrosis",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -11495,11 +12287,64 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The duodenum is the first and shortest part of the small intestine. It curves around the head of the pancreas.",
+            "sources": [
+              {
+                "sourceId": "statpearls_duodenum",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "Bile and pancreatic juice enter its second part at the major duodenal papilla.",
+            "sources": [
+              {
+                "sourceId": "statpearls_duodenum",
+                "locator": "Structure and Function; Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "An ulcer in the back wall of the duodenum can erode the gastroduodenal artery and cause life-threatening bleeding.",
+            "sources": [
+              {
+                "sourceId": "statpearls_duodenum",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The third part passes between the aorta and the superior mesenteric artery and can be squeezed there (superior mesenteric artery syndrome).",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_mesenteric_artery_syndrome",
+                "locator": "Pathophysiology; Continuing Education Activity"
+              }
+            ]
+          },
+          {
+            "value": "Duodenal atresia gives a \"double bubble\" on X-ray and is linked to Down syndrome.",
+            "sources": [
+              {
+                "sourceId": "statpearls_duodenal_atresia_and_stenosis",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_duodenum",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -11694,11 +12539,46 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The epididymis lies along the back of the testis. Sperm mature and are stored there.",
+            "sources": [
+              {
+                "sourceId": "statpearls_epididymitis",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_physiology_male_reproductive_system",
+                "locator": "Mechanism"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Epididymitis causes pain that builds up slowly. Lifting the scrotum may ease it (Prehn sign), but this is not a reliable way to rule out torsion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_testicular_torsion",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "In sexually active men under 35, epididymitis is usually caused by chlamydia or gonorrhea. In older men, it is usually caused by E. coli.",
+            "sources": [
+              {
+                "sourceId": "statpearls_epididymitis",
+                "locator": "Epidemiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -11727,11 +12607,46 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The epiglottis is a leaf-shaped flap of elastic cartilage. It covers the opening of the larynx during swallowing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_larynx",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_video_laryngoscopy",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Epiglottitis causes fever, drooling and trouble breathing, and can block the airway. An X-ray from the side shows the \"thumb sign\".",
+            "sources": [
+              {
+                "sourceId": "statpearls_epiglottitis",
+                "locator": "History and Physical; Continuing Education Activity; Evaluation; Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Haemophilus influenzae type b used to be the usual cause of epiglottitis in children. Vaccination has made it rare.",
+            "sources": [
+              {
+                "sourceId": "statpearls_epiglottitis",
+                "locator": "Introduction; Epidemiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -11771,11 +12686,85 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The esophagus carries food from the pharynx to the stomach. It passes through the diaphragm at T10 with the vagus nerves.",
+            "sources": [
+              {
+                "sourceId": "statpearls_esophagus",
+                "locator": "Structure and Function; Introduction"
+              },
+              {
+                "sourceId": "statpearls_elevated_hemidiaphragm",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_diaphragm",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The muscle of the upper third is skeletal (striated), the lower third is smooth, and the middle third is mixed.",
+            "sources": [
+              {
+                "sourceId": "statpearls_esophagus",
+                "locator": "Muscles"
+              },
+              {
+                "sourceId": "statpearls_embryology_esophagus",
+                "locator": "Development"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In achalasia, the lower esophageal sphincter does not relax. A barium swallow shows a \"bird beak\" narrowing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_achalasia",
+                "locator": "Continuing Education Activity; Evaluation"
+              }
+            ]
+          },
+          {
+            "value": "In Barrett esophagus, long-term reflux replaces the normal squamous lining with columnar cells. This raises the risk of adenocarcinoma.",
+            "sources": [
+              {
+                "sourceId": "statpearls_barrett_esophagus",
+                "locator": "Continuing Education Activity; Introduction; Histopathology"
+              }
+            ]
+          },
+          {
+            "value": "In portal hypertension, veins in the lower esophagus swell (esophageal varices) and can bleed heavily.",
+            "sources": [
+              {
+                "sourceId": "statpearls_esophageal_varices",
+                "locator": "Continuing Education Activity; Pathophysiology; Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Forceful vomiting can tear the lining (Mallory-Weiss) or rupture the whole wall (Boerhaave syndrome).",
+            "sources": [
+              {
+                "sourceId": "statpearls_mallory_weiss_syndrome",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_boerhaave_syndrome",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -13168,11 +14157,30 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The external iliac nodes lie along the external iliac vessels. They receive lymph from the inguinal nodes and most of the bladder.",
+            "sources": [
+              {
+                "sourceId": "statpearls_external_iliac_arteries",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_inguinal_lymph_node",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_bladder_detrusor_muscle",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -16053,11 +17061,26 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The fornix is a curved bundle of fibers that connects the hippocampus with the mammillary bodies.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hippocampus",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_mammillary_bodies",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -16269,11 +17292,49 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The fourth ventricle lies between the pons and medulla in front and the cerebellum behind. Cerebrospinal fluid leaves it through the median opening (Magendie) and two lateral openings (Luschka).",
+            "sources": [
+              {
+                "sourceId": "statpearls_ventricular_system",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_fourth_ventricle",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cerebrospinal_fluid",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In Dandy-Walker malformation, the cerebellar vermis is underdeveloped and the fourth ventricle is widened like a cyst.",
+            "sources": [
+              {
+                "sourceId": "statpearls_dandy_walker_malformation",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_ventricular_system",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_fourth_ventricle",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -16496,11 +17557,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The fusiform gyrus extends from the temporal lobe into the occipital lobe. It helps to recognize faces.",
+            "sources": [
+              {
+                "sourceId": "statpearls_occipital_lobe",
+                "locator": "Structure and Function; Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_temporal_lobe",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage here, usually on both sides or on the right, causes prosopagnosia: the person cannot recognize familiar faces.",
+            "sources": [
+              {
+                "sourceId": "statpearls_prosopagnosia",
+                "locator": "Clinical Significance; Definition/Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -16529,11 +17616,55 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The gallbladder stores and concentrates bile. Cholecystokinin (CCK) from the duodenum makes it contract.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_gallbladder",
+                "locator": "Function"
+              }
+            ]
+          },
+          {
+            "value": "The cystic artery, usually a branch of the right hepatic artery, supplies it. It is found in the Calot triangle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gallbladder",
+                "locator": "Introduction; Blood Supply and Lymphatics; Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In acute cholecystitis, a stone blocks the cystic duct. Pressing under the right ribs stops the patient from breathing in (Murphy sign).",
+            "sources": [
+              {
+                "sourceId": "statpearls_acute_cholecystitis",
+                "locator": "Etiology; History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "Pain from the gallbladder can be felt in the right shoulder, because the phrenic nerve (C3 to C5) carries it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gallbladder",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_cervical_nerves",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -17034,11 +18165,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The globus pallidus has an external and an internal segment. The internal segment sends the output of the basal ganglia to the thalamus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_globus_pallidus",
+                "locator": "Structure and Function; Introduction"
+              },
+              {
+                "sourceId": "statpearls_basal_ganglia",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Carbon monoxide poisoning typically damages the globus pallidus on both sides.",
+            "sources": [
+              {
+                "sourceId": "statpearls_abulia_and_disorders_of_diminished_motivation",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -17533,11 +18690,26 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "The great cardiac vein runs beside the anterior interventricular artery and drains into the coronary sinus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_veins",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_coronary_sinus",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -18083,11 +19255,50 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The hippocampus lies deep in the temporal lobe and is needed to form new long-term memories.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hippocampus",
+                "locator": "Embryology; Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to both hippocampi causes anterograde amnesia: the person cannot form new memories.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hippocampus",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_limbic_system",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The hippocampus is very sensitive to a lack of oxygen. It is also one of the first areas to shrink in Alzheimer disease.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hippocampus",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_alzheimer_disease",
+                "locator": "Evaluation"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -18393,11 +19604,62 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The hypothalamus controls body temperature, hunger, thirst, sleep, the autonomic nervous system and the pituitary gland.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hypothalamus",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_hypothalamic_dysfunction",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_physiology_hypothalamus",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_physiology_brain",
+                "locator": "Function"
+              }
+            ]
+          },
+          {
+            "value": "The supraoptic nucleus mainly makes ADH, the paraventricular nucleus mainly makes oxytocin, and the suprachiasmatic nucleus sets the body clock.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hypothalamic_dysfunction",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_nucleus_suprachiasmatic",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_physiology_hypothalamus",
+                "locator": "Cellular Level"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Destroying the ventromedial area causes overeating. Destroying the lateral area causes loss of appetite.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hypothalamus",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -19247,11 +20509,22 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The inferior colliculus lies on the back of the midbrain, below the superior colliculus. It is a relay station for hearing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inferior_colliculus",
+                "locator": "Structure and Function; Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -19390,11 +20663,50 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "In the hemisphere that is dominant for language (usually the left), the inferior frontal gyrus contains the Broca area, which produces speech.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_cortex",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_broca_area",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the Broca area causes nonfluent speech. The person understands well and is often frustrated.",
+            "sources": [
+              {
+                "sourceId": "statpearls_broca_area",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_aphasia",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "The superior division of the middle cerebral artery supplies the Broca area.",
+            "sources": [
+              {
+                "sourceId": "statpearls_broca_area",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -19983,11 +21295,33 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The inferior lobe lies below the oblique fissure.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pleurae",
+                "locator": "Physiologic Variants"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Someone who inhales stomach contents while lying down usually gets pneumonia in the back of the upper lobes or the top of the lower lobes. When upright, it is usually the base of the lower lobes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_aspiration_pneumonia",
+                "locator": "Pearls and Other Issues; Evaluation"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -20150,11 +21484,34 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The inferior mesenteric nodes belong to the nodes in front of the aorta. They drain the sigmoid colon, the rectum and the anal canal above the pectinate line.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lymphatic_drainage",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_sigmoid_colon",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_rectum",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_anal_canal",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -20972,11 +22329,26 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The inferior temporal gyrus is part of the pathway that recognizes objects by sight (the \"what\" pathway).",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_cerebral_cortex_functions",
+                "locator": "Function"
+              },
+              {
+                "sourceId": "statpearls_charles_bonnet_syndrome",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -21644,11 +23016,39 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The insula lies hidden deep in the lateral (Sylvian) fissure. It takes part in taste and in feelings from the internal organs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sylvian_fissure",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_insular_cortex",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "Branches of the middle cerebral artery run over the insula and supply it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sylvian_fissure",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_middle_cerebral_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -22171,11 +23571,42 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The internal capsule is a sheet of nerve fibers between the thalamus and caudate nucleus on one side and the lentiform nucleus on the other. The corticospinal tract runs through its posterior limb.",
+            "sources": [
+              {
+                "sourceId": "statpearls_internal_capsule",
+                "locator": "Clinical Significance; Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The lenticulostriate branches of the middle cerebral artery supply much of it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_striate_arteries",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A small (lacunar) stroke in the posterior limb causes weakness of the opposite face, arm and leg without loss of sensation (pure motor stroke).",
+            "sources": [
+              {
+                "sourceId": "statpearls_lacunar_stroke",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -22795,11 +24226,68 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The jejunum absorbs most nutrients. The end of the ileum absorbs vitamin B12 and bile salts.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_small_bowel",
+                "locator": "Function; Mechanism"
+              }
+            ]
+          },
+          {
+            "value": "The jejunum has fewer arterial arcades and longer vasa recta. The ileum has more arcades and shorter vasa recta.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_mesenteric_artery",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Crohn disease most often affects the end of the ileum. Damage or removal there can cause vitamin B12 deficiency.",
+            "sources": [
+              {
+                "sourceId": "statpearls_crohn_disease",
+                "locator": "Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_vitamin_b12_deficiency",
+                "locator": "Etiology"
+              }
+            ]
+          },
+          {
+            "value": "A Meckel diverticulum, a remnant of the vitelline duct in the ileum, can cause painless bleeding in a young child.",
+            "sources": [
+              {
+                "sourceId": "statpearls_meckel_diverticulum",
+                "locator": "Continuing Education Activity; Etiology; Evaluation"
+              }
+            ]
+          },
+          {
+            "value": "Celiac disease flattens the villi of the duodenum and jejunum, so nutrients are absorbed poorly.",
+            "sources": [
+              {
+                "sourceId": "statpearls_loading_dose",
+                "locator": "Issues of Concern"
+              },
+              {
+                "sourceId": "statpearls_malabsorption_syndromes",
+                "locator": "Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -22828,11 +24316,37 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The jugulodigastric node is one of the deep cervical nodes. It drains the palatine tonsil.",
+            "sources": [
+              {
+                "sourceId": "statpearls_middle_ear_anatomy_and_physiology",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_tonsil_cancer",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "An enlarged node here can be the first sign of a cancer of the tonsil.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tonsil_cancer",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -22861,11 +24375,66 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The kidneys lie behind the peritoneum at about T12 to L3. The right kidney is slightly lower than the left because of the liver.",
+            "sources": [
+              {
+                "sourceId": "statpearls_kidneys",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "From front to back, the renal vein, renal artery and renal pelvis enter or leave at the hilum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_kidneys",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Pain when the back is tapped over the kidney (costovertebral angle tenderness) suggests a kidney infection or a stone.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hydronephrosis_and_hydroureter",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_renal_calculi_nephrolithiasis",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "A transplanted kidney is usually placed in the lower abdomen (iliac fossa) and joined to the external iliac vessels.",
+            "sources": [
+              {
+                "sourceId": "statpearls_kidney_transplantation",
+                "locator": "Technique or Treatment"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In a horseshoe kidney, the lower poles are joined. The inferior mesenteric artery stops it from rising to the normal level.",
+            "sources": [
+              {
+                "sourceId": "statpearls_horseshoe_kidney",
+                "locator": "Introduction; Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -22997,11 +24566,46 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The laryngopharynx (hypopharynx) lies behind the larynx and leads into the esophagus. Its piriform recesses lie on both sides of the opening of the larynx.",
+            "sources": [
+              {
+                "sourceId": "statpearls_laryngopharynx",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_nasopharyngeal_airway",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Food can get stuck in the piriform recess, where the internal laryngeal nerve runs just under the lining.",
+            "sources": [
+              {
+                "sourceId": "statpearls_larynx_vocal_cords",
+                "locator": "Structure and Function; Nerves"
+              }
+            ]
+          },
+          {
+            "value": "A Zenker diverticulum bulges through the weak spot above the cricopharyngeus muscle. It causes bad breath and brings up undigested food.",
+            "sources": [
+              {
+                "sourceId": "statpearls_zenker_diverticulum",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -24625,11 +26229,41 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "Each cerebral hemisphere contains one lateral ventricle. Its choroid plexus makes cerebrospinal fluid, which flows through the interventricular foramen (of Monro) into the third ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ventricular_system",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_choroid_plexus",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In normal pressure hydrocephalus, the ventricles are enlarged. The classic signs are trouble walking, urinary incontinence and dementia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cerebrospinal_fluid",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_hydrocephalus",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -24743,11 +26377,50 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The left atrium receives oxygen-rich blood from the lungs through the pulmonary veins.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lung_veins",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In atrial fibrillation, clots form most often in the left atrial appendage and can travel to the brain.",
+            "sources": [
+              {
+                "sourceId": "statpearls_atrial_fibrillation",
+                "locator": "Complications"
+              },
+              {
+                "sourceId": "statpearls_heart_left_atrial_appendage",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "An enlarged left atrium, for example in mitral stenosis, can press on the esophagus and cause trouble swallowing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mitral_stenosis",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_surgical_mitral_commissurotomy",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -24831,11 +26504,26 @@
         }
       ],
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The left coronary artery arises from the left aortic sinus. It soon divides into the anterior interventricular (LAD) and circumflex arteries.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_left_anterior_descending_artery",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -24974,11 +26662,58 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The left ventricle pumps blood through the aortic valve into the aorta. Its wall is much thicker than the right ventricle's.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_great_vessels",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_physiology_left_ventricular_function",
+                "locator": "Mechanism"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Long-standing high blood pressure or aortic stenosis makes its wall thicker (concentric hypertrophy).",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_left_ventricular_function",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_atrial_kick",
+                "locator": "Key Clinical Considerations"
+              },
+              {
+                "sourceId": "statpearls_hypertensive_heart_disease",
+                "locator": "Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "After a heart attack, the posteromedial papillary muscle is the one more likely to rupture, because it usually has only one blood supply. This causes sudden severe mitral regurgitation.",
+            "sources": [
+              {
+                "sourceId": "statpearls_papillary_muscle_rupture",
+                "locator": "Etiology; Introduction"
+              },
+              {
+                "sourceId": "statpearls_heart_papillary_muscles",
+                "locator": "Other Issues"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -25616,11 +27351,59 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The liver lies under the right side of the diaphragm. The portal vein brings about three-quarters of its blood and the hepatic artery the rest.",
+            "sources": [
+              {
+                "sourceId": "statpearls_liver",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_hepatoduodenal_ligament",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The portal triad consists of a branch of the portal vein, a branch of the hepatic artery and a bile duct.",
+            "sources": [
+              {
+                "sourceId": "statpearls_liver",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In cirrhosis, scar tissue raises the pressure in the portal vein. This causes ascites, an enlarged spleen and swollen veins in the esophagus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hepatic_cirrhosis",
+                "locator": "Continuing Education Activity; History and Physical"
+              },
+              {
+                "sourceId": "statpearls_portal_hypertension",
+                "locator": "Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "Clamping the hepatoduodenal ligament (Pringle maneuver) stops blood flow through the hepatic artery and portal vein.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hepatoduodenal_ligament",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -25647,11 +27430,39 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "Each lobe of the lung has its own lobar bronchus: three on the right and two on the left. They divide into segmental bronchi.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bronchial",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "Each bronchopulmonary segment has its own bronchus and artery, so a surgeon can remove one segment without harming the others.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bronchial",
+                "locator": "Structure and Function; Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_lung_biopsy_techniques_and_clinical_significance",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_pneumonectomy",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -26416,11 +28227,41 @@
         }
       ],
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The lumbar (para-aortic) nodes drain the testes, ovaries, kidneys and uterus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lymphatic_drainage",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Testicular cancer usually spreads first to nodes at the back of the abdomen (retroperitoneal nodes), because the testes drain to the para-aortic nodes. The scrotum drains to the groin.",
+            "sources": [
+              {
+                "sourceId": "statpearls_male_genitourinary_tract",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_lymphatic_drainage",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_inguinal_lymph_node",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -26771,11 +28612,46 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The right main bronchus is wider, shorter and more vertical than the left.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bronchial",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Because the right main bronchus is wider and more vertical, inhaled objects usually end up on the right side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bronchial",
+                "locator": "Structure and Function; Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "A breathing tube pushed in too far often enters the right main bronchus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_airway_management",
+                "locator": "Technique or Treatment"
+              },
+              {
+                "sourceId": "statpearls_airway",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -26848,11 +28724,46 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The male urethra has prostatic, membranous and spongy (penile) parts. The membranous part passes through the external urethral sphincter.",
+            "sources": [
+              {
+                "sourceId": "statpearls_urethral_strictures",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_sphincter_urethrae",
+                "locator": "Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A pelvic fracture can tear the membranous (posterior) urethra. A straddle injury usually damages the bulbar (anterior) part.",
+            "sources": [
+              {
+                "sourceId": "statpearls_urethral_injury",
+                "locator": "Etiology"
+              }
+            ]
+          },
+          {
+            "value": "Blood at the opening of the urethra after an injury is a warning sign: no catheter should be passed until the urethra has been checked.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bladder_trauma",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -26872,11 +28783,33 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The mammillary bodies are two small round bumps on the underside of the hypothalamus. They receive fibers from the hippocampus through the fornix and take part in memory.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mammillary_bodies",
+                "locator": "Introduction; Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Lack of thiamine (vitamin B1), often from alcohol use disorder, damages them. This causes Wernicke encephalopathy: confusion, abnormal eye movements and unsteady walking.",
+            "sources": [
+              {
+                "sourceId": "statpearls_wernicke_korsakoff_syndrome",
+                "locator": "Pathophysiology; Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -29295,11 +31228,76 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The medulla connects the pons with the spinal cord. It controls breathing, heart rate and blood pressure.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_medullary_syndrome",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_medulla_oblongata",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The corticospinal tracts cross to the opposite side in the pyramids at the lower end of the medulla.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medulla_oblongata",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Lateral medullary (Wallenberg) syndrome usually comes from a blocked vertebral artery or PICA. It causes trouble swallowing, hoarseness, dizziness, and loss of pain and temperature sense in the face on the same side and the body on the opposite side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lateral_medullary_syndrome",
+                "locator": "Etiology; Introduction; Complications; History and Physical"
+              },
+              {
+                "sourceId": "statpearls_nucleus_solitarius",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_nucleus_ambiguus",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_cerebellum",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Medial medullary syndrome causes weakness and loss of position sense on the opposite side, and the tongue points toward the lesion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_medial_medullary_syndrome",
+                "locator": "Continuing Education Activity; Pearls and Other Issues; History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "When the cerebellar tonsils are pushed through the foramen magnum, they press on the medulla and can stop breathing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brain_herniation",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -29583,11 +31581,54 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The midbrain connects the pons with the diencephalon. The oculomotor (CN III) and trochlear (CN IV) nerves arise from it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_brainstem",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_mesencephalon_midbrain",
+                "locator": "Nerves"
+              }
+            ]
+          },
+          {
+            "value": "The substantia nigra in the midbrain makes dopamine. Its neurons are lost in Parkinson disease.",
+            "sources": [
+              {
+                "sourceId": "statpearls_substantia_nigra",
+                "locator": "Structure and Function; Clinical Significance"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Weber syndrome, a stroke of the front of the midbrain, causes an oculomotor nerve palsy on the same side and weakness of the opposite side of the body.",
+            "sources": [
+              {
+                "sourceId": "statpearls_weber_syndrome",
+                "locator": "Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_brainstem_stroke",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_vertebrobasilar_stroke",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -29607,11 +31648,22 @@
         ]
       },
       "description": {
-        "kind": "vein"
+        "kind": "vein",
+        "summary": [
+          {
+            "value": "The middle cardiac vein runs in the posterior interventricular groove and drains into the coronary sinus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_veins",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -29949,11 +32001,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The middle frontal gyrus lies between the superior and inferior frontal gyri. The frontal eye field lies in its back part.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_cortex",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "After a stroke that destroys the frontal eye field, both eyes look toward the side of the lesion. During a seizure there, they look away from it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_cortex",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cerebral_cortex",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -30021,11 +32099,22 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "Only the right lung has a middle lobe. The horizontal fissure separates it from the superior lobe.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lungs",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -30204,11 +32293,22 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The middle temporal gyrus lies between the superior and inferior temporal gyri. It takes part in giving meaning to words and sounds.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_cerebral_cortex_functions",
+                "locator": "Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -31112,11 +33212,50 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The nasopharynx lies behind the nose and above the soft palate. The Eustachian (auditory) tubes open into its side walls.",
+            "sources": [
+              {
+                "sourceId": "statpearls_nasopharyngeal_cancer",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_nasopharynx",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Enlarged adenoids can block the Eustachian tube, which leads to fluid and infections in the middle ear.",
+            "sources": [
+              {
+                "sourceId": "statpearls_eustachian_tube_physiology_and_dysfunction",
+                "locator": "Etiology; Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_adenoid_hypertrophy",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "Nasopharyngeal cancer is linked to the Epstein-Barr virus and is more common in southern China. It often first shows as a lump in the neck.",
+            "sources": [
+              {
+                "sourceId": "statpearls_nasopharyngeal_cancer",
+                "locator": "Pearls and Other Issues; Pathophysiology; Epidemiology; Treatment / Management"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -32169,11 +34308,67 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The occipital lobe contains the primary visual cortex, along the calcarine sulcus. Each side sees the opposite half of the visual field.",
+            "sources": [
+              {
+                "sourceId": "statpearls_occipital_lobe",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_visual_cortex",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "The posterior cerebral artery supplies it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_occipital_lobe",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A posterior cerebral artery stroke causes loss of the opposite half of the visual field, often with sparing of central vision (macular sparing).",
+            "sources": [
+              {
+                "sourceId": "statpearls_occipital_lobe",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_posterior_cerebral_artery_stroke",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_cortical_blindness",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "In Anton syndrome, damage to both occipital lobes causes blindness, but the person denies being blind.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cortical_blindness",
+                "locator": "Introduction; History and Physical"
+              },
+              {
+                "sourceId": "statpearls_anton_syndrome",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33357,11 +35552,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The orbital gyri lie on the underside of the frontal lobe. This area helps control emotions and social behavior.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sylvian_fissure",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cerebral_cortex",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the orbitofrontal cortex causes disinhibition: impulsive and socially inappropriate behavior.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_lobe_syndrome",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33429,11 +35650,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The oropharynx lies behind the mouth, between the soft palate and the hyoid bone. It contains the palatine tonsils and the base of the tongue.",
+            "sources": [
+              {
+                "sourceId": "statpearls_laryngopharynx",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_airway",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "HPV type 16 causes many cancers of the oropharynx, mostly in the tonsils and the base of the tongue.",
+            "sources": [
+              {
+                "sourceId": "statpearls_oropharyngeal_squamous_cell_carcinoma",
+                "locator": "Etiology; Epidemiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33506,11 +35753,54 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The palatine tonsils lie between the palatoglossal and palatopharyngeal arches. The tonsillar branch of the facial artery is their main blood supply.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tonsillitis",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_tonsils",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A peritonsillar abscess pushes the uvula to the other side. It causes a muffled \"hot potato\" voice and trouble opening the mouth.",
+            "sources": [
+              {
+                "sourceId": "statpearls_peritonsillar_abscess",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_tonsils",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "A sore tonsil can also hurt in the ear, because the glossopharyngeal nerve (CN IX) carries feeling from both the tonsil and the middle ear.",
+            "sources": [
+              {
+                "sourceId": "statpearls_autonomic_nervous_system_visceral_afferent_fibers_and_pain",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_external_ear_anatomy",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33803,11 +36093,74 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The pancreas lies behind the stomach. Its head sits in the curve of the duodenum and its tail reaches the spleen.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pancreas",
+                "locator": "Structure and Function; Introduction"
+              },
+              {
+                "sourceId": "statpearls_gastric_point_of_care_ultrasound",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          },
+          {
+            "value": "Most of the gland makes digestive enzymes. The islets of Langerhans make insulin (beta cells) and glucagon (alpha cells).",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_pancreas",
+                "locator": "Function"
+              },
+              {
+                "sourceId": "statpearls_pancreas",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Gallstones and alcohol are the most common causes of acute pancreatitis. The pain often spreads to the back.",
+            "sources": [
+              {
+                "sourceId": "statpearls_acute_pancreatitis",
+                "locator": "Pearls and Other Issues; Continuing Education Activity"
+              }
+            ]
+          },
+          {
+            "value": "Cancer in the head of the pancreas can block the bile duct and cause jaundice without pain.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pancreatic_cancer",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "In an annular pancreas, a ring of pancreatic tissue surrounds the duodenum and can block it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pancreas",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_annular_pancreas",
+                "locator": "Continuing Education Activity"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33836,11 +36189,41 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The parahippocampal gyrus surrounds the hippocampus and is part of the limbic system. Its front end forms the uncus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_limbic_system",
+                "locator": "Clinical Significance; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_uncal_herniation",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In uncal herniation, the uncus slides over the edge of the tentorium. It presses on the oculomotor nerve, which dilates the pupil on the same side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_uncal_herniation",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_brain_herniation",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33869,11 +36252,26 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The parasternal (internal mammary) nodes lie beside the sternum along the internal thoracic vessels. They drain the medial part of the breast.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mammary_gland",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_lymph_nodes_nbk557717",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -33902,11 +36300,67 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The parathyroid glands, usually four, lie behind the thyroid gland. Their hormone (PTH) raises blood calcium and lowers blood phosphate.",
+            "sources": [
+              {
+                "sourceId": "statpearls_embryology_parathyroid",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_parathyroid",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_physiology_parathyroid",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The superior glands develop from the fourth pharyngeal pouch and the inferior glands from the third.",
+            "sources": [
+              {
+                "sourceId": "statpearls_parathyroid",
+                "locator": "Embryology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The most common cause of low parathyroid hormone is damage during neck surgery. Low calcium then causes tingling and muscle cramps.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hypoparathyroidism",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_physiology_parathyroid",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Primary hyperparathyroidism is usually caused by a single benign adenoma. It causes high calcium and kidney stones.",
+            "sources": [
+              {
+                "sourceId": "statpearls_primary_hyperparathyroidism",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_physiology_parathyroid",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -34061,11 +36515,63 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The parotid gland is the largest salivary gland and lies in front of the ear. Its duct opens opposite the upper second molar.",
+            "sources": [
+              {
+                "sourceId": "statpearls_salivary_glands",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_parotitis",
+                "locator": "Etiology"
+              },
+              {
+                "sourceId": "statpearls_parotid_gland",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The facial nerve (CN VII) runs through the gland but does not supply it. The glossopharyngeal nerve (CN IX) makes it secrete.",
+            "sources": [
+              {
+                "sourceId": "statpearls_parotid_gland",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Most parotid tumors are benign. The most common is the pleomorphic adenoma.",
+            "sources": [
+              {
+                "sourceId": "statpearls_parotitis",
+                "locator": "Epidemiology; Etiology"
+              }
+            ]
+          },
+          {
+            "value": "Parotid surgery can injure the facial nerve. In Frey syndrome, regrowing nerves make the cheek sweat during meals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pleomorphic_adenoma",
+                "locator": "Complications"
+              },
+              {
+                "sourceId": "statpearls_parotidectomy",
+                "locator": "Complications"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -35169,11 +37675,45 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The pineal gland lies behind the third ventricle and makes melatonin, mainly in the dark.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_pineal_gland",
+                "locator": "Introduction; Function"
+              },
+              {
+                "sourceId": "statpearls_pineal_region_tumors",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A pineal tumor can press on the midbrain and cause Parinaud syndrome, in which the patient cannot look up. It can also cause hydrocephalus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_parinaud_syndrome",
+                "locator": "Epidemiology; Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_physiology_pineal_gland",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_pineal_region_tumors",
+                "locator": "Complications"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -35945,11 +38485,67 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The pons lies between the midbrain and the medulla. The nuclei of the trigeminal (CN V), abducens (CN VI) and facial (CN VII) nerves lie in it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pons",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_brainstem",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_millard_gubler_syndrome",
+                "locator": "Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "The basilar artery runs along its front surface and supplies it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pons",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_brainstem",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A stroke of the front of the pons, usually from a blocked basilar artery, can cause locked-in syndrome. The person is awake but can only move the eyes up and down and blink.",
+            "sources": [
+              {
+                "sourceId": "statpearls_locked_in_syndrome",
+                "locator": "Pathophysiology; Introduction; History and Physical; Continuing Education Activity"
+              },
+              {
+                "sourceId": "statpearls_basilar_artery",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Correcting a low blood sodium level too fast can damage the myelin of the pons (osmotic demyelination syndrome).",
+            "sources": [
+              {
+                "sourceId": "statpearls_central_pontine_myelinolysis",
+                "locator": "Continuing Education Activity; Etiology; Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -36342,11 +38938,41 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The postcentral gyrus is the primary somatosensory cortex. It receives touch, pain, temperature and position sense from the opposite side of the body through the thalamus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_postcentral_gyrus",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_somatosensory_cortex",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage here causes loss of fine sensation on the opposite side, such as being unable to recognize an object by touch (astereognosis).",
+            "sources": [
+              {
+                "sourceId": "statpearls_astereognosis",
+                "locator": "Differential Diagnosis; Etiology"
+              },
+              {
+                "sourceId": "statpearls_postcentral_gyrus",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -38302,11 +40928,46 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "In the dominant hemisphere (usually the left), the back part of the superior temporal gyrus contains the Wernicke area, which understands language.",
+            "sources": [
+              {
+                "sourceId": "statpearls_wernicke_area",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_wernicke_aphasia",
+                "locator": "Pathophysiology; Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the Wernicke area causes fluent speech without meaning and poor understanding. The person is often unaware of the problem.",
+            "sources": [
+              {
+                "sourceId": "statpearls_wernicke_area",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "The inferior division of the middle cerebral artery supplies the Wernicke area.",
+            "sources": [
+              {
+                "sourceId": "statpearls_wernicke_area",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -38355,11 +41016,46 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The posterior pituitary releases ADH (vasopressin) and oxytocin, which are made in the hypothalamus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_posterior_pituitary",
+                "locator": "Cellular Level"
+              }
+            ]
+          },
+          {
+            "value": "It develops from nervous tissue of the brain, unlike the anterior pituitary.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_posterior_pituitary",
+                "locator": "Development; Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Too little ADH causes central diabetes insipidus, with large amounts of dilute urine. Too much (SIADH) causes low blood sodium.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_posterior_pituitary",
+                "locator": "Pathophysiology; Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_syndrome_of_inappropriate_antidiuretic_hormone_secretion",
+                "locator": "Continuing Education Activity"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -38771,11 +41467,46 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The precentral gyrus is the primary motor cortex. It controls movement on the opposite side of the body.",
+            "sources": [
+              {
+                "sourceId": "statpearls_precentral_gyrus",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The body is mapped on it (the homunculus): the leg lies nearest the midline, then the arm, and the face lies farthest to the side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_cortex",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A middle cerebral artery stroke weakens mainly the face and arm. An anterior cerebral artery stroke weakens mainly the leg.",
+            "sources": [
+              {
+                "sourceId": "statpearls_precentral_gyrus",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_frontal_cortex",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -39365,11 +42096,55 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The prostate surrounds the urethra just below the bladder. It adds fluid to the semen.",
+            "sources": [
+              {
+                "sourceId": "statpearls_prostate_cancer",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Benign prostatic hyperplasia grows in the transition zone around the urethra, so it causes a weak stream and frequent urination.",
+            "sources": [
+              {
+                "sourceId": "statpearls_benign_prostatic_hyperplasia",
+                "locator": "Pathophysiology; Introduction"
+              },
+              {
+                "sourceId": "statpearls_prostate",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Prostate cancer usually starts in the peripheral zone, which a finger exam through the rectum can reach.",
+            "sources": [
+              {
+                "sourceId": "statpearls_prostate_cancer",
+                "locator": "Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "Prostate cancer often spreads to the spine, partly through the vertebral veins (Batson plexus).",
+            "sources": [
+              {
+                "sourceId": "statpearls_prostate_cancer",
+                "locator": "History and Physical; Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -39813,11 +42588,37 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The pulmonary valve lies between the right ventricle and the pulmonary trunk and has three cusps.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_pulmonic_valve",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Pulmonary stenosis is a common heart defect in children. The murmur is loudest at the upper left edge of the sternum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_pulmonic_valve",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_intracardiac_shunts",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -39846,11 +42647,33 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The putamen and the globus pallidus together form the lentiform nucleus. The putamen and caudate nucleus (the striatum) receive the signals from the cortex to the basal ganglia.",
+            "sources": [
+              {
+                "sourceId": "statpearls_basal_ganglia",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The putamen is the most common site of bleeding in the brain caused by high blood pressure.",
+            "sources": [
+              {
+                "sourceId": "statpearls_basal_ganglia",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -40700,11 +43523,59 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The rectum continues from the sigmoid colon at about S3 and ends at the anal canal. In its wall, the taeniae coli of the colon spread out into one continuous outer layer.",
+            "sources": [
+              {
+                "sourceId": "statpearls_rectum",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The pectinate line divides the anal canal: visceral nerves supply the part above it, and the pudendal nerve supplies the part below.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anal_canal",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Internal hemorrhoids lie above the pectinate line and usually bleed without pain. External hemorrhoids lie below it and hurt.",
+            "sources": [
+              {
+                "sourceId": "statpearls_hemorrhoidectomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_hemorrhoid_banding",
+                "locator": "Anatomy and Physiology"
+              }
+            ]
+          },
+          {
+            "value": "In portal hypertension, blood takes detours from the portal to the systemic veins, which can cause varices (swollen veins) around the rectum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anal_canal",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_physiology_liver",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -41487,11 +44358,55 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The right atrium receives blood low in oxygen from the superior vena cava, the inferior vena cava and the coronary sinus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The sinoatrial (SA) node, the heart's normal pacemaker, lies in its wall near the opening of the superior vena cava.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_sinoatrial_node",
+                "locator": "Issues of Concern; Function"
+              }
+            ]
+          },
+          {
+            "value": "The fossa ovalis in the wall between the atria is what remains of the foramen ovale of the fetus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_atrial_septal_defect",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_heart_foramen_ovale",
+                "locator": "Embryology; Introduction"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In a patent foramen ovale, a clot from the veins can cross to the left side of the heart and cause a stroke (paradoxical embolism).",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_foramen_ovale",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -41619,11 +44534,71 @@
         }
       ],
       "description": {
-        "kind": "artery"
+        "kind": "artery",
+        "summary": [
+          {
+            "value": "The right coronary artery arises from the right aortic sinus and runs in the groove between the right atrium and right ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_right_ventricular_myocardial_infarction",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "course": [
+          {
+            "value": "In most people it supplies the right atrium, the right ventricle, the SA node, the AV node and the lower wall of the left ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Blood Supply and Lymphatics; Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_right_ventricular_myocardial_infarction",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A blocked right coronary artery causes an inferior heart attack: the ST segment rises in leads II, III and aVF. A slow heartbeat or heart block can follow.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_right_ventricular_myocardial_infarction",
+                "locator": "Complications"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The artery that gives off the posterior descending artery decides which side is dominant. In most people that is the right coronary artery.",
+            "sources": [
+              {
+                "sourceId": "statpearls_heart_arteries",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_posterior_myocardial_infarction",
+                "locator": "Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -41711,11 +44686,55 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The right ventricle pumps blood through the pulmonary valve into the pulmonary trunk. It is the chamber farthest to the front.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mediastinum_superior_and_great_vessels",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_mediastinal_trauma",
+                "locator": "Treatment / Management"
+              }
+            ]
+          },
+          {
+            "value": "Its wall is thinner than that of the left ventricle, because the lungs offer less resistance.",
+            "sources": [
+              {
+                "sourceId": "statpearls_right_heart_failure",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The most common cause of right-sided heart failure is left-sided heart failure. Signs include swollen neck veins, an enlarged liver and leg swelling.",
+            "sources": [
+              {
+                "sourceId": "statpearls_right_heart_failure",
+                "locator": "Continuing Education Activity; History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "In a heart attack of the right ventricle, nitrates can cause a dangerous drop in blood pressure, because the ventricle depends on filling.",
+            "sources": [
+              {
+                "sourceId": "statpearls_right_ventricular_myocardial_infarction",
+                "locator": "Continuing Education Activity; Treatment / Management; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -43168,11 +46187,31 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The seminal vesicles lie behind the bladder. They make most of the fluid of the semen, which contains fructose.",
+            "sources": [
+              {
+                "sourceId": "statpearls_seminal_vesicle",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The duct of each seminal vesicle joins the ductus deferens to form the ejaculatory duct.",
+            "sources": [
+              {
+                "sourceId": "statpearls_seminal_vesicle",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -44347,11 +47386,46 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The soft palate closes off the nose from the throat during swallowing. The vagus nerve supplies most of its muscles, but V3 supplies the tensor veli palatini.",
+            "sources": [
+              {
+                "sourceId": "statpearls_palate",
+                "locator": "Structure and Function; Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In a vagus nerve injury, the palate does not rise on the injured side and the uvula points away from it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_nucleus_ambiguus",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_tongue",
+                "locator": "Nerves"
+              }
+            ]
+          },
+          {
+            "value": "A cleft palate happens when the two palatal shelves fail to join before birth.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cleft_palate",
+                "locator": "Introduction; Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -44707,11 +47781,75 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The spleen lies in the upper left abdomen under the ninth to eleventh ribs. It filters old red blood cells and removes bacteria.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_spleen",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_spleen",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_splenectomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_asplenia",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "The splenic artery, a branch of the celiac trunk, supplies it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_spleen",
+                "locator": "Development"
+              },
+              {
+                "sourceId": "statpearls_spleen",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The spleen is one of the organs most often injured in blunt abdominal trauma. The pain can be felt in the left shoulder (Kehr sign).",
+            "sources": [
+              {
+                "sourceId": "statpearls_splenectomy",
+                "locator": "Indications"
+              },
+              {
+                "sourceId": "statpearls_splenic_rupture",
+                "locator": "Pearls and Other Issues"
+              }
+            ]
+          },
+          {
+            "value": "People without a spleen are at risk of severe infection by encapsulated bacteria such as Streptococcus pneumoniae, so they need vaccines.",
+            "sources": [
+              {
+                "sourceId": "statpearls_asplenia",
+                "locator": "Continuing Education Activity; Treatment / Management; Complications"
+              },
+              {
+                "sourceId": "statpearls_spleen",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -45204,11 +48342,68 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The four main parts of the stomach are cardia, fundus, body and pylorus. The pyloric sphincter controls emptying into the duodenum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_stomach",
+                "locator": "Structure and Function; Muscles"
+              }
+            ]
+          },
+          {
+            "value": "Parietal cells make acid and intrinsic factor, chief cells make pepsinogen, and G cells in the antrum make gastrin.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_stomach",
+                "locator": "Function; Cellular Level"
+              },
+              {
+                "sourceId": "statpearls_stomach",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_physiology_nutrient_absorption",
+                "locator": "Cellular Level"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Without intrinsic factor, vitamin B12 cannot be absorbed. In pernicious anemia, the immune system attacks the parietal cells.",
+            "sources": [
+              {
+                "sourceId": "statpearls_pernicious_anemia",
+                "locator": "Etiology"
+              }
+            ]
+          },
+          {
+            "value": "The main causes of stomach ulcers are Helicobacter pylori and NSAIDs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastric_ulcer",
+                "locator": "Etiology"
+              }
+            ]
+          },
+          {
+            "value": "Stomach cancer can spread to the left supraclavicular node (Virchow node).",
+            "sources": [
+              {
+                "sourceId": "statpearls_gastric_cancer",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -45814,11 +49009,37 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The smallest major salivary gland is the sublingual gland, which lies under the tongue. Its saliva is mostly mucous.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sublingual_gland",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A ranula is a bluish swelling on the floor of the mouth, caused by mucus leaking from the sublingual gland.",
+            "sources": [
+              {
+                "sourceId": "statpearls_salivary_glands",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_sublingual_gland",
+                "locator": "Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -45847,11 +49068,54 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The submandibular gland lies under the lower jaw and makes most of the saliva at rest. Its duct opens under the tongue.",
+            "sources": [
+              {
+                "sourceId": "statpearls_salivary_glands",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_submandibular_gland",
+                "locator": "Structure and Function; Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Parasympathetic fibers from the facial nerve reach it through the chorda tympani and the submandibular ganglion.",
+            "sources": [
+              {
+                "sourceId": "statpearls_submandibular_gland",
+                "locator": "Nerves"
+              },
+              {
+                "sourceId": "statpearls_salivary_glands",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Most salivary stones form in the submandibular gland or its duct. They cause swelling and pain at meals.",
+            "sources": [
+              {
+                "sourceId": "statpearls_submandibular_gland",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_sialolithiasis",
+                "locator": "Complications; Continuing Education Activity"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -45880,11 +49144,30 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The submandibular nodes lie beside the submandibular gland. They drain the inside of the cheek, the palate and the sides of the tongue.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anterior_cervical_region",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_swallowing",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_tongue",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -45957,11 +49240,26 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The submental nodes lie under the chin. They drain the tip of the tongue, the floor of the mouth and the middle part of the lower lip.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anterior_cervical_region",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_lips",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -46818,11 +50116,37 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The superficial inguinal nodes lie just below the inguinal ligament. They drain the skin below the navel, the lower limb, the scrotum or vulva and the lower anal canal, below the pectinate line.",
+            "sources": [
+              {
+                "sourceId": "statpearls_inguinal_lymph_node",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_vulvar_cancer",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A cancer in the lower anal canal (below the pectinate line) can spread to the groin, because that part drains to the superficial inguinal nodes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_anal_canal",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -47224,11 +50548,33 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The superior colliculus lies on the back of the midbrain and guides quick eye and head movements toward things we see.",
+            "sources": [
+              {
+                "sourceId": "statpearls_superior_colliculus",
+                "locator": "Structure and Function; Muscles"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Pressure here, for example from a pineal tumor, causes Parinaud syndrome, in which the person cannot look up.",
+            "sources": [
+              {
+                "sourceId": "statpearls_parinaud_syndrome",
+                "locator": "Epidemiology; Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -47345,11 +50691,26 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The superior frontal gyrus lies above the middle frontal gyrus, with the superior frontal sulcus between them. The anterior cerebral artery supplies it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_frontal_cortex",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cerebral_blood_supply",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -47974,11 +51335,54 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The oblique fissure separates the superior lobe from the inferior lobe. The left superior lobe has a tongue-like part called the lingula.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lungs",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_nontuberculous_mycobacterial_infection",
+                "locator": "Pathophysiology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A tumor at the top of the lung (Pancoast tumor) can invade the sympathetic chain and cause Horner syndrome: a drooping eyelid, a small pupil and a lack of sweating.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lung_cancer",
+                "locator": "Pathophysiology; History and Physical"
+              },
+              {
+                "sourceId": "statpearls_lung_adenocarcinoma",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_sympathetic_chain",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "When someone lying on their back inhales food or fluid, it often reaches the back part of the upper lobes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_aspiration_risk",
+                "locator": "Toxicokinetics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -48160,11 +51564,30 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The superior mesenteric nodes belong to the nodes in front of the aorta. They drain the small intestine and the appendix, and pass the lymph on to the celiac nodes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_lymphatic_drainage",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_appendix",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_small_intestine",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -48413,11 +51836,26 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The superior parietal lobule helps us recognize objects by touch and guide the hand by sight.",
+            "sources": [
+              {
+                "sourceId": "statpearls_stereognosis",
+                "locator": "Definition/Introduction"
+              },
+              {
+                "sourceId": "statpearls_balint_syndrome",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -49305,11 +52743,41 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The supraclavicular nodes lie above the collarbone.",
+            "sources": [
+              {
+                "sourceId": "statpearls_virchow_node",
+                "locator": "Definition/Introduction; Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_supraclavicular_lymph_node",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "An enlarged left supraclavicular node (Virchow node) can be a sign of cancer in the stomach or elsewhere in the abdomen or pelvis, because the thoracic duct ends nearby.",
+            "sources": [
+              {
+                "sourceId": "statpearls_supraclavicular_lymph_node",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_neck",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -49338,11 +52806,33 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The supramarginal gyrus arches over the end of the lateral (Sylvian) fissure. It belongs to the inferior parietal lobule.",
+            "sources": [
+              {
+                "sourceId": "statpearls_sylvian_fissure",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Damage to the arcuate fasciculus or supramarginal gyrus causes conduction aphasia: the person speaks fluently and understands, but cannot repeat phrases.",
+            "sources": [
+              {
+                "sourceId": "statpearls_conduction_aphasia",
+                "locator": "Pathophysiology; Evaluation; Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -51072,11 +54562,76 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The testes make sperm and testosterone. Their arteries come straight from the abdominal aorta.",
+            "sources": [
+              {
+                "sourceId": "statpearls_varicocele",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_acute_scrotum_pain",
+                "locator": "Introduction"
+              }
+            ]
+          },
+          {
+            "value": "Lymph from the testes drains to the para-aortic (lumbar) nodes, while lymph from the scrotum drains to the superficial inguinal nodes.",
+            "sources": [
+              {
+                "sourceId": "statpearls_testicular_cancer",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_scrotum",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Testicular torsion causes sudden severe pain, and the cremasteric reflex is usually missing. Surgery within about 6 hours can save the testis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_scrotum",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_testicular_torsion",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "An undescended testis raises the risk of testicular cancer and infertility.",
+            "sources": [
+              {
+                "sourceId": "statpearls_cryptorchidism",
+                "locator": "Introduction; Pearls and Other Issues"
+              },
+              {
+                "sourceId": "statpearls_testicular_cancer",
+                "locator": "Etiology; Introduction"
+              }
+            ]
+          },
+          {
+            "value": "A varicocele is more common on the left, because the left testicular vein drains into the left renal vein at a right angle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_varicocele",
+                "locator": "Etiology; Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -51105,11 +54660,54 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The thalamus passes nearly all sensory signals except smell on to the cerebral cortex.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thalamic_pain_syndrome",
+                "locator": "Etiology"
+              },
+              {
+                "sourceId": "statpearls_thalamocortical_radiations",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The VPL nucleus relays sensation from the body, and the VPM nucleus from the face. The lateral geniculate handles vision and the medial geniculate hearing.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thalamic_nuclei",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_thalamus",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A thalamic stroke causes loss of sensation on the opposite side of the body. Weeks later, burning pain can develop there (thalamic pain syndrome).",
+            "sources": [
+              {
+                "sourceId": "statpearls_thalamus",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_thalamic_pain_syndrome",
+                "locator": "Continuing Education Activity; History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -51297,11 +54895,26 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The third ventricle is a narrow space between the left and right thalamus. The cerebral aqueduct connects it with the fourth ventricle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ventricular_system",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_cerebrospinal_fluid",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -51655,11 +55268,64 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The thymus lies behind the sternum, in the upper front part of the chest. T cells mature there.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thymus",
+                "locator": "Muscles; Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "It is largest in childhood and is slowly replaced by fat after puberty.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thymus",
+                "locator": "Introduction; Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The thymus develops from the third pharyngeal pouch, like the inferior parathyroid glands.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thymus",
+                "locator": "Embryology"
+              },
+              {
+                "sourceId": "statpearls_embryology_face",
+                "locator": "Development"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In DiGeorge syndrome (22q11 deletion), the thymus and parathyroid glands may be missing. This causes infections from too few T cells and low calcium.",
+            "sources": [
+              {
+                "sourceId": "statpearls_digeorge_syndrome",
+                "locator": "Etiology; Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "Thymoma, a tumor of the thymus, is linked to myasthenia gravis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thymoma",
+                "locator": "Continuing Education Activity; Etiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -51908,11 +55574,76 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The thyroid gland has two lobes joined by an isthmus in front of the trachea. The superior and inferior thyroid arteries supply it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thyroid",
+                "locator": "Structure and Function; Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_airway",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Follicular cells make the thyroid hormones T3 and T4, and parafollicular (C) cells make calcitonin.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_thyroid",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_thyroid",
+                "locator": "Embryology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Thyroid surgery can injure the recurrent laryngeal nerve and cause hoarseness.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thyroidectomy",
+                "locator": "Introduction; Preparation"
+              },
+              {
+                "sourceId": "statpearls_thyroid_cancer",
+                "locator": "Complications"
+              }
+            ]
+          },
+          {
+            "value": "A thyroglossal duct cyst is a lump in the midline of the neck that moves up when the person swallows or sticks out the tongue.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thyroglossal_duct_cyst",
+                "locator": "Continuing Education Activity; History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "Graves disease, caused by antibodies that stimulate the TSH receptor, is the most common cause of an overactive thyroid. It can make the eyes bulge.",
+            "sources": [
+              {
+                "sourceId": "statpearls_thyroid",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_graves_disease",
+                "locator": "Introduction; Pathophysiology"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -52381,11 +56112,55 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The hypoglossal nerve (CN XII) moves all tongue muscles except the palatoglossus, which the vagus nerve supplies.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tongue",
+                "locator": "Nerves; Muscles"
+              }
+            ]
+          },
+          {
+            "value": "The front two-thirds of the tongue feel through the lingual nerve (V3) and taste through the facial nerve (CN VII). The glossopharyngeal nerve (CN IX) does both for the back third.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tongue",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "After an injury to one hypoglossal nerve, the tongue points toward the injured side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_genioglossus_muscle",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "Tongue cancer is usually squamous cell carcinoma and most often affects the side of the tongue. Tobacco and alcohol are the main risks.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tongue_cancer",
+                "locator": "Introduction; Etiology"
+              },
+              {
+                "sourceId": "statpearls_genioglossus_muscle",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -52425,11 +56200,71 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The trachea runs from the cricoid cartilage, at about C6, to the carina, where it divides into the two main bronchi. It lies in front of the esophagus.",
+            "sources": [
+              {
+                "sourceId": "statpearls_trachea",
+                "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_tracheobronchial_tree",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "Its cartilage rings are C-shaped and open at the back, where the trachealis muscle closes the gap.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tracheostomy",
+                "locator": "Anatomy and Physiology"
+              },
+              {
+                "sourceId": "statpearls_trachea",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "In a tracheoesophageal fistula, a newborn chokes and coughs at the first feeds. In the most common type, the esophagus ends in a blind pouch and its lower part joins the trachea.",
+            "sources": [
+              {
+                "sourceId": "statpearls_tracheobronchial_tree",
+                "locator": "Physiologic Variants"
+              },
+              {
+                "sourceId": "statpearls_tracheoesophageal_fistula",
+                "locator": "History and Physical"
+              }
+            ]
+          },
+          {
+            "value": "A tension pneumothorax pushes the trachea to the opposite side. A collapsed lung pulls it to the same side.",
+            "sources": [
+              {
+                "sourceId": "statpearls_trachea",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_atelectasis",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_tension_pneumothorax",
+                "locator": "History and Physical"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -52445,11 +56280,45 @@
         ]
       },
       "description": {
-        "kind": "lymphatic"
+        "kind": "lymphatic",
+        "summary": [
+          {
+            "value": "The tracheobronchial nodes lie around the division of the trachea and the main bronchi. They receive lymph from the lungs.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bronchial",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_lungs",
+                "locator": "Blood Supply and Lymphatics"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Enlarged lymph nodes at the root of both lungs on a chest X-ray are typical of sarcoidosis.",
+            "sources": [
+              {
+                "sourceId": "statpearls_mediastinal_lymph_nodes",
+                "locator": "Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_sarcoidosis",
+                "locator": "Evaluation"
+              },
+              {
+                "sourceId": "statpearls_ocular_sarcoidosis",
+                "locator": "Evaluation"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -52584,11 +56453,50 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The transverse colon crosses the abdomen between the hepatic and splenic flexures. It hangs from its own mesentery, the transverse mesocolon.",
+            "sources": [
+              {
+                "sourceId": "statpearls_large_intestine",
+                "locator": "Structure and Function"
+              }
+            ]
+          },
+          {
+            "value": "The superior mesenteric artery supplies its first two-thirds, and the inferior mesenteric artery the last third.",
+            "sources": [
+              {
+                "sourceId": "statpearls_large_intestine",
+                "locator": "Embryology"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "The splenic flexure lies between the areas of two arteries, so low blood flow easily damages it (ischemic colitis).",
+            "sources": [
+              {
+                "sourceId": "statpearls_large_intestine",
+                "locator": "Blood Supply and Lymphatics; Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_superior_mesenteric_artery",
+                "locator": "Clinical Significance"
+              },
+              {
+                "sourceId": "statpearls_bowel_ischemia",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -54263,11 +58171,79 @@
         ]
       },
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The ureters carry urine down from the kidneys into the bladder. They cross in front of the common or external iliac arteries.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ureter",
+                "locator": "Introduction; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_ureteral_injury",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_pelvic_joints",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_bones",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          },
+          {
+            "value": "The uterine artery in women and the ductus deferens in men pass over the ureter (\"water under the bridge\").",
+            "sources": [
+              {
+                "sourceId": "statpearls_ureteral_injury",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_ureter",
+                "locator": "Surgical Considerations; Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_broad_ligaments",
+                "locator": "Surgical Considerations"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Stones usually get stuck at the three narrow places: where the ureter begins, where it crosses the iliac vessels and where it enters the bladder wall.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ureterolithiasis",
+                "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_ureter",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The ureter can be cut by mistake when the uterine artery is tied during a hysterectomy.",
+            "sources": [
+              {
+                "sourceId": "statpearls_ureter",
+                "locator": "Surgical Considerations"
+              },
+              {
+                "sourceId": "statpearls_internal_iliac_arteries",
+                "locator": "Introduction"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -54307,11 +58283,63 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The bladder stores urine and lies behind the pubic symphysis. Its wall contains the detrusor muscle.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bladder",
+                "locator": "Introduction"
+              },
+              {
+                "sourceId": "statpearls_bladder_detrusor_muscle",
+                "locator": "Muscles"
+              }
+            ]
+          },
+          {
+            "value": "Parasympathetic nerves (S2 to S4) make the detrusor contract to empty the bladder. Sympathetic nerves relax it so that it can fill.",
+            "sources": [
+              {
+                "sourceId": "statpearls_physiology_bladder",
+                "locator": "Mechanism"
+              },
+              {
+                "sourceId": "statpearls_bladder",
+                "locator": "Nerves"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "A blow to a full bladder can tear its dome, so urine leaks into the peritoneal cavity. A pelvic fracture more often tears it outside the peritoneum.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bladder_rupture",
+                "locator": "Pathophysiology"
+              }
+            ]
+          },
+          {
+            "value": "Smoking is the main risk factor for bladder cancer. The typical sign is blood in the urine without pain.",
+            "sources": [
+              {
+                "sourceId": "statpearls_bladder_cancer",
+                "locator": "Introduction; Etiology"
+              },
+              {
+                "sourceId": "statpearls_bladder_detrusor_muscle",
+                "locator": "Other Issues"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },
@@ -54746,11 +58774,61 @@
         }
       ],
       "description": {
-        "kind": "organ"
+        "kind": "organ",
+        "summary": [
+          {
+            "value": "The appendix is a narrow blind tube that opens from the cecum. The appendicular artery, a branch of the ileocolic artery, supplies it.",
+            "sources": [
+              {
+                "sourceId": "statpearls_appendix",
+                "locator": "Introduction; Blood Supply and Lymphatics"
+              },
+              {
+                "sourceId": "statpearls_ileocolic_artery",
+                "locator": "Structure and Function"
+              }
+            ]
+          }
+        ],
+        "clinical": [
+          {
+            "value": "Appendicitis often starts as pain around the navel that moves to McBurney point, one-third of the way from the right hip bone (ASIS) to the navel.",
+            "sources": [
+              {
+                "sourceId": "statpearls_appendicitis",
+                "locator": "History and Physical"
+              },
+              {
+                "sourceId": "statpearls_bones",
+                "locator": "Clinical Significance"
+              }
+            ]
+          },
+          {
+            "value": "The early pain is felt around the navel because the nerve fibers from the appendix enter the spinal cord at T10.",
+            "sources": [
+              {
+                "sourceId": "statpearls_appendix",
+                "locator": "Clinical Significance; Nerves"
+              }
+            ]
+          }
+        ],
+        "variations": [
+          {
+            "value": "The tip of the appendix can lie in different places, most often behind the cecum. An inflamed appendix there can cause pain when the thigh is extended (psoas sign).",
+            "sources": [
+              {
+                "sourceId": "statpearls_appendix",
+                "locator": "Physiologic Variants; Clinical Significance"
+              }
+            ]
+          }
+        ]
       },
       "verification": {
         "status": "ai_source_checked",
-        "model": "claude-opus-5-6",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
         "checkedOn": "2026-12-27"
       }
     },

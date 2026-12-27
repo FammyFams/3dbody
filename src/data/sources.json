@@ -2007,11 +2007,27 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_abulia_and_disorders_of_diminished_motivation",
+      "title": "Abulia and Disorders of Diminished Motivation",
+      "author": "Andrei Dokukin; Joe M. Das; Abdolreza Saadabadi",
+      "version": "Updated 2026-10-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537093/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_accessory_nerve_injury",
       "title": "Accessory Nerve Injury",
       "author": "Sanad AlShareef; Bruce W. Newton",
       "version": "Updated 2022-12-19",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK532245/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_achalasia",
+      "title": "Achalasia",
+      "author": "Ruchir Puri; Chenlu Tian",
+      "version": "Updated 2026-03-21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519515/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2039,11 +2055,35 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_acute_cholecystitis",
+      "title": "Acute Cholecystitis",
+      "author": "Mark W. Jones; Gregory Santos; Parth J. Patel",
+      "version": "Updated 2025-07-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459171/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_acute_mesenteric_ischemia",
       "title": "Acute Mesenteric Ischemia",
       "author": "Salmaan Zafer; Richard A. Lopez; Ali Kimyaghalam",
       "version": "Updated 2026-05-13",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK431068/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_acute_pancreatitis",
+      "title": "Acute Pancreatitis",
+      "author": "Cecily F. Wang; Amina Tariq; Subhash Chandra",
+      "version": "Updated 2025-08-02",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482468/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_acute_scrotum_pain",
+      "title": "Acute Scrotum Pain",
+      "author": "James Velasquez; Michael P. Boniface; Michael Mohseni",
+      "version": "Updated 2023-05-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470335/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2071,11 +2111,35 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_adenoid_hypertrophy",
+      "title": "Adenoid Hypertrophy",
+      "author": "Zachary Geiger; Nagendra Gupta",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK536984/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_adrenal_glands",
       "title": "Anatomy, Abdomen and Pelvis: Adrenal Glands (Suprarenal Glands)",
       "author": "Rishi Megha; Chase J. Wehrle; Sarang Kashyap; Stephen W. Leslie",
       "version": "Updated 2022-10-17",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK482264/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_adrenal_insufficiency",
+      "title": "Adrenal Insufficiency",
+      "author": "Martin R. Huecker; Beenish S. Bhutta; Elvita Dominique",
+      "version": "Updated 2023-08-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441832/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_agraphia",
+      "title": "Agraphia",
+      "author": "Jonathan B. Tiu; Amy E. Sanders; Alex R. Carter",
+      "version": "Updated 2025-04-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560722/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2087,11 +2151,43 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_airway",
+      "title": "Anatomy, Airway",
+      "author": "Steffi C. Nata; Marjorie V. Launico",
+      "version": "Updated 2025-09-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459258/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_airway_management",
+      "title": "Airway Management",
+      "author": "Usha Avva; Julie M. Lata; Joseph Maxwell Hendrix",
+      "version": "Updated 2025-01-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470403/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_alveolar_nerve",
       "title": "Anatomy, Head and Neck: Alveolar Nerve",
       "author": "John D. Nguyen; Hieu Duong",
       "version": "Updated 2023-08-08",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK546712/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_alzheimer_disease",
+      "title": "Alzheimer Disease",
+      "author": "Forshing Lui; Jack W. Tsao",
+      "version": "Updated 2024-02-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499922/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_amygdala",
+      "title": "Neuroanatomy, Amygdala",
+      "author": "Qais AbuHasan; Vamsi Reddy; Waquar Siddiqui",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537102/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2127,11 +2223,27 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_annular_pancreas",
+      "title": "Annular Pancreas",
+      "author": "Abdul Aleem; Harsh Desai; Hiral Shah",
+      "version": "Updated 2026-10-29",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559236/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_anterior_cerebral_artery_stroke",
       "title": "Anterior Cerebral Artery Stroke",
       "author": "Harold A. Matos Casano; Ramsis Benjamin; Gabriela A. Ciofoaia",
       "version": "Updated 2026-06-08",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK537333/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_anterior_cervical_region",
+      "title": "Anatomy, Head and Neck: Anterior Cervical Region",
+      "author": "Aaisha Shah; Bruno Cunha",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557475/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2191,6 +2303,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_anton_syndrome",
+      "title": "Anton Syndrome",
+      "author": "Joe M. Das; Imama A. Naqvi",
+      "version": "Updated 2023-04-03",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538155/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_aortic_arch",
       "title": "Anatomy, Thorax, Aortic Arch",
       "author": "Jonathan D. Kelley; John V. Ashurst",
@@ -2204,6 +2324,22 @@
       "author": "David Levy; Sanjeev Sharma; Fabiola Farci; Jacqueline K. Le",
       "version": "Updated 2024-10-06",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK441963/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_aortic_stenosis",
+      "title": "Aortic Stenosis",
+      "author": "Sai Harika Pujari; Pradyumna Agasthi",
+      "version": "Updated 2023-04-16",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557628/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_aphasia",
+      "title": "Aphasia",
+      "author": "Huykien Le; Forshing Lui; Mickey Y. Lui",
+      "version": "Updated 2024-10-29",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559315/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2279,6 +2415,46 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_aspiration_pneumonia",
+      "title": "Aspiration Pneumonia",
+      "author": "Raghavendra R. Sanivarapu; Andrew D. Nguyen; Joshua Gibson",
+      "version": "Updated 2026-10-16",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470459/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_aspiration_risk",
+      "title": "Aspiration Risk",
+      "author": "Ryan N. Hoecker; John Schweiger; Joseph Prunier; Anterpreet Dua",
+      "version": "Updated 2026-07-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470169/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_asplenia",
+      "title": "Asplenia",
+      "author": "Robert B. Killeen; Roberto Fernandez",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538171/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_astereognosis",
+      "title": "Astereognosis",
+      "author": "Ajaya Kumar A. Unnithan; Joe M. Das",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560773/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_atelectasis",
+      "title": "Atelectasis",
+      "author": "Kelly Grott; Shaylika Chauhan; Devang K. Sanghavi; Julie D. Dunlap",
+      "version": "Updated 2024-02-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545316/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_atlantoaxial_instability",
       "title": "Atlantoaxial Instability",
       "author": "Jordan Lacy; Jitin Bajaj; Christopher C. Gillis",
@@ -2295,6 +2471,38 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_atrial_fibrillation",
+      "title": "Atrial Fibrillation",
+      "author": "Shwetha Gopal; Amandeep Goyal; Intisar Ahmed",
+      "version": "Updated 2026-09-03",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526072/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_atrial_kick",
+      "title": "Atrial Kick",
+      "author": "Rahul Kurapati; Joseph Heaton; David R. Lowery",
+      "version": "Updated 2025-09-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482421/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_atrial_septal_defect",
+      "title": "Atrial Septal Defect",
+      "author": "Alexandra M. Menillo; Mohamed H. Alahmadi; Anthony L. Pearson-Shaver",
+      "version": "Updated 2025-01-21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535440/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_autonomic_nervous_system_visceral_afferent_fibers_and_pain",
+      "title": "Neuroanatomy, Autonomic Nervous System Visceral Afferent Fibers and Pain",
+      "author": "Terrence Sanvictores; Felix Jozsa; Prasanna Tadi",
+      "version": "Updated 2023-07-30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560843/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_axilla",
       "title": "Anatomy, Shoulder and Upper Limb, Axilla",
       "author": "Amber Gordon; Khalid Alsayouri",
@@ -2308,6 +2516,22 @@
       "author": "Robert Thiel; Akul Munjal; Daniel T. Daly",
       "version": "Updated 2025-01-20",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK482174/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_axillary_lymph_nodes",
+      "title": "Anatomy, Shoulder and Upper Limb, Axillary Lymph Nodes",
+      "author": "Harry Kyriacou; Yusuf S. Khan",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559188/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_axillary_lymphadenectomy",
+      "title": "Axillary Lymphadenectomy",
+      "author": "Gopal Menon; Catherine R. Lewis",
+      "version": "Updated 2025-01-21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557873/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2332,6 +2556,22 @@
       "author": "Robert J. Modes; Sevda Lafci Fahrioglu",
       "version": "Updated 2023-02-27",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK539746/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_balint_syndrome",
+      "title": "Balint Syndrome",
+      "author": "Arvin Parvathaneni; Joe M. Das",
+      "version": "Updated 2023-06-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544347/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_barrett_esophagus",
+      "title": "Barrett Esophagus",
+      "author": "Michelle Khieu; Eric Goosenberg",
+      "version": "Updated 2025-05-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430979/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2375,6 +2615,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_benign_prostatic_hyperplasia",
+      "title": "Benign Prostatic Hyperplasia",
+      "author": "Michael Ng; Stephen W. Leslie; Krishna M. Baradhi",
+      "version": "Updated 2024-10-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK558920/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_bilateral_vocal_cord_paralysis",
       "title": "Bilateral Vocal Cord Paralysis",
       "author": "Ryan Winters; Andrew E. Sutton",
@@ -2388,6 +2636,14 @@
       "author": "Melanie Hundt; Cheng Ying Wu; Michael Young",
       "version": "Updated 2023-07-15",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK459246/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_biliary_obstruction",
+      "title": "Biliary Obstruction",
+      "author": "Ethan M. Coucke; Hina Akbar; Arslan Kahloon; Peter P. Lopez",
+      "version": "Updated 2022-11-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539698/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2407,11 +2663,75 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_bladder",
+      "title": "Anatomy, Abdomen and Pelvis: Bladder",
+      "author": "Esra S. Shermadou; Sajedur Rahman; Stephen W. Leslie",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK531465/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_bladder_cancer",
+      "title": "Bladder Cancer",
+      "author": "Stephen W. Leslie; Taylor L. Soon-Sutton; Narothama R. Aeddula",
+      "version": "Updated 2024-08-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK536923/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_bladder_detrusor_muscle",
+      "title": "Anatomy, Abdomen and Pelvis: Bladder Detrusor Muscle",
+      "author": "Peter Sam; Ali Nassereddin; Chad A. LaGrange",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482181/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_bladder_rupture",
+      "title": "Bladder Rupture",
+      "author": "Leslie V. Simon; Hussain Sajjad; Richard A. Lopez; Bracken Burns",
+      "version": "Updated 2026-08-27",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470226/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_bladder_trauma",
+      "title": "Bladder Trauma",
+      "author": "Alexandria Hertz; Melissa Kaufman; Stephen W. Leslie",
+      "version": "Updated 2026-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557875/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_blepharoptosis_classification_evaluation_and_surgical_management",
       "title": "Blepharoptosis (Ptosis): Classification, Evaluation, and Surgical Management",
       "author": "Kirthi Koka; Marco Zeppieri; Akholu Vadeo; Bhupendra C. Patel",
       "version": "Updated 2026-04-19",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK539828/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_boerhaave_syndrome",
+      "title": "Boerhaave Syndrome",
+      "author": "Anisha R. Turner; Sara A. Collier; Sherry D. Turner",
+      "version": "Updated 2023-12-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430808/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_bones",
+      "title": "Anatomy, Abdomen and Pelvis: Bones (Ilium, Ischium, and Pubis)",
+      "author": "Anna M. Wobser; Zachary Adkins; Randy W. Wobser",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519524/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_bowel_ischemia",
+      "title": "Bowel Ischemia",
+      "author": "Afshin Amini; Shivaraj Nagalli",
+      "version": "Updated 2023-07-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554527/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2479,11 +2799,59 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_brain_herniation",
+      "title": "Brain Herniation",
+      "author": "Sunil Munakomi; Joe M. Das",
+      "version": "Updated 2026-02-22",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542246/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_brain_veins",
       "title": "Neuroanatomy, Brain Veins",
       "author": "John J. Hufnagle; Prasanna Tadi",
       "version": "Updated 2025-06-25",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK546605/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_brainstem",
+      "title": "Neuroanatomy, Brainstem",
+      "author": "Hayden Basinger; Jeffery P. Hogg",
+      "version": "Updated 2023-07-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544297/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_brainstem_stroke",
+      "title": "Brainstem Stroke",
+      "author": "Supreeth N. Gowda; Sunil Munakomi",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560896/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_breast_cancer",
+      "title": "Breast Cancer",
+      "author": "Gopal Menon; Fadi M. Alkabban; Troy Ferguson",
+      "version": "Updated 2024-02-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482286/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_broad_ligaments",
+      "title": "Anatomy, Abdomen and Pelvis: Broad Ligaments",
+      "author": "Morgan E. Craig; Sneha Sudanagunta; Megan Billow",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499943/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_broca_area",
+      "title": "Neuroanatomy, Broca Area",
+      "author": "Taylor J. Stinnett; Vamsi Reddy; Matthew K. Zabel",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526096/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2647,11 +3015,27 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_central_pontine_myelinolysis",
+      "title": "Central Pontine Myelinolysis",
+      "author": "Aunie Danyalian; Daniel Heller",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551697/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_central_retinal_artery_occlusion",
       "title": "Central Retinal Artery Occlusion",
       "author": "Koushik Tripathy; Shalin S. Shah; James R. Waymack",
       "version": "Updated 2024-05-02",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK470354/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cerebellar_dysfunction",
+      "title": "Neuroanatomy, Cerebellar Dysfunction",
+      "author": "Joe M. Das; Khalid Alsayouri",
+      "version": "Updated 2026-09-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545251/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2671,6 +3055,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_cerebral_aqueduct",
+      "title": "Neuroanatomy, Cerebral Aqueduct (Sylvian)",
+      "author": "Jessica M. Rubino; Jeffery P. Hogg",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK540988/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_cerebral_blood_flow",
       "title": "Anatomy, Head and Neck: Cerebral Blood Flow",
       "author": "Mahammed Z. Khan Suheb; Bruno Bordoni",
@@ -2687,11 +3079,35 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_cerebral_cortex",
+      "title": "Neuroanatomy, Cerebral Cortex",
+      "author": "Kinaan Javed; Vamsi Reddy; Forshing Lui",
+      "version": "Updated 2023-07-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_cerebral_edema",
       "title": "Cerebral Edema",
       "author": "Riichi A. Ota; Jagkirat Singh",
       "version": "Updated 2026-10-05",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK537272/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cerebral_hemisphere",
+      "title": "Neuroanatomy, Cerebral Hemisphere",
+      "author": "Toai Bui; Joe M. Das",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549789/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cerebrospinal_fluid",
+      "title": "Neuroanatomy, Cerebrospinal Fluid",
+      "author": "Konstantinos Margetis; Luke J. Weisbrod; Marjorie V. Launico",
+      "version": "Updated 2025-07-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470578/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2759,11 +3175,51 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_charles_bonnet_syndrome",
+      "title": "Charles Bonnet Syndrome",
+      "author": "Jonathan A. Mars; Luis C. Rojas; Bharat Gurnani",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK585133/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_chiari_malformation_type_1",
+      "title": "Chiari Malformation Type 1",
+      "author": "Sam Kular; Torin Karsonovich",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554609/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cholangitis",
+      "title": "Cholangitis",
+      "author": "Jennifer Virgile; Rachana Marathi",
+      "version": "Updated 2023-07-03",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK558946/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_choledocholithiasis",
+      "title": "Choledocholithiasis",
+      "author": "Natalie LaGattuta; Ruchir Puri; Charles R. St Hill",
+      "version": "Updated 2026-09-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441961/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_chorda_tympani",
       "title": "Anatomy, Head and Neck, Chorda Tympani",
       "author": "Ashnaa Rao; Prasanna Tadi",
       "version": "Updated 2023-03-04",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK546586/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_choroid_plexus",
+      "title": "Neuroanatomy, Choroid Plexus",
+      "author": "Kinaan Javed; Vamsi Reddy; Forshing Lui",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538156/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2780,6 +3236,14 @@
       "author": "Julie Rosner; Vamsi Reddy; Forshing Lui",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534861/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cleft_palate",
+      "title": "Cleft Palate",
+      "author": "Neelam Phalke; Joshua J. Goldman",
+      "version": "Updated 2024-12-11",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563128/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -2807,6 +3271,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_colon_cancer",
+      "title": "Colon Cancer",
+      "author": "Gopal Menon; Burt Cagir",
+      "version": "Updated 2025-02-27",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470380/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_common_fibular_nerve",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve)",
       "author": "Jonathan M. Hardin; Shruti Devendra",
@@ -2821,6 +3293,14 @@
       "version": "Updated 2023-04-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK557520/",
       "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_conduction_aphasia",
+      "title": "Conduction Aphasia",
+      "author": "Aninda B. Acharya; Forshing Lui; Christopher V. Maani",
+      "version": "Updated 2024-02-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537006/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_congenital_diaphragmatic_hernia",
@@ -2863,11 +3343,35 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_coronary_sinus_thrombosis",
+      "title": "Coronary Sinus Thrombosis",
+      "author": "Wajeed Masood; Kranthi K. Sitammagari",
+      "version": "Updated 2022-09-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507806/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_corpus_callosum",
+      "title": "Neuroanatomy, Corpus Callosum",
+      "author": "Andrea Goldstein; Benjamin P. Covington; Navid Mahabadi; Fassil B. Mesfin",
+      "version": "Updated 2023-04-03",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK448209/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_corpus_callosum_agenesis",
       "title": "Corpus Callosum Agenesis",
       "author": "Joe M. Das; Ragi Geetha",
       "version": "Updated 2023-07-25",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK540986/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cortical_blindness",
+      "title": "Cortical Blindness",
+      "author": "Sujoy Sarkar; Koushik Tripathy",
+      "version": "Updated 2023-08-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560626/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3023,6 +3527,22 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_crohn_disease",
+      "title": "Crohn Disease",
+      "author": "Chenlu Tian; Indika R. Ranasinghe; Ronald Hsu",
+      "version": "Updated 2025-12-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK436021/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_cryptorchidism",
+      "title": "Cryptorchidism",
+      "author": "Stephen W. Leslie; Hussain Sajjad; Carlos A. Villanueva",
+      "version": "Updated 2024-05-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470270/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_cuboid_stress_fractures",
       "title": "Cuboid Stress Fractures",
       "author": "Henry Lau; Mark A. Dreyer",
@@ -3031,11 +3551,27 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_cystic_fibrosis",
+      "title": "Cystic Fibrosis",
+      "author": "Venkatkiran Kanchustambham; Abdulghani Sankari",
+      "version": "Updated 2026-10-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK493206/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_dacryocystorhinostomy",
       "title": "Dacryocystorhinostomy",
       "author": "Katja Ullrich; Raman Malhotra; Bhupendra C. Patel",
       "version": "Updated 2023-08-07",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557851/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_dandy_walker_malformation",
+      "title": "Dandy-Walker Malformation",
+      "author": "Torin Karsonovich; Joe M. Das; Tahani Ahmad",
+      "version": "Updated 2026-04-11",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538197/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3079,6 +3615,22 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_digeorge_syndrome",
+      "title": "DiGeorge Syndrome",
+      "author": "Venkata Sushma Chamarthi; Alexandra E. Lackey; Phani Prabhakara Chamarthi",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549798/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_disconnective_procedures_in_epilepsy_surgery",
+      "title": "Disconnective Procedures in Epilepsy Surgery",
+      "author": "Sunil Munakomi; Torin Karsonovich",
+      "version": "Updated 2026-08-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562151/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_disk_herniation",
       "title": "Disk Herniation",
       "author": "Michael F. Stretanski; Young Hu; Fassil B. Mesfin",
@@ -3095,6 +3647,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_diverticular_disease_of_the_colon",
+      "title": "Diverticular Disease of the Colon",
+      "author": "Kathy Bach; Gopal Menon; Eric Goosenberg",
+      "version": "Updated 2026-05-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541110/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_dorsal_root_ganglion",
       "title": "Neuroanatomy, Dorsal Root Ganglion",
       "author": "Nilah Ahimsadasan; Vamsi Reddy; Mahammed Z. Khan Suheb; Anil Kumar",
@@ -3109,6 +3669,14 @@
       "version": "Updated 2023-07-30",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK459343/",
       "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_duodenal_atresia_and_stenosis",
+      "title": "Duodenal Atresia and Stenosis",
+      "author": "David F. Sigmon; Benjamin J. Eovaldi; Harris L. Cohen",
+      "version": "Updated 2023-06-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470548/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_duodenum",
@@ -3143,11 +3711,43 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_embryology_esophagus",
+      "title": "Embryology, Esophagus",
+      "author": "Jonathan M. Katz; Ahmad Malik; Hajira Basit",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542304/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_embryology_face",
+      "title": "Embryology, Face",
+      "author": "Abdul Ansari; Bruno Bordoni",
+      "version": "Updated 2024-01-30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545202/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_embryology_hand",
       "title": "Embryology, Hand",
       "author": "Jesse A. Raszewski; Paramvir Singh",
       "version": "Updated 2023-08-14",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK538240/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_embryology_parathyroid",
+      "title": "Embryology, Parathyroid",
+      "author": "Ryan D. Rosen; Bruno Bordoni",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554580/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_epididymitis",
+      "title": "Epididymitis",
+      "author": "Timothy J. Rupp; Stephen W. Leslie",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430814/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3175,6 +3775,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_epiglottitis",
+      "title": "Epiglottitis",
+      "author": "Andrew E. Sutton; Muhammad Waseem",
+      "version": "Updated 2024-10-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430960/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_epistaxis_evaluation_and_management",
       "title": "Epistaxis: Evaluation and Management",
       "author": "Ayesha Tabassom; Candace Crist; Julia J. Dahlstrom",
@@ -3199,11 +3807,43 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_esophagus",
+      "title": "Anatomy, Thorax, Esophagus",
+      "author": "Adekunle E. Omole; Bruno Bordoni",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482513/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_ethanol_toxicity",
+      "title": "Ethanol Toxicity",
+      "author": "Pragnesh Parmar; David H. Schaffer; Stephanie J. Kok",
+      "version": "Updated 2026-09-27",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557381/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_ethmoid_bone",
       "title": "Anatomy, Head and Neck, Ethmoid Bone",
       "author": "Megan Yu; Shu-Min Wang",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK544328/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_eustachian_tube_physiology_and_dysfunction",
+      "title": "Eustachian Tube Physiology and Dysfunction",
+      "author": "Andrew E. Sutton; Jimmy Ng",
+      "version": "Updated 2026-10-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK555908/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_external_ear_anatomy",
+      "title": "External Ear Anatomy",
+      "author": "Andrew E. Sutton; Zachary Geiger",
+      "version": "Updated 2026-08-18",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470359/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3439,6 +4079,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_fine_motor_disability",
+      "title": "Fine Motor Disability",
+      "author": "Pierce Burr; Parichita Choudhury",
+      "version": "Updated 2022-10-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563266/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_flexor_hallucis_longus",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Flexor Hallucis Longus Muscle",
       "author": "Christopher J. Murdock; Akul Munjal; Kofi Agyeman",
@@ -3567,6 +4215,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_fourth_ventricle",
+      "title": "Neuroanatomy, Fourth Ventricle",
+      "author": "Zachary K. Roesch; Prasanna Tadi",
+      "version": "Updated 2023-08-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK546577/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_frontal_bone",
       "title": "Anatomy, Head and Neck: Frontal Bone",
       "author": "Omesh Singh; Matthew A. Varacallo",
@@ -3575,11 +4231,67 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_frontal_cortex",
+      "title": "Neuroanatomy, Frontal Cortex",
+      "author": "Rami M. El-Baba; Mark P. Schury",
+      "version": "Updated 2023-05-29",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554483/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_frontal_lobe_syndrome",
+      "title": "Frontal Lobe Syndrome",
+      "author": "Bahareh Jabbari; Forshing Lui",
+      "version": "Updated 2026-04-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532981/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_frontalis_muscle",
       "title": "Anatomy, Head and Neck; Frontalis Muscle",
       "author": "Kenneth Pessino; Jay Patel; Bhupendra C. Patel",
       "version": "Updated 2023-07-25",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557752/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_gait_disturbances",
+      "title": "Gait Disturbances",
+      "author": "Jamir Pitton Rissardo; Forshing Lui",
+      "version": "Updated 2026-03-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560610/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_gallbladder",
+      "title": "Anatomy, Abdomen and Pelvis: Gallbladder",
+      "author": "Mark W. Jones; Bradley Boget; Tafline C. Arbor; Michael Young",
+      "version": "Updated 2026-07-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459288/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_gastric_cancer",
+      "title": "Gastric Cancer",
+      "author": "Gopal Menon; Sarah El-Nakeep; Hani M. Babiker",
+      "version": "Updated 2024-10-28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459142/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_gastric_point_of_care_ultrasound",
+      "title": "Gastric Point-of-Care Ultrasound (POCUS)",
+      "author": "David N. Flynn; Eric Goosenberg; Jay W. Schoenherr",
+      "version": "Updated 2026-06-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK580524/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_gastric_ulcer",
+      "title": "Gastric Ulcer",
+      "author": "Rutwik Pradeep Sharma; Rohit R. Nathani",
+      "version": "Updated 2026-05-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537128/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3623,6 +4335,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_gerstmann_syndrome",
+      "title": "Gerstmann Syndrome",
+      "author": "Ibrahim Altabakhi; Chichun E. Sun",
+      "version": "Updated 2026-06-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519528/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_giant_cell_arteritis",
       "title": "Giant Cell Arteritis (Temporal Arteritis)",
       "author": "Muhammad Atif Ameer; Sarosh Vaqar; Amrut Savadkar; Babak Khazaeni",
@@ -3636,6 +4356,14 @@
       "author": "Hannah M. Walker; Pradip R. Chauhan",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK555993/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_globus_pallidus",
+      "title": "Neuroanatomy, Globus Pallidus",
+      "author": "Nismat Javed; Marco Cascella",
+      "version": "Updated 2023-02-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557755/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3669,6 +4397,14 @@
       "version": "Updated 2023-05-22",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556144/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_graves_disease",
+      "title": "Graves Disease",
+      "author": "Binod Pokhrel; Kamal Bhusal",
+      "version": "Updated 2023-06-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK448195/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_hamstring_muscle",
@@ -3839,6 +4575,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_heart",
+      "title": "Anatomy, Thorax, Heart",
+      "author": "Ibraheem Rehman; Afzal Rehman",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470256/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_heart_anterior_right_atrial_arteries",
       "title": "Anatomy, Thorax, Heart Anterior Right Atrial Arteries",
       "author": "Ibrahim B. Baida; Nazia M. Sadiq",
@@ -3855,11 +4599,59 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_heart_arteries",
+      "title": "Anatomy, Thorax, Heart Arteries",
+      "author": "Raheel Chaudhry; Sajedur Rahman; Mark A. Law",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_heart_ductus_arteriosus",
       "title": "Anatomy, Thorax, Heart Ductus Arteriosus",
       "author": "Trevor Huff; Raheel Chaudhry; Yingyot Arora; Kunal Mahajan",
       "version": "Updated 2023-07-29",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK470160/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_heart_foramen_ovale",
+      "title": "Anatomy, Thorax, Heart Foramen Ovale",
+      "author": "Kevin Yee; Forshing Lui",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545203/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_heart_great_vessels",
+      "title": "Anatomy, Thorax, Heart Great Vessels",
+      "author": "Omar A. Bamalan; Felix Jozsa; Michael P. Soos",
+      "version": "Updated 2023-07-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547680/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_heart_left_anterior_descending_artery",
+      "title": "Anatomy, Thorax, Heart Left Anterior Descending (LAD) Artery",
+      "author": "Himanshu Jindal; Adegbenro O. Fakoya",
+      "version": "Updated 2026-04-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482375/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_heart_left_atrial_appendage",
+      "title": "Anatomy, Thorax, Heart Left Atrial Appendage",
+      "author": "Yingyot Arora; Felix Jozsa; Michael P. Soos",
+      "version": "Updated 2023-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553218/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_heart_papillary_muscles",
+      "title": "Anatomy, Thorax, Heart Papillary Muscles",
+      "author": "Natalie L. Rich; Yusuf S. Khan",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557802/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3871,11 +4663,51 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_heart_pulmonic_valve",
+      "title": "Anatomy, Thorax, Heart Pulmonic Valve",
+      "author": "Joshua Henrina Sundjaja; Bruno Bordoni",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547706/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_heart_veins",
       "title": "Anatomy, Thorax, Heart Veins",
       "author": "Julia H. Miao; Amgad N. Makaryus",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK549786/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hemiballismus",
+      "title": "Hemiballismus",
+      "author": "Franklyn Rocha Cabrero; Orlando De Jesus",
+      "version": "Updated 2023-08-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559127/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hemorrhoid_banding",
+      "title": "Hemorrhoid Banding",
+      "author": "David G. McKeown; Scott Goldstein",
+      "version": "Updated 2024-02-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK558967/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hemorrhoidectomy",
+      "title": "Hemorrhoidectomy",
+      "author": "Cosmina Cristea; Catherine R. Lewis",
+      "version": "Updated 2024-02-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549864/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hepatic_cirrhosis",
+      "title": "Hepatic Cirrhosis",
+      "author": "Bashar Sharma; Savio John",
+      "version": "Updated 2022-10-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482419/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3919,6 +4751,22 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_hippocampus",
+      "title": "Neuroanatomy, Hippocampus",
+      "author": "Leslie A. Fogwe; Vamsi Reddy; Fassil B. Mesfin",
+      "version": "Updated 2023-07-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482171/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hirschsprung_disease",
+      "title": "Hirschsprung Disease",
+      "author": "Sachit Anand; Kaushal K. Kulkarni; Shreya Sodhani",
+      "version": "Updated 2026-06-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562142/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_homonymous_hemianopsia",
       "title": "Homonymous Hemianopsia",
       "author": "Adam Wolberg; Koushik Tripathy; Nidhi Kapoor",
@@ -3932,6 +4780,14 @@
       "author": "Zalan Khan; Pradeep C. Bollu",
       "version": "Updated 2023-04-10",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK500000/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_horseshoe_kidney",
+      "title": "Horseshoe Kidney",
+      "author": "Gurinder Kumar; Jonathan M. Stern; Stephen W. Leslie",
+      "version": "Updated 2025-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK431105/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -3949,6 +4805,30 @@
       "version": "Updated 2023-07-04",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482281/",
       "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_huntington_disease",
+      "title": "Huntington Disease",
+      "author": "Anitha Ajitkumar; Forshing Lui; Orlando De Jesus",
+      "version": "Updated 2025-04-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559166/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hydrocephalus",
+      "title": "Hydrocephalus",
+      "author": "Miroslava Koleva; Orlando De Jesus",
+      "version": "Updated 2023-08-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560875/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hydronephrosis_and_hydroureter",
+      "title": "Hydronephrosis and Hydroureter",
+      "author": "Ramakrishna Thotakura; Fatima Anjum",
+      "version": "Updated 2023-04-27",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563217/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_hyoglossus_muscle",
@@ -3972,6 +4852,38 @@
       "author": "Catherine Anastasopoulou; Ishwarlal Jialal",
       "version": "Updated 2024-02-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK482233/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hypertensive_heart_disease",
+      "title": "Hypertensive Heart Disease",
+      "author": "Pirbhat Shams; Gary Tackling; Mahesh B. Borhade",
+      "version": "Updated 2025-04-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539800/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hypoparathyroidism",
+      "title": "Hypoparathyroidism",
+      "author": "Sonia K. Hans; Steven N. Levine",
+      "version": "Updated 2024-02-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441899/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hypothalamic_dysfunction",
+      "title": "Hypothalamic Dysfunction",
+      "author": "Carlo Gabriel Casipit; Catherine Anastasopoulou",
+      "version": "Updated 2026-03-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560743/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_hypothalamus",
+      "title": "Neuroanatomy, Hypothalamus",
+      "author": "Matthew H. Bear; Vamsi Reddy; Pradeep C. Bollu",
+      "version": "Updated 2022-10-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK525993/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4031,6 +4943,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_inferior_colliculus",
+      "title": "Neuroanatomy, Inferior Colliculus",
+      "author": "Margaret E. Driscoll; Prasanna Tadi",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554468/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_inferior_gluteal_nerve",
       "title": "Anatomy, Abdomen and Pelvis: Inferior Gluteal Nerve",
       "author": "Justin Merryman; Edinen Asuka; Asa C. Black; Matthew A. Varacallo",
@@ -4071,6 +4991,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_inguinal_lymph_node",
+      "title": "Anatomy, Abdomen and Pelvis: Inguinal Lymph Node",
+      "author": "Toai Bui; Bruno Bordoni",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557639/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_inguinal_region",
       "title": "Anatomy, Abdomen and Pelvis: Inguinal Region (Inguinal Canal)",
       "author": "Faiz Tuma; Richard A. Lopez; Matthew A. Varacallo",
@@ -4100,6 +5028,14 @@
       "author": "Niklas L. Glenesk; Sajedur Rahman; Peter P. Lopez",
       "version": "Updated 2023-05-22",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK538238/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_internal_capsule",
+      "title": "Neuroanatomy, Internal Capsule",
+      "author": "Marc Christopher Emos; Mahammed Z. Khan Suheb; Sanjeev Agarwal",
+      "version": "Updated 2023-06-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542181/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4175,6 +5111,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_intracardiac_shunts",
+      "title": "Intracardiac Shunts",
+      "author": "Rai Dilawar Shahjehan; Joseph Abraham",
+      "version": "Updated 2023-01-02",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK558969/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_intrinsic_hand_deformity",
       "title": "Intrinsic Hand Deformity",
       "author": "Bryan G. Beutel; Charles Worley; Shayan Hosseinzadeh",
@@ -4231,6 +5175,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_kluver_bucy_syndrome",
+      "title": "Kluver-Bucy Syndrome",
+      "author": "Joe M. Das; Waquar Siddiqui",
+      "version": "Updated 2023-06-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544221/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_knee",
       "title": "Anatomy, Bony Pelvis and Lower Limb, Knee",
       "author": "Marco Gupton; Onyebuchi Imonugo; Asa C. Black; Marjorie V. Launico; Robert R. Terreberry",
@@ -4284,6 +5236,14 @@
       "author": "Adegbenro O. Fakoya; Ryan Winters; Vikas Gupta",
       "version": "Updated 2024-04-20",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557742/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_laryngopharynx",
+      "title": "Anatomy, Head and Neck: Laryngopharynx",
+      "author": "David M. Bruss; Hussain Sajjad",
+      "version": "Updated 2023-05-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549913/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4447,6 +5407,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_limbic_system",
+      "title": "Neuroanatomy, Limbic System",
+      "author": "Tyler J. Torrico; Sara Abdijadid",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538491/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_lingual_nerve",
       "title": "Anatomy, Head and Neck, Lingual Nerve",
       "author": "Sarah E. Fagan; William Roy",
@@ -4476,6 +5444,22 @@
       "author": "Hamilton Vernon; Chase J. Wehrle; Valentine Sampson K. Alia; Anup Kasi",
       "version": "Updated 2022-11-26",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK500014/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_loading_dose",
+      "title": "Loading Dose",
+      "author": "Anthony Miniaci; Vikas Gupta",
+      "version": "Updated 2023-06-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557418/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_locked_in_syndrome",
+      "title": "Locked-in Syndrome",
+      "author": "Joe M. Das; Kingsley Anosike; Ria Monica D. Asuncion",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559026/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4519,6 +5503,30 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_lung_adenocarcinoma",
+      "title": "Lung Adenocarcinoma",
+      "author": "Venkatkiran Kanchustambham; Sanjeev Sharma",
+      "version": "Updated 2026-03-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519578/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_lung_biopsy_techniques_and_clinical_significance",
+      "title": "Lung Biopsy Techniques and Clinical Significance",
+      "author": "Pranav Modi; Abhay Uppe",
+      "version": "Updated 2022-06-28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563153/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_lung_cancer",
+      "title": "Lung Cancer",
+      "author": "Faraz Siddiqui; Sarosh Vaqar; Abdul H. Siddiqui",
+      "version": "Updated 2023-05-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482357/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_lung_pancoast_tumor",
       "title": "Lung Pancoast Tumor",
       "author": "Syeda Anum Fatima; Sanjeev Sharma",
@@ -4535,11 +5543,75 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_lungs",
+      "title": "Anatomy, Thorax, Lungs",
+      "author": "Raheel Chaudhry; Adekunle E. Omole; Bruno Bordoni",
+      "version": "Updated 2024-04-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470197/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_lymph_nodes_nbk557717",
+      "title": "Anatomy, Lymph Nodes",
+      "author": "Maciej Więcław; Vikas Gupta",
+      "version": "Updated 2026-06-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557717/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_lymphatic_drainage",
+      "title": "Anatomy, Abdomen and Pelvis: Lymphatic Drainage",
+      "author": "Mirna Mikhael; Yusuf S. Khan",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557720/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_malabsorption_syndromes",
+      "title": "Malabsorption Syndromes",
+      "author": "Tyesha Zuvarox; Eric Goosenberg; Chris Belletieri",
+      "version": "Updated 2025-07-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553106/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_male_genitourinary_tract",
+      "title": "Anatomy, Abdomen and Pelvis, Male Genitourinary Tract",
+      "author": "Eric H. Wu; Franco L. De Cicco",
+      "version": "Updated 2022-09-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562291/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_male_infertility",
+      "title": "Male Infertility",
+      "author": "Stephen W. Leslie; Taylor L. Soon-Sutton; Moien AB Khan",
+      "version": "Updated 2026-06-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562258/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_mallory_weiss_syndrome",
+      "title": "Mallory-Weiss Syndrome",
+      "author": "Zakia Kassama; Eric Goosenberg",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538190/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_mammary_gland",
       "title": "Anatomy, Thorax: Mammary Gland",
       "author": "Yusuf S. Khan; Adegbenro O. Fakoya; Hussain Sajjad",
       "version": "Updated 2025-02-18",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK547666/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_mammillary_bodies",
+      "title": "Neuroanatomy, Mammillary Bodies",
+      "author": "Diana C. Peterson; Adekunle E. Omole; Debra A. Mayes",
+      "version": "Updated 2026-10-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537192/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4623,6 +5695,22 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_meckel_diverticulum",
+      "title": "Meckel Diverticulum",
+      "author": "Jason An; Christopher P. Zabbo",
+      "version": "Updated 2023-01-30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499960/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_medial_medullary_syndrome",
+      "title": "Medial Medullary Syndrome",
+      "author": "Abu Bakar Siddik; Jagkirat Singh; Vikas Gupta",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560590/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_medial_pectoral_nerves",
       "title": "Anatomy, Thorax, Medial Pectoral Nerves",
       "author": "Kenia A. Maldonado; Marjorie V. Launico",
@@ -4655,6 +5743,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_mediastinal_lymph_nodes",
+      "title": "Anatomy, Thorax, Mediastinal Lymph Nodes",
+      "author": "Jacob T. Burlew; Carly Weber; Kevin P. Banks",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532863/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_mediastinal_trauma",
       "title": "Mediastinal Trauma",
       "author": "Leila Sabbagh; Parth J. Patel; Reza Askari; Sharven Taghavi",
@@ -4671,6 +5767,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_medulla_oblongata",
+      "title": "Neuroanatomy, Medulla Oblongata",
+      "author": "Radostina Iordanova; Anil Kumar Reddy Reddivari",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551589/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_mental_nerve",
       "title": "Anatomy, Head and Neck, Mental Nerve",
       "author": "John D. Nguyen; Hieu Duong",
@@ -4684,6 +5788,14 @@
       "author": "Danielle Betz; Kathleen Fane",
       "version": "Updated 2023-01-21",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK482243/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_mesencephalon_midbrain",
+      "title": "Neuroanatomy, Mesencephalon Midbrain",
+      "author": "Francheska Caminero; Marco Cascella",
+      "version": "Updated 2024-09-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551509/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4711,6 +5823,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_middle_ear_anatomy_and_physiology",
+      "title": "Middle Ear Anatomy and Physiology",
+      "author": "Diana C. Peterson; Andrew E. Sutton",
+      "version": "Updated 2026-06-18",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_middle_meningeal_arteries",
       "title": "Neuroanatomy, Middle Meningeal Arteries",
       "author": "Adriana L. Natali; Vamsi Reddy; Jonathan T. Leo",
@@ -4719,11 +5839,27 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_millard_gubler_syndrome",
+      "title": "Millard-Gubler Syndrome",
+      "author": "Raghachaitanya Sakuru; Ayman G. Elnahry; Forshing Lui; Pradeep C. Bollu",
+      "version": "Updated 2024-02-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532907/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_minimally_invasive_inguinal_hernia_repair",
       "title": "Minimally Invasive Inguinal Hernia Repair",
       "author": "William W. Hope; Mia Marietta; Christopher Pfeifer",
       "version": "Updated 2026-05-07",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK430826/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_mitral_stenosis",
+      "title": "Mitral Stenosis",
+      "author": "Mohamed H. Alahmadi; Syed Mohammad Haleem; Saurabh Sharma",
+      "version": "Updated 2026-04-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430742/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4783,6 +5919,30 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_nasopharyngeal_airway",
+      "title": "Nasopharyngeal Airway",
+      "author": "Zaza Atanelov; Titilopemi Aina-Jones; Travis Smith; Sarah E. Rebstock",
+      "version": "Updated 2024-01-30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK513220/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_nasopharyngeal_cancer",
+      "title": "Nasopharyngeal Cancer",
+      "author": "Shreya Sinha; Ryan Winters; Ajeet Gajra",
+      "version": "Updated 2024-02-03",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459256/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_nasopharynx",
+      "title": "Anatomy, Head and Neck, Nasopharynx",
+      "author": "Nicholas L. Mankowski; Bruno Bordoni",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557635/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_navicular_bone",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Navicular Bone",
       "author": "Devindra Prapto; Mark A. Dreyer",
@@ -4839,6 +5999,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_nontuberculous_mycobacterial_infection",
+      "title": "Nontuberculous Mycobacterial Infection",
+      "author": "Andrew D. Nguyen; Tariq Sharman",
+      "version": "Updated 2026-07-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556117/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_nose",
       "title": "Anatomy, Head and Neck, Nose",
       "author": "Laura Galarza-Paez; Geoffrey Marston; Brian W. Downs",
@@ -4879,11 +6047,35 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_nucleus_caudate",
+      "title": "Neuroanatomy, Nucleus Caudate",
+      "author": "Margaret E. Driscoll; Pradeep C. Bollu; Prasanna Tadi",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557407/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_nucleus_gracilis",
       "title": "Neuroanatomy, Nucleus Gracilis",
       "author": "Siddharth Chopra; Prasanna Tadi",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK546640/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_nucleus_solitarius",
+      "title": "Neuroanatomy, Nucleus Solitarius",
+      "author": "Joe M. Das; Marjorie V. Launico",
+      "version": "Updated 2026-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549831/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_nucleus_suprachiasmatic",
+      "title": "Neuroanatomy, Nucleus Suprachiasmatic",
+      "author": "Joe M. Das; Marjorie V. Launico",
+      "version": "Updated 2026-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK546664/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -4924,6 +6116,14 @@
       "author": "Amna Rehman; Yasir Al Khalili",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK544320/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_ocular_sarcoidosis",
+      "title": "Ocular Sarcoidosis",
+      "author": "Sriram Simakurthy; Koushik Tripathy",
+      "version": "Updated 2026-07-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK580538/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5039,6 +6239,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_oropharyngeal_squamous_cell_carcinoma",
+      "title": "Oropharyngeal Squamous Cell Carcinoma",
+      "author": "Ryan Winters; Fatima Anjum",
+      "version": "Updated 2023-04-27",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563268/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_osteopathic_manipulative_treatment_inhaled_rib_dysfunction",
       "title": "Osteopathic Manipulative Treatment: Inhaled Rib Dysfunction",
       "author": "Tierney E. Flodine; Meagan Thomas",
@@ -5063,11 +6271,67 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_pancreas",
+      "title": "Anatomy, Abdomen and Pelvis, Pancreas",
+      "author": "Saurabh S. Talathi; Adekunle E. Omole; Michael Young",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532912/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_pancreatic_cancer",
+      "title": "Pancreatic Cancer",
+      "author": "Yana Puckett; Karen Garfield",
+      "version": "Updated 2024-09-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK518996/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_papillary_muscle_rupture",
+      "title": "Papillary Muscle Rupture",
+      "author": "Sanjeev Sharma; Lauren V. Burton; Kevin Beier",
+      "version": "Updated 2024-11-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499976/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_parathyroid",
+      "title": "Anatomy, Head and Neck, Parathyroid",
+      "author": "Ali Ilahi; Erind Muco; Tahir B. Ilahi",
+      "version": "Updated 2023-08-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537203/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_parinaud_syndrome",
+      "title": "Parinaud Syndrome",
+      "author": "Kaberi B. Feroze; Bhupendra C. Patel",
+      "version": "Updated 2023-07-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441892/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_parotid_gland",
       "title": "Anatomy, Head and Neck, Parotid Gland",
       "author": "Hannah M. Chason; Brian W. Downs",
       "version": "Updated 2024-09-10",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK534225/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_parotidectomy",
+      "title": "Parotidectomy",
+      "author": "Youssef El Sayed Ahmad; Ryan Winters",
+      "version": "Updated 2026-06-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557651/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_parotitis",
+      "title": "Parotitis",
+      "author": "Yasser AL Ghabra; Jennifer Goldin; Shivlal Pandey",
+      "version": "Updated 2025-06-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560735/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5135,6 +6399,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_pelvic_joints",
+      "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvic Joints",
+      "author": "Michael A. Fisher; Tafline C. Arbor; Bruno Bordoni",
+      "version": "Updated 2023-03-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538523/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_pelvis",
       "title": "Anatomy, Abdomen and Pelvis, Pelvis",
       "author": "Shazia R. Chaudhry; Ahmed Nahian; Khalid Chaudhry",
@@ -5183,11 +6455,27 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_peritonsillar_abscess",
+      "title": "Peritonsillar Abscess",
+      "author": "Dharshana Krishnaprasadh; Marc H. Hohman; Rachel H. McDowell",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519520/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_permanent_dentition",
       "title": "Anatomy, Permanent Dentition",
       "author": "Glenda Aruede; Tom Pepper",
       "version": "Updated 2023-05-22",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK570590/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_pernicious_anemia",
+      "title": "Pernicious Anemia",
+      "author": "Sarosh Vaqar; Karen B. Shackelford",
+      "version": "Updated 2023-05-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK540989/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5207,11 +6495,59 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_pheochromocytoma",
+      "title": "Pheochromocytoma",
+      "author": "Puneet K. Gupta; Bharat Marwaha",
+      "version": "Updated 2024-11-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK589700/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_phrenic_nerves",
       "title": "Anatomy, Thorax, Phrenic Nerves",
       "author": "Kaitlin A. Oliver; John V. Ashurst",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK513325/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_adrenal_gland",
+      "title": "Physiology, Adrenal Gland",
+      "author": "Meghan Dutt; Chase J. Wehrle; Ishwarlal Jialal",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537260/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_anterior_pituitary",
+      "title": "Physiology, Anterior Pituitary",
+      "author": "Antony D. Rawindraraj; Hajira Basit; Ishwarlal Jialal",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499898/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_bladder",
+      "title": "Physiology, Bladder",
+      "author": "Nicholas J. Lanzotti; Muhammad Ali Tariq; Srinivasa Rao Bolla",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538533/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_brain",
+      "title": "Physiology, Brain",
+      "author": "Kenia A. Maldonado; Khalid Alsayouri",
+      "version": "Updated 2023-03-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551718/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_cerebral_cortex_functions",
+      "title": "Physiology, Cerebral Cortex Functions",
+      "author": "Khalid H. Jawabri; Sandeep Sharma",
+      "version": "Updated 2023-04-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538496/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5231,6 +6567,22 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_physiology_gallbladder",
+      "title": "Physiology, Gallbladder",
+      "author": "Mark W. Jones; Sarang Kashyap; Jeffrey G. Deppen",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482488/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_hypothalamus",
+      "title": "Physiology, Hypothalamus",
+      "author": "Zainab Shahid; Edinen Asuka; Gurdeep Singh",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535380/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_physiology_jugular_venous_pulsation",
       "title": "Physiology, Jugular Venous Pulsation",
       "author": "Saranyan Senthelal; Manish Maingi",
@@ -5239,11 +6591,115 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_physiology_left_ventricular_function",
+      "title": "Physiology, Left Ventricular Function",
+      "author": "Michelle N. Berman; Connor Tupper; Abhishek Bhardwaj",
+      "version": "Updated 2022-09-19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541098/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_liver",
+      "title": "Physiology, Liver",
+      "author": "Arjun Kalra; Ekrem Yetiskul; Chase J. Wehrle; Faiz Tuma",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535438/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_male_reproductive_system",
+      "title": "Physiology, Male Reproductive System",
+      "author": "Purnima Gurung; Ekrem Yetiskul; Ishwarlal Jialal",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_nutrient_absorption",
+      "title": "Physiology, Nutrient Absorption",
+      "author": "Eric J. Basile; Krunal Shukla; Marjorie V. Launico; Amy J. Sheer",
+      "version": "Updated 2025-12-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK597379/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_pancreas",
+      "title": "Physiology, Pancreas",
+      "author": "Suzan A. Kamel-ElSayed; Sandeep Mukherjee",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_parathyroid",
+      "title": "Physiology, Parathyroid",
+      "author": "John J. Lofrese; Hajira Basit; Sarah L. Lappin",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482510/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_pineal_gland",
+      "title": "Physiology, Pineal Gland",
+      "author": "Sadia Ilahi; Nitya Beriwal; Tahir B. Ilahi",
+      "version": "Updated 2023-04-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK525955/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_physiology_pleural_fluid",
       "title": "Physiology, Pleural Fluid",
       "author": "Horacio P. D'Agostino; Mary Ann Edens",
       "version": "Updated 2023-08-28",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK513353/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_posterior_pituitary",
+      "title": "Physiology, Posterior Pituitary",
+      "author": "Hiran Patel; Rishita Jessu; Vivekanand Tiwari",
+      "version": "Updated 2023-04-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526130/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_sinoatrial_node",
+      "title": "Physiology, Sinoatrial Node",
+      "author": "Anthony H. Kashou; Hajira Basit; Lovely Chhabra",
+      "version": "Updated 2022-10-03",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459238/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_small_bowel",
+      "title": "Physiology, Small Bowel",
+      "author": "Elizabeth M. Fish; Karlie R. Shumway; Bracken Burns",
+      "version": "Updated 2024-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_spleen",
+      "title": "Physiology, Spleen",
+      "author": "Vaishali Kapila; Chase J. Wehrle; Faiz Tuma",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537307/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_stomach",
+      "title": "Physiology, Stomach",
+      "author": "Mark Hsu; Anthony O. Safadi; Forshing Lui",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535425/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_physiology_thyroid",
+      "title": "Physiology, Thyroid",
+      "author": "Yasaman Pirahanchi; Muhammad Ali Tariq; Ishwarlal Jialal",
+      "version": "Updated 2023-02-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519566/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5271,12 +6727,28 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_pineal_region_tumors",
+      "title": "Pineal Region Tumors",
+      "author": "Walter A. Hall; Torin Karsonovich",
+      "version": "Updated 2026-11-02",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560567/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_piriformis_muscle",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Piriformis Muscle",
       "author": "Susan H. Jeno; Matthew A. Varacallo",
       "version": "Updated 2026-10-25",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK519497/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_pituitary_adenoma",
+      "title": "Pituitary Adenoma",
+      "author": "Ismat Shafiq; Catherine Anastasopoulou",
+      "version": "Updated 2025-11-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554451/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_platysma",
@@ -5287,11 +6759,43 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_pleomorphic_adenoma",
+      "title": "Pleomorphic Adenoma",
+      "author": "Gopal Menon; Ryan Winters",
+      "version": "Updated 2025-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430829/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_pleurae",
+      "title": "Anatomy, Thorax, Pleurae",
+      "author": "Logan Burstiner; Yasir Al Khalili",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541079/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_pneumocephalus",
       "title": "Pneumocephalus",
       "author": "Joe M. Das; Sunil Munakomi; Jitin Bajaj",
       "version": "Updated 2024-12-11",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK535412/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_pneumonectomy",
+      "title": "Pneumonectomy",
+      "author": "Sanjeev Sharma; Michael Beshara; Vaibhav Bora",
+      "version": "Updated 2024-11-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK555969/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_pons",
+      "title": "Neuroanatomy, Pons",
+      "author": "Masum Rahman; Prasanna Tadi",
+      "version": "Updated 2023-01-30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560589/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5343,6 +6847,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_postcentral_gyrus",
+      "title": "Neuroanatomy, Postcentral Gyrus",
+      "author": "Joseph DiGuiseppi; Prasanna Tadi",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549825/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_postcraniotomy_headache",
       "title": "Postcraniotomy Headache",
       "author": "Bruno S. Subbarao; Ricardo J. Fernández-de Thomas; Joe M. Das; Blessen C. Eapen",
@@ -5391,6 +6903,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_posterior_myocardial_infarction",
+      "title": "Posterior Myocardial Infarction",
+      "author": "Jenna M. Lizzo; Pirbhat Shams",
+      "version": "Updated 2025-12-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553168/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_posterior_tarsal_tunnel",
       "title": "Posterior Tarsal Tunnel Syndrome",
       "author": "Laura Adler; Rachel Bergman; Kimberly Kaiser",
@@ -5413,6 +6933,14 @@
       "version": "Updated 2026-05-24",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536981/",
       "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_precentral_gyrus",
+      "title": "Neuroanatomy, Precentral Gyrus",
+      "author": "Linnea Banker; Prasanna Tadi",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544218/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_prefrontal_cortex",
@@ -5439,6 +6967,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_primary_hyperparathyroidism",
+      "title": "Primary Hyperparathyroidism",
+      "author": "Alexandra Helbing; Stephen W. Leslie; Steven N. Levine",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441895/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_procerus_muscle",
       "title": "Anatomy, Head and Neck, Procerus Muscle",
       "author": "Thomas M. Brown; Taylor M. Drake; Karthik Krishnamurthy",
@@ -5461,6 +6997,30 @@
       "version": "Updated 2023-05-01",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK580564/",
       "accessedOn": "2026-12-17"
+    },
+    {
+      "id": "statpearls_prosopagnosia",
+      "title": "Prosopagnosia",
+      "author": "Franklyn Rocha Cabrero; Orlando De Jesus",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559324/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_prostate",
+      "title": "Anatomy, Abdomen and Pelvis, Prostate",
+      "author": "Omesh Singh; Srinivasa Rao Bolla",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK540987/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_prostate_cancer",
+      "title": "Prostate Cancer",
+      "author": "Stephen W. Leslie; Taylor L. Soon-Sutton; William P. Skelton",
+      "version": "Updated 2024-10-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470550/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_proximal_humerus_fracture",
@@ -5527,6 +7087,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_rectum",
+      "title": "Anatomy, Abdomen and Pelvis, Rectum",
+      "author": "Yun Hwa W. Wang; Jeffrey Wiseman",
+      "version": "Updated 2023-07-25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537245/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_renal_artery",
       "title": "Anatomy, Abdomen and Pelvis, Renal Artery",
       "author": "Stephen W. Leslie; Hussain Sajjad",
@@ -5540,6 +7108,14 @@
       "author": "Preeti Rout; Naveed Rauf; Syed Rizwan A. Bokhari",
       "version": "Updated 2026-02-15",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK430718/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_renal_calculi_nephrolithiasis",
+      "title": "Renal Calculi, Nephrolithiasis",
+      "author": "Stephen W. Leslie; Hussain Sajjad; Patrick B. Murphy",
+      "version": "Updated 2024-04-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK442014/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5572,6 +7148,22 @@
       "author": "Omar A. Safarini; Bruno Bordoni",
       "version": "Updated 2026-09-14",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK538328/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_right_heart_failure",
+      "title": "Right Heart Failure",
+      "author": "Kifah Hussain; Stacy A. Mandras; Sapna Desai",
+      "version": "Updated 2024-12-11",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459381/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_right_ventricular_myocardial_infarction",
+      "title": "Right Ventricular Myocardial Infarction",
+      "author": "Pirbhat Shams; Lance J. Parks",
+      "version": "Updated 2026-03-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK431048/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5639,6 +7231,14 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_sarcoidosis",
+      "title": "Sarcoidosis",
+      "author": "Syed Rizwan A. Bokhari; Ahlam Safdar; Preeti Rout",
+      "version": "Updated 2026-04-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK430687/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_sartorius",
       "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle",
       "author": "Benjamin B. Walters; Matthew A. Varacallo",
@@ -5703,6 +7303,30 @@
       "accessedOn": "2026-12-17"
     },
     {
+      "id": "statpearls_scrotum",
+      "title": "Anatomy, Abdomen and Pelvis, Scrotum",
+      "author": "Rosa A. Garcia; Hussain Sajjad",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549893/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_seminal_vesicle",
+      "title": "Anatomy, Abdomen and Pelvis, Seminal Vesicle",
+      "author": "Alastair C. McKay; Nkiruka Odeluga; Jay Jiang; Sandeep Sharma",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499854/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_sentinel_lymph_node_biopsy",
+      "title": "Sentinel Lymph Node Biopsy",
+      "author": "Karlin E. Sevensma; Gopal Menon; Catherine R. Lewis",
+      "version": "Updated 2026-10-21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553184/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_septoplasty",
       "title": "Septoplasty",
       "author": "Carolina Watters; Sabrina Brar; Sharinie Yapa",
@@ -5725,6 +7349,14 @@
       "version": "Updated 2023-04-04",
       "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK578171/",
       "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "statpearls_sheehan_syndrome",
+      "title": "Sheehan Syndrome",
+      "author": "Mark P. Schury; Rotimi Adigun",
+      "version": "Updated 2023-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459166/",
+      "accessedOn": "2026-12-27"
     },
     {
       "id": "statpearls_shoulder",
@@ -5751,6 +7383,22 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_sialolithiasis",
+      "title": "Sialolithiasis",
+      "author": "Jonathan T. Hammett; Christopher Walker",
+      "version": "Updated 2024-09-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549845/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_sigmoid_colon",
+      "title": "Anatomy, Abdomen and Pelvis: Sigmoid Colon",
+      "author": "Adekunle E. Omole; Hussain Sajjad",
+      "version": "Updated 2026-10-09",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549824/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_skull",
       "title": "Anatomy, Head and Neck, Skull",
       "author": "Bradley W. Anderson; Michael W. Kortz; Asa C. Black; Khalid A. Al Kharazi",
@@ -5764,6 +7412,14 @@
       "author": "Brody J. Lipsett; Khalid Alsayouri",
       "version": "Updated 2023-04-03",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK546621/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_small_intestine",
+      "title": "Anatomy, Abdomen and Pelvis, Small Intestine",
+      "author": "Jason T. Collins; Amanda Nguyen; Adekunle E. Omole; Madhu Badireddy",
+      "version": "Updated 2025-02-18",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5788,6 +7444,22 @@
       "author": "Melina Brizuela; Zachary Geiger",
       "version": "Updated 2026-01-31",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK539758/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_sphincter_of_oddi",
+      "title": "Anatomy, Abdomen and Pelvis, Sphincter of Oddi (Hepatopancreatic Sphincter)",
+      "author": "Abdelwahab Ahmed; Toby Zuchelli",
+      "version": "Updated 2023-07-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551515/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_sphincter_urethrae",
+      "title": "Anatomy, Abdomen and Pelvis, Sphincter Urethrae",
+      "author": "Peter Sam; Jay Jiang; Stephen W. Leslie; Chad A. LaGrange",
+      "version": "Updated 2023-06-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482438/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5831,6 +7503,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_splenectomy",
+      "title": "Splenectomy",
+      "author": "Gopal Menon; Jessica L. Buicko Lopez",
+      "version": "Updated 2026-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560824/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_splenic_abscess",
       "title": "Splenic Abscess",
       "author": "Mia Marietta; Parth J. Patel; Michael R. Zemaitis",
@@ -5844,6 +7524,14 @@
       "author": "Mohammed M. Kassem; Lorena Gonzalez",
       "version": "Updated 2023-07-17",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK430849/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_splenic_rupture",
+      "title": "Splenic Rupture",
+      "author": "Cecily F. Wang; Marjorie V. Launico",
+      "version": "Updated 2025-08-09",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK525951/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5868,6 +7556,14 @@
       "author": "Lawrence M. House, II; Sunil Munakomi; Anterpreet Dua; Ke-Vin Chang",
       "version": "Updated 2026-11-02",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK507798/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_stereognosis",
+      "title": "Stereognosis",
+      "author": "Tyler Schermann; Prasanna Tadi",
+      "version": "Updated 2022-11-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556003/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5903,11 +7599,27 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_striate_arteries",
+      "title": "Anatomy, Head and Neck, Striate Arteries",
+      "author": "Felix Jozsa; Richard A. Lopez",
+      "version": "Updated 2025-08-09",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541060/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_stroke_imaging",
       "title": "Stroke Imaging",
       "author": "Kyle Simon; Dawood Tafti; Omid Shafaat; Houman Sotoudeh",
       "version": "Updated 2026-08-25",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK546635/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_styloglossus",
+      "title": "Anatomy, Head and Neck, Styloglossus",
+      "author": "Sarah Akbar; Marc H. Hohman",
+      "version": "Updated 2023-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK574498/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5951,11 +7663,43 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_sublingual_gland",
+      "title": "Anatomy, Head and Neck, Sublingual Gland",
+      "author": "Jeewanjot S. Grewal; Bruno Bordoni; Jamie Shah; Jesse Ryan",
+      "version": "Updated 2023-07-17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535426/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_submandibular_gland",
+      "title": "Anatomy, Head and Neck, Submandibular Gland",
+      "author": "Jeewanjot S. Grewal; Zohaib Jamal; Jesse Ryan",
+      "version": "Updated 2022-12-11",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542272/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_suboccipital_muscles",
       "title": "Anatomy, Head and Neck, Suboccipital Muscles",
       "author": "Tom George; Prasanna Tadi",
       "version": "Updated 2023-01-01",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_substantia_nigra",
+      "title": "Neuroanatomy, Substantia Nigra",
+      "author": "James Sonne; Vamsi Reddy; Morris R. Beato",
+      "version": "Updated 2024-09-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK536995/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_sudden_cardiac_death",
+      "title": "Sudden Cardiac Death",
+      "author": "Intisar Ahmed; Venkat Rajasurya; Sandeep Sharma",
+      "version": "Updated 2026-07-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507854/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5972,6 +7716,14 @@
       "author": "Michael W. Fahmy; Tanisha Sanganeria; Sunil Munakomi",
       "version": "Updated 2022-09-19",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK542289/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_superior_colliculus",
+      "title": "Neuroanatomy, Superior Colliculus",
+      "author": "Ryan D. Zubricky; Joe M. Das",
+      "version": "Updated 2024-01-30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544224/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -5996,6 +7748,14 @@
       "author": "Adekunle E. Omole; Arshia Khorasani-Zadeh",
       "version": "Updated 2026-09-14",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK519560/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_superior_mesenteric_artery_syndrome",
+      "title": "Superior Mesenteric Artery Syndrome",
+      "author": "Eric Goosenberg; Sara A. Collier",
+      "version": "Updated 2026-07-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482209/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6036,6 +7796,14 @@
       "author": "Marc T. Seligson; Scott M. Surowiec",
       "version": "Updated 2022-09-26",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK441981/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_supraclavicular_lymph_node",
+      "title": "Anatomy, Head and Neck, Supraclavicular Lymph Node",
+      "author": "Fayadh K. Banjar; Allecia M. Wilson",
+      "version": "Updated 2023-08-28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544300/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6087,6 +7855,30 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_surgical_approaches_to_congenital_aortic_stenosis",
+      "title": "Surgical Approaches to Congenital Aortic Stenosis",
+      "author": "Sanjeev Sharma; Mohamed H. Alahmadi",
+      "version": "Updated 2024-11-12",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK607996/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_surgical_mitral_commissurotomy",
+      "title": "Surgical Mitral Commissurotomy",
+      "author": "Michael A. Bishop; Mohamed H. Alahmadi",
+      "version": "Updated 2024-10-28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563263/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_swallowing",
+      "title": "Anatomy, Head and Neck, Swallowing",
+      "author": "Jordan C. Malone; Melina Brizuela",
+      "version": "Updated 2026-01-31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554405/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_sylvian_fissure",
       "title": "Neuroanatomy, Sylvian Fissure",
       "author": "Nilo Alvarez Toledo; Sunil Munakomi; Charles J. Prestigiacomo",
@@ -6103,6 +7895,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_syndrome_of_inappropriate_antidiuretic_hormone_secretion",
+      "title": "Syndrome of Inappropriate Antidiuretic Hormone Secretion",
+      "author": "Muhammad Yasir; Oren J. Mechanic",
+      "version": "Updated 2023-03-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507777/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_tabes_dorsalis",
       "title": "Tabes Dorsalis",
       "author": "Jenish Bhandari; Pawan K. Thada; Stephen W. Leslie; Richard M. Ratzan",
@@ -6116,6 +7916,22 @@
       "author": "Alyssa L. Morris; Prasanna Tadi",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_temporal_lobe",
+      "title": "Neuroanatomy, Temporal Lobe",
+      "author": "Anand Patel; Grace Marie Nicole R. Biso; James B. Fowler",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519512/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tension_pneumothorax",
+      "title": "Tension Pneumothorax",
+      "author": "Ruchi J. Sahota; Edouard Sayad",
+      "version": "Updated 2025-07-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559090/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6151,11 +7967,51 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_testicular_cancer",
+      "title": "Testicular Cancer",
+      "author": "Shiva Jashwanth Gaddam; Fuat Bicer; Gregory T. Chesnut",
+      "version": "Updated 2023-05-27",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563159/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_testicular_torsion",
       "title": "Testicular Torsion",
       "author": "Michael A. Schick; Britni T. Sternard",
       "version": "Updated 2023-06-12",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK448199/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thalamic_nuclei",
+      "title": "Neuroanatomy, Thalamic Nuclei",
+      "author": "Nicholas Sheridan; Prasanna Tadi",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549908/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thalamic_pain_syndrome",
+      "title": "Thalamic Pain Syndrome",
+      "author": "Michael F. Stretanski; Young Hu; Sunil Munakomi",
+      "version": "Updated 2025-07-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554490/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thalamocortical_radiations",
+      "title": "Neuroanatomy, Thalamocortical Radiations",
+      "author": "Kevin George; Joe M. Das",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK546699/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thalamus",
+      "title": "Neuroanatomy, Thalamus",
+      "author": "Tyler J. Torrico; Sunil Munakomi",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542184/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6196,6 +8052,14 @@
       "author": "Genti Shatri; Abhishek Singh",
       "version": "Updated 2023-07-31",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK572087/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thoracic_trauma",
+      "title": "Thoracic Trauma",
+      "author": "Ashika Jain; Muhammad Waseem",
+      "version": "Updated 2026-02-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482194/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6247,6 +8111,22 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_thymoma",
+      "title": "Thymoma",
+      "author": "Shawn P. Robinson; Hossein Akhondi",
+      "version": "Updated 2026-09-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559291/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thymus",
+      "title": "Anatomy, Head and Neck, Thymus",
+      "author": "Kailey Remien; Felix Jozsa; Arif Jan",
+      "version": "Updated 2025-06-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539748/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_thyrocervical_arteries",
       "title": "Anatomy, Thorax, Thyrocervical Arteries",
       "author": "Achraf H. Jardaly; Bruno Bordoni",
@@ -6255,11 +8135,35 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_thyroglossal_duct_cyst",
+      "title": "Thyroglossal Duct Cyst",
+      "author": "Janine Amos; Andrew E. Sutton; Carl Shermetaro",
+      "version": "Updated 2025-07-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519057/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thyroid",
+      "title": "Anatomy, Head and Neck, Thyroid",
+      "author": "Evan Allen; Abbey Fingeret",
+      "version": "Updated 2025-06-23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470452/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_thyroid_arteries",
       "title": "Anatomy, Head and Neck, Thyroid Arteries",
       "author": "Austin M. White; Savita Lasrado",
       "version": "Updated 2023-07-24",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK560666/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_thyroid_cancer",
+      "title": "Thyroid Cancer",
+      "author": "Kenny Lee; Catherine Anastasopoulou; Chandriya Chandran; Sebastiano Cassaro",
+      "version": "Updated 2023-05-01",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459299/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6327,11 +8231,75 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_tongue_cancer",
+      "title": "Tongue Cancer",
+      "author": "Mario Gonzalez; Antonio Riera March",
+      "version": "Updated 2023-05-02",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562324/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tonsil_cancer",
+      "title": "Tonsil Cancer",
+      "author": "Andrew J. Williamson; Sanjana Mullangi; Ajeet Gajra",
+      "version": "Updated 2023-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537238/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_tonsillar_herniation",
       "title": "Tonsillar Herniation",
       "author": "James Knight; Orlando De Jesus",
       "version": "Updated 2023-08-23",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK562170/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tonsillitis",
+      "title": "Tonsillitis",
+      "author": "Bala K. Nimmana; Elizabeth Paterek",
+      "version": "Updated 2025-07-07",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544342/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tonsils",
+      "title": "Anatomy, Head and Neck: Tonsils",
+      "author": "Kenneth G. Masters; Savita Lasrado",
+      "version": "Updated 2025-07-26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539792/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_trachea",
+      "title": "Anatomy, Head and Neck, Trachea",
+      "author": "Hayley Derricott; Jonathan Jimenez; James La Rose",
+      "version": "Updated 2026-06-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK448070/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tracheobronchial_tree",
+      "title": "Anatomy, Thorax, Tracheobronchial Tree",
+      "author": "Ryan P. Downey; Navdeep S. Samra",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556044/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tracheoesophageal_fistula",
+      "title": "Tracheoesophageal Fistula",
+      "author": "Irim Salik; Manju Paul",
+      "version": "Updated 2024-07-02",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535376/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_tracheostomy",
+      "title": "Tracheostomy",
+      "author": "Anthony J. Raimonde; Sarah Gaston; Cecily F. Wang",
+      "version": "Updated 2025-09-15",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559124/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6383,6 +8351,14 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_truncus_arteriosus",
+      "title": "Truncus Arteriosus",
+      "author": "Suneet Bhansali; Maria S. Horenstein; Colin Phoon",
+      "version": "Updated 2024-03-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK534774/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_turf_toe",
       "title": "Turf Toe",
       "author": "Fernando Aran; Subitchan Ponnarasu; Aaron Scott",
@@ -6415,6 +8391,14 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_uncal_herniation",
+      "title": "Uncal Herniation",
+      "author": "Walter A. Hall; Sunil Munakomi",
+      "version": "Updated 2026-03-06",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537108/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_upper_limb_muscles",
       "title": "Anatomy, Shoulder and Upper Limb, Muscles",
       "author": "Osama Javed; Kenia A. Maldonado; Roman Ashmyan",
@@ -6431,11 +8415,67 @@
       "accessedOn": "2026-12-18"
     },
     {
+      "id": "statpearls_ureter",
+      "title": "Anatomy, Abdomen and Pelvis Ureter",
+      "author": "Hernan A. Lescay; Jay Jiang; Stephen W. Leslie; Faiz Tuma",
+      "version": "Updated 2024-05-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_ureteral_injury",
+      "title": "Ureteral Injury",
+      "author": "Joshua S. Engelsgjerd; Chad A. LaGrange",
+      "version": "Updated 2023-07-04",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK507817/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_ureterolithiasis",
+      "title": "Ureterolithiasis",
+      "author": "Kelly Glazer; Isabel J. Brea; Stephen W. Leslie; Pradeep Vaitla",
+      "version": "Updated 2024-04-20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK560674/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_urethral_injury",
+      "title": "Urethral Injury",
+      "author": "Stephen W. Leslie; Quentin Nelson; Jeff Baker",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554575/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_urethral_strictures",
+      "title": "Urethral Strictures",
+      "author": "Bashar M. Abdeen; Stephen W. Leslie; Almostafa M. Badreldin",
+      "version": "Updated 2024-10-29",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK564297/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_varicocele",
       "title": "Varicocele",
       "author": "Stephen W. Leslie; Hussain Sajjad; Larry E. Siref",
       "version": "Updated 2023-11-13",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK448113/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_vasectomy",
+      "title": "Vasectomy",
+      "author": "Gavin Stormont; Christopher M. Deibert",
+      "version": "Updated 2025-05-18",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK549904/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_ventricular_system",
+      "title": "Neuroanatomy, Ventricular System",
+      "author": "Saraswati Satyanarayan Shenoy; Forshing Lui",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532932/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6452,6 +8492,14 @@
       "author": "Leslie V. Simon; Aussama K. Nassar; Michael Mohseni",
       "version": "Updated 2026-01-31",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK470363/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_vertebrobasilar_stroke",
+      "title": "Vertebrobasilar Stroke",
+      "author": "Ramsis Benjamin; Eseosa T. Ighodaro",
+      "version": "Updated 2026-06-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556084/",
       "accessedOn": "2026-12-27"
     },
     {
@@ -6479,6 +8527,30 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_video_laryngoscopy",
+      "title": "Video Laryngoscopy",
+      "author": "Aaron Lacy; Andrew Pirotte; Melissa D. Kohn",
+      "version": "Updated 2026-07-05",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK623720/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_virchow_node",
+      "title": "Virchow Node",
+      "author": "Blessing O. Aghedo; Anup Kasi",
+      "version": "Updated 2025-06-02",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556100/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_visual_cortex",
+      "title": "Neuroanatomy, Visual Cortex",
+      "author": "Trevor Huff; Navid Mahabadi; Prasanna Tadi",
+      "version": "Updated 2023-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482504/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_visual_pathway",
       "title": "Neuroanatomy, Visual Pathway",
       "author": "Mohit Gupta; Ashley C. Ireland; Adekunle E. Omole; Bruno Bordoni",
@@ -6487,11 +8559,59 @@
       "accessedOn": "2026-12-27"
     },
     {
+      "id": "statpearls_vitamin_b12_deficiency",
+      "title": "Vitamin B12 Deficiency",
+      "author": "Alex Ankar; Anil Kumar",
+      "version": "Updated 2024-09-10",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441923/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_vulvar_cancer",
+      "title": "Vulvar Cancer",
+      "author": "Joann M. Gold; Nayha Tahir; Mary Fatehi",
+      "version": "Updated 2026-10-28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK567798/",
+      "accessedOn": "2026-12-27"
+    },
+    {
       "id": "statpearls_wall_movements",
       "title": "Anatomy, Thorax, Wall Movements",
       "author": "Eric R. Donley; Matthew R. Holme; Joshua W. Loyd",
       "version": "Updated 2024-03-13",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK526023/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_weber_syndrome",
+      "title": "Weber Syndrome",
+      "author": "Sunil Munakomi; Joe M. Das",
+      "version": "Updated 2023-08-13",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK559158/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_wernicke_aphasia",
+      "title": "Wernicke Aphasia",
+      "author": "Forshing Lui; Michael Wroten",
+      "version": "Updated 2025-11-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK441951/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_wernicke_area",
+      "title": "Neuroanatomy, Wernicke Area",
+      "author": "Kinaan Javed; Vamsi Reddy; Joe M. Das; Michael Wroten",
+      "version": "Updated 2023-07-24",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK533001/",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "id": "statpearls_wernicke_korsakoff_syndrome",
+      "title": "Wernicke-Korsakoff Syndrome",
+      "author": "Jagkirat Singh; Angela C. Regina",
+      "version": "Updated 2026-09-08",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470344/",
       "accessedOn": "2026-12-27"
     },
     {
