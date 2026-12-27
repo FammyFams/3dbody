@@ -2174,7 +2174,7 @@
         ],
         "clinical": [
           {
-            "value": "Anterior interosseous nerve (Kiloh–Nevin) syndrome represents under 1% of upper-limb compressions and impairs thumb IP and index/middle DIP flexion (\"OK\" sign weakness) plus forearm pronation without sensory loss.",
+            "value": "Anterior interosseous nerve (Kiloh–Nevin) syndrome makes up under 1% of upper-limb compressions. It weakens thumb IP flexion and index, sometimes middle, DIP flexion, so the patient cannot make an \"OK\" sign, and it can weaken pronation. There is no sensory loss.",
             "sources": [
               {
                 "sourceId": "pmc_ain_syndrome_2011",
@@ -2215,7 +2215,7 @@
         ],
         "variations": [
           {
-            "value": "Most common source of Martin–Gruber anastomotic fibers traveling obliquely in the proximal forearm to join the ulnar nerve (11 of 27 anastomoses in one series), and middle-finger FDP innervation may vary.",
+            "value": "Most common source of Martin–Gruber fibers, which run obliquely in the proximal forearm to join the ulnar nerve (11 of 27 affected forearms in one series). Middle-finger FDP innervation may vary.",
             "sources": [
               {
                 "sourceId": "pmc_martin_gruber_2016",
@@ -3943,7 +3943,7 @@
         "kind": "vein",
         "summary": [
           {
-            "value": "Paired deep accompanying veins (venae comitantes) of the brachial artery in the upper arm that collect deep forearm drainage from the radial and ulnar veins and empty proximally into the axillary vein.",
+            "value": "Paired deep veins (venae comitantes) of the brachial artery in the upper arm. They receive the radial and ulnar veins and end in the basilic or axillary vein.",
             "sources": [
               {
                 "sourceId": "openstax_ap_2e",
@@ -3956,13 +3956,17 @@
               {
                 "sourceId": "pmc13352500_brachial_basilic_veins",
                 "locator": "Introduction, paragraph 1"
+              },
+              {
+                "sourceId": "pmc6328140_axillary_vein_tributaries",
+                "locator": "Results (Drainage of the brachial veins)"
               }
             ]
           }
         ],
         "course": [
           {
-            "value": "Formed around the elbow by confluence of the paired radial and ulnar veins, the medial and lateral brachial veins flank the brachial artery along the medial bicipital groove before uniting with each other or directly with the basilic vein near teres major to form the axillary vein.",
+            "value": "Formed near the elbow by the paired radial and ulnar veins, the medial and lateral brachial veins run beside the brachial artery in the medial bicipital groove. Near teres major they drain, separately or after merging, into the basilic or axillary vein.",
             "sources": [
               {
                 "sourceId": "pmc8396425_radial_cephalic_veins",
@@ -5311,7 +5315,7 @@
         ],
         "course": [
           {
-            "value": "Diverges laterally near the superior popliteal fossa, tracks posteromedial to the biceps femoris tendon across the lateral gastrocnemius head, and winds superficially around the fibular neck.",
+            "value": "Leaves the sciatic nerve near the top of the popliteal fossa, runs down its lateral side medial to biceps femoris and over the lateral head of gastrocnemius, then winds superficially around the fibular neck.",
             "sources": [
               {
                 "sourceId": "statpearls_common_fibular_nerve",
@@ -5696,7 +5700,7 @@
         ],
         "course": [
           {
-            "value": "Originating from the superficial branch near the fifth metatarsal base, it runs distally along the fourth intermetatarsal space beneath the deep transverse metatarsal ligament, links with the third common plantar digital nerve, and splits into two proper digital nerves.",
+            "value": "Arising from the superficial branch near the fifth metatarsal base, it runs along the fourth intermetatarsal space beneath the deep transverse metatarsal ligament, often links with the third common plantar digital nerve (over 50% of cases), and splits into two proper digital nerves.",
             "sources": [
               {
                 "sourceId": "pmc_plantar_nerves_2025",
@@ -6736,7 +6740,7 @@
             ]
           },
           {
-            "value": "Supplies extensor carpi radialis brevis in most individuals (53–68% of limbs) and rarely gives off a motor branch to extensor carpi radialis longus (3.6% in one series).",
+            "value": "Supplies extensor carpi radialis brevis in about 53–68% of limbs in dissection studies, and extensor carpi radialis longus in 3.6% in one series.",
             "sources": [
               {
                 "sourceId": "pmc_radial_supinator_2021",
@@ -9550,7 +9554,7 @@
         ],
         "clinical": [
           {
-            "value": "Because the dorsalis pedis artery courses deep to and lateral to its tendon on the dorsum of the foot, extensor hallucis longus is a key surface landmark for locating the pedal pulse and assessing deep fibular nerve function.",
+            "value": "The dorsalis pedis artery passes beneath extensor hallucis longus and then lies lateral to it, so the tendon is a landmark for the pedal pulse. Testing great toe extension checks the deep fibular nerve.",
             "sources": [
               {
                 "sourceId": "statpearls_foot_muscles",
@@ -10299,7 +10303,7 @@
         ],
         "variations": [
           {
-            "value": "Documented variants include variable bifurcation height relative to the inguinal crease, direct origin of circumflex femoral branches from the common or superficial femoral trunk, rare duplication of the superficial femoral artery, or replacement by a persistent sciatic artery.",
+            "value": "Variants include a higher or lower bifurcation relative to the inguinal crease, circumflex femoral branches that start from either the common or the superficial femoral artery, a rare double superficial femoral artery, and a persistent sciatic artery that acts as the main limb supply.",
             "sources": [
               {
                 "sourceId": "gray_1918_femoral_artery",
@@ -11207,7 +11211,7 @@
         ],
         "clinical": [
           {
-            "value": "Because its distal footprint spans the junction of fifth metatarsal zones 1 and 2, tendon pull may influence traction forces involved in Jones fractures.",
+            "value": "Its tendon attaches at or across the border between fifth metatarsal zones 1 and 2. Whether its pull adds to the traction behind Jones fractures is uncertain.",
             "sources": [
               {
                 "sourceId": "pmc_fifth_metatarsal_attachments_2020",
@@ -13587,7 +13591,7 @@
         ],
         "clinical": [
           {
-            "value": "Valvular incompetence in the great saphenous vein is a frequent cause of varicose veins, chronic venous insufficiency, and medial gaiter-region venous ulcers treated with endovenous ablation or surgery.",
+            "value": "Valve failure in the great saphenous vein can cause varicose veins and chronic venous insufficiency. Lasting venous hypertension can lead to ulcers in the gaiter region, often near the medial malleolus. Endovenous ablation or surgery treats the reflux.",
             "sources": [
               {
                 "sourceId": "statpearls_foot_veins",
@@ -13850,7 +13854,7 @@
         "kind": "bone",
         "summary": [
           {
-            "value": "Large curved pelvic girdle bone (os coxae) created by developmental fusion of the fan-shaped superior ilium, posteroinferior ischium, and anteromedial pubis, which meet laterally at the deep acetabulum and ring the obturator foramen inferiorly. Key landmarks include the iliac crest, anterior and posterior superior and inferior iliac spines, iliac fossa, arcuate line, auricular surface, greater and lesser sciatic notches separated by the ischial spine, weight-bearing ischial tuberosity, pubic body with pubic tubercle, pectineal line, and superior and inferior pubic rami joining the ischial ramus; anteriorly the paired pubic bodies unite at the pubic symphysis.",
+            "value": "Large curved pelvic girdle bone (os coxae) formed by fusion of the fan-shaped superior ilium, posteroinferior ischium and anteromedial pubis. All three meet at the acetabulum on the lateral side; only the pubis and ischium surround the obturator foramen. Key landmarks are the iliac crest, anterior and posterior superior and inferior iliac spines, iliac fossa, arcuate line, auricular surface, greater and lesser sciatic notches separated by the ischial spine, weight-bearing ischial tuberosity, pubic body with pubic tubercle, pectineal line, and superior and inferior pubic rami. The inferior pubic ramus joins the ischial ramus, and the two pubic bodies meet at the pubic symphysis.",
             "sources": [
               {
                 "sourceId": "openstax_ap_2e_ch8_3",
@@ -18050,7 +18054,7 @@
         ],
         "clinical": [
           {
-            "value": "At risk during axillary lymph node dissection, mastectomy, and pectoral-plane procedures; injury causes atrophy of the clavicular head of pectoralis major (and complete pectoralis major atrophy if both lateral and medial pectoral nerves are damaged), while testing clavicular pectoralis major contraction helps localize brachial plexus lesions relative to the lateral cord.",
+            "value": "At risk during axillary lymph node dissection. Injury can cause atrophy of the clavicular head of pectoralis major, and loss of both pectoral nerves causes atrophy of both pectoral muscles. Testing pectoralis major helps show whether a brachial plexus lesion sits above or below cord level.",
             "sources": [
               {
                 "sourceId": "pmc10870804_axillary_lymphadenectomy",
@@ -21883,7 +21887,7 @@
             ]
           },
           {
-            "value": "Passes between the humeral and ulnar heads of pronator teres (74% of limbs), runs beneath the flexor digitorum superficialis fibrous arch between FDS and FDP, gives off the anterior interosseous and palmar cutaneous branches, and enters the hand through the carpal tunnel.",
+            "value": "Passes between the humeral and ulnar heads of pronator teres (74% of 50 limbs in one study), runs beneath the flexor digitorum superficialis fibrous arch between FDS and FDP, gives off the anterior interosseous and palmar cutaneous branches, and enters the hand through the carpal tunnel.",
             "sources": [
               {
                 "sourceId": "pmc_median_pronator_2025",
@@ -21951,7 +21955,7 @@
             ]
           },
           {
-            "value": "A proximal lesion such as a supracondylar humeral fracture paralyzes both forearm flexor-pronators and hand intrinsics, so attempting to make a fist leaves the thumb, index, and middle fingers extended (\"hand of benediction\") alongside lost pronation, weakened wrist flexion, thenar wasting, and loss of thenar skin sensation.",
+            "value": "A high lesion, for example after a supracondylar humeral fracture, weakens the median-supplied forearm flexors, pronators and thenar muscles; ulnar-supplied muscles still work. When the patient tries to make a fist, the thumb and index finger, and often the middle finger, flex poorly (\"hand of benediction\"). It appears on making a fist, unlike the ulnar claw, which is seen at rest or on opening the hand. Pronation and wrist flexion are weak, the thenar muscles waste, and thenar skin sensation is lost.",
             "sources": [
               {
                 "sourceId": "statpearls_median_nerve_injury",
@@ -21987,7 +21991,7 @@
         ],
         "variations": [
           {
-            "value": "Frequently forms from three or four brachial plexus roots (extra lateral cord root in 21.7–43% of limbs) and may be bifid in up to 18% of individuals, often accompanied by a persistent median artery (~30% persistence).",
+            "value": "Frequently forms from three or four brachial plexus roots (extra lateral cord root in 21.7–43% of limbs). It may be bifid in up to 18% of people, sometimes beside a persistent median artery, an embryonic vessel that one review reports in about 30% of adults.",
             "sources": [
               {
                 "sourceId": "pmc_median_brachial_plexus_2022",
@@ -23911,7 +23915,7 @@
         ],
         "variations": [
           {
-            "value": "Bifurcation level varies widely across studies, occurring within the obturator canal (23%–93%), distally in the medial thigh (5%–64%), or intrapelvically (2%–23.22%).",
+            "value": "Its division point varies across studies: within the obturator canal (14.3–93%), in the medial thigh (5–64.3%), or inside the pelvis (2–23.22%).",
             "sources": [
               {
                 "sourceId": "statpearls_obturator_nerve",
@@ -25206,7 +25210,7 @@
         "kind": "muscle",
         "summary": [
           {
-            "value": "A flat, four-sided muscle spanning the boundary of the anterior and medial thigh compartments and forming the femoral triangle floor.",
+            "value": "A flat, four-sided muscle on the border of the front and medial thigh compartments. It forms part of the floor of the femoral triangle.",
             "sources": [
               {
                 "sourceId": "statpearls_anterior_thigh_muscles",
@@ -27659,7 +27663,7 @@
         ],
         "course": [
           {
-            "value": "Forms distal to the clavicle and first rib as all three trunk posterior divisions merge, then runs behind the second segment of the axillary artery.",
+            "value": "Forms where the posterior divisions of all three trunks unite, behind the clavicle and above the first rib, then runs behind the second part of the axillary artery.",
             "sources": [
               {
                 "sourceId": "pmc_posterior_cord_2013",
@@ -28804,7 +28808,7 @@
         "kind": "artery",
         "summary": [
           {
-            "value": "The larger terminal branch of the popliteal artery, supplying the posterior leg compartments, giving rise to the fibular artery, and terminating in the foot as the medial and lateral plantar arteries.",
+            "value": "The larger terminal branch of the popliteal artery. It arises with the fibular artery from the short tibioperoneal trunk, supplies the posterior leg compartments and ends in the foot as the medial and lateral plantar arteries.",
             "sources": [
               {
                 "sourceId": "gray_1918_posterior_tibial_artery",
@@ -30277,7 +30281,7 @@
         ],
         "variations": [
           {
-            "value": "Frequently supplies a dual motor branch to the inferolateral brachialis (30.4–83.3% across cadaveric series), and the origin of the extensor carpi radialis brevis branch varies among the main trunk, deep branch, and superficial branch.",
+            "value": "Often shares the supply of the inferolateral brachialis with the musculocutaneous nerve (30.4–83.3% across cadaveric series). The branch to extensor carpi radialis brevis may arise from the main trunk, deep branch or superficial branch.",
             "sources": [
               {
                 "sourceId": "pmc_brachialis_dual_2007",
@@ -30445,7 +30449,7 @@
         ],
         "variations": [
           {
-            "value": "Small perforating veins occasionally link deep forearm veins with superficial veins (~4% in one cadaveric series), and rarely a large anastomotic trunk connects the lateral radial vein directly to the cephalic vein in the anterior cubital region.",
+            "value": "Perforating veins link superficial and deep forearm veins (4% in one cadaveric series). Rarely, a large branch connects the lateral radial vein directly to the cephalic vein in front of the elbow.",
             "sources": [
               {
                 "sourceId": "pmc8396425_radial_cephalic_veins",
@@ -32504,7 +32508,7 @@
         ],
         "variations": [
           {
-            "value": "May originate separately from the long head of biceps femoris at the ischial tuberosity, and its distal pes anserinus insertion frequently exhibits accessory bands to the deep crural fascia, tibia, or soleus.",
+            "value": "May originate separately from the long head of biceps femoris at the ischial tuberosity. Unusual accessory bands at its pes anserinus insertion can attach to the deep fascia, tibia or soleus.",
             "sources": [
               {
                 "sourceId": "statpearls_posterior_thigh_muscles",
@@ -32717,7 +32721,7 @@
         "kind": "bone",
         "summary": [
           {
-            "value": "Two hallux sesamoids—medial (tibial) and lateral (fibular)—lie beneath the first metatarsal head inside flexor hallucis brevis tendons within the first metatarsophalangeal capsule, linked by the intersesamoid ligament. The tibial sesamoid is generally larger than the fibular one; together they lessen friction, alter pressure, and enhance leverage at push-off, carrying forces over 300% of body weight.",
+            "value": "Two hallux sesamoids, medial (tibial) and lateral (fibular), lie beneath the first metatarsal head in the flexor hallucis brevis tendons, within the first metatarsophalangeal capsule, joined by the intersesamoid ligament. The tibial one is generally larger. They reduce friction, spread pressure and improve leverage at push-off, when loads can pass 300% of body weight.",
             "sources": [
               {
                 "sourceId": "pmc_forefoot_ultrasound_2022",
@@ -33117,7 +33121,7 @@
         ],
         "clinical": [
           {
-            "value": "Reflux in the small saphenous vein causes posterior calf varicosities and superficial venous thrombosis; because the sural nerve runs within millimeters of it in the distal calf, duplex ultrasound mapping is vital to prevent nerve injury during endovenous ablation or surgery.",
+            "value": "Small saphenous reflux can cause varicose veins of the posterior calf, and superficial venous thrombosis can occur in it. The sural nerve may lie only millimeters away in the distal calf, so duplex mapping helps avoid nerve injury during endovenous ablation or surgery.",
             "sources": [
               {
                 "sourceId": "statpearls_foot_veins",
@@ -34243,7 +34247,7 @@
         "kind": "muscle",
         "summary": [
           {
-            "value": "The only one of the four rotator cuff muscles in front of the scapula, on the posterior wall of the axilla (with supraspinatus, infraspinatus, and teres minor), spanning the anterior subscapular fossa of the scapula to the lesser tubercle of the humerus.",
+            "value": "The only rotator cuff muscle in front of the scapula. It runs from the subscapular fossa to the lesser tubercle of the humerus and makes up most of the axilla's posterior wall. The other cuff muscles are supraspinatus, infraspinatus and teres minor.",
             "sources": [
               {
                 "sourceId": "statpearls_rotator_cuff",
@@ -34814,7 +34818,7 @@
         ],
         "variations": [
           {
-            "value": "Fascial exit variants include piercing the crural fascia prior to dividing (82.7%), bifurcating before separate fascial exits (15.6%), or exiting solely as the medial dorsal cutaneous nerve when the intermediate branch is absent (1.8%); in some cohorts up to 28.3% traverse the anterior compartment.",
+            "value": "Fascial exit variants include piercing the crural fascia before dividing (82.7%), dividing before separate exits (15.6%), or leaving as the medial dorsal cutaneous nerve alone when the intermediate branch is absent (1.8%). In one Indian study, 28.3% ran in the anterior compartment.",
             "sources": [
               {
                 "sourceId": "statpearls_superficial_fibular_nerve",
@@ -35361,7 +35365,7 @@
         ],
         "clinical": [
           {
-            "value": "Its acute exit angle across the greater sciatic notch places it at risk of shearing injury during displaced pelvic or acetabular fractures, percutaneous iliosacral screw placement, and gluteal injections.",
+            "value": "It leaves the pelvis at a sharp angle, which exposes it to shearing in displaced pelvic or acetabular fractures. Percutaneous iliosacral screws can also injure its deep superior branch.",
             "sources": [
               {
                 "sourceId": "statpearls_gluteus_medius",
@@ -38662,7 +38666,7 @@
         "kind": "nerve",
         "summary": [
           {
-            "value": "Larger medial terminal branch of the sciatic nerve derived from anterior divisions of L4–S3 ventral rami, supplying posterior compartment muscles of the leg and (through its proximal division and plantar branches) most hamstrings and plantar intrinsic foot muscles.",
+            "value": "The larger medial division of the sciatic nerve, formed by anterior divisions of the L4–S3 ventral rami. Its fibers supply most of the hamstrings before the sciatic nerve divides, then the posterior leg muscles and, through the plantar nerves, the intrinsic muscles of the sole.",
             "sources": [
               {
                 "sourceId": "statpearls_tibial_nerve",
@@ -38920,7 +38924,7 @@
         "kind": "muscle",
         "summary": [
           {
-            "value": "A deeply situated calf muscle flanked by flexor digitorum longus medially and flexor hallucis longus laterally, taking wide origin from the posterior interosseous membrane plus tibia and fibula. Distally its tendon courses behind the medial malleolus via the tarsal tunnel, glides under the spring (plantar calcaneonavicular) ligament, and fans into main, plantar, and recurrent midfoot slips.",
+            "value": "A deep calf muscle between flexor digitorum longus medially and flexor hallucis longus laterally, arising from the posterior interosseous membrane, tibia and fibula. Its tendon passes through the tarsal tunnel, behind the medial malleolus, and beneath the spring (plantar calcaneonavicular) ligament, then splits into main, plantar and recurrent parts that reach the midfoot and the calcaneus.",
             "sources": [
               {
                 "sourceId": "statpearls_tibialis_posterior",
@@ -39780,7 +39784,7 @@
             ]
           },
           {
-            "value": "Runs deep to flexor carpi ulnaris medial to the ulnar artery between FDS and FDP, gives off palmar and dorsal cutaneous branches across the distal forearm third, and enters the hand via Guyon canal.",
+            "value": "Runs beneath flexor carpi ulnaris, beside flexor digitorum superficialis and profundus, and lies medial to the ulnar artery in the lower two-thirds of the forearm. It gives off palmar and dorsal cutaneous branches in the forearm's distal third and enters the hand through Guyon canal.",
             "sources": [
               {
                 "sourceId": "pmc_forearm_ultrasound_part1_2021",
@@ -39793,6 +39797,14 @@
               {
                 "sourceId": "pmc_upper_limb_entrapment_2022",
                 "locator": "Overview of upper limb nerves and their entrapment syndromes"
+              },
+              {
+                "sourceId": "statpearls_upper_limb_nerves",
+                "locator": "Clinical Significance, Ulnar nerve – high (elbow)"
+              },
+              {
+                "sourceId": "gray_1918_ulnar_artery",
+                "locator": "Relations, (a) In the forearm"
               }
             ]
           }
@@ -40590,7 +40602,7 @@
         ],
         "action": [
           {
-            "value": "Extends the leg at the knee and stabilizes patellar tracking medially, counteracting the lateral pull of vastus lateralis.",
+            "value": "Extends the knee and indirectly steadies the patella by countering the lateral pull of vastus lateralis.",
             "sources": [
               {
                 "sourceId": "statpearls_quadriceps",
