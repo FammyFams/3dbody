@@ -1618,6 +1618,10 @@
               {
                 "sourceId": "statpearls_agraphia",
                 "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_gerstmann_syndrome",
+                "locator": "History and Physical"
               }
             ]
           }
@@ -3308,8 +3312,8 @@
                 "locator": "History and Physical"
               },
               {
-                "sourceId": "statpearls_sheehan_syndrome",
-                "locator": "Etiology"
+                "sourceId": "statpearls_prolactinoma",
+                "locator": "History and Physical"
               }
             ]
           },
@@ -42104,6 +42108,10 @@
               {
                 "sourceId": "statpearls_prostate_cancer",
                 "locator": "Pathophysiology"
+              },
+              {
+                "sourceId": "statpearls_laser_enucleation_of_the_prostate",
+                "locator": "Introduction"
               }
             ]
           }
@@ -54601,7 +54609,7 @@
               },
               {
                 "sourceId": "statpearls_testicular_torsion",
-                "locator": "History and Physical"
+                "locator": "History and Physical; Treatment / Management"
               }
             ]
           },
