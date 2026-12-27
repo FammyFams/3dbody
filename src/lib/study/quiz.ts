@@ -602,8 +602,14 @@ function buildFromTemplate(
   const parts = new Set([subjectId, ...(HUB_KINDS.includes(template.kind) ? [answerId] : [])].flatMap((id) => subRegions(index, id)));
   const nearby = pool.filter((id) => subRegions(index, id).some((regionId) => parts.has(regionId)));
   let distractors: Id[] | null = null;
-  // A heart artery gives itself away in a question about the colon. With very few nearby, the options would never change.
-  if (HUB_KINDS.includes(template.kind) && nearby.length > OPTION_COUNT) distractors = pick(nearby);
+  if (HUB_KINDS.includes(template.kind)) {
+    // A heart artery gives itself away in a question about the colon. With few nearby, one option comes from
+    // farther away, so that the options still change.
+    const close = nearby.length > OPTION_COUNT ? nearby : shuffle(nearby, rng).slice(0, OPTION_COUNT - 2);
+    const missing = OPTION_COUNT - 1 - close.length;
+    const far = missing > 0 ? pick(pool.filter((id) => !nearby.includes(id))) : null;
+    distractors = missing > 0 ? far && [...close, ...far.slice(0, missing)] : pick(close);
+  }
   if (template.kind === 'innervated_by') {
     // Prefer nerves that supply some muscle: the optic tract gives itself away.
     const motor = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.from));
