@@ -37369,6 +37369,184 @@
       }
     },
     {
+      "id": "supplies_anterior_cerebral_artery_left_to_cingulate_gyrus_left",
+      "type": "supplies",
+      "from": "anterior_cerebral_artery_left",
+      "to": "cingulate_gyrus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_cingulate_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_cerebral_artery_left_to_corpus_callosum_midline",
+      "type": "supplies",
+      "from": "anterior_cerebral_artery_left",
+      "to": "corpus_callosum_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_corpus_callosum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_cerebral_artery_left_to_superior_frontal_gyrus_left",
+      "type": "supplies",
+      "from": "anterior_cerebral_artery_left",
+      "to": "superior_frontal_gyrus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_prefrontal_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_frontal_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_cerebral_artery_right_to_cingulate_gyrus_right",
+      "type": "supplies",
+      "from": "anterior_cerebral_artery_right",
+      "to": "cingulate_gyrus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_cingulate_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_cerebral_artery_right_to_corpus_callosum_midline",
+      "type": "supplies",
+      "from": "anterior_cerebral_artery_right",
+      "to": "corpus_callosum_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_corpus_callosum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_cerebral_artery_right_to_superior_frontal_gyrus_right",
+      "type": "supplies",
+      "from": "anterior_cerebral_artery_right",
+      "to": "superior_frontal_gyrus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_prefrontal_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_frontal_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_inferior_cerebellar_artery_left_to_cerebellum_left",
+      "type": "supplies",
+      "from": "anterior_inferior_cerebellar_artery_left",
+      "to": "cerebellum_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_inferior_cerebellar_artery_left_to_pons_midline",
+      "type": "supplies",
+      "from": "anterior_inferior_cerebellar_artery_left",
+      "to": "pons_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_anterior_inferior_cerebellar_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_inferior_cerebellar_artery_right_to_cerebellum_right",
+      "type": "supplies",
+      "from": "anterior_inferior_cerebellar_artery_right",
+      "to": "cerebellum_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_inferior_cerebellar_artery_right_to_pons_midline",
+      "type": "supplies",
+      "from": "anterior_inferior_cerebellar_artery_right",
+      "to": "pons_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_anterior_inferior_cerebellar_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "supplies_anterior_interosseous_artery_left_to_abductor_pollicis_longus_left",
       "type": "supplies",
       "from": "anterior_interosseous_artery_left",
@@ -37628,6 +37806,65 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_anterior_interventricular_artery_unpaired_to_left_ventricle_unpaired",
+      "type": "supplies",
+      "from": "anterior_interventricular_artery_unpaired",
+      "to": "left_ventricle_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart_left_anterior_descending_artery",
+          "locator": "Introduction; Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_spinal_artery_left_to_medulla_oblongata_midline",
+      "type": "supplies",
+      "from": "anterior_spinal_artery_left",
+      "to": "medulla_oblongata_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_medulla_oblongata",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_medial_medullary_syndrome",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_anterior_spinal_artery_right_to_medulla_oblongata_midline",
+      "type": "supplies",
+      "from": "anterior_spinal_artery_right",
+      "to": "medulla_oblongata_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_medulla_oblongata",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_medial_medullary_syndrome",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -37921,6 +38158,23 @@
       }
     },
     {
+      "id": "supplies_appendicular_artery_unpaired_to_vermiform_appendix_unpaired",
+      "type": "supplies",
+      "from": "appendicular_artery_unpaired",
+      "to": "vermiform_appendix_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_appendix",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "supplies_axillary_artery_left_to_deltoid_left",
       "type": "supplies",
       "from": "axillary_artery_left",
@@ -37954,6 +38208,44 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_basilar_artery_midline_to_midbrain_midline",
+      "type": "supplies",
+      "from": "basilar_artery_midline",
+      "to": "midbrain_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_mesencephalon_midbrain",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_basilar_artery_midline_to_pons_midline",
+      "type": "supplies",
+      "from": "basilar_artery_midline",
+      "to": "pons_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_basilar_artery",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_brainstem",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -38084,6 +38376,95 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_circumflex_artery_of_heart_unpaired_to_left_atrium_unpaired",
+      "type": "supplies",
+      "from": "circumflex_artery_of_heart_unpaired",
+      "to": "left_atrium_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_sudden_cardiac_death",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_circumflex_artery_of_heart_unpaired_to_left_ventricle_unpaired",
+      "type": "supplies",
+      "from": "circumflex_artery_of_heart_unpaired",
+      "to": "left_ventricle_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart_arteries",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_heart",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_coeliac_trunk_unpaired_to_liver_unpaired",
+      "type": "supplies",
+      "from": "coeliac_trunk_unpaired",
+      "to": "liver_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_arteries",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_coeliac_trunk_unpaired_to_spleen_unpaired",
+      "type": "supplies",
+      "from": "coeliac_trunk_unpaired",
+      "to": "spleen_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_arteries",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_coeliac_trunk_unpaired_to_stomach_unpaired",
+      "type": "supplies",
+      "from": "coeliac_trunk_unpaired",
+      "to": "stomach_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_arteries",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -39153,6 +39534,95 @@
       }
     },
     {
+      "id": "supplies_gastroduodenal_artery_unpaired_to_duodenum_unpaired",
+      "type": "supplies",
+      "from": "gastroduodenal_artery_unpaired",
+      "to": "duodenum_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_duodenum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_gastroduodenal_artery_unpaired_to_pancreas_unpaired",
+      "type": "supplies",
+      "from": "gastroduodenal_artery_unpaired",
+      "to": "pancreas_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_pancreas",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_gastroduodenal_artery_unpaired_to_stomach_unpaired",
+      "type": "supplies",
+      "from": "gastroduodenal_artery_unpaired",
+      "to": "stomach_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_arteries",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_celiac_trunk",
+          "locator": "Structure and Function; Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_ileocolic_artery_unpaired_to_cecum_and_ascending_colon_unpaired",
+      "type": "supplies",
+      "from": "ileocolic_artery_unpaired",
+      "to": "cecum_and_ascending_colon_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_ileocolic_artery",
+          "locator": "Structure and Function; Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_ileocolic_artery_unpaired_to_jejunum_and_ileum_unpaired",
+      "type": "supplies",
+      "from": "ileocolic_artery_unpaired",
+      "to": "jejunum_and_ileum_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_ileocolic_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "supplies_inferior_gluteal_artery_left_to_biceps_femoris_left",
       "type": "supplies",
       "from": "inferior_gluteal_artery_left",
@@ -39608,6 +40078,218 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "supplies_inferior_mesenteric_artery_unpaired_to_descending_and_sigmoid_colon_unpaired",
+      "type": "supplies",
+      "from": "inferior_mesenteric_artery_unpaired",
+      "to": "descending_and_sigmoid_colon_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_mesenteric_artery_unpaired_to_rectum_midline",
+      "type": "supplies",
+      "from": "inferior_mesenteric_artery_unpaired",
+      "to": "rectum_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_pancreaticoduodenal_artery_unpaired_to_duodenum_unpaired",
+      "type": "supplies",
+      "from": "inferior_pancreaticoduodenal_artery_unpaired",
+      "to": "duodenum_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_pancreaticoduodenal_artery_unpaired_to_pancreas_unpaired",
+      "type": "supplies",
+      "from": "inferior_pancreaticoduodenal_artery_unpaired",
+      "to": "pancreas_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_suprarenal_artery_left_to_adrenal_gland_left",
+      "type": "supplies",
+      "from": "inferior_suprarenal_artery_left",
+      "to": "adrenal_gland_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_adrenal_glands",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_suprarenal_artery_right_to_adrenal_gland_right",
+      "type": "supplies",
+      "from": "inferior_suprarenal_artery_right",
+      "to": "adrenal_gland_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_adrenal_glands",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_thyroid_artery_left_to_parathyroid_glands_left",
+      "type": "supplies",
+      "from": "inferior_thyroid_artery_left",
+      "to": "parathyroid_glands_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_thyroid_arteries",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_thyroid_artery_left_to_thyroid_gland_midline",
+      "type": "supplies",
+      "from": "inferior_thyroid_artery_left",
+      "to": "thyroid_gland_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_thyroid_arteries",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_thyroid_artery_right_to_parathyroid_glands_right",
+      "type": "supplies",
+      "from": "inferior_thyroid_artery_right",
+      "to": "parathyroid_glands_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_thyroid_arteries",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_inferior_thyroid_artery_right_to_thyroid_gland_midline",
+      "type": "supplies",
+      "from": "inferior_thyroid_artery_right",
+      "to": "thyroid_gland_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_thyroid_arteries",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_insular_branches_of_middle_cerebral_artery_m2_left_to_insula_left",
+      "type": "supplies",
+      "from": "insular_branches_of_middle_cerebral_artery_m2_left",
+      "to": "insula_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_insular_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_middle_cerebral_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_insular_branches_of_middle_cerebral_artery_m2_right_to_insula_right",
+      "type": "supplies",
+      "from": "insular_branches_of_middle_cerebral_artery_m2_right",
+      "to": "insula_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_insular_cortex",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_middle_cerebral_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -40093,6 +40775,91 @@
       }
     },
     {
+      "id": "supplies_left_colic_artery_unpaired_to_descending_and_sigmoid_colon_unpaired",
+      "type": "supplies",
+      "from": "left_colic_artery_unpaired",
+      "to": "descending_and_sigmoid_colon_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_left_coronary_artery_unpaired_to_left_atrium_unpaired",
+      "type": "supplies",
+      "from": "left_coronary_artery_unpaired",
+      "to": "left_atrium_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart_anomalous_left_coronary_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_left_coronary_artery_unpaired_to_left_ventricle_unpaired",
+      "type": "supplies",
+      "from": "left_coronary_artery_unpaired",
+      "to": "left_ventricle_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart_arteries",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_left_gastric_artery_unpaired_to_esophagus_midline",
+      "type": "supplies",
+      "from": "left_gastric_artery_unpaired",
+      "to": "esophagus_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_celiac_trunk",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_left_gastric_artery_unpaired_to_stomach_unpaired",
+      "type": "supplies",
+      "from": "left_gastric_artery_unpaired",
+      "to": "stomach_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_celiac_trunk",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "supplies_medial_circumflex_femoral_artery_left_to_adductor_brevis_left",
       "type": "supplies",
       "from": "medial_circumflex_femoral_artery_left",
@@ -40536,6 +41303,141 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "supplies_middle_cerebral_artery_m1_segment_left_to_globus_pallidus_left",
+      "type": "supplies",
+      "from": "middle_cerebral_artery_m1_segment_left",
+      "to": "globus_pallidus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_striate_arteries",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_globus_pallidus",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_middle_cerebral_artery_m1_segment_left_to_internal_capsule_left",
+      "type": "supplies",
+      "from": "middle_cerebral_artery_m1_segment_left",
+      "to": "internal_capsule_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_middle_cerebral_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_middle_cerebral_artery_m1_segment_left_to_putamen_left",
+      "type": "supplies",
+      "from": "middle_cerebral_artery_m1_segment_left",
+      "to": "putamen_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_basal_ganglia",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_middle_cerebral_artery",
+          "locator": "Clinical Significance"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_middle_cerebral_artery_m1_segment_right_to_globus_pallidus_right",
+      "type": "supplies",
+      "from": "middle_cerebral_artery_m1_segment_right",
+      "to": "globus_pallidus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_striate_arteries",
+          "locator": "Structure and Function"
+        },
+        {
+          "sourceId": "statpearls_globus_pallidus",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_middle_cerebral_artery_m1_segment_right_to_internal_capsule_right",
+      "type": "supplies",
+      "from": "middle_cerebral_artery_m1_segment_right",
+      "to": "internal_capsule_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_middle_cerebral_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_middle_cerebral_artery_m1_segment_right_to_putamen_right",
+      "type": "supplies",
+      "from": "middle_cerebral_artery_m1_segment_right",
+      "to": "putamen_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_basal_ganglia",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_middle_cerebral_artery",
+          "locator": "Clinical Significance"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_middle_colic_artery_unpaired_to_transverse_colon_unpaired",
+      "type": "supplies",
+      "from": "middle_colic_artery_unpaired",
+      "to": "transverse_colon_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -41147,6 +42049,40 @@
       }
     },
     {
+      "id": "supplies_pericallosal_artery_left_to_corpus_callosum_midline",
+      "type": "supplies",
+      "from": "pericallosal_artery_left",
+      "to": "corpus_callosum_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_corpus_callosum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_pericallosal_artery_right_to_corpus_callosum_midline",
+      "type": "supplies",
+      "from": "pericallosal_artery_right",
+      "to": "corpus_callosum_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_corpus_callosum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "supplies_plantar_metatarsal_arteries_left_to_adductor_hallucis_left",
       "type": "supplies",
       "from": "plantar_metatarsal_arteries_left",
@@ -41534,6 +42470,218 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "supplies_posterior_cerebral_artery_left_to_midbrain_midline",
+      "type": "supplies",
+      "from": "posterior_cerebral_artery_left",
+      "to": "midbrain_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_cerebral_artery_stroke",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_cerebral_artery_left_to_occipital_lobe_left",
+      "type": "supplies",
+      "from": "posterior_cerebral_artery_left",
+      "to": "occipital_lobe_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_occipital_lobe",
+          "locator": "Clinical Significance"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_cerebral_artery_left_to_thalamus_left",
+      "type": "supplies",
+      "from": "posterior_cerebral_artery_left",
+      "to": "thalamus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_cerebral_artery_stroke",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_cerebral_artery_right_to_midbrain_midline",
+      "type": "supplies",
+      "from": "posterior_cerebral_artery_right",
+      "to": "midbrain_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_cerebral_artery_stroke",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_cerebral_artery_right_to_occipital_lobe_right",
+      "type": "supplies",
+      "from": "posterior_cerebral_artery_right",
+      "to": "occipital_lobe_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_occipital_lobe",
+          "locator": "Clinical Significance"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_cerebral_artery_right_to_thalamus_right",
+      "type": "supplies",
+      "from": "posterior_cerebral_artery_right",
+      "to": "thalamus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_cerebral_artery_stroke",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_communicating_artery_left_to_thalamus_left",
+      "type": "supplies",
+      "from": "posterior_communicating_artery_left",
+      "to": "thalamus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_thalamus",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_communicating_artery_right_to_thalamus_right",
+      "type": "supplies",
+      "from": "posterior_communicating_artery_right",
+      "to": "thalamus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_thalamus",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_inferior_cerebellar_artery_left_to_cerebellum_left",
+      "type": "supplies",
+      "from": "posterior_inferior_cerebellar_artery_left",
+      "to": "cerebellum_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_inferior_cerebellar_artery_left_to_medulla_oblongata_midline",
+      "type": "supplies",
+      "from": "posterior_inferior_cerebellar_artery_left",
+      "to": "medulla_oblongata_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_medulla_oblongata",
+          "locator": "Clinical Significance; Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_inferior_cerebellar_artery_right_to_cerebellum_right",
+      "type": "supplies",
+      "from": "posterior_inferior_cerebellar_artery_right",
+      "to": "cerebellum_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_posterior_inferior_cerebellar_artery_right_to_medulla_oblongata_midline",
+      "type": "supplies",
+      "from": "posterior_inferior_cerebellar_artery_right",
+      "to": "medulla_oblongata_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_medulla_oblongata",
+          "locator": "Clinical Significance; Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -42049,6 +43197,23 @@
       }
     },
     {
+      "id": "supplies_proper_hepatic_artery_unpaired_to_liver_unpaired",
+      "type": "supplies",
+      "from": "proper_hepatic_artery_unpaired",
+      "to": "liver_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_celiac_trunk",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "supplies_radial_artery_left_to_extensor_pollicis_longus_left",
       "type": "supplies",
       "from": "radial_artery_left",
@@ -42420,6 +43585,226 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_renal_artery_left_to_kidney_left",
+      "type": "supplies",
+      "from": "renal_artery_left",
+      "to": "kidney_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_renal_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_renal_artery_right_to_kidney_right",
+      "type": "supplies",
+      "from": "renal_artery_right",
+      "to": "kidney_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_renal_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_right_colic_artery_unpaired_to_cecum_and_ascending_colon_unpaired",
+      "type": "supplies",
+      "from": "right_colic_artery_unpaired",
+      "to": "cecum_and_ascending_colon_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_right_coronary_artery_unpaired_to_right_atrium_unpaired",
+      "type": "supplies",
+      "from": "right_coronary_artery_unpaired",
+      "to": "right_atrium_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_right_coronary_artery_unpaired_to_right_ventricle_unpaired",
+      "type": "supplies",
+      "from": "right_coronary_artery_unpaired",
+      "to": "right_ventricle_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_heart",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_sigmoid_arteries_unpaired_to_descending_and_sigmoid_colon_unpaired",
+      "type": "supplies",
+      "from": "sigmoid_arteries_unpaired",
+      "to": "descending_and_sigmoid_colon_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_splenic_artery_unpaired_to_pancreas_unpaired",
+      "type": "supplies",
+      "from": "splenic_artery_unpaired",
+      "to": "pancreas_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_pancreas",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_splenic_artery_unpaired_to_spleen_unpaired",
+      "type": "supplies",
+      "from": "splenic_artery_unpaired",
+      "to": "spleen_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_celiac_trunk",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_splenic_artery_unpaired_to_stomach_unpaired",
+      "type": "supplies",
+      "from": "splenic_artery_unpaired",
+      "to": "stomach_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_celiac_trunk",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_superior_anorectal_artery_unpaired_to_rectum_midline",
+      "type": "supplies",
+      "from": "superior_anorectal_artery_unpaired",
+      "to": "rectum_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_inferior_mesenteric_artery",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_superior_cerebellar_artery_left_to_cerebellum_left",
+      "type": "supplies",
+      "from": "superior_cerebellar_artery_left",
+      "to": "cerebellum_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_cerebellar_dysfunction",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_basilar_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_superior_cerebellar_artery_right_to_cerebellum_right",
+      "type": "supplies",
+      "from": "superior_cerebellar_artery_right",
+      "to": "cerebellum_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_cerebellum",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_cerebellar_dysfunction",
+          "locator": "Blood Supply and Lymphatics"
+        },
+        {
+          "sourceId": "statpearls_basilar_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -42826,6 +44211,178 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "supplies_superior_mesenteric_artery_unpaired_to_duodenum_unpaired",
+      "type": "supplies",
+      "from": "superior_mesenteric_artery_unpaired",
+      "to": "duodenum_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_superior_mesenteric_artery_unpaired_to_jejunum_and_ileum_unpaired",
+      "type": "supplies",
+      "from": "superior_mesenteric_artery_unpaired",
+      "to": "jejunum_and_ileum_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_superior_mesenteric_artery_unpaired_to_pancreas_unpaired",
+      "type": "supplies",
+      "from": "superior_mesenteric_artery_unpaired",
+      "to": "pancreas_unpaired",
+      "sources": [
+        {
+          "sourceId": "statpearls_superior_mesenteric_artery",
+          "locator": "Structure and Function"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_testicular_artery_left_to_epididymis_left",
+      "type": "supplies",
+      "from": "testicular_artery_left",
+      "to": "epididymis_left",
+      "note": "variable between people",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_abdominal_wall_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_testicular_artery_left_to_testis_left",
+      "type": "supplies",
+      "from": "testicular_artery_left",
+      "to": "testis_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_abdominal_wall_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_testicular_artery_right_to_epididymis_right",
+      "type": "supplies",
+      "from": "testicular_artery_right",
+      "to": "epididymis_right",
+      "note": "variable between people",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_abdominal_wall_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_testicular_artery_right_to_testis_right",
+      "type": "supplies",
+      "from": "testicular_artery_right",
+      "to": "testis_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_posterior_abdominal_wall_arteries",
+          "locator": "Introduction"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_thoracic_aorta_unpaired_to_esophagus_midline",
+      "type": "supplies",
+      "from": "thoracic_aorta_unpaired",
+      "to": "esophagus_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_esophagus",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_thoracic_aorta_unpaired_to_main_bronchus_left",
+      "type": "supplies",
+      "from": "thoracic_aorta_unpaired",
+      "to": "main_bronchus_left",
+      "sources": [
+        {
+          "sourceId": "statpearls_airway",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_thoracic_aorta_unpaired_to_main_bronchus_right",
+      "type": "supplies",
+      "from": "thoracic_aorta_unpaired",
+      "to": "main_bronchus_right",
+      "sources": [
+        {
+          "sourceId": "statpearls_airway",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -43292,6 +44849,40 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supplies_vertebral_artery_left_to_medulla_oblongata_midline",
+      "type": "supplies",
+      "from": "vertebral_artery_left",
+      "to": "medulla_oblongata_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_medulla_oblongata",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "supplies_vertebral_artery_right_to_medulla_oblongata_midline",
+      "type": "supplies",
+      "from": "vertebral_artery_right",
+      "to": "medulla_oblongata_midline",
+      "sources": [
+        {
+          "sourceId": "statpearls_medulla_oblongata",
+          "locator": "Blood Supply and Lymphatics"
+        }
+      ],
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6, with proof search by qwen4-35b and gemma4-26b",
+        "checkedOn": "2026-12-27"
       }
     }
   ]
