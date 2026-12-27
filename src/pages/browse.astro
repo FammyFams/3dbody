@@ -145,6 +145,12 @@ function buildStructureModel(structure: AnatomicalStructure): StructureRenderMod
       case 'ligament':
         pushLinks('Attachments', details.attachments);
         break;
+      case 'organ':
+      case 'lymphatic':
+        pushLinks('Innervated by', details.innervation);
+        pushLinks('Supplied by', details.arterialSupply);
+        pushLinks('Drained by', details.venousDrainage);
+        break;
       default:
         break;
     }
@@ -504,4 +510,30 @@ const totalPublishedStructures = index.structures.length;
     <span>3D Body — Open educational anatomy atlas</span>
     <a href={aboutHref}>Educational Disclaimer</a>
   </footer>
+
+  <script>
+    // Entries get their real height only near the screen (content-visibility), which moves the target of a link
+    // after the browser has jumped to it. Jump again until it stays in place, unless the reader scrolls.
+    function settleOnTarget() {
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (!target) return;
+      let calm = 0;
+      let frames = 0;
+      let stopped = false;
+      const stop = () => (stopped = true);
+      for (const type of ['wheel', 'touchstart', 'keydown', 'pointerdown']) {
+        addEventListener(type, stop, { once: true, passive: true });
+      }
+      const step = () => {
+        if (stopped || calm > 5 || frames++ > 60) return;
+        const before = scrollY;
+        target.scrollIntoView({ behavior: 'instant' });
+        calm = Math.abs(scrollY - before) < 1 ? calm + 1 : 0;
+        requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+    addEventListener('hashchange', settleOnTarget);
+    settleOnTarget();
+  </script>
 </Base>

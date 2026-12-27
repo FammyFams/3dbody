@@ -128,6 +128,16 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     tracker.assertClean();
   });
 
+  test('links on the browse page land on their entry', async ({ page }) => {
+    const topOf = (id: string) => page.locator(`#${id}`).evaluate((el) => Math.round(el.getBoundingClientRect().top));
+    await page.goto('/3dbody/browse/#kidney_left', { waitUntil: 'load' });
+    await expect.poll(() => topOf('kidney_left')).toBeGreaterThanOrEqual(0);
+    await expect.poll(() => topOf('kidney_left')).toBeLessThan(120);
+    await page.locator('#kidney_left').getByRole('link', { name: 'Renal artery (left)' }).click();
+    await expect.poll(() => topOf('renal_artery_left')).toBeGreaterThanOrEqual(0);
+    await expect.poll(() => topOf('renal_artery_left')).toBeLessThan(120);
+  });
+
   test('browse page lists real structures with anchors and works without JavaScript', async ({
     browser,
   }, testInfo) => {
