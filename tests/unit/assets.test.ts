@@ -178,9 +178,11 @@ describe('3D model assets and mesh bindings verification', () => {
       }
       // The sagittal suture zigzags across the midline.
       const tolerance = binding.structureId.startsWith('parietal_bone_') ? 0.01 : 0.005;
+      // The two main bronchi meet at the fork of the windpipe, so each reaches a few millimetres over the midline.
       const mayCross =
-        /^(?:thorax|abdomen|pelvis|head_neck)_/.test(binding.assetId) &&
-        (systemsOf.get(binding.structureId) ?? []).some((s) => s === 'arterial' || s === 'venous');
+        binding.structureId.startsWith('main_bronchus_') ||
+        (/^(?:thorax|abdomen|pelvis|head_neck)_/.test(binding.assetId) &&
+        (systemsOf.get(binding.structureId) ?? []).some((s) => s === 'arterial' || s === 'venous'));
       if (mayCross && (binding.side === 'left' || binding.side === 'right')) {
         const centre = (b!.min[0] + b!.max[0]) / 2;
         expect(centre * (binding.side === 'left' ? 1 : -1), `${binding.nodeName} centre`).toBeGreaterThan(0);

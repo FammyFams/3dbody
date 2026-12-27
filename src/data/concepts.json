@@ -1004,6 +1004,50 @@
       }
     },
     {
+      "id": "adrenal_gland",
+      "name": {
+        "value": "Adrenal gland",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Suprarenal gland.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 290 (FMA9604: \"adrenal gland\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula suprarenalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3958 (TA2ID 3874)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Suprarenal gland",
+          "sources": [
+            {
+              "sourceId": "ta2_z_anatomy_4a317a3",
+              "locator": "TA2.csv row 3958 (TA2ID 3874: \"Suprarenal gland\")"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "anconeus",
       "name": {
         "value": "Anconeus",
@@ -2251,6 +2295,50 @@
       ]
     },
     {
+      "id": "anterior_interventricular_artery",
+      "name": {
+        "value": "Anterior interventricular artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Anterior interventricular artery, Septal branches of anterior interventricular artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4227 (TA2ID 4143: \"Anterior interventricular artery\")"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Left anterior descending artery",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior interventricular artery, Septal branches of anterior interventricular artery"
+            }
+          ]
+        },
+        {
+          "value": "LAD",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior interventricular artery, Septal branches of anterior interventricular artery"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "anterior_jugular_vein",
       "name": {
         "value": "Anterior jugular vein",
@@ -2281,6 +2369,59 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "anterior_pituitary",
+      "name": {
+        "value": "Anterior pituitary",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Adenohypophysis"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3939 (TA2ID 3855: \"Adenohypophysis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Adenohypophysis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3939 (TA2ID 3855)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Adenohypophysis",
+          "sources": [
+            {
+              "sourceId": "ta2_z_anatomy_4a317a3",
+              "locator": "TA2.csv row 3939 (TA2ID 3855: \"Adenohypophysis\")"
+            }
+          ]
+        },
+        {
+          "value": "Anterior lobe of pituitary gland",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Adenohypophysis"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -2660,6 +2801,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "aortic_valve",
+      "name": {
+        "value": "Aortic valve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left coronary leaflet, Non-coronary leaflet, Right coronary leaflet"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4076 (TA2ID 3993: \"Aortic valve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Valva aortae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4076 (TA2ID 3993)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -3246,6 +3420,26 @@
       }
     },
     {
+      "id": "axillary_nodes",
+      "name": {
+        "value": "Axillary lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Posterior axillary nodes.r, Anterior axillary nodes.r, Apical axillary nodes.r, Central axillary nodes.r, Lateral axillary nodes.r"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "axillary_vein",
       "name": {
         "value": "Axillary vein",
@@ -3773,6 +3967,50 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "bile_duct",
+      "name": {
+        "value": "Common bile duct",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Bile duct"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 310 (FMA9706: \"bile duct\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ductus biliaris",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3198 (TA2ID 3103)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Bile duct",
+          "sources": [
+            {
+              "sourceId": "bp3d_4_0",
+              "locator": "isa_parts_list_e.txt row 310 (FMA9706: \"bile duct\")"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -4836,6 +5074,26 @@
       }
     },
     {
+      "id": "cecum_and_ascending_colon",
+      "name": {
+        "value": "Cecum and ascending colon",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Ascending colon"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "central_retinal_artery",
       "name": {
         "value": "Central retinal artery",
@@ -4989,6 +5247,59 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "circumflex_artery_of_heart",
+      "name": {
+        "value": "Circumflex artery of heart",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Circumflex artery of heart"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4232 (TA2ID 4148: \"Circumflex artery of heart\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria circumflexa cordis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4232 (TA2ID 4148)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Left circumflex artery",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Circumflex artery of heart"
+            }
+          ]
+        },
+        {
+          "value": "LCX",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Circumflex artery of heart"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -5176,6 +5487,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "coeliac_nodes",
+      "name": {
+        "value": "Celiac lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Coeliac nodes"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5366 (TA2ID 5282: \"Coeliac nodes\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nodi coeliaci",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5366 (TA2ID 5282)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -6022,6 +6366,39 @@
       }
     },
     {
+      "id": "coronary_sinus",
+      "name": {
+        "value": "Coronary sinus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Coronary sinus"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 67 (FMA4706: \"coronary sinus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Sinus coronarius",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4242 (TA2ID 4158)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "corrugator_supercilii",
       "name": {
         "value": "Corrugator supercilii",
@@ -6829,6 +7206,26 @@
       }
     },
     {
+      "id": "deep_cervical_nodes",
+      "name": {
+        "value": "Deep cervical lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Lateral superior jugular node.r, Inferior deep lateral cervical nodes.r, Anterior inferior jugular nodes.r"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "deep_dorsal_vein_of_penis",
       "name": {
         "value": "Deep dorsal vein of penis",
@@ -7603,6 +8000,26 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "descending_and_sigmoid_colon",
+      "name": {
+        "value": "Descending and sigmoid colon",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Descending colon"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -8663,6 +9080,83 @@
       }
     },
     {
+      "id": "ductus_deferens",
+      "name": {
+        "value": "Ductus deferens",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Ductus deferens.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3710 (TA2ID 3621: \"Ductus deferens\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ductus deferens",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3710 (TA2ID 3621)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Vas deferens",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Ductus deferens.r"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "duodenum",
+      "name": {
+        "value": "Duodenum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Duodenum"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 128 (FMA7206: \"duodenum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Duodenum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3040 (TA2ID 2944)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "eighth_rib",
       "name": {
         "value": "Eighth rib",
@@ -8759,6 +9253,116 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "epididymis",
+      "name": {
+        "value": "Epididymis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Epididymis.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 667 (FMA18255: \"epididymis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Epididymis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3693 (TA2ID 3603)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "epiglottis",
+      "name": {
+        "value": "Epiglottis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Epiglottis"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2103 (FMA55130: \"epiglottis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Epiglottis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3282 (TA2ID 3190)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "esophagus",
+      "name": {
+        "value": "Esophagus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Oesophagus"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 117 (FMA7131: \"esophagus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Oesophagus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2983 (TA2ID 2887)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Oesophagus",
+          "sources": [
+            {
+              "sourceId": "ta2_z_anatomy_4a317a3",
+              "locator": "TA2.csv row 2983 (TA2ID 2887: \"Oesophagus\")"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -9963,6 +10567,26 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "external_iliac_nodes",
+      "name": {
+        "value": "External iliac lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Intermediate external iliac nodes.r, Medial external iliac nodes.r"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -12815,6 +13439,39 @@
       }
     },
     {
+      "id": "gallbladder",
+      "name": {
+        "value": "Gallbladder",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Gallbladder"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 124 (FMA7202: \"gallbladder\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vesica biliaris",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3176 (TA2ID 3081)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "gastrocnemius",
       "name": {
         "value": "Gastrocnemius",
@@ -13523,6 +14180,39 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "great_cardiac_vein",
+      "name": {
+        "value": "Great cardiac vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Great cardiac vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 68 (FMA4707: \"great cardiac vein\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vena magna cordis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4243 (TA2ID 4159)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -15274,6 +15964,41 @@
       }
     },
     {
+      "id": "inferior_lobe_of_lung",
+      "name": {
+        "value": "Inferior lobe of lung",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Inferior lobe of right lung"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3400 (TA2ID 3308: \"Inferior lobe of left lung\")"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Lower lobe of lung",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Inferior lobe of right lung"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "inferior_medial_genicular_artery",
       "name": {
         "value": "Inferior medial genicular artery",
@@ -15389,6 +16114,26 @@
         "status": "ai_source_checked",
         "model": "gemma4-12b, checked by claude-opus-5-5",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "inferior_mesenteric_nodes",
+      "name": {
+        "value": "Inferior mesenteric lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Left colic nodes, Sigmoid nodes"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -17204,6 +17949,92 @@
       }
     },
     {
+      "id": "jejunum_and_ileum",
+      "name": {
+        "value": "Jejunum and ileum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Jejunum"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "jugulodigastric_node",
+      "name": {
+        "value": "Jugulodigastric lymph node",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Jugulodigastric node.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5310 (TA2ID 5226: \"Jugulodigastric node\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nodus jugulodigastricus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5310 (TA2ID 5226)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "kidney",
+      "name": {
+        "value": "Kidney",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Kidney.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 125 (FMA7203: \"kidney\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ren",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3449 (TA2ID 3358)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "lacrimal_artery",
       "name": {
         "value": "Lacrimal artery",
@@ -17267,6 +18098,50 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "laryngopharynx",
+      "name": {
+        "value": "Laryngopharynx",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Laryngopharynx"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2975 (TA2ID 2879: \"Laryngopharynx\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Pars laryngea pharyngis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2975 (TA2ID 2879)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Hypopharynx",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Laryngopharynx"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -18705,6 +19580,50 @@
       }
     },
     {
+      "id": "left_atrium",
+      "name": {
+        "value": "Left atrium",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left atrium"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4137 (TA2ID 4054: \"Left atrium\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Atrium sinistrum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4137 (TA2ID 4054)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Left atrium of heart",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left atrium"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "left_colic_artery",
       "name": {
         "value": "Left colic artery",
@@ -18735,6 +19654,50 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "left_coronary_artery",
+      "name": {
+        "value": "Left coronary artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left coronary artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4226 (TA2ID 4142: \"Left coronary artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria coronaria sinistra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4226 (TA2ID 4142)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Left main coronary artery",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left coronary artery"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -18812,6 +19775,50 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "left_ventricle",
+      "name": {
+        "value": "Left ventricle",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Left ventricle, Inferior papillary muscle of left ventricle"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4145 (TA2ID 4062: \"Left ventricle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ventriculus sinister",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4145 (TA2ID 4062)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Left ventricle of heart",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Left ventricle, Inferior papillary muscle of left ventricle"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -19142,6 +20149,70 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "liver",
+      "name": {
+        "value": "Liver",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Liver"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3118 (TA2ID 3023: \"Liver\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Hepar",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3118 (TA2ID 3023)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "lobar_and_segmental_bronchi",
+      "name": {
+        "value": "Lobar and segmental bronchi",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Right superior lobar bronchus, Anterior segmental bronchus of right lung (BIII), Apical segmental bronchus of right lung (BI), Posterior segmental bronchus of right lung (BII), Intermediate bronchus.r, Right inferior lobar bronchus, Superior segmental bronchus of right lung (BVI), Posterior basal segmental bronchus of right lung (BX), Medial basal segmental bronchus of right lung (BVII), Lateral basal segmental bronchus of right lung (BIX), Anterior basal segmental bronchus of right lung (BVIII), Middle lobar bronchus.r, Lateral segmental bronchus of right lung (BIV), Medial segmental bronchus of right lung (BV)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Secondary and tertiary bronchi",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Right superior lobar bronchus, Anterior segmental bronchus of right lung (BIII), Apical segmental bronchus of right lung (BI), Posterior segmental bronchus of right lung (BII), Intermediate bronchus.r, Right inferior lobar bronchus, Superior segmental bronchus of right lung (BVI), Posterior basal segmental bronchus of right lung (BX), Medial basal segmental bronchus of right lung (BVII), Lateral basal segmental bronchus of right lung (BIX), Anterior basal segmental bronchus of right lung (BVIII), Middle lobar bronchus.r, Lateral segmental bronchus of right lung (BIV), Medial segmental bronchus of right lung (BV)"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -19687,6 +20758,37 @@
       }
     },
     {
+      "id": "lumbar_nodes",
+      "name": {
+        "value": "Lumbar (para-aortic) lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Pre-aortic nodes, Lateral aortic nodes, Retro-aortic nodes, Precaval nodes, Lateral caval nodes, Retrocaval nodes, Intermediate lumbar nodes"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Para-aortic lymph nodes",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "LymphoidOrgans100.fbx: Pre-aortic nodes, Lateral aortic nodes, Retro-aortic nodes, Precaval nodes, Lateral caval nodes, Retrocaval nodes, Intermediate lumbar nodes"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "lumbar_veins",
       "name": {
         "value": "Lumbar veins",
@@ -19978,6 +21080,59 @@
       }
     },
     {
+      "id": "main_bronchus",
+      "name": {
+        "value": "Main bronchus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Right main bronchus"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 155 (FMA7405: \"main bronchus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Bronchus principalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3319 (TA2ID 3227)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Primary bronchus",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Right main bronchus"
+            }
+          ]
+        },
+        {
+          "value": "Mainstem bronchus",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Right main bronchus"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "major_alar_cartilage",
       "name": {
         "value": "Major alar cartilage",
@@ -20008,6 +21163,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "male_urethra",
+      "name": {
+        "value": "Male urethra",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Urethra"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 717 (FMA19667: \"urethra\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Urethra masculina",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3533 (TA2ID 3442)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -22194,6 +23382,30 @@
       }
     },
     {
+      "id": "middle_cardiac_vein",
+      "name": {
+        "value": "Middle cardiac vein",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Middle cardiac vein"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 71 (FMA4713: \"middle cardiac vein\")"
+          }
+        ]
+      },
+      "description": {
+        "kind": "vein"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "middle_cells_of_ethmoid_bone",
       "name": {
         "value": "Middle cells of ethmoid bone",
@@ -22395,6 +23607,39 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "middle_lobe_of_right_lung",
+      "name": {
+        "value": "Middle lobe of right lung",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Middle lobe of right lung"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3381 (TA2ID 3289: \"Middle lobe of right lung\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Lobus medius pulmonis dextri",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3381 (TA2ID 3289)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -23146,6 +24391,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "nasopharynx",
+      "name": {
+        "value": "Nasopharynx",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Nasopharynx"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2958 (TA2ID 2862: \"Nasopharynx\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Pars nasalis pharyngis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2958 (TA2ID 2862)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -24687,6 +25965,39 @@
       }
     },
     {
+      "id": "oropharynx",
+      "name": {
+        "value": "Oropharynx",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Oropharynx"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2971 (TA2ID 2875: \"Oropharynx\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Pars oralis pharyngis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2971 (TA2ID 2875)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "palatine_bone",
       "name": {
         "value": "Palatine bone",
@@ -24717,6 +26028,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "palatine_tonsil",
+      "name": {
+        "value": "Palatine tonsil",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Palatine tonsil.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2949 (TA2ID 2853: \"Palatine tonsil\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Tonsilla palatina",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2949 (TA2ID 2853)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -24950,6 +26294,105 @@
       }
     },
     {
+      "id": "pancreas",
+      "name": {
+        "value": "Pancreas",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Pancreas"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 123 (FMA7198: \"pancreas\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Pancreas",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3209 (TA2ID 3114)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "parasternal_nodes",
+      "name": {
+        "value": "Parasternal lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Parasternal nodes.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5334 (TA2ID 5250: \"Parasternal nodes\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nodi parasternales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5334 (TA2ID 5250)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "parathyroid_glands",
+      "name": {
+        "value": "Parathyroid glands",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Superior parathyroid gland.r, Inferior parathyroid gland.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3954 (TA2ID 3870: \"Parathyroid glands\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandulae parathyreoideae",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3954 (TA2ID 3870)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "parietal_bone",
       "name": {
         "value": "Parietal bone",
@@ -25028,6 +26471,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "parotid_gland",
+      "name": {
+        "value": "Parotid gland",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Parotid gland.r, (Accessory parotid gland).r, Parotid duct.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2897 (TA2ID 2800: \"Parotid gland\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula parotidea",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2897 (TA2ID 2800)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -26007,6 +27483,39 @@
         "status": "ai_source_checked",
         "model": "gpt-6.3-astra",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pineal_gland",
+      "name": {
+        "value": "Pineal gland",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Pineal gland"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3946 (TA2ID 3862: \"Pineal gland\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula pinealis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3946 (TA2ID 3862)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -28638,6 +30147,59 @@
       }
     },
     {
+      "id": "posterior_pituitary",
+      "name": {
+        "value": "Posterior pituitary",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Neurohypophysis"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3943 (TA2ID 3859: \"Neurohypophysis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Neurohypophysis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3943 (TA2ID 3859)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Neurohypophysis",
+          "sources": [
+            {
+              "sourceId": "ta2_z_anatomy_4a317a3",
+              "locator": "TA2.csv row 3943 (TA2ID 3859: \"Neurohypophysis\")"
+            }
+          ]
+        },
+        {
+          "value": "Posterior lobe of pituitary gland",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Neurohypophysis"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "posterior_root_of_posterior_femoral_cutaneous_nerve",
       "name": {
         "value": "Posterior root of posterior femoral cutaneous nerve",
@@ -29441,6 +31003,39 @@
       }
     },
     {
+      "id": "prostate",
+      "name": {
+        "value": "Prostate",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Prostate"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 289 (FMA9600: \"prostate\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Prostata",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3726 (TA2ID 3637)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "psoas_major",
       "name": {
         "value": "Psoas major",
@@ -29764,6 +31359,50 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "pulmonary_valve",
+      "name": {
+        "value": "Pulmonary valve",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Anterior semilunar leaflet of pulmonary valve, Left semilunar leaflet of pulmonary valve, Right semilunar leaflet of pulmonary valve"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4091 (TA2ID 4008: \"Pulmonary valve\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Valva trunci pulmonalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4091 (TA2ID 4008)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Pulmonic valve",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Anterior semilunar leaflet of pulmonary valve, Left semilunar leaflet of pulmonary valve, Right semilunar leaflet of pulmonary valve"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -30529,6 +32168,39 @@
       }
     },
     {
+      "id": "rectum",
+      "name": {
+        "value": "Rectum",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Sigmoid colon"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 521 (FMA14544: \"rectum\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Rectum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3094 (TA2ID 2998)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "rectus_abdominis",
       "name": {
         "value": "Rectus abdominis",
@@ -31084,6 +32756,50 @@
       }
     },
     {
+      "id": "right_atrium",
+      "name": {
+        "value": "Right atrium",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right atrium"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4105 (TA2ID 4022: \"Right atrium\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Atrium dextrum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4105 (TA2ID 4022)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Right atrium of heart",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right atrium"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "right_colic_artery",
       "name": {
         "value": "Right colic artery",
@@ -31150,6 +32866,50 @@
       }
     },
     {
+      "id": "right_coronary_artery",
+      "name": {
+        "value": "Right coronary artery",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right coronary artery, Right inferolateral branch of right coronary artery"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4214 (TA2ID 4131: \"Right coronary artery\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Arteria coronaria dextra",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4214 (TA2ID 4131)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "RCA",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right coronary artery, Right inferolateral branch of right coronary artery"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "artery"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "right_gastro_omental_vein",
       "name": {
         "value": "Right gastro-omental vein",
@@ -31180,6 +32940,50 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "right_ventricle",
+      "name": {
+        "value": "Right ventricle",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "CardioVascular41.fbx: Right ventricle, Inferior papillary muscle of right ventricle, Anterior papillary muscle of right ventricle, Septal papillary muscle of right ventricle"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4121 (TA2ID 4038: \"Right ventricle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ventriculus dexter",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 4121 (TA2ID 4038)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Right ventricle of heart",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "CardioVascular41.fbx: Right ventricle, Inferior papillary muscle of right ventricle, Anterior papillary muscle of right ventricle, Septal papillary muscle of right ventricle"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -32370,6 +34174,50 @@
       }
     },
     {
+      "id": "seminal_vesicle",
+      "name": {
+        "value": "Seminal vesicle",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Seminal gland.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 712 (FMA19386: \"seminal vesicle\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula seminalis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3720 (TA2ID 3631)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Seminal gland",
+          "sources": [
+            {
+              "sourceId": "ta2_z_anatomy_4a317a3",
+              "locator": "TA2.csv row 3720 (TA2ID 3631: \"Seminal gland\")"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "semispinalis_colli",
       "name": {
         "value": "Semispinalis colli",
@@ -33169,6 +35017,39 @@
       }
     },
     {
+      "id": "soft_palate",
+      "name": {
+        "value": "Soft palate",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Soft palate, Uvula of palate"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2877 (TA2ID 2780: \"Soft palate\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Palatum molle",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2877 (TA2ID 2780)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "soleus",
       "name": {
         "value": "Soleus",
@@ -33399,6 +35280,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "spleen",
+      "name": {
+        "value": "Spleen",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Spleen"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 122 (FMA7196: \"spleen\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Lien",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5247 (TA2ID 5159)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -33667,6 +35581,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "stomach",
+      "name": {
+        "value": "Stomach",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Stomach"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 120 (FMA7148: \"stomach\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Gaster",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2997 (TA2ID 2901)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -34096,6 +36043,105 @@
       }
     },
     {
+      "id": "sublingual_gland",
+      "name": {
+        "value": "Sublingual gland",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Sublingual gland.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2266 (FMA59791: \"sublingual gland\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula sublingualis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2904 (TA2ID 2807)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "submandibular_gland",
+      "name": {
+        "value": "Submandibular gland",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Submandibular gland.r, Submandibular duct.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2090 (FMA55093: \"submandibular gland\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula submandibularis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2907 (TA2ID 2810)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "submandibular_nodes",
+      "name": {
+        "value": "Submandibular lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Submandibular nodes.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5298 (TA2ID 5214: \"Submandibular nodes\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nodi submandibulares",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5298 (TA2ID 5214)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "submental_artery",
       "name": {
         "value": "Submental artery",
@@ -34126,6 +36172,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "submental_nodes",
+      "name": {
+        "value": "Submental lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Submental nodes.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5297 (TA2ID 5213: \"Submental nodes\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nodi submentales",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5297 (TA2ID 5213)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -34869,6 +36948,26 @@
           ]
         }
       ]
+    },
+    {
+      "id": "superficial_inguinal_nodes",
+      "name": {
+        "value": "Superficial inguinal lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Inferior superficial inguinal nodes.r, Superolateral superficial inguinal nodes.r, Superomedial superficial inguinal nodes.r"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
     },
     {
       "id": "superficial_palmar_arch",
@@ -35768,6 +37867,41 @@
       }
     },
     {
+      "id": "superior_lobe_of_lung",
+      "name": {
+        "value": "Superior lobe of lung",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Superior lobe of right lung"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3392 (TA2ID 3300: \"Superior lobe of left lung\")"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Upper lobe of lung",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Superior lobe of right lung"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "superior_medial_genicular_artery",
       "name": {
         "value": "Superior medial genicular artery",
@@ -35896,6 +38030,26 @@
         "status": "ai_source_checked",
         "model": "gemma4-12b, checked by claude-opus-5-5",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "superior_mesenteric_nodes",
+      "name": {
+        "value": "Superior mesenteric lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Central superior mesenteric nodes, Ileocolic nodes, Middle colic nodes, Right colic nodes, Juxta-intestinal mesenteric nodes, Paracolic superior mesenteric nodes"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -36626,6 +38780,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "supraclavicular_nodes",
+      "name": {
+        "value": "Supraclavicular lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Supraclavicular nodes.r"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5317 (TA2ID 5233: \"Supraclavicular nodes\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Nodi supraclaviculares",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5317 (TA2ID 5233)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -38038,6 +40225,39 @@
       }
     },
     {
+      "id": "testis",
+      "name": {
+        "value": "Testis",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Testis.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 129 (FMA7210: \"testis\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Testis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3666 (TA2ID 3576)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "third_metacarpal_bone",
       "name": {
         "value": "Third metacarpal bone",
@@ -38439,6 +40659,39 @@
       }
     },
     {
+      "id": "thymus",
+      "name": {
+        "value": "Thymus",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Left lobe of thymus, Right lobe of thymus"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5240 (TA2ID 5152: \"Thymus\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Thymus",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 5240 (TA2ID 5152)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "thyro_arytenoid",
       "name": {
         "value": "Thyro arytenoid",
@@ -38555,6 +40808,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "thyroid_gland",
+      "name": {
+        "value": "Thyroid gland",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Thyroid gland"
+          },
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3947 (TA2ID 3863: \"Thyroid gland\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Glandula thyreoidea",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3947 (TA2ID 3863)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -38998,6 +41284,103 @@
       }
     },
     {
+      "id": "tongue",
+      "name": {
+        "value": "Tongue",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Tongue"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 2081 (FMA54640: \"tongue\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Lingua",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 2917 (TA2ID 2820)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "trachea",
+      "name": {
+        "value": "Trachea",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Trachea"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 153 (FMA7394: \"trachea\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Trachea",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3305 (TA2ID 3213)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Windpipe",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Trachea"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "tracheobronchial_nodes",
+      "name": {
+        "value": "Tracheobronchial lymph nodes",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "LymphoidOrgans100.fbx: Superior tracheobronchial nodes, Inferior tracheobronchial nodes"
+          }
+        ]
+      },
+      "description": {
+        "kind": "lymphatic"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "transverse_arytenoid",
       "name": {
         "value": "Transverse arytenoid",
@@ -39052,6 +41435,39 @@
         "status": "ai_source_checked",
         "model": "claude-opus-5-5",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "transverse_colon",
+      "name": {
+        "value": "Transverse colon",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Transverse colon"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 523 (FMA14546: \"transverse colon\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Colon transversum",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3080 (TA2ID 2984)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -40301,6 +42717,83 @@
       }
     },
     {
+      "id": "ureter",
+      "name": {
+        "value": "Ureter",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Ureter.r"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 309 (FMA9704: \"ureter\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Ureter",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3485 (TA2ID 3394)"
+          }
+        ]
+      },
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
+      "id": "urinary_bladder",
+      "name": {
+        "value": "Urinary bladder",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Urinary bladder"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 649 (FMA15900: \"urinary bladder\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Vesica urinaria",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3492 (TA2ID 3401)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Bladder",
+          "sources": [
+            {
+              "sourceId": "z_anatomy_unity_24cd3fb",
+              "locator": "VisceralSystem100.fbx: Urinary bladder"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
+      }
+    },
+    {
       "id": "vagus_nerve",
       "name": {
         "value": "Vagus nerve",
@@ -40662,6 +43155,50 @@
         "status": "ai_source_checked",
         "model": "gemini-4-neon-high",
         "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "vermiform_appendix",
+      "name": {
+        "value": "Appendix",
+        "sources": [
+          {
+            "sourceId": "z_anatomy_unity_24cd3fb",
+            "locator": "VisceralSystem100.fbx: Vermiform appendix"
+          },
+          {
+            "sourceId": "bp3d_4_0",
+            "locator": "isa_parts_list_e.txt row 520 (FMA14542: \"appendix\")"
+          }
+        ]
+      },
+      "latinName": {
+        "value": "Appendix vermiformis",
+        "sources": [
+          {
+            "sourceId": "ta2_z_anatomy_4a317a3",
+            "locator": "TA2.csv row 3072 (TA2ID 2976)"
+          }
+        ]
+      },
+      "aliases": [
+        {
+          "value": "Vermiform appendix",
+          "sources": [
+            {
+              "sourceId": "ta2_z_anatomy_4a317a3",
+              "locator": "TA2.csv row 3072 (TA2ID 2976: \"Vermiform appendix\")"
+            }
+          ]
+        }
+      ],
+      "description": {
+        "kind": "organ"
+      },
+      "verification": {
+        "status": "ai_source_checked",
+        "model": "claude-opus-5-6",
+        "checkedOn": "2026-12-27"
       }
     },
     {

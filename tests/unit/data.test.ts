@@ -16,6 +16,7 @@ import regionsJson from '@/data/regions.json';
 import systemsJson from '@/data/systems.json';
 import manifestJson from '@/data/assets-manifest.json';
 import bindingsJson from '@/data/mesh-bindings.json';
+import { ORGAN_COLORS } from '@/viewer/organColors';
 
 import syntheticAtlasJson from '../fixtures/synthetic-atlas.json';
 import syntheticInventoryJson from '../fixtures/synthetic-inventory.json';
@@ -56,6 +57,12 @@ describe('src/data real JSON validation', () => {
       'cardiovascular',
       'skeletal',
       'muscular',
+      'digestive',
+      'respiratory',
+      'lymphatic',
+      'urinary',
+      'endocrine',
+      'reproductive',
     ]);
 
     const cardio = systemsJson.systems.find((s) => s.id === 'cardiovascular');
@@ -481,5 +488,15 @@ describe('source registry hygiene', () => {
       }
     }
     expect(duplicates).toEqual([]);
+  });
+});
+
+describe('organ colours', () => {
+  it('names only concepts that exist, as six-digit hex colours', () => {
+    const ids = new Set(conceptsJson.concepts.map((c) => c.id));
+    for (const [id, color] of Object.entries(ORGAN_COLORS)) {
+      expect(ids.has(id), id).toBe(true);
+      expect(color).toMatch(/^#[0-9a-f]{6}$/);
+    }
   });
 });

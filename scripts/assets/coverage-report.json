@@ -10,8 +10,8 @@
     "ta2Commit": "4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97"
   },
   "summary": {
-    "foundConceptCount": 754,
-    "foundStructureCount": 1408,
+    "foundConceptCount": 827,
+    "foundStructureCount": 1506,
     "absentConceptCount": 4,
     "absentStructureCount": 8
   },
@@ -356,6 +356,28 @@
           "nodes": [
             "Oblique head of adductor pollicis.l",
             "Transverse head of adductor pollicis.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "adrenal_gland",
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "adrenal_gland_left",
+          "nodes": [
+            "Suprarenal gland.l"
+          ]
+        },
+        "right": {
+          "structureId": "adrenal_gland_right",
+          "nodes": [
+            "Suprarenal gland.r"
           ]
         }
       }
@@ -849,6 +871,23 @@
       }
     },
     {
+      "conceptId": "anterior_interventricular_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "anterior_interventricular_artery_unpaired",
+          "nodes": [
+            "Anterior interventricular artery",
+            "Septal branches of anterior interventricular artery"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "anterior_jugular_vein",
       "kind": "vein",
       "systems": [
@@ -866,6 +905,22 @@
           "structureId": "anterior_jugular_vein_right",
           "nodes": [
             "Anterior jugular vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "anterior_pituitary",
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "anterior_pituitary_midline",
+          "nodes": [
+            "Adenohypophysis"
           ]
         }
       }
@@ -1014,6 +1069,26 @@
           "structureId": "aortic_arch_unpaired",
           "nodes": [
             "Aortic arch"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "aortic_valve",
+      "kind": "organ",
+      "systems": [
+        "cardiovascular",
+        "arterial",
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "aortic_valve_unpaired",
+          "nodes": [
+            "Left coronary leaflet",
+            "Non-coronary leaflet",
+            "Right coronary leaflet"
           ]
         }
       }
@@ -1265,6 +1340,36 @@
       }
     },
     {
+      "conceptId": "axillary_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "axillary_nodes_left",
+          "nodes": [
+            "Posterior axillary nodes.l",
+            "Anterior axillary nodes.l",
+            "Apical axillary nodes.l",
+            "Central axillary nodes.l",
+            "Lateral axillary nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "axillary_nodes_right",
+          "nodes": [
+            "Posterior axillary nodes.r",
+            "Anterior axillary nodes.r",
+            "Apical axillary nodes.r",
+            "Central axillary nodes.r",
+            "Lateral axillary nodes.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "axillary_vein",
       "kind": "vein",
       "systems": [
@@ -1416,6 +1521,22 @@
           "nodes": [
             "Long head of biceps femoris.r",
             "Short head of biceps femoris.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "bile_duct",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "bile_duct_unpaired",
+          "nodes": [
+            "Bile duct"
           ]
         }
       }
@@ -1799,6 +1920,22 @@
       }
     },
     {
+      "conceptId": "cecum_and_ascending_colon",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "cecum_and_ascending_colon_unpaired",
+          "nodes": [
+            "Ascending colon"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "central_retinal_artery",
       "kind": "artery",
       "systems": [
@@ -1860,6 +1997,22 @@
           "structureId": "chorda_tympani_right",
           "nodes": [
             "Chorda tympani.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "circumflex_artery_of_heart",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "circumflex_artery_of_heart_unpaired",
+          "nodes": [
+            "Circumflex artery of heart"
           ]
         }
       }
@@ -1964,6 +2117,22 @@
           "structureId": "coccyx_midline",
           "nodes": [
             "Coccyx"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "coeliac_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "coeliac_nodes_midline",
+          "nodes": [
+            "Coeliac nodes"
           ]
         }
       }
@@ -2260,6 +2429,22 @@
           "structureId": "corniculate_cartilage_right",
           "nodes": [
             "Corniculate cartilage.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "coronary_sinus",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "coronary_sinus_unpaired",
+          "nodes": [
+            "Coronary sinus"
           ]
         }
       }
@@ -2701,6 +2886,32 @@
       }
     },
     {
+      "conceptId": "deep_cervical_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "deep_cervical_nodes_left",
+          "nodes": [
+            "Lateral superior jugular node.l",
+            "Inferior deep lateral cervical nodes.l",
+            "Anterior inferior jugular nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "deep_cervical_nodes_right",
+          "nodes": [
+            "Lateral superior jugular node.r",
+            "Inferior deep lateral cervical nodes.r",
+            "Anterior inferior jugular nodes.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "deep_dorsal_vein_of_penis",
       "kind": "vein",
       "systems": [
@@ -2936,6 +3147,22 @@
           "structureId": "depressor_septi_nasi_right",
           "nodes": [
             "Depressor septi nasi.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "descending_and_sigmoid_colon",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "descending_and_sigmoid_colon_unpaired",
+          "nodes": [
+            "Descending colon"
           ]
         }
       }
@@ -3289,6 +3516,44 @@
       }
     },
     {
+      "conceptId": "ductus_deferens",
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ductus_deferens_left",
+          "nodes": [
+            "Ductus deferens.l"
+          ]
+        },
+        "right": {
+          "structureId": "ductus_deferens_right",
+          "nodes": [
+            "Ductus deferens.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "duodenum",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "duodenum_unpaired",
+          "nodes": [
+            "Duodenum"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "eighth_rib",
       "kind": "bone",
       "systems": [
@@ -3350,6 +3615,60 @@
           "structureId": "epicranial_aponeurosis_right",
           "nodes": [
             "Epicranial aponeurosis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "epididymis",
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "epididymis_left",
+          "nodes": [
+            "Epididymis.l"
+          ]
+        },
+        "right": {
+          "structureId": "epididymis_right",
+          "nodes": [
+            "Epididymis.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "epiglottis",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "epiglottis_midline",
+          "nodes": [
+            "Epiglottis"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "esophagus",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "esophagus_midline",
+          "nodes": [
+            "Oesophagus"
           ]
         }
       }
@@ -3720,6 +4039,30 @@
           "structureId": "external_iliac_artery_right",
           "nodes": [
             "External iliac artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "external_iliac_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "external_iliac_nodes_left",
+          "nodes": [
+            "Intermediate external iliac nodes.l",
+            "Medial external iliac nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "external_iliac_nodes_right",
+          "nodes": [
+            "Intermediate external iliac nodes.r",
+            "Medial external iliac nodes.r"
           ]
         }
       }
@@ -4695,6 +5038,22 @@
       }
     },
     {
+      "conceptId": "gallbladder",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "gallbladder_unpaired",
+          "nodes": [
+            "Gallbladder"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "gastrocnemius",
       "kind": "muscle",
       "systems": [
@@ -4950,6 +5309,22 @@
           "structureId": "gracilis_right",
           "nodes": [
             "Gracilis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "great_cardiac_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "great_cardiac_vein_unpaired",
+          "nodes": [
+            "Great cardiac vein"
           ]
         }
       }
@@ -5613,6 +5988,28 @@
       }
     },
     {
+      "conceptId": "inferior_lobe_of_lung",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "inferior_lobe_of_lung_left",
+          "nodes": [
+            "Inferior lobe of left lung"
+          ]
+        },
+        "right": {
+          "structureId": "inferior_lobe_of_lung_right",
+          "nodes": [
+            "Inferior lobe of right lung"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "inferior_medial_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -5646,6 +6043,23 @@
           "structureId": "inferior_mesenteric_artery_unpaired",
           "nodes": [
             "Inferior mesenteric artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "inferior_mesenteric_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "inferior_mesenteric_nodes_midline",
+          "nodes": [
+            "Left colic nodes",
+            "Sigmoid nodes"
           ]
         }
       }
@@ -6484,6 +6898,66 @@
       }
     },
     {
+      "conceptId": "jejunum_and_ileum",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "jejunum_and_ileum_unpaired",
+          "nodes": [
+            "Jejunum"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "jugulodigastric_node",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "jugulodigastric_node_left",
+          "nodes": [
+            "Jugulodigastric node.l"
+          ]
+        },
+        "right": {
+          "structureId": "jugulodigastric_node_right",
+          "nodes": [
+            "Jugulodigastric node.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "kidney",
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "kidney_left",
+          "nodes": [
+            "Kidney.l"
+          ]
+        },
+        "right": {
+          "structureId": "kidney_right",
+          "nodes": [
+            "Kidney.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lacrimal_artery",
       "kind": "artery",
       "systems": [
@@ -6523,6 +6997,22 @@
           "structureId": "lacrimal_bone_right",
           "nodes": [
             "Lacrimal bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "laryngopharynx",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "laryngopharynx_midline",
+          "nodes": [
+            "Laryngopharynx"
           ]
         }
       }
@@ -7016,6 +7506,24 @@
       }
     },
     {
+      "conceptId": "left_atrium",
+      "kind": "organ",
+      "systems": [
+        "cardiovascular",
+        "arterial",
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "left_atrium_unpaired",
+          "nodes": [
+            "Left atrium"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "left_colic_artery",
       "kind": "artery",
       "systems": [
@@ -7029,6 +7537,22 @@
             "Left colic artery",
             "Ascending branch of left colic artery",
             "Descending branch of left colic artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "left_coronary_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "left_coronary_artery_unpaired",
+          "nodes": [
+            "Left coronary artery"
           ]
         }
       }
@@ -7061,6 +7585,25 @@
           "structureId": "left_gastro_omental_vein_unpaired",
           "nodes": [
             "Left gastro-omental vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "left_ventricle",
+      "kind": "organ",
+      "systems": [
+        "cardiovascular",
+        "arterial",
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "left_ventricle_unpaired",
+          "nodes": [
+            "Left ventricle",
+            "Inferior papillary muscle of left ventricle"
           ]
         }
       }
@@ -7275,6 +7818,67 @@
           "structureId": "lingual_vein_right",
           "nodes": [
             "Lingual vein.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "liver",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "liver_unpaired",
+          "nodes": [
+            "Liver"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "lobar_and_segmental_bronchi",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "lobar_and_segmental_bronchi_left",
+          "nodes": [
+            "Left superior lobar bronchus",
+            "Apicoposterior segmental bronchus of left lung (BI+BII)",
+            "Anterior segmental bronchus of left lung (BIII)",
+            "Superior lingular segmental bronchus of left lung (BIV)",
+            "Inferior lingular segmental bronchus of left lung (BV)",
+            "Left inferior lobar bronchus",
+            "Superior segmental bronchus of left lung (BVI)",
+            "Medial basal segmental bronchus of left lung (BVII)",
+            "Anterior basal segmental bronchus of left lung (BVIII)",
+            "Lateral basal segmental bronchus of left lung (BIX)",
+            "Posterior basal segmental bronchus of left lung (BX)"
+          ]
+        },
+        "right": {
+          "structureId": "lobar_and_segmental_bronchi_right",
+          "nodes": [
+            "Right superior lobar bronchus",
+            "Anterior segmental bronchus of right lung (BIII)",
+            "Apical segmental bronchus of right lung (BI)",
+            "Posterior segmental bronchus of right lung (BII)",
+            "Intermediate bronchus.r",
+            "Right inferior lobar bronchus",
+            "Superior segmental bronchus of right lung (BVI)",
+            "Posterior basal segmental bronchus of right lung (BX)",
+            "Medial basal segmental bronchus of right lung (BVII)",
+            "Lateral basal segmental bronchus of right lung (BIX)",
+            "Anterior basal segmental bronchus of right lung (BVIII)",
+            "Middle lobar bronchus.r",
+            "Lateral segmental bronchus of right lung (BIV)",
+            "Medial segmental bronchus of right lung (BV)"
           ]
         }
       }
@@ -7592,6 +8196,28 @@
       }
     },
     {
+      "conceptId": "lumbar_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "lumbar_nodes_midline",
+          "nodes": [
+            "Pre-aortic nodes",
+            "Lateral aortic nodes",
+            "Retro-aortic nodes",
+            "Precaval nodes",
+            "Lateral caval nodes",
+            "Retrocaval nodes",
+            "Intermediate lumbar nodes"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "lumbar_veins",
       "kind": "vein",
       "systems": [
@@ -7680,6 +8306,28 @@
       }
     },
     {
+      "conceptId": "main_bronchus",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "main_bronchus_left",
+          "nodes": [
+            "Left main bronchus"
+          ]
+        },
+        "right": {
+          "structureId": "main_bronchus_right",
+          "nodes": [
+            "Right main bronchus"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "major_alar_cartilage",
       "kind": "other",
       "systems": [
@@ -7697,6 +8345,22 @@
           "structureId": "major_alar_cartilage_right",
           "nodes": [
             "Major alar cartilage.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "male_urethra",
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "male_urethra_midline",
+          "nodes": [
+            "Urethra"
           ]
         }
       }
@@ -8366,6 +9030,22 @@
       }
     },
     {
+      "conceptId": "middle_cardiac_vein",
+      "kind": "vein",
+      "systems": [
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "middle_cardiac_vein_unpaired",
+          "nodes": [
+            "Middle cardiac vein"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "middle_cells_of_ethmoid_bone",
       "kind": "other",
       "systems": [
@@ -8481,6 +9161,22 @@
           "structureId": "middle_genicular_artery_right",
           "nodes": [
             "Middle genicular artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "middle_lobe_of_right_lung",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "middle_lobe_of_right_lung_unpaired",
+          "nodes": [
+            "Middle lobe of right lung"
           ]
         }
       }
@@ -8809,6 +9505,22 @@
           "structureId": "nasalis_right",
           "nodes": [
             "Nasalis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "nasopharynx",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "nasopharynx_midline",
+          "nodes": [
+            "Nasopharynx"
           ]
         }
       }
@@ -9459,6 +10171,22 @@
       }
     },
     {
+      "conceptId": "oropharynx",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "oropharynx_midline",
+          "nodes": [
+            "Oropharynx"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "palatine_bone",
       "kind": "bone",
       "systems": [
@@ -9476,6 +10204,28 @@
           "structureId": "palatine_bone_right",
           "nodes": [
             "Palatine bone.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "palatine_tonsil",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "palatine_tonsil_left",
+          "nodes": [
+            "Palatine tonsil.l"
+          ]
+        },
+        "right": {
+          "structureId": "palatine_tonsil_right",
+          "nodes": [
+            "Palatine tonsil.r"
           ]
         }
       }
@@ -9547,6 +10297,68 @@
       }
     },
     {
+      "conceptId": "pancreas",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "pancreas_unpaired",
+          "nodes": [
+            "Pancreas"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parasternal_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "parasternal_nodes_left",
+          "nodes": [
+            "Parasternal nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "parasternal_nodes_right",
+          "nodes": [
+            "Parasternal nodes.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parathyroid_glands",
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "parathyroid_glands_left",
+          "nodes": [
+            "Superior parathyroid gland.l",
+            "Inferior parathyroid gland.l"
+          ]
+        },
+        "right": {
+          "structureId": "parathyroid_glands_right",
+          "nodes": [
+            "Superior parathyroid gland.r",
+            "Inferior parathyroid gland.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "parietal_bone",
       "kind": "bone",
       "systems": [
@@ -9608,6 +10420,32 @@
           "structureId": "parieto_occipital_artery_right",
           "nodes": [
             "Parieto-occipital artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "parotid_gland",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "parotid_gland_left",
+          "nodes": [
+            "Parotid gland.l",
+            "(Accessory parotid gland).l",
+            "Parotid duct.l"
+          ]
+        },
+        "right": {
+          "structureId": "parotid_gland_right",
+          "nodes": [
+            "Parotid gland.r",
+            "(Accessory parotid gland).r",
+            "Parotid duct.r"
           ]
         }
       }
@@ -10066,6 +10904,22 @@
           "nodes": [
             "Proximal phalanx of first finger of hand.l",
             "Distal phalanx of first finger of hand.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pineal_gland",
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "pineal_gland_midline",
+          "nodes": [
+            "Pineal gland"
           ]
         }
       }
@@ -10989,6 +11843,22 @@
       }
     },
     {
+      "conceptId": "posterior_pituitary",
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "posterior_pituitary_midline",
+          "nodes": [
+            "Neurohypophysis"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "posterior_root_of_posterior_femoral_cutaneous_nerve",
       "kind": "nerve",
       "systems": [
@@ -11293,6 +12163,22 @@
       }
     },
     {
+      "conceptId": "prostate",
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "prostate_midline",
+          "nodes": [
+            "Prostate"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "psoas_major",
       "kind": "muscle",
       "systems": [
@@ -11415,6 +12301,26 @@
           "nodes": [
             "Pulmonary trunk",
             "Bifurcation of pulmonary trunk"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "pulmonary_valve",
+      "kind": "organ",
+      "systems": [
+        "cardiovascular",
+        "arterial",
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "pulmonary_valve_unpaired",
+          "nodes": [
+            "Anterior semilunar leaflet of pulmonary valve",
+            "Left semilunar leaflet of pulmonary valve",
+            "Right semilunar leaflet of pulmonary valve"
           ]
         }
       }
@@ -11613,6 +12519,22 @@
           "structureId": "radius_left",
           "nodes": [
             "Radius.l"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "rectum",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "rectum_midline",
+          "nodes": [
+            "Sigmoid colon"
           ]
         }
       }
@@ -11882,6 +12804,24 @@
       }
     },
     {
+      "conceptId": "right_atrium",
+      "kind": "organ",
+      "systems": [
+        "cardiovascular",
+        "arterial",
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "right_atrium_unpaired",
+          "nodes": [
+            "Right atrium"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "right_colic_artery",
       "kind": "artery",
       "systems": [
@@ -11914,6 +12854,23 @@
       }
     },
     {
+      "conceptId": "right_coronary_artery",
+      "kind": "artery",
+      "systems": [
+        "arterial"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "right_coronary_artery_unpaired",
+          "nodes": [
+            "Right coronary artery",
+            "Right inferolateral branch of right coronary artery"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "right_gastro_omental_vein",
       "kind": "vein",
       "systems": [
@@ -11925,6 +12882,27 @@
           "structureId": "right_gastro_omental_vein_unpaired",
           "nodes": [
             "Right gastro-omental vein"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "right_ventricle",
+      "kind": "organ",
+      "systems": [
+        "cardiovascular",
+        "arterial",
+        "venous"
+      ],
+      "sourceFile": "CardioVascular41.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "right_ventricle_unpaired",
+          "nodes": [
+            "Right ventricle",
+            "Inferior papillary muscle of right ventricle",
+            "Anterior papillary muscle of right ventricle",
+            "Septal papillary muscle of right ventricle"
           ]
         }
       }
@@ -12293,6 +13271,28 @@
           "structureId": "semimembranosus_right",
           "nodes": [
             "Semimembranosus muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "seminal_vesicle",
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "seminal_vesicle_left",
+          "nodes": [
+            "Seminal gland.l"
+          ]
+        },
+        "right": {
+          "structureId": "seminal_vesicle_right",
+          "nodes": [
+            "Seminal gland.r"
           ]
         }
       }
@@ -12670,6 +13670,23 @@
       }
     },
     {
+      "conceptId": "soft_palate",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "soft_palate_midline",
+          "nodes": [
+            "Soft palate",
+            "Uvula of palate"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "soleus",
       "kind": "muscle",
       "systems": [
@@ -12773,6 +13790,22 @@
             "Spinalis capitis muscle.r",
             "Spinalis colli muscle.r",
             "Spinalis thoracis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "spleen",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "spleen_unpaired",
+          "nodes": [
+            "Spleen"
           ]
         }
       }
@@ -12915,6 +13948,22 @@
           "structureId": "sternothyroid_right",
           "nodes": [
             "Sternothyroid muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "stomach",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "stomach_unpaired",
+          "nodes": [
+            "Stomach"
           ]
         }
       }
@@ -13090,6 +14139,74 @@
       }
     },
     {
+      "conceptId": "sublingual_gland",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "sublingual_gland_left",
+          "nodes": [
+            "Sublingual gland.l"
+          ]
+        },
+        "right": {
+          "structureId": "sublingual_gland_right",
+          "nodes": [
+            "Sublingual gland.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "submandibular_gland",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "submandibular_gland_left",
+          "nodes": [
+            "Submandibular gland.l",
+            "Submandibular duct.l"
+          ]
+        },
+        "right": {
+          "structureId": "submandibular_gland_right",
+          "nodes": [
+            "Submandibular gland.r",
+            "Submandibular duct.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "submandibular_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "submandibular_nodes_left",
+          "nodes": [
+            "Submandibular nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "submandibular_nodes_right",
+          "nodes": [
+            "Submandibular nodes.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "submental_artery",
       "kind": "artery",
       "systems": [
@@ -13107,6 +14224,28 @@
           "structureId": "submental_artery_right",
           "nodes": [
             "Submental artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "submental_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "submental_nodes_left",
+          "nodes": [
+            "Submental nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "submental_nodes_right",
+          "nodes": [
+            "Submental nodes.r"
           ]
         }
       }
@@ -13365,6 +14504,32 @@
           "structureId": "superficial_fibular_nerve_right",
           "nodes": [
             "Superficial fibular nerve.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superficial_inguinal_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superficial_inguinal_nodes_left",
+          "nodes": [
+            "Inferior superficial inguinal nodes.l",
+            "Superolateral superficial inguinal nodes.l",
+            "Superomedial superficial inguinal nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "superficial_inguinal_nodes_right",
+          "nodes": [
+            "Inferior superficial inguinal nodes.r",
+            "Superolateral superficial inguinal nodes.r",
+            "Superomedial superficial inguinal nodes.r"
           ]
         }
       }
@@ -13716,6 +14881,28 @@
       }
     },
     {
+      "conceptId": "superior_lobe_of_lung",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "superior_lobe_of_lung_left",
+          "nodes": [
+            "Superior lobe of left lung"
+          ]
+        },
+        "right": {
+          "structureId": "superior_lobe_of_lung_right",
+          "nodes": [
+            "Superior lobe of right lung"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "superior_medial_genicular_artery",
       "kind": "artery",
       "systems": [
@@ -13749,6 +14936,27 @@
           "structureId": "superior_mesenteric_artery_unpaired",
           "nodes": [
             "Superior mesenteric artery"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "superior_mesenteric_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "superior_mesenteric_nodes_midline",
+          "nodes": [
+            "Central superior mesenteric nodes",
+            "Ileocolic nodes",
+            "Middle colic nodes",
+            "Right colic nodes",
+            "Juxta-intestinal mesenteric nodes",
+            "Paracolic superior mesenteric nodes"
           ]
         }
       }
@@ -14093,6 +15301,28 @@
           "structureId": "supra_orbital_artery_right",
           "nodes": [
             "Supra-orbital artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "supraclavicular_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "supraclavicular_nodes_left",
+          "nodes": [
+            "Supraclavicular nodes.l"
+          ]
+        },
+        "right": {
+          "structureId": "supraclavicular_nodes_right",
+          "nodes": [
+            "Supraclavicular nodes.r"
           ]
         }
       }
@@ -14584,6 +15814,28 @@
       }
     },
     {
+      "conceptId": "testis",
+      "kind": "organ",
+      "systems": [
+        "reproductive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "testis_left",
+          "nodes": [
+            "Testis.l"
+          ]
+        },
+        "right": {
+          "structureId": "testis_right",
+          "nodes": [
+            "Testis.r"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "third_metacarpal_bone",
       "kind": "bone",
       "systems": [
@@ -14754,6 +16006,23 @@
       }
     },
     {
+      "conceptId": "thymus",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "thymus_midline",
+          "nodes": [
+            "Left lobe of thymus",
+            "Right lobe of thymus"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "thyro_arytenoid",
       "kind": "muscle",
       "systems": [
@@ -14833,6 +16102,22 @@
           "structureId": "thyroid_cartilage_midline",
           "nodes": [
             "Thyroid cartilage"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "thyroid_gland",
+      "kind": "organ",
+      "systems": [
+        "endocrine"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "thyroid_gland_midline",
+          "nodes": [
+            "Thyroid gland"
           ]
         }
       }
@@ -14926,6 +16211,55 @@
       }
     },
     {
+      "conceptId": "tongue",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "tongue_midline",
+          "nodes": [
+            "Tongue"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "trachea",
+      "kind": "organ",
+      "systems": [
+        "respiratory"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "trachea_midline",
+          "nodes": [
+            "Trachea"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "tracheobronchial_nodes",
+      "kind": "lymphatic",
+      "systems": [
+        "lymphatic"
+      ],
+      "sourceFile": "LymphoidOrgans100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "tracheobronchial_nodes_midline",
+          "nodes": [
+            "Superior tracheobronchial nodes",
+            "Inferior tracheobronchial nodes"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "transverse_arytenoid",
       "kind": "muscle",
       "systems": [
@@ -14959,6 +16293,22 @@
           "structureId": "transverse_cervical_artery_right",
           "nodes": [
             "Transverse cervical artery.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "transverse_colon",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "transverse_colon_unpaired",
+          "nodes": [
+            "Transverse colon"
           ]
         }
       }
@@ -15522,6 +16872,44 @@
       }
     },
     {
+      "conceptId": "ureter",
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "left": {
+          "structureId": "ureter_left",
+          "nodes": [
+            "Ureter.l"
+          ]
+        },
+        "right": {
+          "structureId": "ureter_right",
+          "nodes": [
+            "Ureter.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "urinary_bladder",
+      "kind": "organ",
+      "systems": [
+        "urinary"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "midline": {
+          "structureId": "urinary_bladder_midline",
+          "nodes": [
+            "Urinary bladder"
+          ]
+        }
+      }
+    },
+    {
       "conceptId": "vagus_nerve",
       "kind": "nerve",
       "systems": [
@@ -15605,6 +16993,22 @@
           "structureId": "vastus_medialis_right",
           "nodes": [
             "Vastus medialis muscle.r"
+          ]
+        }
+      }
+    },
+    {
+      "conceptId": "vermiform_appendix",
+      "kind": "organ",
+      "systems": [
+        "digestive"
+      ],
+      "sourceFile": "VisceralSystem100.fbx",
+      "sides": {
+        "unpaired": {
+          "structureId": "vermiform_appendix_unpaired",
+          "nodes": [
+            "Vermiform appendix"
           ]
         }
       }
