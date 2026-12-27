@@ -56,6 +56,8 @@ function getInitialTheme(): ViewportTheme {
   return 'light';
 }
 
+const MOBILE_SEARCH_ID = 'atlas-mobile-search-input';
+
 function getInitialIsMobile(): boolean {
   if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
     return false;
@@ -145,6 +147,7 @@ export function AtlasApp() {
 
   const shellRef = useRef<HTMLDivElement | null>(null);
   const drawerTriggerRef = useRef<HTMLButtonElement | null>(null);
+  const searchTriggerRef = useRef<HTMLButtonElement | null>(null);
   const sheetToggleRef = useRef<HTMLButtonElement | null>(null);
   const sheetBodyRef = useRef<HTMLDivElement | null>(null);
   const drawerCloseRef = useRef<HTMLButtonElement | null>(null);
@@ -181,7 +184,17 @@ export function AtlasApp() {
   // Keep mobile drawer and bottom sheet strictly mutually exclusive.
   const closeDrawer = useCallback(() => setDrawerOpen(false), []);
 
+  // The button that opened the drawer: Systems, or Search, which starts in the search box.
+  const drawerOpenerRef = useRef<'systems' | 'search'>('systems');
+
+  const openSearch = useCallback(() => {
+    drawerOpenerRef.current = 'search';
+    setSheetOpen(false);
+    setDrawerOpen(true);
+  }, []);
+
   const toggleDrawer = useCallback(() => {
+    drawerOpenerRef.current = 'systems';
     setDrawerOpen((open) => {
       if (open) {
         return false;
@@ -206,9 +219,14 @@ export function AtlasApp() {
   const drawerWasOpenRef = useRef(false);
   useEffect(() => {
     if (drawerOpen) {
-      drawerCloseRef.current?.focus();
+      if (drawerOpenerRef.current === 'search') {
+        document.getElementById(MOBILE_SEARCH_ID)?.focus();
+      } else {
+        drawerCloseRef.current?.focus();
+      }
     } else if (drawerWasOpenRef.current) {
-      (sheetOpen ? sheetToggleRef : drawerTriggerRef).current?.focus();
+      const opener = drawerOpenerRef.current === 'search' ? searchTriggerRef : drawerTriggerRef;
+      (sheetOpen ? sheetToggleRef : opener).current?.focus();
     }
     drawerWasOpenRef.current = drawerOpen;
   }, [drawerOpen, sheetOpen]);
@@ -394,6 +412,16 @@ export function AtlasApp() {
     [store, isMobile, studyMode],
   );
 
+  // Phone header: one tap to the study modes. Starts a quiz, or brings back the mode in progress.
+  const handleOpenStudy = useCallback(() => {
+    if (studyMode === 'explore') {
+      handleChangeStudyMode('quiz');
+    } else {
+      setDrawerOpen(false);
+      setSheetOpen(true);
+    }
+  }, [handleChangeStudyMode, studyMode]);
+
   const handleStudyFocus = useCallback(
     (focus: StudyFocus) => {
       const state = store.getState();
@@ -538,6 +566,33 @@ export function AtlasApp() {
           </div>
 
           <button
+            ref={searchTriggerRef}
+            type="button"
+            className="toolbar-btn mobile-only"
+            aria-label="Search structures"
+            onClick={openSearch}
+          >
+            <svg
+              className="toolbar-btn-icon"
+              width="15"
+              height="15"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10ZM10.6 10.6 14 14"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+              />
+            </svg>
+          </button>
+          <button type="button" className="toolbar-btn mobile-only" onClick={handleOpenStudy}>
+            Study
+          </button>
+
+          <button
             type="button"
             className="toolbar-btn mobile-only"
             onClick={() => handleCameraPreset('reset')}
@@ -586,12 +641,12 @@ export function AtlasApp() {
             <a className="toolbar-link desktop-only" href={aboutHref}>
               About
             </a>
-            <a className="toolbar-link" href={creditsHref}>
+            <a className="toolbar-link desktop-only" href={creditsHref}>
               Credits
             </a>
           </nav>
 
-          <span className="toolbar-divider" aria-hidden="true" />
+          <span className="toolbar-divider desktop-only" aria-hidden="true" />
 
           <button
             type="button"
@@ -642,7 +697,7 @@ export function AtlasApp() {
               <div className="sidebar-section">
                 <SearchCombobox
                   index={bundle.index}
-                  inputId="atlas-mobile-search-input"
+                  inputId={MOBILE_SEARCH_ID}
                   onSelectStructure={handleShowInAtlas}
                 />
                 <div className="mobile-drawer-modes" role="group" aria-label="Viewport controls">

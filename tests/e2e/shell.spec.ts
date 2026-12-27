@@ -308,6 +308,43 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     tracker.assertClean();
   });
 
+  test('mobile header opens search and study in one tap', async ({ page }, testInfo) => {
+    test.skip(!testInfo.project.name.includes('mobile'), 'Mobile header');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/', { waitUntil: 'networkidle' });
+    await waitForViewportReady(page);
+
+    const header = page.getByRole('banner');
+    const search = header.getByRole('button', { name: 'Search structures' });
+    await search.click();
+    await expect(page.locator('#atlas-mobile-search-input')).toBeFocused();
+    await page.keyboard.press('Escape');
+    await expect(search).toBeFocused();
+
+    await header.getByRole('button', { name: 'Study' }).click();
+    const sheet = page.locator('.atlas-bottom-sheet');
+    await expect(sheet).toHaveClass(/is-open/);
+    await expect(sheet.locator('.study-mode-tabs').getByText('Quiz')).toBeInViewport();
+    await expect(page.locator('.sheet-toggle-label')).toHaveText('Quiz');
+
+    // The header has to fit on small phones too.
+    for (const width of [360, 412]) {
+      await page.setViewportSize({ width, height: 740 });
+      const fits = await header.evaluate((el) => {
+        const boxes = [...el.querySelectorAll('button, a')]
+          .map((x) => x.getBoundingClientRect())
+          .filter((b) => b.width > 1)
+          .sort((a, b) => a.left - b.left);
+        return (
+          boxes.every((b) => b.left >= 0 && b.right <= window.innerWidth) &&
+          boxes.every((b, i) => i === 0 || b.left >= boxes[i - 1]!.right)
+        );
+      });
+      expect(fits, `header fits at ${width}px`).toBe(true);
+    }
+    tracker.assertClean();
+  });
+
   test('mobile drawer keeps focus off the page behind it and hands focus on when it closes', async ({
     page,
   }, testInfo) => {
