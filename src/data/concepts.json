@@ -3954,7 +3954,7 @@
         "kind": "artery",
         "summary": [
           {
-            "value": "The appendicular artery usually arises from the ileocolic artery and supplies the appendix.",
+            "value": "The appendicular artery supplies the appendix. It usually comes from the ileocolic artery or one of its branches.",
             "sources": [
               {
                 "sourceId": "statpearls_ileocolic_artery",
@@ -60172,7 +60172,7 @@
         "kind": "organ",
         "summary": [
           {
-            "value": "The appendix is a narrow blind tube that opens from the cecum. The appendicular artery, a branch of the ileocolic artery, supplies it.",
+            "value": "The appendix is a narrow blind tube that opens from the cecum. The appendicular artery supplies it, usually from the ileocolic artery or one of its branches.",
             "sources": [
               {
                 "sourceId": "statpearls_appendix",
@@ -60181,6 +60181,10 @@
               {
                 "sourceId": "statpearls_ileocolic_artery",
                 "locator": "Structure and Function"
+              },
+              {
+                "sourceId": "statpearls_appendectomy",
+                "locator": "Anatomy and Physiology"
               }
             ]
           }
