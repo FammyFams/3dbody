@@ -282,6 +282,32 @@ test.describe('3D Body shell, deep links, search, browse, and mobile layout', ()
     tracker.assertClean();
   });
 
+  test('mobile details sheet starts at the top when a new structure is selected', async ({
+    page,
+  }, testInfo) => {
+    test.skip(!testInfo.project.name.includes('mobile'), 'Mobile details sheet');
+    const tracker = await setupIsolatedPage(page);
+    await page.goto('/3dbody/?region=forearm_right&systems=nervous,skeletal', {
+      waitUntil: 'networkidle',
+    });
+    await waitForViewportReady(page);
+
+    const sheetBody = page.locator('#atlas-details-sheet-body');
+    const nerve = sheetBody.getByRole('button', { name: 'Median nerve (right)' });
+    await expect(nerve).toBeVisible();
+    await sheetBody.evaluate((el) => {
+      el.scrollTop = 200;
+    });
+    expect(await sheetBody.evaluate((el) => el.scrollTop)).toBeGreaterThan(100);
+
+    // A direct click, so Playwright does not scroll the list first.
+    await nerve.evaluate((el) => (el as HTMLButtonElement).click());
+    const heading = sheetBody.getByRole('heading', { name: 'Median nerve', level: 3 });
+    await expect(heading).toBeInViewport();
+    expect(await sheetBody.evaluate((el) => el.scrollTop)).toBe(0);
+    tracker.assertClean();
+  });
+
   test('mobile drawer keeps focus off the page behind it and hands focus on when it closes', async ({
     page,
   }, testInfo) => {
