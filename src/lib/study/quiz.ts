@@ -598,7 +598,11 @@ function buildFromTemplate(
       .filter((s) => s.side === side && !excluded.has(s.id) && kindOf(index, s.id) === template.answerKind)
       .map((s) => s.id),
   );
-  const distractors = pickDistractors(index, pool, [subjectId, answerId], rng);
+  // For a muscle, prefer nerves that supply some muscle: the optic tract gives itself away.
+  const motor = new Set(adj.edges.filter((rel) => rel.type === 'innervates').map((rel) => rel.from));
+  const distractors =
+    (template.kind === 'innervated_by' && pickDistractors(index, pool.filter((id) => motor.has(id)), [subjectId, answerId], rng)) ||
+    pickDistractors(index, pool, [subjectId, answerId], rng);
   if (!distractors) return null;
   const options = shuffle([answerId, ...distractors], rng).map((id) => ({ structureId: id, label: formatNodeLabel(id, index) }));
   const subjectLabel = formatNodeLabel(subjectId, index);
