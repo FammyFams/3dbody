@@ -1,0 +1,41 @@
+{
+  "conceptId": "zygomaticus_major",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The zygomaticus major is a muscle that moves the corners of the mouth.",
+      "sourceId": "pmc_9333313",
+      "locator": "Introduction"
+    },
+    {
+      "field": "action",
+      "value": "This muscle is responsible for creating non-genuine smiles.",
+      "sourceId": "pmc_9333313",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11431048",
+      "title": "Anatomical Study of the Superficial Musculoaponeurotic System in Relation to the Zygomaticus Major",
+      "author": "Park HJ, Hur MS",
+      "version": "Diagnostics (Basel, Switzerland) (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11431048/",
+      "doi": "10.3390/diagnostics14182066",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9333313",
+      "title": "Anatomical contribution of the orbicularis oculi to the zygomaticus major: An improved understanding of the smile with consideration for facial cosmetic procedures",
+      "author": "Iwanaga J, Hur MS, Kikuta S, Ibaragi S, Watanabe K, Tubbs RS",
+      "version": "PloS one (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9333313/",
+      "doi": "10.1371/journal.pone.0272060",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

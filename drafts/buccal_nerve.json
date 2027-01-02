@@ -1,0 +1,26 @@
+{
+  "conceptId": "buccal_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "sensory",
+      "value": "The buccal nerve provides sensory innervation to the gingiva and the buccal mucosa of the lower molars and second premolar.",
+      "sourceId": "pmc_10652067",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10652067",
+      "title": "Inferior Alveolar Plus Buccal Nerve Block Decreases Postoperative Pain Scores at Buccal Mucosal Graft Harvest Site: A Retrospective Analysis",
+      "author": "Tarigopula V, Mandal S, Rohith G, Gaur AS, Das MK",
+      "version": "Urology research & practice (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10652067/",
+      "doi": "10.5152/tud.2023.23080",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

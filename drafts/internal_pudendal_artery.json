@@ -1,0 +1,34 @@
+{
+  "conceptId": "internal_pudendal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This vessel is a terminal branch of the anterior hypogastric trunk that provides blood to the external genitalia.",
+      "sourceId": "gray_1918_iliac_arteries",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The artery travels through the greater sciatic foramen and enters the perineum via the lesser sciatic foramen.",
+      "sourceId": "gray_1918_iliac_arteries",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It moves forward along the pubic ramus before piercing the urogenital diaphragm to split into the deep and dorsal arteries of the penis.",
+      "sourceId": "gray_1918_iliac_arteries",
+      "locator": "text"
+    },
+    {
+      "field": "clinical",
+      "value": "If the artery is small or lacks branches, an accessory pudendal vessel may provide the necessary blood supply.",
+      "sourceId": "gray_1918_iliac_arteries",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

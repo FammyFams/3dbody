@@ -1,0 +1,38 @@
+{
+  "conceptId": "proper_hepatic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The proper hepatic artery is a branch of the common hepatic artery.",
+      "sourceId": "pmc_11964118",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood to the liver via its left and right hepatic branches.",
+      "sourceId": "pmc_11964118",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The right hepatic artery branch also supplies the gallbladder through the cystic artery.",
+      "sourceId": "pmc_11964118",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11964118",
+      "title": "Absence of the Proper Hepatic Artery Detected on Cadaveric Dissection",
+      "author": "Tsakotos G, Triantafyllou G, Lyros O, Paschopoulos I, Piagkou M",
+      "version": "Cureus (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964118/",
+      "doi": "10.7759/cureus.79957",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

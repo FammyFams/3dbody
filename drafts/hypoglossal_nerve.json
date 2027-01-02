@@ -1,0 +1,47 @@
+{
+  "conceptId": "hypoglossal_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The nerve is located in close proximity to the extracranial internal carotid artery at the skull base.",
+      "sourceId": "pmc_13517042",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to this nerve can result in tongue deviation, difficulty speaking or swallowing, and atrophy of the tongue.",
+      "sourceId": "pmc_13517042",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Nerve dysfunction may occur due to mechanical pressure from an expanding arterial wall or lack of blood supply.",
+      "sourceId": "pmc_13517042",
+      "locator": "1. Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12661075",
+      "title": "Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII)",
+      "author": "Fenech M, Gallagher J, Wishart LR, Berry C, Foster-Greenwood M",
+      "version": "Journal of medical radiation sciences (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12661075/",
+      "doi": "10.1002/jmrs.70010",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13517042",
+      "title": "Isolated Hypoglossal Nerve Palsy Associated with Internal Carotid Artery Dissection: A Systematic Review",
+      "author": "Frisina P, Panebianco V, Valentini F, Iacuzio A, Cavaliere C, Romeo U, Carbone I, Borghetti L, Messineo D",
+      "version": "Neurology international (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13517042/",
+      "doi": "10.3390/neurolint18080150",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

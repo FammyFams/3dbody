@@ -1,0 +1,22 @@
+{
+  "conceptId": "iliocostalis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The iliocostalis is a muscle group situated on the lateral side of the back.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This group consists of three specific muscles located in the cervical, thoracic, and lumbar areas.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

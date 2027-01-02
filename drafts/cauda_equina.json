@@ -1,0 +1,59 @@
+{
+  "conceptId": "cauda_equina",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The cauda equina is a collection of lumbosacral nerve roots that extend downward from the conus medullaris.",
+      "sourceId": "pmc_13265969",
+      "locator": "Review"
+    },
+    {
+      "field": "course",
+      "value": "These nerve roots travel through the lumbar cistern and exit the dural sac to provide innervation to the pelvic organs, perineum, and lower limbs.",
+      "sourceId": "pmc_13265969",
+      "locator": "Review"
+    },
+    {
+      "field": "summary",
+      "value": "Blood for these nerve roots comes mainly from the lateral sacral and lumbar arteries, along with the anterior spinal artery.",
+      "sourceId": "pmc_13265969",
+      "locator": "Review"
+    },
+    {
+      "field": "sensory",
+      "value": "These nerves are responsible for lower limb sensation and the control of bladder and bowel functions.",
+      "sourceId": "pmc_12085014",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The cauda equina is a long collection of nerves that looks like a horse's tail.",
+      "sourceId": "openstax_ap_2e_ch13_2",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13265969",
+      "title": "Cauda Equina Syndrome: A Narrative Review Exploring the Pathophysiology, Clinical Spectrum, Diagnostic Strategies, and Time-Critical Management",
+      "author": "Aduri TT, Mishra PK, Verma V, Jain N, Prasad SS",
+      "version": "Cureus (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13265969/",
+      "doi": "10.7759/cureus.108930",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12085014",
+      "title": "The implications of surgery on sexual dysfunction in patients with lumbar disc herniation with cauda equina syndrome: a systematic review",
+      "author": "Moradi Z, Shahali S, Ahmadi F, Montazeri A",
+      "version": "BMC musculoskeletal disorders (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12085014/",
+      "doi": "10.1186/s12891-025-08736-3",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

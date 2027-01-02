@@ -1,0 +1,43 @@
+{
+  "conceptId": "anterior_jugular_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The anterior jugular veins are formed by the merging of various superficial veins in the suprahyoid area.",
+      "sourceId": "pmc_5793692",
+      "locator": "DISCUSSION"
+    },
+    {
+      "field": "course",
+      "value": "These veins travel down the neck between the midline and the front edge of the sternocleidomastoid muscle.",
+      "sourceId": "pmc_5793692",
+      "locator": "DISCUSSION"
+    },
+    {
+      "field": "course",
+      "value": "At the lower neck level, these vessels move under the sternocleidomastoid muscle to connect with the external jugular or subclavian veins.",
+      "sourceId": "pmc_5793692",
+      "locator": "DISCUSSION"
+    },
+    {
+      "field": "clinical",
+      "value": "Damaging these vessels during neck surgery can cause bleeding and lead to the development of a hematoma.",
+      "sourceId": "pmc_5793692",
+      "locator": "DISCUSSION"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_5793692",
+      "title": "The Danger Zone in the Anterior Neck: Anatomical Landmarks to Avoid Injury to Anterior Jugular Vein During Face-Lift and Neck-Lift",
+      "author": "Swiergosz AM, Gunn JS, Schulz SA, Henderson JT, Choo JH, Mowlavi A, Wilhelmi BJ",
+      "version": "Eplasty (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5793692/",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "conceptId": "internal_carotid_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The internal carotid artery serves as a primary vessel providing blood to the brain.",
+      "sourceId": "pmc_12412266",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "course",
+      "value": "The vessel follows a complicated route through both its extracranial and intracranial sections.",
+      "sourceId": "pmc_12412266",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to the internal carotid artery can lead to hypoglossal nerve dysfunction through mechanical pressure or lack of blood flow.",
+      "sourceId": "pmc_13517042",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The internal carotid artery originates from the common carotid artery and provides blood to the brain.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the temporal bone's carotid canal to reach the brain's base.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The artery starts by forming a structure called the carotid sinus.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It joins with the vertebral artery branches to create the arterial circle.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the temporal bone's carotid canal before entering the skull's base via the carotid foramen.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The artery first creates a dilation called the carotid sinus, which houses important sensory receptors.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12412266",
+      "title": "Anatomical Variations of the Internal Carotid Artery: A Systematic Review",
+      "author": "Carneiro da Costa A, Rodrigues de Sousa L, Alexandre Alves VA, Ramos Martins C, Leitão Batista L, Bandeira Ferraz AA, Habib N, Barreto de Melo Rêgo MJ",
+      "version": "Cureus (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412266/",
+      "doi": "10.7759/cureus.89435",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13517042",
+      "title": "Isolated Hypoglossal Nerve Palsy Associated with Internal Carotid Artery Dissection: A Systematic Review",
+      "author": "Frisina P, Panebianco V, Valentini F, Iacuzio A, Cavaliere C, Romeo U, Carbone I, Borghetti L, Messineo D",
+      "version": "Neurology international (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13517042/",
+      "doi": "10.3390/neurolint18080150",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

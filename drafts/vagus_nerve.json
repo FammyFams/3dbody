@@ -1,0 +1,83 @@
+{
+  "conceptId": "vagus_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The vagus nerve is linked to the enteric nervous system to create a bidirectional communication pathway called the brain-gut axis.",
+      "sourceId": "pmc_13376482",
+      "locator": "Vagus nerve"
+    },
+    {
+      "field": "summary",
+      "value": "The vagus nerve acts as a bidirectional communication link between the gut and the brain.",
+      "sourceId": "pmc_13414276",
+      "locator": "Vagal pathway: a neural bridge transmitting abnormal intestinal signals to the central ner"
+    },
+    {
+      "field": "clinical",
+      "value": "Spinal cord injuries can cause the vagus nerve to transmit abnormal sensory information due to changes in the intestinal environment.",
+      "sourceId": "pmc_13414276",
+      "locator": "Vagal pathway: a neural bridge transmitting abnormal intestinal signals to the central ner"
+    },
+    {
+      "field": "course",
+      "value": "An intact vagus nerve is necessary for microbiota-related changes to influence brain behavior and neurogenesis.",
+      "sourceId": "pmc_13414276",
+      "locator": "Vagal pathway: a neural bridge transmitting abnormal intestinal signals to the central ner"
+    },
+    {
+      "field": "summary",
+      "value": "The vagus nerve helps maintain homeostasis for organs located in the upper abdomen and thorax.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This nerve mainly reaches autonomic ganglia within the upper abdominal and thoracic regions.",
+      "sourceId": "openstax_ap_2e_ch13_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The vagus nerve contains a portion that is responsible for the gag reflex.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "sensory",
+      "value": "This nerve provides taste sensation for the very back of the tongue near the pharynx.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The vagus nerve is a cranial nerve that carries both motor and sensory fibers.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13376482",
+      "title": "Noninvasive electrical neuromodulation involving vagus nerve mechanism for functional constipation and irritable bowel syndrome with constipation",
+      "author": "Liu J, Lv C, Zhu X, Hong N, Huang Y, Sun C, Wang Y, Yan Y, Huang Y, Yu Y",
+      "version": "Therapeutic advances in gastroenterology (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13376482/",
+      "doi": "10.1177/17562848261469142",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13414276",
+      "title": "Gut-brain axis mechanisms of remote brain dysfunction after traumatic spinal cord injury: immune inflammation, the vagus nerve, and neuroendocrine pathways",
+      "author": "Liu Y, Zhang H, Ren B",
+      "version": "Frontiers in cellular neuroscience (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13414276/",
+      "doi": "10.3389/fncel.2026.1879641",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

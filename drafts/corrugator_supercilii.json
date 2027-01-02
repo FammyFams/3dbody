@@ -1,0 +1,53 @@
+{
+  "conceptId": "corrugator_supercilii",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The corrugator supercilii muscle serves as a pathway for the supratrochlear and supraorbital nerves.",
+      "sourceId": "pmc_4516933",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The supratrochlear nerve can enter this muscle as one nerve or split into two branches.",
+      "sourceId": "pmc_4516933",
+      "locator": "2. Results"
+    },
+    {
+      "field": "summary",
+      "value": "The corrugator supercilii muscle is responsible for creating wrinkles above the eyebrows.",
+      "sourceId": "pmc_13433588",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The muscle is located near the branches of the supraorbital nerve and artery.",
+      "sourceId": "pmc_13433588",
+      "locator": "Dissection Protocol"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_4516933",
+      "title": "Topographic Relationship between the Supratrochlear Nerve and Corrugator Supercilii Muscle--Can This Anatomical Knowledge Improve the Response to Botulinum Toxin Injections in Chronic Migraine?",
+      "author": "Lee HJ, Choi KS, Won SY, Apinuntrum P, Hu KS, Kim ST, Tansatit T, Kim HJ",
+      "version": "Toxins (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4516933/",
+      "doi": "10.3390/toxins7072629",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13433588",
+      "title": "Corrugator Supercilii Muscle and Its Relationship with Neurovascular Structures of the Frontal Region: A Cadaveric Study",
+      "author": "Yildiz N, Nteli Chatzioglou G, Coşkun O, Kale A, Gayretli Ö",
+      "version": "Aesthetic plastic surgery (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13433588/",
+      "doi": "10.1007/s00266-026-05933-w",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

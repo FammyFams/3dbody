@@ -1,0 +1,56 @@
+{
+  "conceptId": "vertebral_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The vertebral vein is a vessel located near the internal jugular vein in the neck.",
+      "sourceId": "pmc_9363795",
+      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation"
+    },
+    {
+      "field": "course",
+      "value": "This vein travels along the side of the cervical vertebrae, moving through the transverse foramina starting from the atlas.",
+      "sourceId": "pmc_9363795",
+      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation"
+    },
+    {
+      "field": "course",
+      "value": "As it moves downward, the vessel sits in front of the first part of the subclavian artery.",
+      "sourceId": "pmc_9363795",
+      "locator": "Anatomic Considerations for Internal Jugular Vein Cannulation"
+    },
+    {
+      "field": "clinical",
+      "value": "Rotating the head too much can change vessel positions, leading to accidental needle entry into the vertebral vein.",
+      "sourceId": "pmc_9363795",
+      "locator": "C onclusion"
+    },
+    {
+      "field": "summary",
+      "value": "The vertebral vein is the venous equivalent of the vertebral artery.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "These vessels originate from the spinal cord and brain base, traveling through the cervical intervertebral foramina.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9363795",
+      "title": "Inadvertent Vertebral Vein Cannulation: Anatomical Considerations and Practical Aspects",
+      "author": "Vadi S",
+      "version": "Indian journal of critical care medicine : peer-reviewed, official publication of Indian Society of Critical Care Medicine (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9363795/",
+      "doi": "10.5005/jp-journals-10071-24281",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

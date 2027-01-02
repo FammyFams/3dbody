@@ -1,0 +1,44 @@
+{
+  "conceptId": "inferior_epigastric_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The inferior epigastric vein is a vessel that can be joined to the internal spermatic vein.",
+      "sourceId": "pmc_10196765",
+      "locator": "Opening of the extraperitoneal space"
+    },
+    {
+      "field": "course",
+      "value": "Surgeons identify the inferior epigastric vein and its associated arteries using a microvascular Doppler probe.",
+      "sourceId": "pmc_10196765",
+      "locator": "Left spermatic-inferior epigastric vein anastomosis"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel is created by the merging of the inferior epigastric artery's accompanying veins.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The vein connects with the superior epigastric vein at a point above.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10196765",
+      "title": "Microvascular Doppler-assisted Microsurgical Left Spermatic-inferior Epigastric Vein Anastomosis for Treating Nutcracker Syndrome-associated Varicocele",
+      "author": "Han H, Li J, Lei H, Yin H, Tian L",
+      "version": "European urology open science (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10196765/",
+      "doi": "10.1016/j.euros.2023.04.012",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

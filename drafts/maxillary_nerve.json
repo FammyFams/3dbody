@@ -1,0 +1,53 @@
+{
+  "conceptId": "maxillary_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "sensory",
+      "value": "Branches of the maxillary nerve provide the sensation for both the soft and hard palate.",
+      "sourceId": "pmc_11198960",
+      "locator": "Anatomy"
+    },
+    {
+      "field": "course",
+      "value": "The maxillary nerve can be accessed through the pterygopalatine fossa via an intraoral route by going through the greater palatine canal.",
+      "sourceId": "pmc_11198960",
+      "locator": "Technique of Maxillary Nerve Block Administration"
+    },
+    {
+      "field": "course",
+      "value": "An infrazygomatic approach involves inserting a needle below the zygomatic arch toward the pterygopalatine fossa.",
+      "sourceId": "pmc_11198960",
+      "locator": "Technique of Maxillary Nerve Block Administration"
+    },
+    {
+      "field": "course",
+      "value": "The maxillary nerve follows a complex path involving the foramen rotundum, the pterygopalatine fossa, and the infraorbital canal.",
+      "sourceId": "pmc_12804568",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11198960",
+      "title": "The Maxillary Nerve Block in Cleft Palate Care: A Review of the Literature and Expert's Opinion on the Preferred Technique of Administration",
+      "author": "Peters JJ, Jacobs K, Munill M, Top APC, Stevens MF, Ronde EM, Don Griot JPW, Lachkar N, Breugem CC",
+      "version": "The Journal of craniofacial surgery (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11198960/",
+      "doi": "10.1097/scs.0000000000010343",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12804568",
+      "title": "Research Progress on Radiofrequency Treatment of Primary Trigeminal Neuralgia in the V2 Maxillary Nerve",
+      "author": "Zhang H, Xiao C, Wang H",
+      "version": "Pain and therapy (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804568/",
+      "doi": "10.1007/s40122-025-00810-x",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

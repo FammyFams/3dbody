@@ -1,0 +1,53 @@
+{
+  "conceptId": "superficial_temporal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superficial temporal artery is a final branch of the external carotid artery.",
+      "sourceId": "pmc_10116177",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel provides blood to various regions of the face and scalp.",
+      "sourceId": "pmc_10116177",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "It moves toward the temporal crest and enters the subcutaneous plane to reach the forehead muscle.",
+      "sourceId": "pmc_10116177",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The wall of a superficial temporal artery aneurysm is thin and lacks the internal elastic lamina.",
+      "sourceId": "pmc_9805649",
+      "locator": "Case report"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10116177",
+      "title": "The Superficial Temporal Artery: Anatomy and Clinical Significance in the Era of Facial Surgery and Aesthetic Medicine",
+      "author": "Daskalopoulou D, Matsas A, Chrysikos D, Troupis T",
+      "version": "Acta medica academica (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116177/",
+      "doi": "10.5644/ama2006-124.393",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9805649",
+      "title": "True superficial temporal artery aneurysm: A case after extracranial-intracranial bypass surgery and a systematic review",
+      "author": "Itani M, Shimizu K, Tani S, Fujimoto M, Ogata H, Yoshida S, Hirata Y, Akiyama Y",
+      "version": "Surgical neurology international (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9805649/",
+      "doi": "10.25259/sni_848_2022",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

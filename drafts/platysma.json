@@ -1,0 +1,71 @@
+{
+  "conceptId": "platysma",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The platysma is a wide, thin muscle situated beneath the subcutaneous fat covering most of the neck.",
+      "sourceId": "pmc_9783622",
+      "locator": "2. Anatomy of the Platysma Muscle"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle receives its blood supply from the suprascapular and submental arteries.",
+      "sourceId": "pmc_9783622",
+      "locator": "2. Anatomy of the Platysma Muscle"
+    },
+    {
+      "field": "summary",
+      "value": "The platysma originates from the pectoralis major fascia and terminates at the anterior deltoid.",
+      "sourceId": "pmc_9783622",
+      "locator": "2. Anatomy of the Platysma Muscle"
+    },
+    {
+      "field": "summary",
+      "value": "The platysma is a muscle used in reconstructive surgery to repair various defects in the face, mouth, and pharynx.",
+      "sourceId": "pmc_3858153",
+      "locator": "I. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The submental artery serves as the primary blood source for both the platysma muscle and its overlying skin.",
+      "sourceId": "pmc_3858153",
+      "locator": "I. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "The flap may fail due to ischemia or venous congestion, which can lead to the loss of the skin paddle or the creation of a fistula.",
+      "sourceId": "pmc_3858153",
+      "locator": "I. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Surgical dissection, previous radiation, or scarring can impair the venous drainage and arterial supply of the muscle.",
+      "sourceId": "pmc_3858153",
+      "locator": "I. Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9783622",
+      "title": "Anatomical Proposal for Botulinum Neurotoxin Injection Targeting the Platysma Muscle for Treating Platysmal Band and Jawline Lifting: A Review",
+      "author": "Yi KH, Lee JH, Lee K, Hu HW, Lee HJ, Kim HJ",
+      "version": "Toxins (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9783622/",
+      "doi": "10.3390/toxins14120868",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_3858153",
+      "title": "Platysma myocutaneous flap - its current role in reconstructive surgery of oral soft tissue defects",
+      "author": "Eckardt AM",
+      "version": "Journal of the Korean Association of Oral and Maxillofacial Surgeons (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3858153/",
+      "doi": "10.5125/jkaoms.2013.39.1.3",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

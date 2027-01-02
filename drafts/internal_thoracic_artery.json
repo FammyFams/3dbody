@@ -1,0 +1,71 @@
+{
+  "conceptId": "internal_thoracic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The internal thoracic artery provides blood to the chest wall and splits into the superior epigastric and musculophrenic arteries.",
+      "sourceId": "pmc_12856504",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "summary",
+      "value": "The internal thoracic arteries are frequently utilized as conduits for coronary artery bypass grafting.",
+      "sourceId": "pmc_8711206",
+      "locator": "Background"
+    },
+    {
+      "field": "summary",
+      "value": "These arteries possess specific molecular properties that make them better than other grafts at preventing atherosclerosis.",
+      "sourceId": "pmc_8711206",
+      "locator": "Background"
+    },
+    {
+      "field": "clinical",
+      "value": "Harvesting the artery in a pedicled manner can impair blood flow to the sternum and cause wound complications.",
+      "sourceId": "pmc_8711206",
+      "locator": "Skeletonized versus pedicled ITAs harvesting"
+    },
+    {
+      "field": "clinical",
+      "value": "Skeletonizing the artery during harvest can increase the graft's length, caliber, and flow capacity.",
+      "sourceId": "pmc_8711206",
+      "locator": "Skeletonized versus pedicled ITAs harvesting"
+    },
+    {
+      "field": "summary",
+      "value": "The internal thoracic artery is also known as the mammary artery.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It provides blood to the anterior chest wall, the heart's pericardium, and the thymus.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12856504",
+      "title": "Comparative Efficacy and Safety of Vasodilators Used to Prevent Internal Thoracic Artery Spasm in Coronary Artery Bypass Grafting: A Systematic Review",
+      "author": "Qaiser Aziz Khan M, Ahmad S, Awan M, Navid Syed Z, Shetty S",
+      "version": "Cureus (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12856504/",
+      "doi": "10.7759/cureus.100466",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8711206",
+      "title": "All we need to know about internal thoracic artery harvesting and preparation for myocardial revascularization: a systematic review",
+      "author": "Masroor M, Zhou K, Chen C, Fu X, Zhao Y",
+      "version": "Journal of cardiothoracic surgery (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8711206/",
+      "doi": "10.1186/s13019-021-01733-2",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

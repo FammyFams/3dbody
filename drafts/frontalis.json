@@ -1,0 +1,71 @@
+{
+  "conceptId": "frontalis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The frontalis muscle is a thin, four-sided muscle that is attached to the superficial fascia without any bony connections.",
+      "sourceId": "pmc_11668188",
+      "locator": "Anatomy and related surgical aspects"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle is the sole structure responsible for lifting the eyebrow and influences the appearance and function of the forehead and eyelid.",
+      "sourceId": "pmc_11668188",
+      "locator": "Anatomy and related surgical aspects"
+    },
+    {
+      "field": "summary",
+      "value": "The frontalis muscle fibers connect to the eyebrow and blend with several other muscles including the procerus, corrugator supercilii, and orbicularis oculi.",
+      "sourceId": "pmc_11668188",
+      "locator": "Anatomy and related surgical aspects"
+    },
+    {
+      "field": "summary",
+      "value": "The frontalis muscle is situated within the galea aponeurotica at its top and thins out near the temporal ridge.",
+      "sourceId": "pmc_11668188",
+      "locator": "Anatomy and related surgical aspects"
+    },
+    {
+      "field": "clinical",
+      "value": "Weakening the frontalis muscle can reveal a hidden eyelid ptosis that was previously being compensated for by involuntary muscle activity.",
+      "sourceId": "pmc_10638666",
+      "locator": "Eyelid and Eyebrow Ptosis Assessment"
+    },
+    {
+      "field": "clinical",
+      "value": "The lateral portion of the eyebrow has less support from the frontalis muscle than the medial area, making it more prone to sagging.",
+      "sourceId": "pmc_10638666",
+      "locator": "Eyelid and Eyebrow Ptosis Assessment"
+    },
+    {
+      "field": "summary",
+      "value": "The position of the eyebrow is determined by the balance of forces between the frontalis and the depressor complex.",
+      "sourceId": "pmc_10638666",
+      "locator": "PRETREATMENT ASSESSMENT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11668188",
+      "title": "Journey of frontalis muscle advancement in severe blepharoptosis: Review of the techniques, modifications, and outcomes",
+      "author": "Bhattacharjee K, Sawarkar K, Soni D, Wavikar G",
+      "version": "Indian journal of ophthalmology (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11668188/",
+      "doi": "10.4103/ijo.ijo_357_24",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_10638666",
+      "title": "Integrative Assessment for Optimizing Aesthetic Outcomes When Treating Glabellar Lines With Botulinum Toxin Type A: An Appreciation of the Role of the Frontalis",
+      "author": "Bertucci V, Carruthers JD, Sherman DD, Gallagher CJ, Brown J",
+      "version": "Aesthetic surgery journal (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10638666/",
+      "doi": "10.1093/asj/sjac267",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

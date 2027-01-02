@@ -1,0 +1,53 @@
+{
+  "conceptId": "common_iliac_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The average length of the common iliac artery is approximately 5.59 centimeters.",
+      "sourceId": "pmc_11725543",
+      "locator": "Results"
+    },
+    {
+      "field": "summary",
+      "value": "The common iliac arteries are the primary vessels that distribute blood to the pelvis and the lower extremities.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The aorta splits into the left and right common iliac arteries near the fourth lumbar vertebra.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "These arteries bifurcate into the internal and external iliac arteries at the lumbar-sacral joint.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11725543",
+      "title": "The anatomy of the common iliac artery: a meta-analysis based on 5785 cases",
+      "author": "Koziej M, Toppich J, Wilk J, Plutecki D, Ostrowski P, Rams D, Fijałkowska M, Ghosh SK, Mazur M, Pacholczak-Madej R, Walocha J, Bonczar M",
+      "version": "Anatomical science international (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11725543/",
+      "doi": "10.1007/s12565-024-00808-z",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9865574",
+      "title": "Same Clinical Reality of Spontaneous Rupture of the Common Iliac Artery with Pseudoaneurysm Formation-Comparison of Two Therapeutical Solutions, Endovascular Stent-Graft and Open Surgical Correction, for Two Cases and Review of the Literature",
+      "author": "Moldovan H, Tiganasu R, Câlmâc L, Voica C, Broască M, Diaconu C, Ichim V, Cacoveanu M, Mirea L, Nica C, Minoiu C, Dobra I, Gheorghiță D, Dorobanțu L, Molnar A, Iliuță L",
+      "version": "Journal of clinical medicine (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9865574/",
+      "doi": "10.3390/jcm12020713",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

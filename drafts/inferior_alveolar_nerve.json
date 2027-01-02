@@ -1,0 +1,47 @@
+{
+  "conceptId": "inferior_alveolar_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This nerve travels through the infratemporal fossa and moves alongside the inferior alveolar vessels inside the mandible.",
+      "sourceId": "pmc_13676312",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "course",
+      "value": "The nerve follows a path within the mandibular canal heading toward the mental foramen.",
+      "sourceId": "pmc_13676312",
+      "locator": "Cadaveric demonstration of the extra- and intramandibular course of the inferior alveolar "
+    },
+    {
+      "field": "clinical",
+      "value": "Injuries to the nerve can negatively affect a patient's ability to chew, speak, and maintain their mental well-being.",
+      "sourceId": "pmc_13750254",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13676312",
+      "title": "Beyond the Mandibular Canal: A Narrative Review of Inferior Alveolar Nerve Variations and Their Clinical Significance",
+      "author": "Moschogianni E, Triantafyllou G, Samolis A, Chrysikos D, Kolomvos N, Lazaridis N, Piagkou M",
+      "version": "Cureus (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676312/",
+      "doi": "10.7759/cureus.116431",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13750254",
+      "title": "Regenerative peptides for inferior alveolar nerve injury: a narrative review",
+      "author": "Froum S, Estrin N, Pico G, Yakubov M, Ahmad P, LaValle J",
+      "version": "Frontiers in dental medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13750254/",
+      "doi": "10.3389/fdmed.2026.1977522",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

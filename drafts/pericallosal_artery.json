@@ -1,0 +1,38 @@
+{
+  "conceptId": "pericallosal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The pericallosal artery provides blood flow to the corpus callosum and nearby brain areas.",
+      "sourceId": "pmc_11965253",
+      "locator": "Anatomy and embryology of the pericallosal artery (PCA)"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels through the lamina terminalis cistern and the interhemispheric fissure before reaching the callosal cistern.",
+      "sourceId": "pmc_11965253",
+      "locator": "Anatomy and embryology of the pericallosal artery (PCA)"
+    },
+    {
+      "field": "course",
+      "value": "The artery is often identified as the A3 segment of the anterior cerebral artery because it extends into the pericallosal sulcus.",
+      "sourceId": "pmc_11965253",
+      "locator": "Anatomy and embryology of the pericallosal artery (PCA)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11965253",
+      "title": "Pericallosal artery aneurysms: an evidence-based analysis of clinical presentations, therapeutic approaches, and outcome",
+      "author": "Badary A, Alrefaie K, Azab MA, Almealay YF, Alibraheemi MQ, Awuah WA, Hernández-Hernández A, Alrubaye SN, Ansari NM, Tanrikulu L, Atallah O",
+      "version": "Neurosurgical review (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11965253/",
+      "doi": "10.1007/s10143-025-03500-6",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

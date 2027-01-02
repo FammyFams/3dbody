@@ -1,0 +1,34 @@
+{
+  "conceptId": "superficial_external_pudendal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This artery originates from the medial aspect of the femoral artery near other vessels.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It travels medially after passing through the femoral sheath and fascia cribrosa.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The vessel provides blood to the lower abdomen, the penis and scrotum in males, and the labia majora in females.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It connects with the internal pudendal artery via various branches.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

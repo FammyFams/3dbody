@@ -1,0 +1,16 @@
+{
+  "conceptId": "external_intercostal",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "action",
+      "value": "These muscles assist in breathing in by lifting the rib cage to increase thoracic volume.",
+      "sourceId": "openstax_ap_2e_ch11_4",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

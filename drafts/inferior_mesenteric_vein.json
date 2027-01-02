@@ -1,0 +1,56 @@
+{
+  "conceptId": "inferior_mesenteric_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The inferior mesenteric vein typically drains into the splenic vein, though it can also connect to the superior mesenteric vein.",
+      "sourceId": "pmc_3809879",
+      "locator": "Anatomical overview"
+    },
+    {
+      "field": "course",
+      "value": "This vein is situated near the ligament of Treitz and travels beneath the pancreas's lower edge.",
+      "sourceId": "pmc_3809879",
+      "locator": "Anatomical overview"
+    },
+    {
+      "field": "clinical",
+      "value": "Tying off the inferior mesenteric vein without considering collateral vessels can cause ischemia or congestion in the left colon.",
+      "sourceId": "pmc_3809879",
+      "locator": "Anatomical overview"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior mesenteric vein is a vessel that flows into the portal vein.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The superior hemorrhoidal vein serves as the starting point for the inferior mesenteric vein.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This vein provides drainage for the rectum and the lower portion of the large intestine.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_3809879",
+      "title": "The relation between inferior mesenteric vein ligation and collateral vessels to splenic flexure: anatomical landmarks, technical precautions and clinical significance",
+      "author": "Al-Asari SF, Lim D, Min BS, Kim NK",
+      "version": "Yonsei medical journal (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3809879/",
+      "doi": "10.3349/ymj.2013.54.6.1484",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

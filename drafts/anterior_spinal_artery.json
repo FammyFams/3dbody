@@ -1,0 +1,47 @@
+{
+  "conceptId": "anterior_spinal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The anterior spinal artery is the most common arterial axis where spinal aneurysms occur.",
+      "sourceId": "pmc_13665321",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The cervical anterior spinal artery originates from the intracranial vertebral artery and supplies the front two-thirds of the spinal cord.",
+      "sourceId": "pmc_8576071",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Ischemia of the anterior spinal artery caused by stenosis can lead to medulla oblongata infarction and locked-in syndrome.",
+      "sourceId": "pmc_8576071",
+      "locator": "VA Stent Angioplasty and Balloon Angioplasty"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13665321",
+      "title": "Anterior Spinal Artery Aneurysms Associated with Coarctation of the Aorta: A Focused Narrative Review with an Illustrative Case",
+      "author": "Park DS, Chun YI, Roh HG, Park JJ, Jeon YS",
+      "version": "Journal of clinical medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13665321/",
+      "doi": "10.3390/jcm15197364",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8576071",
+      "title": "Role of the Cervical Anterior Spinal Artery in the Endovascular Treatment of Vascular Diseases: Bystander, Accomplice, Victim, or Friend?",
+      "author": "Zhang K, Li C, Hou K, Yu J",
+      "version": "Frontiers in neurology (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576071/",
+      "doi": "10.3389/fneur.2021.761006",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "conceptId": "transversus_abdominis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This muscle is positioned horizontally around the abdomen, resembling the front of a belt.",
+      "sourceId": "openstax_ap_2e_ch11_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "These abdominal muscles provide protection for internal organs in regions lacking bone.",
+      "sourceId": "openstax_ap_2e_ch11_4",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13866892",
+      "title": "Transversus Abdominis Plane Block versus Local Wound Infiltration for Postoperative Analgesia After Laparoscopic Inguinal Hernia Repair: A Systematic Review and Meta-Analysis",
+      "author": "Xu Z, Yuan Z, Liu C, Zhu S, Li B",
+      "version": "Journal of pain research (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13866892/",
+      "doi": "10.2147/jpr.s652405",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13272322",
+      "title": "Effect of transversus abdominis plane block on postoperative pain after nephrectomy: a systematic review",
+      "author": "Huang W, Wang J, Du Y, Wang J",
+      "version": "Frontiers in medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13272322/",
+      "doi": "10.3389/fmed.2026.1836287",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

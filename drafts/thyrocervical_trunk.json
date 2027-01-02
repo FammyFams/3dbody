@@ -1,0 +1,53 @@
+{
+  "conceptId": "thyrocervical_trunk",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The thyrocervical trunk is a vessel that can give rise to the inferior thyroid artery and the vertebral artery.",
+      "sourceId": "pmc_13068082",
+      "locator": "Text"
+    },
+    {
+      "field": "course",
+      "value": "This structure originates from the subclavian artery.",
+      "sourceId": "pmc_13068082",
+      "locator": "Text"
+    },
+    {
+      "field": "summary",
+      "value": "It typically gives off four branches, including the inferior thyroid, suprascapular, and transverse cervical arteries.",
+      "sourceId": "pmc_9902411",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "In most instances, the trunk branches away from the subclavian artery in an anterior direction.",
+      "sourceId": "pmc_9902411",
+      "locator": "Results"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13068082",
+      "title": "Anomalous Origin of the Vertebral Artery from Thyrocervical Trunk: A Rare Anatomical Variant",
+      "author": "Sharma A, Kaur G, Verma M, Singhal M",
+      "version": "Methodist DeBakey cardiovascular journal (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13068082/",
+      "doi": "10.14797/mdcvj.1810",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9902411",
+      "title": "The thyrocervical trunk: an analysis of its morphology and variations",
+      "author": "Ostrowski P, Bonczar M, Shafarenko K, Rams D, Dziedzic M, Gabryszuk K, Zarzecki M, Wojciechowski W, Walocha J, Koziej M",
+      "version": "Anatomical science international (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902411/",
+      "doi": "10.1007/s12565-022-00692-5",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

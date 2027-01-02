@@ -1,0 +1,77 @@
+{
+  "conceptId": "superior_sagittal_sinus",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The superior sagittal sinus is divided into three distinct sections: anterior, middle, and posterior.",
+      "sourceId": "pmc_13295164",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to different parts of the superior sagittal sinus creates unique difficulties for surgeons.",
+      "sourceId": "pmc_13295164",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The superior sagittal sinus is a large vein situated in the midline between the dura mater's layers inside the falx cerebri.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This structure collects the majority of the blood drained from the top of the cerebrum.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The superior sagittal sinus is the largest sinus and receives blood from most veins on the cerebrum's upper surface.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This structure serves as the primary site for cerebrospinal fluid reabsorption through the arachnoid granulations.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It is positioned in the midline between the dura mater's meningeal and periosteal layers inside the falx cerebri.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The sagittal sinus drains into the transverse sinuses located near the lambdoid suture.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13800599",
+      "title": "Superior Sagittal Sinus Thrombosis (SSST) After Neurosurgical Procedures: A Scoping Review of Etiology, Clinical Course, Diagnosis, and Management",
+      "author": "Begagić E, Pojskić M, Bečulić H, Arnautović K",
+      "version": "Brain sciences (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13800599/",
+      "doi": "10.3390/brainsci16111198",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13295164",
+      "title": "A systematic review of penetrating injuries to the superior sagittal sinus across two centuries",
+      "author": "Prince JE, Yangi K, Qureshi K, Goyal M, Olson JT, Gok E, Preul MC",
+      "version": "Frontiers in neurology (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13295164/",
+      "doi": "10.3389/fneur.2026.1789736",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

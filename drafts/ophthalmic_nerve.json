@@ -1,0 +1,32 @@
+{
+  "conceptId": "ophthalmic_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "Ophthalmic nerve palsy is a frequent complication that can occur in individuals suffering from tuberculous meningitis.",
+      "sourceId": "pmc_12963988",
+      "locator": "Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "The occurrence of ophthalmic nerve palsy is linked to the presence of hydrocephalus in patients.",
+      "sourceId": "pmc_12963988",
+      "locator": "Discussion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12963988",
+      "title": "Incidence of cranial and ophthalmic nerve palsy and associated risk factors in tuberculous meningitis: A systematic review and meta-regression analysis",
+      "author": "Eftekhari N, Gholizadeh M, Azizi Z, Najafi S, Mohammadi R, Arzaghi M, Hemat M, Aliaskari S, Esmaeili S, Zamiri R, Salimi O, Naseri Rad F, Yarahmadi D, Deravi N",
+      "version": "IBRO neuroscience reports (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963988/",
+      "doi": "10.1016/j.ibneur.2026.02.014",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

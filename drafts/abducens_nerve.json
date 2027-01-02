@@ -1,0 +1,53 @@
+{
+  "conceptId": "abducens_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The abducens nerve is the sixth cranial nerve which sends signals to the lateral rectus muscle to move the eye outward.",
+      "sourceId": "pmc_12577912",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The nucleus of the abducens nerve is located at the pontomedullary junction in a medial and dorsal position.",
+      "sourceId": "pmc_12577912",
+      "locator": "Discussion"
+    },
+    {
+      "field": "clinical",
+      "value": "Damage to this nerve can cause double vision and difficulty moving the eye toward the outside.",
+      "sourceId": "pmc_12577912",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The abducens nerve provides the motor supply to the lateral rectus muscle, which moves the eye outward.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12577912",
+      "title": "Chiari malformation I and abducens nerve palsy: an overview of the documented cases",
+      "author": "Atallah O, Sharshera MW, Awuah WA, Lavarone S, Ergen A, Chaurasia B",
+      "version": "Annals of medicine and surgery (2012) (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12577912/",
+      "doi": "10.1097/ms9.0000000000003868",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8579802",
+      "title": "A Review of Transposition Techniques for Treatment of Complete Abducens Nerve Palsy",
+      "author": "Akbari MR, Masoomian B, Mirmohammadsadeghi A, Sadeghi M",
+      "version": "Journal of current ophthalmology (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579802/",
+      "doi": "10.4103/joco.joco_42_21",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

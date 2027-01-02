@@ -1,0 +1,26 @@
+{
+  "conceptId": "mental_nerve",
+  "kind": "nerve",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The mental nerve features an anterior loop that requires precise preoperative evaluation during dental implant planning.",
+      "sourceId": "pmc_9226233",
+      "locator": "Discussion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_9226233",
+      "title": "Prevalence and extension of the anterior loop of the mental nerve in different populations and CBCT imaging settings: A systematic review and meta-analysis",
+      "author": "Hadilou M, Gholami L, Ghojazadeh M, Emadi N, Emadi N",
+      "version": "Imaging science in dentistry (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9226233/",
+      "doi": "10.5624/isd.20220001",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

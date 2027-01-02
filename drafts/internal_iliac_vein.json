@@ -1,0 +1,53 @@
+{
+  "conceptId": "internal_iliac_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Damage to this vein can lead to severe and difficult-to-manage bleeding within the pelvis.",
+      "sourceId": "pmc_13797659",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The internal iliac vein collects blood from the skin and organs located within the pelvis.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel originates from various minor veins, such as the umbilical veins located near the bladder.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It joins with the external iliac vein at the lower part of the sacroiliac joint to create the common iliac vein.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13797659",
+      "title": "Anatomical Variations in the Course of the Superior Gluteal Artery and Its Relationship to the Internal Iliac Vein: A Cadaveric Study",
+      "author": "Kostov S",
+      "version": "Reports (MDPI) (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13797659/",
+      "doi": "10.3390/reports9040379",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12744238",
+      "title": "The value of modified time-of-flight magnetic resonance venography in evaluating anatomical variations of the internal iliac vein",
+      "author": "Zuo Z, Zhang X, Zhu W, Wan C, Xu Y, Zhang Z, Zhao Y, Zhang D, Tao L",
+      "version": "European journal of radiology open (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744238/",
+      "doi": "10.1016/j.ejro.2025.100717",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

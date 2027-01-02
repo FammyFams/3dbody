@@ -1,0 +1,41 @@
+{
+  "conceptId": "middle_colic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This artery travels downward past the bottom edge of the pancreas toward the splenic flexure.",
+      "sourceId": "pmc_7644475",
+      "locator": "Subjects and methods"
+    },
+    {
+      "field": "course",
+      "value": "The middle colic artery can occasionally arise from the inferior mesenteric artery instead of the usual source.",
+      "sourceId": "pmc_8741724",
+      "locator": "Virtual measurements"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7644475",
+      "title": "A three-dimensional computed tomography angiography study of the anatomy of the accessory middle colic artery and implications for colorectal cancer surgery",
+      "author": "Yano M, Okazaki S, Kawamura I, Ito S, Nozu S, Ashitomi Y, Suzuki T, Kamio Y, Hachiya O",
+      "version": "Surgical and radiologic anatomy : SRA (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7644475/",
+      "doi": "10.1007/s00276-020-02511-w",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_8741724",
+      "title": "Re-interpreting mesenteric vascular anatomy on 3D virtual and/or physical models: positioning the middle colic artery bifurcation and its relevance to surgeons operating colon cancer",
+      "author": "Andersen BT, Stimec BV, Edwin B, Kazaryan AM, Maziarz PJ, Ignjatovic D",
+      "version": "Surgical endoscopy (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8741724/",
+      "doi": "10.1007/s00464-020-08242-8",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "conceptId": "internal_thoracic_veins",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The internal thoracic veins are small vessels that drain the diaphragm, the mediastinum, and various parts of the thoracic and abdominal walls.",
+      "sourceId": "pmc_7538324",
+      "locator": "Text"
+    },
+    {
+      "field": "summary",
+      "value": "These vessels, also known as internal mammary veins, remove blood from the front of the chest.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The blood collected by these veins travels into the brachiocephalic vein.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7538324",
+      "title": "Internal thoracic veins: Anatomy, plasticity and clinico-imaging relevance in small animal practice",
+      "author": "Ricciardi M, Casali A",
+      "version": "The Journal of veterinary medical science (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7538324/",
+      "doi": "10.1292/jvms.20-0064",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

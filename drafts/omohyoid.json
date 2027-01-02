@@ -1,0 +1,53 @@
+{
+  "conceptId": "omohyoid",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The omohyoid is an infrahyoid muscle that helps move and stabilize the hyoid bone and the larynx.",
+      "sourceId": "pmc_12519019",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The omohyoid muscle is unique among the infrahyoid muscles because it can show variations on both sides of the body.",
+      "sourceId": "pmc_12519019",
+      "locator": "Omohyoid variation"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle consists of two bellies joined by a middle tendon.",
+      "sourceId": "pmc_12915739",
+      "locator": "STRUCTURE"
+    },
+    {
+      "field": "clinical",
+      "value": "Cutting the omohyoid muscle can improve surgical visibility and reduce operation time without causing functional issues.",
+      "sourceId": "pmc_12915739",
+      "locator": "INTRODUCTION"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12519019",
+      "title": "Anatomical variations of the infrahyoid muscles and ansa cervicalis: a systematic review and an updated classification system for the omohyoid muscle",
+      "author": "Malkidou N, Papadopoulos V, Fiska A",
+      "version": "Anatomy & cell biology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12519019/",
+      "doi": "10.5115/acb.24.307",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12915739",
+      "title": "The omohyoid muscle in anterior cervical approaches: Forgotten anatomy with surgical and functional implications",
+      "author": "Aydın HA, Keskin E, Kalaycı M",
+      "version": "Journal of craniovertebral junction & spine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915739/",
+      "doi": "10.4103/jcvjs.jcvjs_196_25",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

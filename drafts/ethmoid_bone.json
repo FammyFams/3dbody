@@ -1,0 +1,16 @@
+{
+  "conceptId": "ethmoid_bone",
+  "kind": "bone",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This bone contributes to the upper part of the nasal septum and the medial wall of the orbit.",
+      "sourceId": "openstax_ap_2e_ch7_2",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

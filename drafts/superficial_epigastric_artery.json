@@ -1,0 +1,34 @@
+{
+  "conceptId": "superficial_epigastric_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This artery originates from the anterior portion of the femoral artery near the inguinal ligament.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It travels upward through the abdominal wall's superficial fascia toward the umbilicus.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The vessel provides blood to the skin, superficial fascia, and subinguinal lymph glands.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "It connects with the inferior epigastric artery and the corresponding vessel on the other side.",
+      "sourceId": "gray_1918_femoral_artery",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,71 @@
+{
+  "conceptId": "pectoralis_minor",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The brachial plexus and the axillary artery pass deep to the pectoralis minor muscle.",
+      "sourceId": "pmc_10426640",
+      "locator": "Thoracic outlet anatomy and biomechanics"
+    },
+    {
+      "field": "summary",
+      "value": "The pectoralis minor is a rectangular chest muscle situated behind and deep to the pectoralis major.",
+      "sourceId": "pmc_10617980",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle forms a portion of the anterior wall of the axilla.",
+      "sourceId": "pmc_10617980",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "summary",
+      "value": "It serves as an anatomical landmark for the brachial plexus cords, axillary arteries, and medial pectoral nerves.",
+      "sourceId": "pmc_10617980",
+      "locator": "Introduction and background"
+    },
+    {
+      "field": "summary",
+      "value": "The pectoralis minor is a muscle located on the anterior thorax.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle rotates the shoulder forward and helps with breathing.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The pectoralis minor is a muscle located on the anterior thorax.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_10426640",
+      "title": "Pectoralis minor syndrome - review of pathoanatomy, diagnosis, and management of the primary cause of neurogenic thoracic outlet syndrome",
+      "author": "Ahmed AS, Graf AR, Karzon AL, Graulich BL, Egger AC, Taub SM, Gottschalk MB, Bowers RL, Wagner ER",
+      "version": "JSES reviews, reports, and techniques (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426640/",
+      "doi": "10.1016/j.xrrt.2022.05.008",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_10617980",
+      "title": "Anatomical Variations in the Pectoralis Minor Muscle Origin and Insertion: A Systematic Review",
+      "author": "AlHarbi Y",
+      "version": "Cureus (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10617980/",
+      "doi": "10.7759/cureus.46329",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

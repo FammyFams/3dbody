@@ -1,0 +1,59 @@
+{
+  "conceptId": "brachiocephalic_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "These aneurysms are typically found by chance during imaging, but they can cause pressure on nearby structures or burst.",
+      "sourceId": "pmc_7330298",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "This vessel travels across the upper mediastinum to connect with the right brachiocephalic vein and form the superior vena cava.",
+      "sourceId": "pmc_9000070",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Anomalies such as subaortic or retroesophageal courses of this vein are linked to genetic conditions and heart defects.",
+      "sourceId": "pmc_9000070",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "The absence of the left brachiocephalic vein is linked to the persistence of the left superior vena cava.",
+      "sourceId": "pmc_9000070",
+      "locator": "5.2. Interpretation"
+    },
+    {
+      "field": "course",
+      "value": "The brachiocephalic veins drain the upper thoracic area and eventually join to create the superior vena cava.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7330298",
+      "title": "Brachiocephalic vein aneurysm: a systematic review of the literature",
+      "author": "Nguyen Q, Olive JK, Vervoort D, Phan K, Luc JGY",
+      "version": "Journal of thoracic disease (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7330298/",
+      "doi": "10.21037/jtd.2020.04.39",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9000070",
+      "title": "Prenatal Diagnosis and Postnatal Outcomes of Left Brachiocephalic Vein Abnormalities: Systematic Review",
+      "author": "Gaeta G, Fesslova V, Villanacci R, Morano D, Candiani M, Pozzoni M, Papale M, Spinillo SL, Chiarello C, Cavoretto PI",
+      "version": "Journal of clinical medicine (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9000070/",
+      "doi": "10.3390/jcm11071805",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

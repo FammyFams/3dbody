@@ -1,0 +1,32 @@
+{
+  "conceptId": "depressor_labii_inferioris",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The depressor labii inferioris is a primary muscle that moves the lower lip downward during a smile.",
+      "sourceId": "pmc_11626216",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle receives its nerve supply from the marginal mandibular nerve, which originates from the facial nerve.",
+      "sourceId": "pmc_11626216",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_11626216",
+      "title": "Depressor Labii Inferioris Muscle Palsy After Chin Augmentation",
+      "author": "Kurtoglu AV, Ozturk Kurtoglu S, Matur Z",
+      "version": "Cureus (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11626216/",
+      "doi": "10.7759/cureus.73309",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

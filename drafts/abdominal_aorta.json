@@ -1,0 +1,53 @@
+{
+  "conceptId": "abdominal_aorta",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Injuries to the abdominal aorta like penetrating aortic ulcers can lead to lower limb ischemia through distal embolism.",
+      "sourceId": "pmc_12250697",
+      "locator": "1.2. Penetrating Aortic Ulcer (PAU)"
+    },
+    {
+      "field": "course",
+      "value": "The infrarenal section of the abdominal aorta is the specific area where a balloon catheter is placed.",
+      "sourceId": "pmc_13163405",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The abdominal aorta is the section of the aorta located below the aortic hiatus and above the common iliac arteries.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The aorta passes through a specific opening in the diaphragm to reach the abdominal area.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12250697",
+      "title": "Narrative and Pictorial Review on State-of-the-Art Endovascular Treatment for Focal Non-Infected Lesions of the Abdominal Aorta: Anatomical Challenges, Technical Solutions, and Clinical Outcomes",
+      "author": "D'Oria M, Ascione M, Spath P, Piffaretti G, Gallitto E, Mansour W, Logiacco AM, Badalamenti G, Cappiello A, Moretti G, Di Marzo L, Faggioli G, Gargiulo M, Lepidi S",
+      "version": "Journal of clinical medicine (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250697/",
+      "doi": "10.3390/jcm14134798",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13163405",
+      "title": "Assessment of Abdominal Aorta Balloon Occlusion Efficiency and Safety in Patients with Placenta Accreta Spectrum Disorder: A Systematic Review and Meta-Analysis",
+      "author": "Abdukassimova M, Aimagambetova G, Terzic M, Rakhat A, Togyzbayeva K, Saidildina L, Bapayeva G",
+      "version": "Journal of clinical medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163405/",
+      "doi": "10.3390/jcm15093400",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

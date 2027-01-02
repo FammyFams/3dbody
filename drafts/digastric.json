@@ -1,0 +1,71 @@
+{
+  "conceptId": "digastric",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Recognizing anatomical variations of this muscle helps surgeons avoid misidentifying them as tumors or lymph nodes.",
+      "sourceId": "pmc_6449592",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The digastric muscle consists of anterior and posterior bellies joined by an intermediate tendon.",
+      "sourceId": "pmc_12178700",
+      "locator": "Structure and function"
+    },
+    {
+      "field": "summary",
+      "value": "These muscles form a sling-like pulley that attaches to the hyoid bone.",
+      "sourceId": "pmc_12178700",
+      "locator": "Structure and function"
+    },
+    {
+      "field": "action",
+      "value": "The muscles assist in opening the mandible and lifting the hyoid bone during swallowing.",
+      "sourceId": "pmc_12178700",
+      "locator": "Structure and function"
+    },
+    {
+      "field": "summary",
+      "value": "The digastric muscle consists of two parts that function together to move the hyoid bone and larynx during swallowing.",
+      "sourceId": "openstax_ap_2e_ch11_3",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The digastric muscle functions to lift the hyoid bone and larynx while also helping to lower the mandible.",
+      "sourceId": "openstax_ap_2e_ch11_3_figures",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle begins at the mandible and the temporal bone.",
+      "sourceId": "openstax_ap_2e_ch11_3_figures",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6449592",
+      "title": "Anatomy and variations of digastric muscle",
+      "author": "Kim SD, Loukas M",
+      "version": "Anatomy & cell biology (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449592/",
+      "doi": "10.5115/acb.2019.52.1.1",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12178700",
+      "title": "The trochlea for the intermediate tendon of the digastric muscle: a review",
+      "author": "du Plooy X, Kunisada Y, Cardona JJ, Tabira Y, Bubb KC, Raeburn K, Ibaragi S, Iwanaga J, Tubbs RS",
+      "version": "Anatomy & cell biology (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12178700/",
+      "doi": "10.5115/acb.24.178",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "conceptId": "external_pudendal_veins",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "The superficial external pudendal vein joins the great saphenous vein near the fossa ovalis.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    }
+  ],
+  "sources": []
+}

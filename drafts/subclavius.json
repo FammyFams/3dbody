@@ -1,0 +1,62 @@
+{
+  "conceptId": "subclavius",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The subclavius muscle is a structure that may help regulate the movement of the upper limb.",
+      "sourceId": "pmc_8742971",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The muscle can have a fibrous expansion that attaches to the coracoid process.",
+      "sourceId": "pmc_8742971",
+      "locator": "Anatomical preparation"
+    },
+    {
+      "field": "clinical",
+      "value": "Knowledge of the subclavius anatomy is important for understanding neural compression syndromes.",
+      "sourceId": "pmc_8742971",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The subclavius is an anterior muscle of the thorax.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle stabilizes the clavicle by depressing it during movement.",
+      "sourceId": "openstax_ap_2e",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The subclavius is a muscle located on the anterior thorax.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle stabilizes the clavicle by pulling it downward during movement.",
+      "sourceId": "openstax_ap_2e_ch11_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_8742971",
+      "title": "The anatomy and variation of the coracoid attachment of the subclavius muscle in humans",
+      "author": "Crepaz-Eger U, Lambert S, Hörmann R, Knierzinger D, Brenner E, Hengg C",
+      "version": "Journal of anatomy (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8742971/",
+      "doi": "10.1111/joa.13548",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

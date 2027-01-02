@@ -1,0 +1,44 @@
+{
+  "conceptId": "inferior_phrenic_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The inferior phrenic artery is a branch of the celiac artery.",
+      "sourceId": "pmc_4657199",
+      "locator": "Case presentation"
+    },
+    {
+      "field": "clinical",
+      "value": "Injury to the inferior phrenic artery can result in a massive hemothorax.",
+      "sourceId": "pmc_4657199",
+      "locator": "Conclusions"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior phrenic arteries are paired vessels that originate from the abdominal aorta.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "These arteries provide the blood supply to the lower part of the diaphragm.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_4657199",
+      "title": "Massive hemothorax due to inferior phrenic artery injury after blunt trauma",
+      "author": "Aoki M, Shibuya K, Kaneko M, Koizumi A, Murata M, Nakajima J, Hagiwara S, Kanbe M, Koyama Y, Tsushima Y, Oshima K",
+      "version": "World journal of emergency surgery : WJES (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4657199/",
+      "doi": "10.1186/s13017-015-0052-3",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

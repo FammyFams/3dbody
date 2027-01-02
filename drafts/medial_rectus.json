@@ -1,0 +1,26 @@
+{
+  "conceptId": "medial_rectus",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "action",
+      "value": "The eye moves toward the medial rectus whenever this muscle contracts.",
+      "sourceId": "openstax_ap_2e_ch14_1",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13623414",
+      "title": "Comparative Efficacy of Medial Rectus Plication Versus Resection for Exotropia: A Systematic Review and Meta-Analysis",
+      "author": "Ismail MM, Medhat Ahmed A, Ali Youssef Y, Alsharabi O, Osama Taha L, Gamal Mohamed M, Khaled Mohamed M, Abdelbaset Elsayed Mohamed Elkasabi A, Ali Mohammed Amrein E, Abdallah Alaswad M, Ayman Nomier A, Alaa Salem M, Almisbahy M",
+      "version": "Cureus (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13623414/",
+      "doi": "10.7759/cureus.115460",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "conceptId": "pyramidalis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "This muscle originates from the pubis and inserts into the linea alba.",
+      "sourceId": "pmc_7337215",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "clinical",
+      "value": "The absence of this muscle does not result in any obvious functional impairment.",
+      "sourceId": "pmc_7337215",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The pyramidalis is a pair of muscles located between the rectus abdominis and the rectus sheath.",
+      "sourceId": "pmc_5698379",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle is the unique abdominal structure situated in front of the pubic symphysis and pubic bones.",
+      "sourceId": "pmc_5698379",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The pyramidalis muscle maintains a direct anatomical link with the adductor longus muscle.",
+      "sourceId": "pmc_5698379",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "In adductor longus avulsions, the pyramidalis muscle stays attached to the adductor longus, which prevents the muscle from retracting laterally or caudally.",
+      "sourceId": "pmc_5698379",
+      "locator": "Introduction"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7337215",
+      "title": "Morphometry and Frequency of the Pyramidalis Muscle in Adult Humans: A Pyramidalis Muscle's Anatomical Analysis",
+      "author": "Hojaij FC, Kogima RO, Moyses RA, Akamatsu FE, Jacomo AL",
+      "version": "Clinics (Sao Paulo, Brazil) (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7337215/",
+      "doi": "10.6061/clinics/2020/e1623",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_5698379",
+      "title": "The pyramidalis-anterior pubic ligament-adductor longus complex (PLAC) and its role with adductor injuries: a new anatomical concept",
+      "author": "Schilders E, Bharam S, Golan E, Dimitrakopoulou A, Mitchell A, Spaepen M, Beggs C, Cooke C, Holmich P",
+      "version": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA (2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698379/",
+      "doi": "10.1007/s00167-017-4688-2",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

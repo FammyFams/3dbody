@@ -1,0 +1,59 @@
+{
+  "conceptId": "inferior_petrosal_sinus",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The inferior petrosal sinus is a venous structure used to collect blood for measuring ACTH levels.",
+      "sourceId": "pmc_7499975",
+      "locator": "Background"
+    },
+    {
+      "field": "clinical",
+      "value": "The sinus may have branches connecting to the cavernous sinus or show frequent return of blood from the opposite side.",
+      "sourceId": "pmc_7499975",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The inferior petrosal sinus serves as a drainage pathway for blood coming from the pituitary gland.",
+      "sourceId": "pmc_13138407",
+      "locator": "Study Selection and Data Extraction"
+    },
+    {
+      "field": "course",
+      "value": "Blood from this sinus eventually flows into the internal jugular vein.",
+      "sourceId": "pmc_13138407",
+      "locator": "Study Selection and Data Extraction"
+    },
+    {
+      "field": "course",
+      "value": "The connection between the inferior petrosal sinus and the internal jugular vein can vary in several anatomical configurations.",
+      "sourceId": "pmc_13138407",
+      "locator": "Supporting Literature Summary"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_7499975",
+      "title": "Differential diagnostic value of bilateral inferior Petrosal sinus sampling (BIPSS) in ACTH-dependent Cushing syndrome: a systematic review and Meta-analysis",
+      "author": "Wang H, Ba Y, Xing Q, Cai RC",
+      "version": "BMC endocrine disorders (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7499975/",
+      "doi": "10.1186/s12902-020-00623-3",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13138407",
+      "title": "Consensus Guidelines on Inferior Petrosal Sinus Sampling: A Guideline From the Society of Vascular and Interventional Neurology Guidelines and Practice Standards Committee",
+      "author": "Siddiq F, Brooks H, Demirtas E, Bhatti IA, Al Kasab S, de Havenon A, Novakovic R, Mansour OY, Kenmuir CL, Hassan AE, Liebeskind D, Nguyen TN, Majidi S, Guerrero WR",
+      "version": "Stroke (Hoboken, N.J.) (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13138407/",
+      "doi": "10.1161/svin.125.002309",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

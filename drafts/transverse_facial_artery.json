@@ -1,0 +1,53 @@
+{
+  "conceptId": "transverse_facial_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This artery typically travels in a straight or downward-curving horizontal path across the side of the face.",
+      "sourceId": "pmc_13016736",
+      "locator": "Text"
+    },
+    {
+      "field": "course",
+      "value": "The vessel usually begins at the superficial temporal artery, though it can sometimes start from the maxillary or external carotid arteries.",
+      "sourceId": "pmc_13016736",
+      "locator": "Text"
+    },
+    {
+      "field": "summary",
+      "value": "The facial artery may take over the blood supply to the lateral face if the transverse facial artery is missing.",
+      "sourceId": "pmc_13016736",
+      "locator": "Text"
+    },
+    {
+      "field": "clinical",
+      "value": "The artery is susceptible to damage during the surgical lifting of the skin or the superficial musculoaponeurotic system.",
+      "sourceId": "pmc_6366864",
+      "locator": "Discussion"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13016736",
+      "title": "Transverse Facial Artery Morphometry Based on Head Dimensions and Palpable Anatomical Landmarks",
+      "author": "Salman N, Kendir S, Cömert A, Kozan G, Korkmaz AC, Güngör Y",
+      "version": "Aesthetic surgery journal (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016736/",
+      "doi": "10.1093/asj/sjaf227",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_6366864",
+      "title": "The transverse facial artery anatomy: Implications for plastic surgery procedures",
+      "author": "Koziej M, Polak J, Wnuk J, Trybus M, Walocha J, Chrapusta A, Brzegowy P, Mizia E, Popiela T, Hołda M",
+      "version": "PloS one (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366864/",
+      "doi": "10.1371/journal.pone.0211974",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

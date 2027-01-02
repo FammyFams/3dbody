@@ -1,0 +1,41 @@
+{
+  "conceptId": "central_retinal_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The central retinal artery is the primary vessel that provides oxygenated blood to the retina.",
+      "sourceId": "pmc_13164096",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Occlusion of the artery can be reversed if blood flow is restored quickly through fibrinolysis.",
+      "sourceId": "pmc_13073387",
+      "locator": "1.3. Mechanistic Rationale for HBOT Versus IVT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13164096",
+      "title": "Therapeutic Efficacy of Hyperbaric Oxygen in Central Retinal Artery Occlusion: A Systematic Review and Meta-Analysis",
+      "author": "ALBalawi HB, Magliyah MS, Alali NM, Alshehri MM, Alhewiti A, Almarek F, Shajry I, Hazzazi MA, Alotaibi YA",
+      "version": "Journal of clinical medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164096/",
+      "doi": "10.3390/jcm15093530",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13073387",
+      "title": "Hyperbaric Oxygen Therapy Versus Intravenous Thrombolysis in the Treatment of Central Retinal Artery Occlusion: A Systematic Review and Meta-Analysis",
+      "author": "Bakdalieh A, Siddiqui D, Chen DG, Yu M",
+      "version": "Journal of clinical medicine (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073387/",
+      "doi": "10.3390/jcm15072628",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

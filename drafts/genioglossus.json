@@ -1,0 +1,50 @@
+{
+  "conceptId": "genioglossus",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The genioglossus is a muscle that helps move the tongue by controlling its elevation, depression, retraction, and protrusion.",
+      "sourceId": "pmc_6007201",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle is considered the most researched dilator of the upper airway.",
+      "sourceId": "pmc_6007201",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "The genioglossus is thought to be essential for keeping the upper airway open during sleep.",
+      "sourceId": "pmc_6007201",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The genioglossus is an extrinsic muscle of the tongue that is attached to the mandible.",
+      "sourceId": "openstax_ap_2e_ch11_3_figures",
+      "locator": "text"
+    },
+    {
+      "field": "action",
+      "value": "This muscle functions to push the tongue downward and protrude it from the oral cavity.",
+      "sourceId": "openstax_ap_2e_ch11_3_figures",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6007201",
+      "title": "Sleeping tongue: current perspectives of genioglossus control in healthy individuals and patients with obstructive sleep apnea",
+      "author": "Cori JM, O'Donoghue FJ, Jordan AS",
+      "version": "Nature and science of sleep (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6007201/",
+      "doi": "10.2147/nss.s143296",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

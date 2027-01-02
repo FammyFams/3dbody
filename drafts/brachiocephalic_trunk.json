@@ -1,0 +1,50 @@
+{
+  "conceptId": "brachiocephalic_trunk",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The left brachiocephalic artery can be isolated, meaning it lacks a connection to the aortic arch.",
+      "sourceId": "pmc_6521656",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "clinical",
+      "value": "This condition can cause heart failure because blood may flow from the left brachiocephalic artery into the pulmonary artery.",
+      "sourceId": "pmc_6521656",
+      "locator": "CLINICAL IMPORTANCE OF ISOLATION OF THE LEFT BRACHIOCEPHALIC ARTERY"
+    },
+    {
+      "field": "clinical",
+      "value": "Patients may experience left arm claudication because the flow to the left subclavian artery is reduced.",
+      "sourceId": "pmc_6521656",
+      "locator": "CLINICAL IMPORTANCE OF ISOLATION OF THE LEFT BRACHIOCEPHALIC ARTERY"
+    },
+    {
+      "field": "course",
+      "value": "This artery splits into the right common carotid and the right subclavian arteries.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It provides blood flow to the upper limb, head, neck, and the thoracic wall.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6521656",
+      "title": "Isolation of the left brachiocephalic artery revisited: A 52-year literature review and introduction of a novel anatomic-clinical-prognostic classification",
+      "author": "Malakan Rad E, Pouraliakbar HR",
+      "version": "Annals of pediatric cardiology (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6521656/",
+      "doi": "10.4103/apc.apc_74_18",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

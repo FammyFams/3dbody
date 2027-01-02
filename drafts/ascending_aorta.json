@@ -1,0 +1,77 @@
+{
+  "conceptId": "ascending_aorta",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The ascending aorta is the least frequent site for thrombi because of its high wall stress and rapid blood flow.",
+      "sourceId": "pmc_12027960",
+      "locator": "1. Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "Thrombi located in the ascending aorta are classified as Type I and pose a high risk of causing cerebral embolism.",
+      "sourceId": "pmc_12027960",
+      "locator": "4. Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The ascending aorta can undergo pathological dilation, which is defined as a diameter of 40 mm or greater.",
+      "sourceId": "pmc_12023879",
+      "locator": "Introduction"
+    },
+    {
+      "field": "clinical",
+      "value": "A diameter of 45 mm or more in the ascending aorta increases the risk of a rupture or acute type A dissection.",
+      "sourceId": "pmc_12023879",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The ascending aorta is the first part of the aorta, which travels upward from the left ventricle.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "This vessel gives rise to the coronary arteries, which are the first branches to exit the aorta.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The ascending aorta moves upward for about 5 cm before reaching the sternal angle.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel is one of three main sections of the aorta, alongside the arch and the descending portion.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12027960",
+      "title": "Optimal Management of Spontaneous Aortic Thrombus Floating in the Ascending Aorta, from a Single Case Experience to a Literature Review",
+      "author": "Gardellini J, Linardi D, Di Nicola V, Puntel G, Puppini G, Barozzi L, Luciani GB",
+      "version": "Journal of cardiovascular development and disease (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027960/",
+      "doi": "10.3390/jcdd12040146",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12023879",
+      "title": "The impact of ascending aorta dilatation on transcatheter aortic valve implantation outcomes",
+      "author": "Saputra PBT, Widiarti W, Mustofa A, Savitri CG, Putranto JNE, Ashari FY, Multazam CECZ, Alkaff FF, D'Oria M",
+      "version": "International journal of cardiology. Heart & vasculature (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12023879/",
+      "doi": "10.1016/j.ijcha.2025.101680",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

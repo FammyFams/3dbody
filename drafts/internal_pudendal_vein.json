@@ -1,0 +1,38 @@
+{
+  "conceptId": "internal_pudendal_vein",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "course",
+      "value": "This vein is located deep to the gluteus maximus muscle and sits on or just medial to the ischial spine.",
+      "sourceId": "pmc_12999470",
+      "locator": "Subjects and methods"
+    },
+    {
+      "field": "summary",
+      "value": "These veins act as accompanying vessels for the internal pudendal artery.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "They originate from the deep veins of the penis and eventually merge into the hypogastric vein.",
+      "sourceId": "gray_1918_lower_limb_veins",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_12999470",
+      "title": "Sub-gluteal ligation of the internal pudendal vein for management of veno-occlusive erectile dysfunction (Shaeer's Vein Ligation-I): the cadaveric study",
+      "author": "Shaeer O, El-Shaarawy EAA, Emam HY, Elsisi I, Sokar E, Shaeer K",
+      "version": "International journal of impotence research (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12999470/",
+      "doi": "10.1038/s41443-024-00846-1",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

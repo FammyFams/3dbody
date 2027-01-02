@@ -1,0 +1,26 @@
+{
+  "conceptId": "transversus_thoracis",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Previous surgery in this area can cause scar tissue and tissue disruption, which may result in an ineffective nerve block.",
+      "sourceId": "pmc_6642770",
+      "locator": "4. Complications"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_6642770",
+      "title": "Transversus Thoracis Muscle Plane Block",
+      "author": "Fujii S, Bairagi R, Roche M, Zhou JR",
+      "version": "BioMed research international (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6642770/",
+      "doi": "10.1155/2019/1716365",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

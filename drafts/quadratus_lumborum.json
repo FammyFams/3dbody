@@ -1,0 +1,59 @@
+{
+  "conceptId": "quadratus_lumborum",
+  "kind": "muscle",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The anterior thoracolumbar fascia sits between the quadratus lumborum and the psoas major muscle.",
+      "sourceId": "pmc_13561585",
+      "locator": "Introduction"
+    },
+    {
+      "field": "summary",
+      "value": "The quadratus lumborum muscle is situated near the psoas muscle and erector spinae muscle.",
+      "sourceId": "pmc_12900237",
+      "locator": "INSIGHTS FROM CROSS-SECTIONAL ANATOMY"
+    },
+    {
+      "field": "summary",
+      "value": "This muscle is associated with the thoracolumbar fascia and various fascial systems.",
+      "sourceId": "pmc_12900237",
+      "locator": "INTRODUCTION"
+    },
+    {
+      "field": "summary",
+      "value": "The quadratus lumborum is a muscle located in the posterior abdominal wall.",
+      "sourceId": "openstax_ap_2e_ch11_4",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The lumbar branch provides blood flow to the quadratus lumborum muscle.",
+      "sourceId": "gray_1918_iliac_arteries",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13561585",
+      "title": "Application of the Quadratus Lumborum Block in Pediatric Gastrointestinal Surgery: A Scoping Review",
+      "author": "Christensen SMA, Fredensborg M, Brandstrup B, Møller AM",
+      "version": "Acta anaesthesiologica Scandinavica (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13561585/",
+      "doi": "10.1111/aas.70328",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_12900237",
+      "title": "Decoding quadratus lumborum blocks: Fascial pathways and analgesic coverage-A narrative review",
+      "author": "Sonawane K, Mistry T",
+      "version": "Indian journal of anaesthesia (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12900237/",
+      "doi": "10.4103/ija.ija_1270_25",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

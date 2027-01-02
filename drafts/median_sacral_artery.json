@@ -1,0 +1,47 @@
+{
+  "conceptId": "median_sacral_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "The artery can be damaged during medical procedures or through trans-catheter embolization for rectal bleeding.",
+      "sourceId": "pmc_8102800",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The artery may enlarge significantly if the common iliac artery becomes blocked.",
+      "sourceId": "pmc_7320209",
+      "locator": "CASE REPORT"
+    },
+    {
+      "field": "course",
+      "value": "This artery can occasionally produce a fifth pair of lumbar arteries.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_8102800",
+      "title": "A case of median sacral artery avulsion injury by L4-5 lateral dislocation fracture",
+      "author": "Nagasawa H, Omori K, Yanagawa Y",
+      "version": "Trauma case reports (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8102800/",
+      "doi": "10.1016/j.tcr.2021.100484",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_7320209",
+      "title": "Rupture of a Median Sacral Artery Aneurysm in a Patient with Vascular Ehlers Danlos Syndrome",
+      "author": "Verhagen MJ, van der Meer RW, van Rijswijk CSP, van Schaik J",
+      "version": "EJVES vascular forum (2020)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7320209/",
+      "doi": "10.1016/j.ejvssr.2019.12.002",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

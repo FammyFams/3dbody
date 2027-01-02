@@ -1,0 +1,83 @@
+{
+  "conceptId": "superior_vena_cava",
+  "kind": "vein",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "clinical",
+      "value": "Obstruction of the central venous outflow leads to symptoms of congestion in the head and neck.",
+      "sourceId": "pmc_13098589",
+      "locator": "Text"
+    },
+    {
+      "field": "clinical",
+      "value": "A tear in the superior vena cava can lead to a risk of pericardiac tamponade.",
+      "sourceId": "pmc_13098589",
+      "locator": "Stents used for SVC obstruction"
+    },
+    {
+      "field": "summary",
+      "value": "The superior vena cava is responsible for draining the majority of the body's blood located above the diaphragm.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The superior vena cava is formed by the union of the two brachiocephalic veins.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The azygos vein enters the superior vena cava near the second thoracic vertebra.",
+      "sourceId": "openstax_ap_2e_20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "The superior vena cava is a major systemic vein that empties into the right atrium.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "This vessel is formed by the union of the two brachiocephalic veins.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "summary",
+      "value": "It collects blood from the majority of the body's regions located above the diaphragm.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    },
+    {
+      "field": "course",
+      "value": "The azygos vein joins the superior vena cava near the second thoracic vertebra.",
+      "sourceId": "openstax_ap_2e_ch20_5",
+      "locator": "text"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13098589",
+      "title": "Contemporary management of superior vena cava syndrome",
+      "author": "Sen I, Gloviczki P, Kalra M, Bjarnason H",
+      "version": "Journal of vascular surgery. Venous and lymphatic disorders (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13098589/",
+      "doi": "10.1016/j.jvsv.2026.102491",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_13743100",
+      "title": "Superior Vena Cava Syndrome and its Anesthetic Management: A Narrative Review",
+      "author": "Gegal P, Sarita S, Yaseen TK, Ankita D, Navneh S, Shashank PU, Anju G",
+      "version": "Annals of cardiac anaesthesia (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743100/",
+      "doi": "10.4103/aca.aca_364_25",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}

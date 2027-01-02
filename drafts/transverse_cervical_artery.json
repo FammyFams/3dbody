@@ -1,0 +1,53 @@
+{
+  "conceptId": "transverse_cervical_artery",
+  "kind": "artery",
+  "status": "draft, not reviewed",
+  "model": "gemma4-12b",
+  "createdOn": "2026-12-18",
+  "claims": [
+    {
+      "field": "summary",
+      "value": "The transverse cervical artery provides the primary blood supply to the upper and middle portions of the trapezius muscle.",
+      "sourceId": "pmc_13316291",
+      "locator": "Course of the TCA"
+    },
+    {
+      "field": "clinical",
+      "value": "Historical failures in trapezius flap procedures may result from relying only on the transverse cervical artery while ignoring its associated venous system.",
+      "sourceId": "pmc_13316291",
+      "locator": "Discussion"
+    },
+    {
+      "field": "summary",
+      "value": "The transverse cervical artery is a neck vessel that originates from the thyrocervical trunk.",
+      "sourceId": "pmc_9856184",
+      "locator": "Introduction"
+    },
+    {
+      "field": "course",
+      "value": "The vessel travels outward past the sternocleidomastoid and scapulohyoid muscles before entering the trapezius muscle.",
+      "sourceId": "pmc_9856184",
+      "locator": "Anatomical studies"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pmc_13316291",
+      "title": "Co-dominance of the transverse cervical artery and dorsal scapular artery in the blood supply of the trapezius muscle: Anatomical study and clinical validation",
+      "author": "Fok DSF, Tan BK",
+      "version": "JPRAS open (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13316291/",
+      "doi": "10.1016/j.jpra.2026.03.021",
+      "accessedOn": "2026-12-18"
+    },
+    {
+      "id": "pmc_9856184",
+      "title": "The transverse cervical artery cervical cutaneous branch flap: An anatomy-based nomenclature",
+      "author": "Dong C, Yu Z, Ma X",
+      "version": "Frontiers in surgery (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9856184/",
+      "doi": "10.3389/fsurg.2022.1029065",
+      "accessedOn": "2026-12-18"
+    }
+  ]
+}
